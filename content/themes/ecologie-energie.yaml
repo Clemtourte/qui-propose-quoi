@@ -155,10 +155,8 @@ raisonnements:
       de combustibles fossiles baisseraient d'environ 500 TWh. RTE relève un « retard pris dans l'électrification depuis 2023 ».
     sources: [rte-2025-12-09-bilan-previsionnel-resume]
   camps:
-  - libelle: Un plan de 100 jours, non chiffré à ce stade
-    candidats: [glucksmann]
   - libelle: Une loi de programmation
-    candidats: [attal, tondelier]
+    candidats: [attal, glucksmann, tondelier]
   - libelle: Prix du carbone aux frontières, capture du carbone, électrification
     candidats: [philippe]
   - libelle: Pas de calendrier relevé dans nos entrées

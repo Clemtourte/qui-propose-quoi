@@ -38,9 +38,13 @@ vision:
     reversés sur les salaires nets. L''Acte I (2025) prévoit pour la défense un fonds européen de 500 milliards d''euros
     par emprunt commun. Sur les retraites, il défend depuis le 4 octobre 62 ans modulés selon la pénibilité, après avoir
     écrit que ceux qui ont « une espérance de vie en bonne santé plus longue doivent en revanche partir plus tard ». Sur
-    les alliances : « Il n''y aura pas d''alliance avec La France insoumise » (France Inter, 12 octobre).'
-  date: 2026-10-12
+    les alliances : « Il n''y aura pas d''alliance avec La France insoumise » (France Inter, 12 octobre). Le livret écologique
+    du 9 novembre annonce 200 milliards d''euros d''argent public sur cinq ans, dont un quart attendu d''une contribution
+    exceptionnelle d''un an sur les plus hauts patrimoines (50 milliards), et vise « la stabilisation de la dette à l''horizon
+    2032 ».'
+  date: 2026-11-09
   sources:
+  - glucks2027-2026-11-09-livret-revolution-ecologique
   - franceinfo-2026-08-25-vdf-glucksmann-heritages
   - placepublique-2025-acte-1
   - publicsenat-2026-08-24-glucksmann-propositions
@@ -67,12 +71,16 @@ vision:
   - sudradio-2026-10-12-glucksmann-primaire
 - titre: Où en est le programme
   nature: fait
-  texte: Au 30 octobre 2026, aucun programme présidentiel publié, aucun chiffrage d'ensemble ni objectif de déficit trouvés.
-    La référence écrite la plus détaillée reste l'Acte I de Place publique (2025). Son équipe dit vouloir intégrer des propositions
+  texte: Au 27 novembre 2026, programme publié par livrets. Premier livret, « Révolution écologique » (9 novembre), consacré
+    aux 100 premiers jours ; sa seconde partie et d'autres mesures « adossées à une trajectoire de redressement des finances
+    publiques » sont annoncées « dans les prochaines semaines ». Meeting de lancement le 6 décembre. Aucun chiffrage
+    d'ensemble ni objectif de déficit trouvés. Pour les autres thèmes, la référence écrite reste l'Acte I de Place publique
+    (2025). Son équipe dit vouloir intégrer des propositions
     des autres candidats de la primaire (AFP). L'Institut Montaigne annonce pour le premier trimestre 2027 « l'analyse et
     le chiffrage des programmes des candidats ».
-  date: 2026-10-30
+  date: 2026-11-27
   sources:
+  - glucks2027-2026-11-09-livret-revolution-ecologique
   - glucks2027-2026-accueil
   - sudradio-2026-10-12-glucksmann-primaire
   - institutmontaigne-2026-10-06-reperes
@@ -113,4 +121,4 @@ recherches:
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration (adversaires politiques
     nommés, économistes, syndicats et organisations) : aucune réaction attribuée trouvée.
-derniere_verification: 2026-10-30
+derniere_verification: 2026-11-27

@@ -1,0 +1,52 @@
+candidat: glucksmann
+theme: fiscalite-budget
+rubrique: mesure
+nature: position
+titre: Contribution exceptionnelle d'un an sur les plus hauts patrimoines, 50 Md€ pour le climat
+citation:
+  texte: >-
+    Cette contribution concernera une infime minorité de foyers, tout en haut de l'échelle des patrimoines, et
+    rapportera 50 milliards d'euros.
+  date: 2026-11-09
+  contexte: Livret « Révolution écologique », première partie
+texte: >-
+  Le produit irait à un fonds réservé à l'investissement dans la transition climatique. La contribution serait
+  prélevée « une seule année », « plutôt que par la seule dette que devraient supporter nos enfants ». Le seuil et
+  le taux ne figurent pas dans le livret. Autres financements annoncés : une taxe européenne sur les superprofits
+  pétroliers et gaziers ; dès les 100 premiers jours, la fin des exonérations fiscales sur le carburant des vols
+  intérieurs et une hausse de la taxe sur les billets d'avion, jets privés et yachts étant « particulièrement ciblés » ;
+  le doublement du plafond du livret A, fusionné avec le livret de développement durable et solidaire en un livret
+  « rémunéré à 2,5 % » pour prêter aux collectivités ; un grand emprunt européen pour la transition.
+chiffres:
+  - libelle: Produit attendu de la contribution exceptionnelle, selon le candidat
+    valeur: 50 Md€, une seule année
+    nature: position
+questions: [impots]
+reperes:
+- question: impots
+  mesure: >-
+    50 Md€ de contribution exceptionnelle, prélevée une seule année
+  equivalent: >-
+    environ 724 € par habitant, soit 1,67 % du PIB de 2025 et 2,92 % des dépenses publiques de 2025 ; un quart des
+    200 Md€ d'investissement annoncés
+  calcul: >-
+    50 Md€ / 69,082 millions d'habitants = 724 € ; 50 / 2 990 Md€ de PIB = 1,67 % ; 50 / 1 714,2 Md€ de dépenses
+    publiques = 2,92 % ; 50 / 200 = 25 %. Bases : population au 1er janvier 2026 (69,1 millions, provisoire) ; PIB 2025
+    d'environ 2 990 Md€, déduit des chiffres de l'Insee (dette publique de 3 460,5 Md€ = 115,7 % du PIB) ; dépenses des
+    administrations publiques 2025 : 1 714,2 Md€ (Insee). Rapporté aux niveaux de 2025, sans actualisation.
+  sources:
+  - glucks2027-2026-11-09-livret-revolution-ecologique
+  - insee-2026-05-29-comptes-apu-2025
+  - insee-2026-01-13-bilan-demographique-2025
+date: 2026-11-09
+sources: [glucks2027-2026-11-09-livret-revolution-ecologique]
+appui:
+  faits: >-
+    Le livret invoque l'empreinte carbone « des plus riches », « plusieurs dizaines de fois plus élevée que celle des 10 %
+    des familles les moins dotés », et « près de 20 milliards d'euros » de bénéfices de TotalEnergies sur les trois
+    premiers trimestres 2026, sans source citée. Il indique que l'Allemagne, l'Italie, l'Autriche, la Pologne, le
+    Portugal et l'Espagne ont demandé une taxe européenne sur les superprofits pétroliers et que la France la bloque.
+  raisonnement: >-
+    « Plus on a, plus on contribue ; plus on est exposé, plus on est accompagné. » Une recette exceptionnelle doit
+    financer un effort d'investissement « concentré dans le temps ».
+  sources: [glucks2027-2026-11-09-livret-revolution-ecologique]

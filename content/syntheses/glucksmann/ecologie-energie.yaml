@@ -1,13 +1,14 @@
 candidat: glucksmann
 theme: ecologie-energie
 phrase: >-
-  « Les 100 jours de la révolution écologique » pour sortir du gaz et du pétrole, avec renouvelables et nouveaux
-  EPR, et des panneaux solaires produits en France.
+  200 milliards d'euros d'argent public sur cinq ans pour sortir des énergies fossiles, avec un chèque énergie, un
+  million de voitures électriques en leasing social et le doublement des renouvelables d'ici 2035.
 reponses:
-  nucleaire: Pour de nouveaux EPR (désaccord avec Yannick Jadot)
-  renouvelables: Développer les renouvelables ; produire les panneaux photovoltaïques en France
-  climat: Sortie du gaz et du pétrole, priorité des « 100 jours » (plan en préparation, non chiffré)
-date: '2026-08-25'
+  nucleaire: Prolonger et sécuriser les réacteurs existants ; le livret de novembre 2026 ne mentionne pas de nouveaux EPR, qu'il défendait en août
+  renouvelables: Au moins doubler les capacités installées d'ici 2035, par des contrats État-régions, surtout sur financement privé
+  prix: Prix de l'électricité pas plus rapide que l'inflation, moratoire sur les hausses de taxes ; chèque énergie de 500 € (6 millions de familles) ou 200 € (10 millions)
+  climat: Neutralité carbone en 2050, état d'urgence écologique inscrit dans la Constitution, loi de programmation écologique
+date: 2026-11-09
 sources:
+- glucks2027-2026-11-09-livret-revolution-ecologique
 - lcp-2026-08-25-glucksmann-100-jours
-- linfodurable-2026-10-12-glucksmann-ecologie

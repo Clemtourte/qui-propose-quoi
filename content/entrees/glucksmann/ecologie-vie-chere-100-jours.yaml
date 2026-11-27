@@ -1,0 +1,40 @@
+candidat: glucksmann
+theme: ecologie-energie
+rubrique: mesure
+nature: position
+titre: Chèque énergie, leasing social et pompes à chaleur dans les 100 premiers jours
+texte: >-
+  Le livret du 9 novembre 2026 prévoit un chèque énergie « de 500 euros pour six millions de familles, de 200 euros
+  pour dix millions de familles des classes moyennes » ; le leasing social d'un million de voitures électriques sur
+  cinq ans, « à 100€ par mois et sans apport », dont 100 000 tout de suite pour les auxiliaires de vie et soignants en
+  zone rurale ; « 1 million de pompes à chaleur à 1 € par jour » ; 5 000 lignes de covoiturage d'ici 2035 et un « Pass
+  Mobilité Durable Jeunes à 1 euro par jour » pour les moins de 25 ans. Adaptation : rénovation de 4 000 écoles
+  primaires par an et de plus de 2 800 collèges et lycées, 1 Md€ pour la sécurité civile dès juin 2027, plan d'accès
+  à la fraîcheur avec les collectivités. Le livret annonce jusqu'à « l'équivalent d'un treizième mois de dépenses
+  évitées », sans détail de calcul.
+chiffres:
+  - libelle: Chèque énergie annoncé
+    valeur: 500 € pour 6 millions de familles, 200 € pour 10 millions
+    nature: position
+  - libelle: Voitures électriques en leasing social sur cinq ans
+    valeur: 1 million à 100 € par mois
+    nature: position
+questions: [prix]
+reperes:
+- question: prix
+  mesure: >-
+    Chèque énergie de 500 € pour 6 millions de familles et de 200 € pour 10 millions
+  equivalent: >-
+    environ 5 Md€, soit 72 € par habitant, 0,17 % du PIB de 2025 et 0,29 % des dépenses publiques de 2025
+  calcul: >-
+    500 € × 6 millions = 3 Md€ ; 200 € × 10 millions = 2 Md€ ; total 5 Md€. 5 Md€ / 69,082 millions d'habitants = 72 € ;
+    5 / 2 990 Md€ de PIB = 0,17 % ; 5 / 1 714,2 Md€ de dépenses publiques = 0,29 %. Bases : population au 1er janvier
+    2026 (69,1 millions, provisoire) ; PIB 2025 d'environ 2 990 Md€, déduit des chiffres de l'Insee (dette publique de
+    3 460,5 Md€ = 115,7 % du PIB) ; dépenses des administrations publiques 2025 : 1 714,2 Md€ (Insee). Le livret ne dit
+    pas si le chèque est versé une fois ou chaque année ; le calcul porte sur un versement.
+  sources:
+  - glucks2027-2026-11-09-livret-revolution-ecologique
+  - insee-2026-05-29-comptes-apu-2025
+  - insee-2026-01-13-bilan-demographique-2025
+date: 2026-11-09
+sources: [glucks2027-2026-11-09-livret-revolution-ecologique]
