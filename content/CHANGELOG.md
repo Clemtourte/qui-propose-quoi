@@ -143,3 +143,10 @@ Programmes publiés en novembre, lus à la source et reportés thème par thème
 - « Pourquoi ils ne sont pas d'accord » : placement de Mélenchon et de Philippe revu en retraites, santé, sécurité et justice, éducation, écologie.
 - Sources : chaque chapitre ou page de programme a sa propre fiche, avec une étiquette distincte.
   - Revérification indépendante non faite (pas de sous-agent, conformément à la méthode).
+
+## 27 novembre 2026 (lot 3)
+Contexte des thèmes et positions de novembre.
+- Fiscalité et budget, santé : parcours des budgets 2027 ajouté à l'état des lieux. Loi de finances rejetée en première lecture à l'Assemblée le 4 novembre (458 voix contre, page de l'Assemblée nationale), examinée au Sénat jusqu'au 9 décembre ; budget de la Sécurité sociale rejeté le 23 octobre, échec de la commission mixte paritaire le 26 novembre (LCP, Public Sénat). Options du gouvernement : 49.3, ordonnances, loi spéciale.
+- Ukraine et Russie : pourparlers d'Abou Dhabi des 10 et 11 novembre (RTS avec AFP) ; sommet européen des 26 et 27 novembre, 24 États favorables au financement de 2027, décision renvoyée à décembre (page du Conseil européen, lue en anglais). Positions de novembre d'après Public Sénat (16 novembre) : Retailleau (maintenir l'aide), Le Pen (entretien avec l'ambassadeur d'Ukraine), Attal et Philippe (saisie des avoirs russes), Glucksmann (avoirs russes, adhésion à l'UE), LFI (communiqué du 9 novembre). Mélenchon : propos du Bourget sur le Donbass et réactions nommées (LCP, 10 novembre). Zemmour : première position trouvée, rapportée par Public Sénat, la case n'est plus vide.
+- Proche-Orient : détroit d'Ormuz au 15 novembre (franceinfo). Aucune déclaration de candidat datée de novembre trouvée dans une source fiable.
+  - Revérification indépendante non faite (pas de sous-agent, conformément à la méthode).
