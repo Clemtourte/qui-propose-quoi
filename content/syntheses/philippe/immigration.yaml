@@ -1,10 +1,15 @@
 candidat: philippe
 theme: immigration
-phrase: Diviser par deux l'immigration, suspendre le regroupement familial pendant le quinquennat et dénoncer l'accord de 1968 avec l'Algérie.
+phrase: Diviser par deux l'immigration légale, suspendre le regroupement familial pendant le quinquennat, des quotas pour
+  l'immigration de travail et la dénonciation de l'accord de 1968 avec l'Algérie.
 reponses:
-  niveau: Diviser par deux (« l'immigration légale », précise-t-il), pour un niveau « largement inférieur à 200 000 » titres de séjour par an
+  niveau: Diviser l'immigration légale par deux, « au niveau d'il y a 15 ans » (« largement inférieur à 200 000 » titres par
+    an selon Euronews) ; quotas pour l'immigration de travail
   famille: Suspension pendant le quinquennat
-  asile: Liste de pays sûrs votée chaque année par le Parlement (programme) ; sur France 2, il évoque une liste établie par l'UE ; fin de l'asile à vie
-  droit-du-sol: Suspension du droit du sol à Mayotte
-date: 2026-10-08
-sources: [edouardphilippe-2026-france-plus-sure, franceinfo-2026-10-08-philippe-heure-de-verite, euronews-2026-10-09-philippe-travail-depenses]
+  asile: Liste de pays sûrs votée chaque année par le Parlement, fin de l'asile à vie, demandes suspendues à Mayotte et en
+    Guyane, « centres de retour » à l'étranger
+  droit-du-sol: Suspension à Mayotte ; ailleurs maintenu, mais nationalité « plus jamais automatique »
+date: '2026-11-18'
+sources:
+- edouardphilippe-2026-11-programme-immigration
+- euronews-2026-10-09-philippe-travail-depenses

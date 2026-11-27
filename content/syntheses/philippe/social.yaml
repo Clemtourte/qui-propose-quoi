@@ -1,14 +1,18 @@
 candidat: philippe
 theme: social
-phrase: Une allocation familiale unique de 350 € dès le premier enfant, durée d'indemnisation du chômage ramenée à 12 mois
-  pour les moins de 50 ans, trois jours de carence.
+phrase: Sortir des 35 heures obligatoires avec des heures au-delà exonérées, une allocation familiale de 350 € dès le premier
+  enfant et une indemnisation du chômage limitée à 12 mois pour les moins de 50 ans.
 reponses:
-  chomage: Durée maximale d'indemnisation ramenée à 12 mois pour les moins de 50 ans, contre 18 mois (voir fiscalité et
-    budget)
-  minima: Allocation familiale unique de 350 € dès le premier enfant
-  salaires: Des cotisations qui pèsent moins sur les travailleurs, sans montant (franceinfo)
-date: '2026-10-08'
+  salaires: Heures au-delà de 35 heures sans impôt ni cotisations salariales, plus de cotisation patronale après la 37e heure
+    ; une partie des économies redistribuée en salaire net ; le Smic relève « exclusivement des partenaires sociaux »
+  chomage: Indemnisation limitée à 12 mois pour les moins de 50 ans, contre 18 ; privatisation de France Travail
+  minima: Allocation familiale unique de 350 € dès le premier enfant, dégressive ; 30 % d'allocataires du RSA en moins ; RSA
+    suspendu pour les délinquants condamnés
+  temps: Temps de travail fixé par accord d'entreprise, fin des 35 heures obligatoires ; temps partiel parental à 80 % payé
+    100 % pendant deux mois
+date: '2026-11-18'
 sources:
-- franceinfo-2026-10-08-philippe-allocation-familiale
-- euronews-2026-10-09-philippe-travail
-- franceinfo-2026-08-31-net-brut
+- edouardphilippe-2026-11-programme-travail
+- edouardphilippe-2026-11-programme-famille
+- edouardphilippe-2026-11-programme-comptes-publics
+- europe1-afp-2026-11-18-philippe-programme

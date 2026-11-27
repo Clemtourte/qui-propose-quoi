@@ -120,8 +120,10 @@ raisonnements:
     candidats: [attal]
   - libelle: Réguler l'installation des médecins, centres de santé et médecins salariés publics
     candidats: [melenchon]
+  - libelle: Une semaine par an obligatoire en zone sous-dotée, régulation si la négociation échoue
+    candidats: [philippe]
   - libelle: Pas de mesure détaillée relevée dans nos entrées
-    candidats: [philippe, retailleau]
+    candidats: [retailleau]
 - question: Les arrêts maladie coûtent-ils trop cher, et à cause de quoi ?
   lectures:
   - auteur: Caisse nationale d'assurance maladie et Cour des comptes, citées par Public Sénat, juillet 2025
@@ -179,8 +181,10 @@ raisonnements:
     candidats: [glucksmann, melenchon, tondelier]
   - libelle: Gains d'efficience réinvestis, dépenses sans engagement chiffré
     candidats: [retailleau]
+  - libelle: Hôpitaux plus libres de recruter, rémunération au mérite, résultats publiés
+    candidats: [philippe]
   - libelle: Pas de mesure relevée sur ce point dans nos entrées
-    candidats: [attal, philippe]
+    candidats: [attal]
 recherches:
   avis: 'Recherché le 22 octobre 2026 : aucun avis d''institution sur une mesure proposée par un candidat. L''avis de la
     Cour des comptes sur le projet de loi de financement de la Sécurité sociale figure dans l''état des lieux. Haut Conseil

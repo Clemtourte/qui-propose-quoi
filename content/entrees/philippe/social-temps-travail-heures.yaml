@@ -1,0 +1,30 @@
+candidat: philippe
+theme: social
+rubrique: mesure
+nature: position
+titre: Fin des 35 heures obligatoires, heures au-delà exonérées, plus de cotisation patronale après la 37e heure
+citation:
+  texte: On financera mieux avec plus de travail, pas avec plus d'impôts.
+  date: 2026-11-18
+  contexte: Programme, volume 1, page « Travail et salaires » du site de campagne
+texte: >-
+  Le programme du 18 novembre 2026 veut permettre aux entreprises de « fixer librement leur temps de travail, par
+  accord d'entreprise ». Les heures au-delà de 35 heures seraient exonérées d'impôt et de cotisations salariales, et
+  l'entreprise ne paierait plus de cotisations patronales au-delà de la 37e heure ; « pour un salarié au SMIC qui
+  travaille deux heures de plus par semaine, le gain sera de plus de 1 000 € par an » selon le programme. Une partie des
+  économies sur les retraites, le chômage et les arrêts maladie serait « redistribuée en pouvoir d'achat » par une
+  hausse du salaire net, sans montant. Autres mesures : trois jours de carence pour tous, un délai de 3 à 6 mois entre
+  un arrêt maladie et une rupture conventionnelle, un « droit à la reconversion » face à l'intelligence artificielle, un
+  temps partiel parental à 80 % payé 100 % pendant deux mois. Sur le Smic, il juge que la question doit « relever
+  exclusivement des partenaires sociaux » (AFP).
+questions: [temps, salaires]
+date: 2026-11-18
+sources: [edouardphilippe-2026-11-programme-travail, edouardphilippe-2026-11-programme-entreprises, europe1-afp-2026-11-18-philippe-programme]
+appui:
+  faits: >-
+    Il invoque « plus de 3 millions de Français » enfermés « au niveau du SMIC » par les exonérations de charges sur les bas
+    salaires, sans source citée sur la page.
+  raisonnement: >-
+    « Notre modèle social doit tendre la main à celui qui tombe. Mais il doit toujours donner plus à celui qui travaille
+    qu'à celui qui choisit de ne pas travailler. »
+  sources: [edouardphilippe-2026-11-programme-travail]

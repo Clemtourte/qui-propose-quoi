@@ -9,7 +9,12 @@ texte: >-
   du carbone aux frontières européennes, d'investir dans la capture de carbone et de concentrer l'action climatique
   sur le fret, la rénovation et la grande industrie. Pour l'adaptation : un fonds unique réunissant le fonds Barnier
   et le Fonds vert, « doté de 2 milliards d'euros par an », et une « DATAR 2.0 » fusionnant quatre agences.
-questions: [nucleaire, climat]
+  Le programme du 18 novembre 2026 confirme les 8 EPR supplémentaires et ajoute un « plan Messmer des énergies de la
+  Terre » (géothermie et biométhane), un plan fret ferroviaire pour porter sa part à 20 % à la fin du quinquennat,
+  contre moins de 10 % selon lui, la même aide pour une voiture électrique d'occasion que pour une neuve, un
+  financement du nucléaire et des interconnexions par la Banque européenne d'investissement et, pour l'adaptation, la
+  réutilisation de 10 % des eaux usées traitées et l'accélération du stockage de l'eau agricole.
+questions: [nucleaire, renouvelables, climat]
 reperes:
 - question: nucleaire
   mesure: 8 EPR supplémentaires
@@ -20,8 +25,9 @@ reperes:
   sources:
   - connaissancedesenergies-epr2-technologie-projets
   - rte-2026-02-bilan-electrique-2025-principaux-resultats
-date: '2026'
+date: 2026-11-18
 sources:
+- edouardphilippe-2026-11-programme-energie
 - edouardphilippe-2026-france-plus-conquerante
 appui:
   faits: >-

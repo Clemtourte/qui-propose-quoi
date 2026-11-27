@@ -1,12 +1,14 @@
 candidat: philippe
 theme: institutions-participation
 phrase: >-
-  Une vingtaine d'ordonnances dès juillet 2027 ; un référendum sur l'immigration n'est pas exclu s'il faut réviser
-  la Constitution.
+  Une règle d'or budgétaire adoptée par référendum dès le début du quinquennat, une vingtaine d'ordonnances dès juillet
+  2027 et la suppression du Conseil économique, social et environnemental.
 reponses:
-  referendum: Non exclu sur l'immigration si la Constitution doit être révisée
-  institutions: Une vingtaine d'ordonnances en session extraordinaire en juillet 2027
-date: '2026-10-08'
+  referendum: Règle d'or budgétaire inscrite dans la Constitution par référendum ; non exclu sur l'immigration si la Constitution doit être révisée
+  institutions: Une vingtaine d'ordonnances en session extraordinaire en juillet 2027 ; suppression du Cese et de la Commission nationale du débat public
+date: '2026-11-18'
 sources:
+- edouardphilippe-2026-11-programme-comptes-publics
+- edouardphilippe-2026-11-programme-entreprises
 - franceinfo-2026-10-08-philippe-heure-verite
 - euronews-2026-10-09-philippe-travail

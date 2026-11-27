@@ -1,9 +1,15 @@
 candidat: philippe
 theme: logement
-phrase: Un prêt à taux zéro pour chaque naissance, pour faciliter le déménagement des familles qui s'agrandissent ; pas
-  d'autre proposition de logement trouvée.
+phrase: Construire 4 millions de logements en dix ans, supprimer les « frais de notaire » pour le premier achat des moins
+  de 35 ans et geler cinq ans les normes de construction.
 reponses:
-  offre: Prêt à taux zéro pour chaque naissance (montant et conditions non précisés)
-date: '2026'
+  offre: 400 000 logements par an ; frais de notaire supprimés pour les moins de 35 ans ; prêt à taux zéro à chaque naissance
+    ; TVA des logements neufs affectée aux maires
+  social: Bailleurs regroupés en foncières de 100 000 logements, fin de la réduction de loyer de solidarité, surloyers systématiques,
+    vente aux occupants facilitée
+  loyers: Encadrement des loyers laissé aux maires ; procédures d'impayés raccourcies ; IFI supprimé pour les logements loués
+    à l'année
+  renovation: Moratoire sur les paliers de la RE2020 et sur l'interdiction de louer les passoires thermiques pendant le quinquennat
+date: '2026-11-20'
 sources:
-- edouardphilippe-2026-france-attentive-enfants
+- edouardphilippe-2026-11-programme-logement

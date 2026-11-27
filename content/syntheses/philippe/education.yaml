@@ -1,16 +1,15 @@
 candidat: philippe
 theme: education
-phrase: >-
-  Des chefs d'établissement « véritables patrons de l'école », 20 % de rémunération en plus pour les enseignants sur le
-  quinquennat et une « amende de responsabilisation scolaire » pour certains parents.
+phrase: Des établissements publics autonomes volontaires, 20 % de salaire en plus pour les enseignants sur le quinquennat,
+  la lecture dès la maternelle et une « amende de responsabilisation scolaire » pour certains parents.
 reponses:
-  salaires: +20 % de rémunération moyenne sur le quinquennat, pour atteindre au moins la moyenne européenne
+  salaires: +20 % en moyenne sur le quinquennat, au moins la moyenne européenne
   classes: Moins d'élèves par classe en maternelle et en primaire (sans chiffre)
-  college: Primaire centré sur lire, écrire, compter ; orientation refondée en fin de collège et au lycée
-  autorite: >-
-    Chefs d'établissement libres de leurs méthodes, horaires, uniforme et discipline, associés au recrutement ;
-    résultats des établissements rendus publics ; portable interdit à l'école et au collège
-date: '2026-08-25'
+  college: Primaire centré sur lire, écrire, compter ; 2 500 mots à l'entrée au CP ; notes de juin comptées l'année suivante
+    ; sélection à l'université assumée
+  autorite: 'Statut d''« école publique autonome » : méthodes, horaires, uniforme, discipline et recrutement ; résultats publiés
+    ; portable interdit jusqu''au lycée'
+date: '2026-11-18'
 sources:
+- edouardphilippe-2026-11-programme-ecole
 - edouardphilippe-2026-france-attentive-enfants
-- publicsenat-2026-08-31-candidats-ecole

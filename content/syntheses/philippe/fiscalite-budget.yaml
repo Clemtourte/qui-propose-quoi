@@ -1,9 +1,16 @@
 candidat: philippe
 theme: fiscalite-budget
-phrase: Ramener le déficit à 2 % du PIB en fin de quinquennat, en faisant porter la moitié de l'effort sur les dépenses sociales, sans nouvel impôt.
+phrase: Ramener le déficit sous 2,5 % du PIB en fin de quinquennat avec « près de 150 milliards d'économies », une règle d'or
+  votée par référendum et aucun nouvel impôt pendant cinq ans.
 reponses:
-  deficit: 2 % du PIB en fin de quinquennat ; règle d'or par référendum
-  budget: "Effort réparti : 50 % dépenses sociales, 25 % État et collectivités, 25 % croissance (montant total non indiqué dans le programme consulté le 19 octobre 2026)"
-  impots: 50 Md€ de baisse des impôts de production contre 50 Md€ d'« aides publiques improductives » en moins ; aucun nouvel impôt
-date: 2026
-sources: [edouardphilippe-2026-france-plus-prospere]
+  deficit: Sous 2,5 % du PIB à la fin du quinquennat (2 % annoncé en octobre 2026) ; règle d'or inscrite dans la Constitution
+    par référendum
+  budget: '« Près de 150 milliards d''économies » : moitié sur les dépenses sociales, un quart sur l''État et les collectivités,
+    un quart par la croissance ; 250 000 postes de fonctionnaires en moins'
+  impots: Aucun nouvel impôt pendant cinq ans ; 50 Md€ d'impôts de production en moins contre 50 Md€ d'aides ; heures au-delà
+    de 35 heures exonérées ; zéro impôt sur le revenu pour les classes moyennes les trois premières années de l'enfant
+date: '2026-11-18'
+sources:
+- edouardphilippe-2026-11-programme-comptes-publics
+- edouardphilippe-2026-11-programme-entreprises
+- edouardphilippe-2026-11-programme-famille

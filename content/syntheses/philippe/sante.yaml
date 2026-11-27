@@ -1,11 +1,15 @@
 candidat: philippe
 theme: sante
-phrase: Stabiliser les dépenses de santé en misant sur la prévention, trois jours de carence pour tous les salariés et plus
-  de santé à l'école.
+phrase: Une semaine par an obligatoire dans les zones sous-dotées pour chaque médecin, une régulation de l'installation si
+  la négociation échoue, 14 000 médecins formés par an et l'Assurance maladie rééquilibrée sans nouvel impôt.
 reponses:
-  assurance: Trois jours de carence pour tous, dans le privé comme dans le public ; dépenses de santé stabilisées en misant
-    sur la prévention
-date: '2026'
+  acces: « Obligation de solidarité » d'une semaine par an ; installation conditionnée au départ d'un confrère dans les zones
+    denses si la négociation échoue ; 14 000 médecins formés par an
+  hopital: Hôpitaux plus libres de recruter, rémunération au mérite, résultats publiés, plan d'investissement sans montant
+  assurance: Équilibre sans nouvel impôt par réaffectation de recettes ; trois jours de carence pour tous ; dépassements d'honoraires
+    plafonnés
+  medicaments: Prime aux médicaments dont les principes actifs sont fabriqués dans l'UE ; anciens médicaments réévalués plus
+    souvent
+date: '2026-11-26'
 sources:
-- edouardphilippe-2026-france-plus-prospere
-- edouardphilippe-2026-france-attentive-enfants
+- edouardphilippe-2026-11-programme-sante

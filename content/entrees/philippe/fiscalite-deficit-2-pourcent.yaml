@@ -2,14 +2,47 @@ candidat: philippe
 theme: fiscalite-budget
 rubrique: mesure
 nature: position
-titre: Déficit à 2 % du PIB et règle d'or par référendum
+aussi_participation: true
+titre: Déficit sous 2,5 % du PIB, « près de 150 milliards d'économies », règle d'or par référendum
 citation:
-  texte: Il faut remettre nos comptes en ordre
-  date: 2026-10-08
-  contexte: Émission « L'Heure de vérité », France 2
+  texte: Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d'économies.
+  date: 2026-11-18
+  contexte: Programme, volume 1, page « Finances publiques » du site de campagne
 texte: >-
-  Il vise un déficit ramené de plus de 5 % à 2 % du PIB à la fin du quinquennat, et une règle d'or de maîtrise
-  des déficits inscrite dans la Constitution par référendum. L'effort serait porté pour moitié par les dépenses
-  sociales, pour un quart par l'État et les collectivités, pour un quart par la croissance.
-date: 2026-10-08
-sources: [edouardphilippe-2026-france-plus-prospere, franceinfo-2026-10-08-philippe-heure-de-verite]
+  Le programme présenté le 18 novembre 2026 prévoit d'inscrire dans la Constitution une « règle d'or » budgétaire
+  « adoptée par référendum dès le début du quinquennat » et de ne créer « aucun nouvel impôt pendant cinq ans » ni aucune
+  nouvelle norme. L'effort porterait pour moitié sur les dépenses sociales (retraites, chômage, arrêts maladie), pour
+  un quart sur l'État et les collectivités, pour un quart sur la croissance. En octobre 2026 (France 2, 8 octobre, et
+  son site), il visait un déficit de 2 % du PIB en fin de quinquennat ; la page du programme retient « sous 2,5 % ». Le
+  programme ne précise pas si les 150 milliards sont un montant annuel atteint en 2032 ou un cumul.
+chiffres:
+  - libelle: Déficit visé en fin de quinquennat
+    valeur: Sous 2,5 % du PIB (2 % en octobre 2026)
+    nature: position
+  - libelle: Économies annoncées
+    valeur: Près de 150 Md€
+    nature: position
+questions: [deficit, budget]
+reperes:
+- question: budget
+  mesure: >-
+    « près de 150 milliards d'économies »
+  equivalent: >-
+    environ 2 170 € par habitant, soit 5,0 % du PIB de 2025 et 8,8 % des dépenses publiques de 2025
+  calcul: >-
+    150 Md€ / 69,082 millions d'habitants = 2 171 € ; 150 / 2 990 Md€ de PIB = 5,02 % ; 150 / 1 714,2 Md€ de dépenses
+    publiques = 8,75 %. Bases : population au 1er janvier 2026 (69,1 millions, provisoire) ; PIB 2025 d'environ
+    2 990 Md€, déduit des chiffres de l'Insee (dette publique de 3 460,5 Md€ = 115,7 % du PIB) ; dépenses des
+    administrations publiques 2025 : 1 714,2 Md€ (Insee). Rapporté aux niveaux de 2025, sans actualisation. Le
+    programme ne dit pas si le montant est annuel ou cumulé : le calcul le traite comme un montant annuel.
+  sources:
+  - insee-2026-05-29-comptes-apu-2025
+  - insee-2026-01-13-bilan-demographique-2025
+date: 2026-11-18
+sources: [edouardphilippe-2026-11-programme-comptes-publics, edouardphilippe-2026-france-plus-prospere, franceinfo-2026-10-08-philippe-heure-de-verite]
+appui:
+  raisonnement: >-
+    La règle d'or doit permettre « que les Français décident eux-mêmes de rompre avec la facilité budgétaire ». Il
+    présente un « redressement progressif » et non de l'austérité : « dépenser mieux, plutôt que d'alourdir les
+    prélèvements ». La page du programme ne détaille pas le calcul des 150 milliards.
+  sources: [edouardphilippe-2026-11-programme-comptes-publics]

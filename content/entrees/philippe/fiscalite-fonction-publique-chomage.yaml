@@ -2,21 +2,27 @@ candidat: philippe
 theme: fiscalite-budget
 rubrique: mesure
 nature: position
-titre: Fonction publique et assurance chômage
+titre: 250 000 postes de fonctionnaires en moins, une trentaine d'agences fusionnées ou privatisées, chômage limité à 12 mois
 texte: >-
-  Ne remplacer que deux départs à la retraite sur trois dans la fonction publique (plus de 250 000 postes en moins
-  sur le quinquennat, selon son programme) et ramener la durée maximale d'indemnisation du chômage à 12 mois pour
-  les moins de 50 ans, contre 18 mois actuellement selon son programme.
-date: 2026-10-08
-sources: [edouardphilippe-2026-france-plus-prospere, euronews-2026-10-09-philippe-travail-depenses]
+  Le programme du 18 novembre 2026 prévoit de « réduire de 250 000 le nombre de postes de fonctionnaires sur le
+  quinquennat, en ne remplaçant pas un fonctionnaire sur trois partant à la retraite dans les fonctions de bureau,
+  grâce aux gains de productivité de l'IA », sans licenciement ; de « fusionner, supprimer ou privatiser une trentaine
+  d'agences et d'opérateurs de l'État », dont la privatisation de France Travail et la suppression du Conseil
+  économique, social et environnemental ; de limiter l'indemnisation du chômage à 12 mois pour les moins de 50 ans
+  (18 mois aujourd'hui) ; de « diminuer de 30 % le nombre d'allocataires du RSA » par le suivi individuel et l'insertion.
+  Selon l'AFP, son entourage précise que professeurs, médecins, magistrats et policiers garderaient le statut de
+  fonctionnaire ; les collectivités pourraient opter pour le droit privé.
+questions: [budget]
+date: 2026-11-18
+sources: [edouardphilippe-2026-11-programme-comptes-publics, edouardphilippe-2026-11-programme-travail, europe1-afp-2026-11-18-philippe-programme, edouardphilippe-2026-france-plus-prospere, euronews-2026-10-09-philippe-travail-depenses]
 appui:
   faits: >-
-    Son programme retient « plus de 250 000 postes sur le quinquennat » et cite un « modèle allemand » pour le chômage,
-    sans détail du calcul dans la page lue.
+    Le programme cite un « modèle allemand » pour la durée d'indemnisation du chômage et compte sur les « gains de
+    productivité » de l'intelligence artificielle, sans chiffrage dans les pages lues.
   raisonnement: >-
-    Une « stratégie de sauvetage des dépenses publiques », avec 50 % de l'effort sur les dépenses sociales, un quart sur
-    l'État et les collectivités et un quart grâce à la croissance.
-  sources: [edouardphilippe-2026-france-plus-prospere]
+    « Un État plus lisible coûte moins cher et sert mieux les Français. » Le travail doit « toujours rapporter plus que
+    l'inactivité ».
+  sources: [edouardphilippe-2026-11-programme-comptes-publics, edouardphilippe-2026-11-programme-travail]
   donnees:
     - texte: >-
         Fonction publique : 5,9 millions d'agents fin 2024 (Insee) et 136 700 nouvelles pensions cette année-là (DGAFP).

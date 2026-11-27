@@ -8,12 +8,15 @@ texte: 'Lors d''un déplacement à Kyiv (26 mai 2026), il soutient le déploieme
   d''Europe » et promet de travailler à l''adhésion de l''Ukraine à l''OTAN, « la meilleure garantie de sécurité » ; selon
   Volodymyr Zelensky, les deux hommes ont aussi parlé de l''adhésion à l''Union européenne (Euronews). Le 5 septembre 2026,
   il dit : « Couper le robinet à l''Ukraine, c''est servir la Russie » et que l''affaiblir « menace la sécurité de l''Europe
-  et de la France » (franceinfo). Ni montant d''aide ni position sur les sanctions n''ont été trouvés.'
+  et de la France » (franceinfo). Le programme du 18 novembre 2026 : « l''Ukraine a vocation à intégrer l''OTAN et à
+  être arrimée solidement à l''Union européenne » ; « la France prendra toute sa part dans le soutien financier et
+  opérationnel à l''Ukraine ». Ni montant d''aide ni position sur les sanctions n''ont été trouvés.'
 questions:
 - aide
 - negociation
 - adhesion
-date: '2026-09-05'
+date: '2026-11-18'
 sources:
+- edouardphilippe-2026-11-programme-defense
 - euronews-2026-05-26-philippe-kyiv
 - franceinfo-2026-09-05-reactions-rn-ukraine

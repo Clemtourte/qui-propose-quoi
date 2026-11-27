@@ -1,0 +1,40 @@
+candidat: philippe
+theme: sante
+rubrique: mesure
+nature: position
+titre: Une semaine par an obligatoire dans les zones sous-dotées pour chaque médecin, régulation si la négociation échoue
+citation:
+  texte: >-
+    D'ici là, une obligation de solidarité : chaque médecin consacrera au moins une semaine par an à des consultations ou
+    à des gardes dans les zones qui manquent de soignants, près de son lieu d'exercice.
+  date: 2026-11-26
+  contexte: Programme, volume 1, page « Santé » du site de campagne
+texte: >-
+  Le programme donne un an aux médecins pour négocier, territoire par territoire, une meilleure répartition ; en cas
+  d'échec, « toute nouvelle installation dans les territoires où les médecins sont nombreux sera conditionnée au départ
+  d'un confrère ». L'obligation de solidarité concernerait « près de 250 000 médecins » dès la première année, avec
+  sanction en cas de non-respect. Il prévoit aussi de former 14 000 médecins par an pendant le quinquennat, de recruter
+  20 000 assistants médicaux et 10 000 infirmiers en pratique avancée, une équipe de soins primaires pour chaque
+  Français. Hôpital : établissements publics « plus libres » de recruter leurs médecins et d'investir, rémunération au
+  mérite, publication des résultats de chaque hôpital et clinique, un tiers de la rémunération lié à des indicateurs de
+  qualité, plan d'investissement sans montant. Prévention : vaccination obligatoire contre la grippe pour les soignants
+  et les résidents d'Ehpad et contre les papillomavirus pour les filles et les garçons, bilan de santé mentale à 6 et
+  12 ans, assistant médical d'intelligence artificielle gratuit pour chaque Français.
+chiffres:
+  - libelle: Médecins formés par an
+    valeur: '14 000'
+    nature: position
+questions:
+- acces
+- hopital
+date: 2026-11-26
+sources:
+- edouardphilippe-2026-11-programme-sante
+appui:
+  faits: >-
+    Il invoque, pour la grippe, « 12 700 décès de plus que la normale » l'hiver dernier, et le précédent des onze
+    vaccinations obligatoires pour les tout-petits en 2018, quand il était Premier ministre, après lesquelles « la
+    couverture vaccinale a progressé ». Sources non citées sur la page.
+  raisonnement: >-
+    Il « compte sur la responsabilité des médecins, mais une obligation non respectée devra être suivie d'une sanction ».
+  sources: [edouardphilippe-2026-11-programme-sante]

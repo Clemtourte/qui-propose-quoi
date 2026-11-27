@@ -2,13 +2,41 @@ candidat: philippe
 theme: logement
 rubrique: mesure
 nature: position
-titre: Un prêt à taux zéro pour chaque naissance
-texte: Dans la partie « politique familiale » de la page « Pour une France plus attentive à ses enfants » de son site de
-  campagne, il propose de « Faciliter le déménagement des familles qui s'agrandissent grâce à un prêt à taux zéro pour chaque
-  naissance ». La page ne donne ni montant, ni conditions, ni coût. Aucune autre proposition de logement n'a été trouvée
-  sur les quatre pages de priorités de son site.
+titre: 4 millions de logements en dix ans, « frais de notaire » supprimés pour les moins de 35 ans, moratoire sur les normes
+citation:
+  texte: Édouard Philippe veut construire 4 millions de logements en dix ans, en baissant leur coût pour les Français, afin qu'ils gagnent en pouvoir d'achat.
+  date: 2026-11-20
+  contexte: Programme, volume 1, page « Logement » du site de campagne
+texte: >-
+  Le programme (page mise à jour le 20 novembre 2026) vise 400 000 logements par an. Accession : suppression des droits
+  de mutation (« frais de notaire ») pour le premier achat de résidence principale des moins de 35 ans, prêt à taux zéro
+  pérennisé et « prêt à taux zéro famille » à chaque naissance, donations pour un premier achat défiscalisées.
+  Construction : moratoire de cinq ans sur les normes de construction et d'habitation, y compris les paliers de la
+  RE2020, TVA des logements neufs affectée aux maires, « zones d'accélération du logement ». Location : prélèvement
+  forfaitaire unique sur les revenus de location longue durée, suppression de l'impôt sur la fortune immobilière pour
+  ces logements, procédures d'impayés raccourcies, et « moratoire sur l'interdiction de location des passoires
+  thermiques » pendant le quinquennat. Logement social : bailleurs regroupés en « foncières d'intérêt général de 100 000
+  logements », suppression de la réduction de loyer de solidarité, surloyers systématiques, vente facilitée aux
+  occupants, expulsion possible par le préfet d'un occupant condamné pour troubles graves. Les maires décideraient de
+  l'encadrement des loyers et attribueraient les logements sociaux. Le programme ne donne ni coût ni financement.
+chiffres:
+  - libelle: Logements construits visés
+    valeur: 4 millions en dix ans (400 000 par an)
+    nature: position
 questions:
 - offre
-date: '2026'
+- social
+- loyers
+- renovation
+date: 2026-11-20
 sources:
+- edouardphilippe-2026-11-programme-logement
 - edouardphilippe-2026-france-attentive-enfants
+appui:
+  faits: >-
+    Il compare les 400 000 logements par an visés aux « 274 000 mises en chantier en 2025 », sans source citée sur la page,
+    et donne un exemple : « Pour un appartement de 100 000 €, le gain est de 7 000 €. »
+  raisonnement: >-
+    « Le logement est devenu le pire ennemi du pouvoir d'achat des Français. » Il veut « considérer enfin le logement comme
+    un investissement et non comme une rente » et « faire confiance au bloc communal ».
+  sources: [edouardphilippe-2026-11-programme-logement]

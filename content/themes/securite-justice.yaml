@@ -163,8 +163,10 @@ raisonnements:
         candidats: [melenchon, tondelier]
       - libelle: Réponse « extrêmement ferme », doctrine non détaillée
         candidats: [glucksmann]
+      - libelle: Contre les casseurs, les mesures de prévention utilisées contre le terrorisme
+        candidats: [philippe]
       - libelle: Pas de position relevée sur ce point dans nos entrées
-        candidats: [philippe, zemmour]
+        candidats: [zemmour]
 recherches:
   avis: >-
     Recherché le 21 octobre 2026 : un avis de la Défenseure des droits sur la présomption de légitime défense des

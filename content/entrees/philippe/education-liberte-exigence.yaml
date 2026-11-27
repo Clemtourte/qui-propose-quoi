@@ -13,13 +13,19 @@ texte: >-
   soutien scolaire combinant « assistant IA personnalisé » et « brigades » d'anciens professeurs et d'étudiants, une «
   amende de responsabilisation scolaire » pour les parents d'enfants « harceleurs, perturbateurs ou absentéistes » et
   l'interdiction stricte du téléphone portable à l'école primaire et au collège.
+  Le programme du 18 novembre 2026 crée un « nouveau statut d'école publique autonome » pour les établissements
+  volontaires, qui pourraient aussi avancer la rentrée d'une à deux semaines pour les élèves qui en ont besoin ; il
+  généralise l'apprentissage de la lecture dès la maternelle avec un objectif de 2 500 mots maîtrisés à l'entrée au
+  CP, fait compter les notes de juin dans le bulletin de l'année suivante, étend l'interdiction du portable au lycée,
+  assume « la sélection à l'université » et vise 100 000 ingénieurs formés par an, contre 40 000.
 chiffres:
 - libelle: Rémunération moyenne des enseignants sur le quinquennat
   valeur: +20 %
   nature: position
 questions: [salaires, classes, college, autorite]
-date: '2026-08-25'
+date: 2026-11-18
 sources:
+- edouardphilippe-2026-11-programme-ecole
 - edouardphilippe-2026-france-attentive-enfants
 - publicsenat-2026-08-31-candidats-ecole
 appui:

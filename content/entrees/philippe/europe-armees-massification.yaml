@@ -2,16 +2,21 @@ candidat: philippe
 theme: europe-defense
 rubrique: mesure
 nature: position
-titre: '« Massifier nos armées » : 250 000 réservistes, 50 000 places de service militaire volontaire, nouvelle LPM'
-texte: Sur la page « Pour une France plus sûre » de son site de campagne, la priorité « Massifier nos armées pour garantir
+titre: '« Massifier nos armées » : 250 000 réservistes, service national obligatoire, préférence européenne pour les armements'
+texte: En octobre 2026, sur la page « Pour une France plus sûre » de son site de campagne, la priorité « Massifier nos armées pour garantir
   la sécurité et la puissance de la France » propose de « Porter le nombre de réservistes de 45 000 à 250 000 et le service
   militaire volontaire de 3 000 à 50 000 places par an », de massifier la production et l'achat de drones tactiques (sur
   le modèle d'un programme américain de 300 000 drones), de « dépasser l'objectif actuel de 100 000 obus par an » vers l'échelle
   des 700 000 produits par l'Allemagne, de doubler le nombre de navires aux Antilles et de voter une nouvelle loi de programmation
-  militaire, la loi actuelle, qui « épaissit les armées sans les étendre ». La page ne donne aucun budget (en % du PIB ou
-  en milliards d'euros) et ne mentionne ni l'OTAN, ni l'Europe de la défense, ni la dissuasion nucléaire.
+  militaire, la loi actuelle, qui « épaissit les armées sans les étendre ». Cette page ne donnait aucun budget.
+  Le programme du 18 novembre 2026 propose le « rétablissement d'un service national obligatoire et universel », avec une option militaire et plusieurs options civiles, pour une
+  classe d'âge de 600 000 jeunes par an. Il propose aussi qu'« au moins 1 % de la richesse nationale des pays de
+  l'Union européenne » soit consacré à des équipements fabriqués en Europe, et « une dissuasion nucléaire
+  modernisée », sans budget chiffré ; il ne mentionne plus les 50 000 places de service militaire volontaire.
 questions:
 - armees
-date: '2026'
+- otan
+date: 2026-11-18
 sources:
+- edouardphilippe-2026-11-programme-defense
 - edouardphilippe-2026-france-plus-sure

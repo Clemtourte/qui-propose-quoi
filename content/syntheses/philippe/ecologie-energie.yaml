@@ -1,12 +1,13 @@
 candidat: philippe
 theme: ecologie-energie
-phrase: >-
-  Relancer le nucléaire avec 8 EPR en plus des 6 prévus, développer les renouvelables, un prix du carbone aux frontières
-  et un fonds d'adaptation de 2 milliards par an.
+phrase: Relancer le nucléaire avec 8 EPR en plus des 6 prévus, développer les renouvelables « là où elles sont efficaces »,
+  électrifier les usages et créer un fonds d'adaptation de 2 milliards d'euros par an.
 reponses:
-  nucleaire: 8 EPR supplémentaires en plus des 6 prévus
-  renouvelables: Développer les renouvelables et électrifier massivement les usages
-  climat: Prix du carbone aux frontières de l'UE ; capture du carbone ; fonds d'adaptation de 2 Md€ par an
-date: '2026'
+  nucleaire: 8 EPR supplémentaires en plus des 6 prévus, financement européen du nucléaire par la BEI
+  renouvelables: Renouvelables « là où elles sont efficaces » ; plan géothermie et biométhane
+  climat: Électrification, fret ferroviaire à 20 %, prix du carbone aux frontières, capture du carbone ; fonds d'adaptation
+    de 2 Md€ par an
+date: '2026-11-18'
 sources:
-- edouardphilippe-2026-france-plus-conquerante
+- edouardphilippe-2026-11-programme-energie
+- edouardphilippe-2026-11-programme-adaptation-climatique

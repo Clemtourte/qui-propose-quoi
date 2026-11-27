@@ -1,10 +1,17 @@
 candidat: philippe
 theme: securite-justice
-phrase: "Des courtes peines dès la première infraction, des peines planchers, la suppression du juge d'application des peines et un « état d'urgence narco »."
+phrase: Des courtes peines dès la première infraction, des peines planchers, 30 000 places de prison, un « état d'urgence
+  narco » et, contre les « casseurs », les mesures de prévention utilisées contre le terrorisme.
 reponses:
-  maintien-ordre: "Contre les « casseurs », assignations à résidence lors des manifestations à risque et fichier sur le modèle du FSPRT (programme du 18 novembre 2026)"
-  police: Pouvoir de sanction pénale pour les maires ; reconnaissance faciale ciblée dans un « état d'urgence narco »
-  peines: Courtes peines dès la première infraction ; 30 000 places de prison pour les peines courtes ; peines planchers pour les infractions les plus graves ; suppression du juge d'application des peines ; RSA suspendu pour les délinquants condamnés
-  mineurs: Excuse de minorité levée et comparution immédiate pour les faits liés au narcotrafic
-date: 2026-11-18
-sources: [europe1-afp-2026-11-18-philippe-programme, edouardphilippe-2026-11-18-programme-volume-1, edouardphilippe-2026-france-plus-sure, bfmtv-2026-10-17-reactions-17-octobre]
+  maintien-ordre: 'Contre les « casseurs » : assignations à résidence lors des manifestations à risque, fichier sur le modèle
+    du FSPRT, vidéoprotection avec intelligence artificielle'
+  police: Pouvoir de sanction des maires ; reconnaissance faciale ciblée dans l'« état d'urgence narco » et en cas d'émeutes
+    ; DGSI mobilisée contre les trafiquants
+  peines: Courtes peines dès la première infraction, peines planchers, suppression du juge d'application des peines, 30 000
+    places de prison ; magistrats interdits de syndicat ; instructions individuelles du garde des Sceaux aux procureurs
+  mineurs: Excuse de minorité levée et comparution immédiate pour les faits liés au narcotrafic ; établissements de réinsertion
+    et de soin
+date: '2026-11-18'
+sources:
+- edouardphilippe-2026-11-programme-securite
+- edouardphilippe-2026-11-programme-justice

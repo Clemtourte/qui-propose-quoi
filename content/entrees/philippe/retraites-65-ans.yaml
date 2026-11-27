@@ -12,13 +12,17 @@ texte: >-
   pourrait partir avant 65 ans (carrières longues, incapacité, invalidité, handicap). Il propose un système « mixte » :
   capitalisation collective généralisée aux salariés et plan d'épargne retraite ouvert à chaque Français, avec un
   premier versement de l'État de 500 euros dès le premier emploi, sans hausse des cotisations ni baisse générale
-  des pensions.
+  des pensions. Le programme du 18 novembre 2026 précise que les âges actuels sont maintenus pour les personnes en
+  mauvaise santé (« 55 ans en situation de handicap, 60 ans en incapacité permanente, 62 ans en invalidité »), que la
+  pénibilité sera négociée avec les partenaires sociaux et que la gestion du système leur sera confiée « une fois les
+  retraites revenues à l'équilibre ».
 chiffres:
   - libelle: Gain annoncé en année pleine, selon le candidat
     valeur: environ 30 Md€
     nature: position
-date: 2026-09-29
-sources: [franceinfo-2026-09-30-philippe-65-ans, lcp-2026-09-29-philippe-retraites, edouardphilippe-2026-france-plus-prospere, franceinfo-2026-09-30-retraites-candidats]
+questions: [age-legal, duree, financement]
+date: 2026-11-18
+sources: [edouardphilippe-2026-11-programme-retraites, franceinfo-2026-09-30-philippe-65-ans, lcp-2026-09-29-philippe-retraites, edouardphilippe-2026-france-plus-prospere, franceinfo-2026-09-30-retraites-candidats]
 appui:
   faits: >-
     Il rappelle que « 65 ans, c'était l'âge de départ à la retraite en 1983 » et que « nous vivons aujourd'hui en

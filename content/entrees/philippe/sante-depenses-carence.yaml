@@ -2,33 +2,42 @@ candidat: philippe
 theme: sante
 rubrique: mesure
 nature: position
-titre: Dépenses de santé stabilisées par la prévention, trois jours de carence pour tous
-texte: Son site de campagne propose de « Stabiliser les dépenses de santé en dépensant mieux, en misant sur la prévention
-  » et d'instaurer un délai de carence de trois jours pour tous les salariés, du privé comme du public, avec un délai de
-  trois à six mois entre un arrêt maladie et une rupture conventionnelle. La page consacrée à l'école propose de « Renforcer
-  la santé à l'école », avec une détection en matière de santé mentale. Le 27 août 2026, il a dit vouloir « mettre fin à
-  l'open bar des arrêts de travail » (franceinfo).
+titre: Assurance maladie rééquilibrée « sans nouvel impôt », trois jours de carence pour tous, dépassements d'honoraires plafonnés
 citation:
   texte: 3 jours de carence pour tout le monde, dans le privé comme le public
   date: '2026'
   contexte: page « Pour une France plus prospère » du site de campagne d'Édouard Philippe
+texte: >-
+  Le programme (page santé mise à jour le 26 novembre 2026) prévoit de rétablir l'équilibre de l'Assurance maladie
+  « sans nouvel impôt » : une partie des recettes des autres branches (retraites, chômage), qui « devront faire des
+  économies », serait réaffectée à l'Assurance maladie, dont les recettes et dépenses progresseraient ensuite comme la
+  richesse nationale. Il exclut un « déremboursement général » et une hausse du reste à charge, prévoit le
+  « plafonnement des dépassements d'honoraires et obligation d'une part d'activité sans dépassement », et la
+  réévaluation plus régulière des médicaments anciens. Arrêts maladie : trois jours de carence dans le privé comme dans
+  le public, contrôle systématique sur signalement de l'employeur, délai de 3 à 6 mois entre un arrêt et une rupture
+  conventionnelle. Le 27 août 2026, il a dit vouloir « mettre fin à l'open bar des arrêts de travail » (franceinfo).
 questions:
 - assurance
-date: '2026'
+- medicaments
+date: 2026-11-26
 sources:
+- edouardphilippe-2026-11-programme-sante
+- edouardphilippe-2026-11-programme-travail
 - edouardphilippe-2026-france-plus-prospere
 - edouardphilippe-2026-france-attentive-enfants
 - franceinfo-2026-08-28-vof-philippe-arrets-travail
 appui:
   faits: >-
-    Il parle d'« open bar des arrêts de travail ». franceinfo relève que les arrêts par téléconsultation représentent 2 à 4 % des arrêts et ne
-    tranche pas par vrai ou faux.
+    Le programme invoque un déficit de la branche maladie de 16 Md€ en 2025, un coût des arrêts de travail de 17 Md€ par an
+    et un reste à charge des ménages de 9,3 % des dépenses de santé, contre 15,5 % en moyenne dans l'Union européenne, sans
+    citer ses sources. franceinfo relevait en août que les arrêts par téléconsultation représentent 2 à 4 % des arrêts.
   raisonnement: >-
-    « Stabiliser les dépenses de santé en dépensant mieux, en misant sur la prévention » : même règle de carence pour le privé et le public.
-  sources: [edouardphilippe-2026-france-plus-prospere, franceinfo-2026-08-28-vof-philippe-arrets-travail]
+    « L'objectif n'est pas de dépenser moins, mais de dépenser mieux : moins d'examens inutiles, de prescriptions
+    inadaptées et d'hospitalisations évitables. »
+  sources: [edouardphilippe-2026-11-programme-sante, franceinfo-2026-08-28-vof-philippe-arrets-travail]
   donnees:
     - texte: >-
         Caisse nationale d'assurance maladie, citée par Public Sénat : de 2019 à 2023, 58 % de la hausse du coût des arrêts vient de facteurs démographiques
         et économiques (actifs plus nombreux et plus âgés, salaires), 42 % d'un recours accru et d'arrêts plus longs. Coût en 2022 : 12 Md€, contre 7,69 Md€
-        en 2017, hors accidents du travail et maternité.
+        en 2017, hors accidents du travail et maternité. Le chiffre de 17 Md€ par an n'a pas été vérifié dans une donnée officielle.
       sources: [publicsenat-2025-07-22-arrets-maladie]
