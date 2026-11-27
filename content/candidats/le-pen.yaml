@@ -77,12 +77,15 @@ vision:
   - lcp-2026-10-12-retailleau-plan-economies
 - titre: Où en est le programme
   nature: fait
-  texte: Au 30 octobre 2026, programme complet non publié ; la réforme des retraites, qui doit porter une partie des économies,
-    est annoncée pour le 17 novembre. Le RN retient une croissance de 1,8 % en 2028, 1,7 % en 2029 et 1,8 % en 2030 ; le
+  texte: Au 27 novembre 2026, programme complet non publié. La réforme des retraites, présentée le 17 novembre, est annoncée
+    à un coût de 10,1 Md€ nets (18,6 Md€ brut) ; le 6 octobre, le RN annonçait 15 à 20 Md€ d'économies à terme sur les
+    retraites, chiffre que les articles du 17 novembre lus ne reprennent pas. Le RN retient une croissance de 1,8 % en 2028, 1,7 % en 2029 et 1,8 % en 2030 ; le
     Haut Conseil des finances publiques prévoit 1,2 % en 2028 et 2029. L'Institut Montaigne annonce pour le premier trimestre
     2027 « l'analyse et le chiffrage des programmes des candidats ».
-  date: 2026-10-30
+  date: 2026-11-27
   sources:
+  - franceinfo-2026-11-17-reforme-retraites-rn
+  - europe1-2026-10-06-contre-budget-rn
   - franceinfo-2026-10-14-le-pen-17-novembre
   - franceinfo-2026-10-08-critiques-budget-rn
   - institutmontaigne-2026-10-06-reperes
@@ -118,7 +121,7 @@ recherches:
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration (adversaires politiques
     nommés, économistes, syndicats et organisations) : aucune réaction attribuée trouvée.
-derniere_verification: 2026-10-30
+derniere_verification: 2026-11-27
 absences:
   transparence-probite:
     statut: non_trouve

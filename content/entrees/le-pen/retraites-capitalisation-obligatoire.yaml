@@ -1,0 +1,50 @@
+candidat: le-pen
+theme: retraites
+rubrique: mesure
+nature: position
+titre: Pilier de capitalisation obligatoire financé par des cotisations existantes
+citation:
+  texte: un flux minimum de 12 milliards d'euros par an, versé à un fonds de capitalisation universel et individuel géré par la Caisse des dépôts et consignations, avec un rendement annuel moyen compris entre 4 et 6 %
+  date: 2026-11-17
+  contexte: Conférence de presse de présentation de sa réforme des retraites, rapportée par franceinfo et Euronews
+texte: >-
+  Elle propose « la création d'un pilier de capitalisation obligatoire » qui s'ajoute à la répartition, pour les
+  travailleurs de moins de 52 ans au 1er janvier 2028. Pas de nouveau prélèvement : le RN réaffecte les cotisations du
+  « 1 % logement », celles du Fonds national d'aide au logement et la moitié de celles liées à la formation
+  professionnelle. Selon les calculs du parti rapportés par Euronews, cela représente 500 € capitalisés en moyenne
+  chaque année par travailleur, et un capital d'environ 81 000 € au départ en retraite pour une personne entrant sur
+  le marché du travail en 2028 (Jordan Bardella). Elle annonce un fonds de « presque 900 milliards d'euros en une seule
+  génération ». Elle a reconnu qu'Éric Ciotti l'avait influencée sur ce point (franceinfo).
+chiffres:
+  - libelle: Flux annuel minimum vers le fonds de capitalisation, selon le RN
+    valeur: 12 Md€ par an
+    nature: position
+  - libelle: Rendement annuel moyen retenu par le RN
+    valeur: 4 à 6 %
+    nature: position
+questions: [financement]
+reperes:
+- question: financement
+  mesure: >-
+    12 Md€ par an réorientés vers le fonds de capitalisation, selon le RN
+  equivalent: >-
+    environ 174 € par habitant et par an, soit 0,40 % du PIB de 2025 et 0,70 % des dépenses publiques de 2025
+  calcul: >-
+    12 Md€ / 69,082 millions d'habitants = 174 € ; 12 / 2 990 Md€ de PIB = 0,40 % ; 12 / 1 714,2 Md€ de dépenses
+    publiques = 0,70 %. Bases : population au 1er janvier 2026 (69,1 millions, provisoire) ; PIB 2025 d'environ
+    2 990 Md€, déduit des chiffres de l'Insee (dette publique de 3 460,5 Md€ = 115,7 % du PIB) ; dépenses des
+    administrations publiques 2025 : 1 714,2 Md€ (Insee). Rapporté aux niveaux de 2025, sans actualisation.
+  sources:
+  - insee-2026-05-29-comptes-apu-2025
+  - insee-2026-01-13-bilan-demographique-2025
+date: 2026-11-17
+sources: [franceinfo-2026-11-17-reforme-retraites-rn, euronews-2026-11-17-reforme-retraites-rn]
+appui:
+  faits: >-
+    Aucune donnée ni étude n'est citée, dans les articles lus, à l'appui du rendement de 4 à 6 % ni du montant de
+    900 Md€.
+  raisonnement: >-
+    Elle présente ce pilier comme une « vraie révolution » qui doit « faire tomber » « l'un des derniers privilèges de
+    notre pays : le privilège de l'accès aux services financiers », et comme un « nouvel acquis social pour les
+    travailleurs ».
+  sources: [euronews-2026-11-17-reforme-retraites-rn]

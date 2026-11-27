@@ -2,47 +2,69 @@ candidat: le-pen
 theme: retraites
 rubrique: mesure
 nature: position
-titre: Âge légal entre 60 et 62 ans selon l'âge d'entrée dans la vie active
+titre: Départ entre 60 et 62 ans selon l'âge du premier emploi stable, 160 à 168 trimestres
 citation:
-  texte: maintenir un âge légal entre 60 et 62 ans en fonction de l'âge d'entrée sur le marché du travail
-  date: 2026-10-14
-  contexte: Déclaration à Bruxelles, rapportée par franceinfo avec l'AFP
+  texte: Nous sommes en mesure de financer totalement notre réforme et nous diviserons par deux le déficit du système hérité d'Emmanuel Macron d'ici 2032
+  date: 2026-11-17
+  contexte: Conférence de presse de présentation de sa réforme des retraites, à Paris, rapportée par Euronews
 texte: >-
-  Elle prévoit une durée de cotisation de 40 à 42 annuités pour une pension à taux plein. Lors du débat du Medef
-  (27 août 2026), elle indiquait que ceux qui ont commencé à travailler avant 20 ans partiraient à 60 ans, pour
-  ensuite parvenir « à 42 ans de cotisations et un âge légal de 62 ans ». Le 6 octobre 2026, elle annonce
-  15 à 20 milliards d'euros d'économies à terme sur les retraites et un « pilier de capitalisation ». Le
-  14 octobre, elle renvoie la présentation détaillée de sa réforme au 17 novembre 2026.
+  Présentée le 17 novembre 2026. Elle prévoit d'abroger « au 1er janvier 2028 » la réforme de 2023 (âge légal porté à
+  64 ans, hausse suspendue jusqu'en 2028). Un troisième paramètre s'ajoute à l'âge et à la durée : l'âge du « premier
+  emploi stable », défini par Jordan Bardella comme six mois à temps plein, apprentissage ou alternance validés compris.
+  Cinq catégories : premier emploi stable avant 20 ans, entre 20 et 21, entre 21 et 22, entre 22 et 23, après 23 ans.
+  Chacune a un âge d'ouverture des droits de 60 à 62 ans et un minimum de 160 à 168 trimestres. L'âge de 67 ans reste
+  celui du taux plein sans condition de trimestres. Mise en place progressive jusqu'en 2032 ; indexation de « toutes
+  les retraites pour les cinq ans à venir ». Coût annoncé par Jean-Philippe Tanguy, député RN chargé du programme
+  économique : 18,6 Md€, ramenés à 10,1 Md€ nets par la réorientation de cotisations patronales (voir le pilier de
+  capitalisation). Le 6 octobre 2026, le RN annonçait 15 à 20 Md€ d'économies à terme sur les retraites ; ce chiffre
+  n'est pas repris dans les articles du 17 novembre lus.
 chiffres:
-  - libelle: Économies annoncées sur les retraites, selon le RN
-    valeur: 15 à 20 Md€ à terme
+  - libelle: Coût brut annoncé de la réforme, selon le RN
+    valeur: 18,6 Md€
     nature: position
-questions: [financement]
+  - libelle: Coût net annoncé, après réorientation de cotisations patronales, selon le RN
+    valeur: 10,1 Md€
+    nature: position
+  - libelle: Trimestres minimum selon la catégorie
+    valeur: 160 à 168
+    nature: position
+questions: [age-legal, duree, financement]
 reperes:
 - question: financement
   mesure: >-
-    15 à 20 Md€ d'économies à terme sur les retraites, selon le RN
+    10,1 Md€ de coût net annoncé par le RN (18,6 Md€ brut)
   equivalent: >-
-    environ 220 à 290 € par habitant, soit 0,50 à 0,67 % du PIB de 2025 ; 0,88 à 1,2 % des dépenses publiques de 2025
+    environ 146 € par habitant, soit 0,34 % du PIB de 2025 et 0,59 % des dépenses publiques de 2025 (brut : 269 € par
+    habitant, 0,62 % du PIB, 1,09 % des dépenses publiques)
   calcul: >-
-    15 Md€ / 69,082 millions d'habitants = 220 € ; 15 / 2990 Md€ de PIB = 0,50 % ; 15 / 1 714,2 Md€ de dépenses publiques = 0,88 % ; puis 20 Md€ / 69,082 millions d'habitants = 290 € ; 20 / 2990 Md€ de PIB = 0,67 % ; 20 / 1 714,2 Md€ de dépenses publiques = 1,2 %. Bases : population au 1er janvier 2026 (69,1 millions, provisoire) ; PIB 2025 d'environ 2 990 Md€, déduit des chiffres de l'Insee (dette publique de 3 460,5 Md€ = 115,7 % du PIB) ; dépenses des administrations publiques 2025 : 1 714,2 Md€ (Insee). Rapporté aux niveaux de 2025, sans actualisation. Échéance non précisée (« à terme »).
+    10,1 Md€ / 69,082 millions d'habitants = 146 € ; 10,1 / 2 990 Md€ de PIB = 0,34 % ; 10,1 / 1 714,2 Md€ de dépenses
+    publiques = 0,59 %. Puis 18,6 Md€ / 69,082 millions = 269 € ; 18,6 / 2 990 = 0,62 % ; 18,6 / 1 714,2 = 1,09 %.
+    Bases : population au 1er janvier 2026 (69,1 millions, provisoire) ; PIB 2025 d'environ 2 990 Md€, déduit des
+    chiffres de l'Insee (dette publique de 3 460,5 Md€ = 115,7 % du PIB) ; dépenses des administrations publiques 2025 :
+    1 714,2 Md€ (Insee). Rapporté aux niveaux de 2025, sans actualisation. Les articles ne précisent pas si le coût est
+    annuel ni à quelle échéance il est atteint.
   sources:
   - insee-2026-05-29-comptes-apu-2025
   - insee-2026-01-13-bilan-demographique-2025
-date: 2026-10-14
-sources: [franceinfo-2026-10-14-le-pen-17-novembre, franceinfo-2026-08-27-debat-medef, europe1-2026-10-06-contre-budget-rn, publicsenat-2026-10-06-contre-budget-rn]
+date: 2026-11-17
+sources: [franceinfo-2026-11-17-reforme-retraites-rn, euronews-2026-11-17-reforme-retraites-rn, franceinfo-2026-10-14-le-pen-17-novembre, europe1-2026-10-06-contre-budget-rn]
 appui:
   faits: >-
-    Selon elle, l'âge moyen d'accès à un emploi stable est de 27 ans en France contre 24 en Allemagne. La source de
-    ces chiffres n'est pas précisée dans l'article lu.
+    Le 14 octobre 2026, elle indiquait que l'âge moyen d'accès à un emploi stable est de 27 ans en France contre 24 en
+    Allemagne, sans que la source de ces chiffres soit précisée dans l'article lu. Le 23 novembre, Laurent Jacobelli,
+    porte-parole du RN, avance 27 ans en France et 23 ans en Allemagne pour le « premier travail pérenne ».
   raisonnement: >-
-    Sa réforme est « fondée sur le fait d'obtenir une augmentation du taux d'activité », en particulier chez les
-    jeunes. Les économies viendraient de « corrections de mesures injustes ou inefficaces », non détaillées. Elle
-    annonce une présentation « chiffrée » le 17 novembre.
-  sources: [franceinfo-2026-10-14-le-pen-17-novembre]
+    Sa réforme est « fondée sur le fait d'obtenir une augmentation du taux d'activité », en particulier chez les jeunes
+    (14 octobre). Tenir compte de l'âge du premier emploi stable rapprocherait l'âge de départ de la durée réellement
+    travaillée. Elle déclare le 17 novembre : « Tout le monde a intérêt à une réforme juste ».
+  sources: [franceinfo-2026-10-14-le-pen-17-novembre, franceinfo-2026-11-17-reforme-retraites-rn, franceinfo-2026-11-24-vrai-faux-27-ans]
   donnees:
     - texte: >-
-        Aucune donnée officielle comparant cet âge moyen entre les deux pays n'a été trouvée au 1er novembre 2026.
+        Le Conseil économique, social et environnemental écrit en mars 2019 : « De 20 ans en 1975, l'âge moyen d'accès à
+        un premier emploi stable est passé à 27 ans aujourd'hui », sans préciser la méthode dans le passage lu. Aucune
+        donnée officielle donnant le même indicateur pour l'Allemagne n'a été trouvée au 27 novembre 2026.
+      sources: [cese-2019-03-27-jeunes-avenir-travail]
+    - texte: >-
         Indicateur voisin, qui ne mesure pas la même chose : en 2025, le taux d'emploi des 15-24 ans est de 34,5 % en
         France et de 50,8 % en Allemagne (Eurostat, qui signale une différence de définition pour la France).
       sources: [eurostat-2026-10-26-emploi-15-24]
