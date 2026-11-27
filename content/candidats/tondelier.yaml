@@ -7,9 +7,11 @@ candidature:
   texte: >-
     Candidate des Écologistes. Le 21 septembre 2026, le conseil fédéral du parti a renvoyé le choix définitif
     à un vote des adhérents du 10 au 13 décembre 2026 : candidature de Marine Tondelier ou soutien à un candidat
-    d'une autre formation de gauche.
-  date: 2026-09-21
-  sources: [publicsenat-2026-09-21-ecologistes-report]
+    d'une autre formation de gauche. Le 18 novembre, elle se dit « prête à travailler à une coalition autour de
+    la candidature de Jean-Luc Mélenchon », sous conditions (accord de gouvernement, législatives, programme,
+    campagne).
+  date: 2026-11-18
+  sources: [publicsenat-2026-09-21-ecologistes-report, franceinfo-2026-11-19-tondelier-lfi-reactions]
 en_30_secondes:
   parcours: >-
     Secrétaire nationale des Écologistes depuis 2022, conseillère régionale des Hauts-de-France et conseillère municipale
@@ -49,10 +51,12 @@ vision:
   nature: fait
   texte: Programme de parti publié en juillet 2026. Le 21 septembre, le conseil fédéral a renvoyé à un vote des adhérents,
     du 10 au 13 décembre 2026, le choix entre la candidature de Marine Tondelier et le soutien à un candidat d'une autre
-    formation. L'Institut Montaigne annonce pour le premier trimestre 2027 « l'analyse et le chiffrage des programmes des
+    formation. Le 18 novembre, elle ouvre une discussion d'une semaine avec La France insoumise sur un accord
+    de gouvernement, dont un « accord programmatique » ; aucun accord trouvé au 27 novembre. L'Institut Montaigne annonce pour le premier trimestre 2027 « l'analyse et le chiffrage des programmes des
     candidats ».
-  date: 2026-10-30
+  date: 2026-11-27
   sources:
+  - franceinfo-2026-11-19-tondelier-lfi-reactions
   - lesecologistes-2026-07-programme
   - publicsenat-2026-09-21-ecologistes-report
   - institutmontaigne-2026-10-06-reperes
@@ -96,4 +100,4 @@ recherches:
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration (adversaires politiques
     nommés, économistes, syndicats et organisations) : aucune réaction attribuée trouvée.
-derniere_verification: 2026-10-30
+derniere_verification: 2026-11-27
