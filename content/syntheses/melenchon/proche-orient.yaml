@@ -1,15 +1,16 @@
 candidat: melenchon
 theme: proche-orient
-phrase: « La France doit refuser la guerre et n'y aider d'aucune façon » (Iran, 28 février 2026) ; « C'est Israël qui attaque
-  tous ses voisins [...] c'est lui qui fait un génocide » (LCI, mai 2026).
+phrase: >-
+  Contraindre le gouvernement israélien par des sanctions, un embargo sur les armes et la rupture de l'accord UE-Israël,
+  défendre la souveraineté de l'État de Palestine sur les territoires occupés depuis 1967 et refuser toute participation
+  à la guerre contre l'Iran.
 reponses:
-  reconnaissance: Pour la reconnaissance ; demande « Pourquoi en septembre et pas maintenant ? » (juillet 2025)
-  gaza: Parle de « génocide » et vise « le gouvernement de Monsieur Netanyahou » (mai 2026) ; mesures précises non trouvées
-  iran: « La France doit refuser la guerre et n'y aider d'aucune façon » ; désarmement nucléaire global de la région (28
-    février 2026) ; « L'Iran n'a envahi personne », contre l'arme nucléaire iranienne (mai 2026)
-date: '2026-05-11'
+  reconnaissance: Souveraineté de l'État de Palestine sur l'ensemble des territoires occupés depuis 1967, en tenant compte d'autres options (« État binational égalitaire, par exemple ») ; il demandait en juillet 2025 « Pourquoi en septembre et pas maintenant ? »
+  gaza: Cessez-le-feu, fin du blocus et de la colonisation, sanctions contre le gouvernement Netanyahou, embargo sur les armes et biens à double usage, suspension de l'accord d'association UE-Israël ; parle de « génocide »
+  iran: Refuser toute participation à la guerre menée par les États-Unis et Israël contre l'Iran, cessez-le-feu dans le Golfe, nouvel accord sur le nucléaire iranien négocié à l'ONU
+date: '2026-11-06'
 sources:
+- aec-2026-11-06-monde-ch2
 - melenchon-2026-02-28-x-iran
 - timesofisrael-2026-05-11-melenchon-israel
-- franceinfo-2026-03-11-partis-guerre-moyen-orient
 - lcp-2025-07-25-reactions-reconnaissance-palestine

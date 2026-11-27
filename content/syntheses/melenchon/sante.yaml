@@ -1,14 +1,10 @@
 candidat: melenchon
 theme: sante
-phrase: « 100 % Sécu », pôle public du médicament et lutte contre les déserts médicaux figurent dans le programme de la
-  campagne ; les pages lues ne détaillent pas les mesures.
+phrase: Rembourser à 100 % les soins prescrits en intégrant les complémentaires dans la Sécurité sociale, rouvrir urgences et maternités à moins de 30 minutes de chacun et réguler l'installation des médecins.
 reponses:
-  acces: Lutte contre les déserts médicaux (mesures non détaillées dans les pages lues)
-  hopital: 'En 2022 : 100 000 hospitaliers de plus, réouverture de lits'
-  assurance: « 100 % Sécu » et « sécurité sociale intégrale » (mesures non détaillées dans les pages lues)
-  medicaments: Créer un pôle public du médicament
-date: '2026'
-sources:
-- lfi-2026-synthese-chapitre-15-sante-globale
-- lfi-2026-synthese-chapitre-7-entraide
-- lcp-2022-03-25-candidats-sante
+  acces: Régulation de l'installation des médecins, centres de santé publics et médecins salariés, permanence des soins obligatoire, services à moins de 30 minutes
+  hopital: Fin de la tarification à l'acte, réouverture d'urgences, de maternités et de lits de psychiatrie, plan pluriannuel de recrutement (sans effectif chiffré)
+  assurance: « 100 % Sécu », suppression des franchises, fin des dépassements d'honoraires, arrêts maladie indemnisés à 100 % sans jour de carence
+  medicaments: Pôle public du médicament, relocalisation, contrôle des prix, nationalisation de « certaines filiales critiques »
+date: 2026-11-06
+sources: [aec-2026-11-06-securite-sociale-ch1, aec-2026-11-06-futur-ch4]

@@ -1,16 +1,11 @@
 candidat: melenchon
 theme: europe-defense
-phrase: Sortie de l'OTAN en commençant par son commandement intégré, désarmement nucléaire multilatéral à l'ONU, contribution
-  à l'UE conditionnée et « opt out » des traités.
+phrase: Rester dans l'UE et l'euro mais « désobéir » aux règles qui bloquent le programme, quitter le commandement intégré de l'OTAN puis l'organisation, et refuser l'objectif de 5 % du PIB pour la défense.
 reponses:
-  institutions: « Opt out » sur les dispositions des traités qui empêchent d'appliquer le programme ; abroger les accords
-    de libre-échange
-  budget: Conditionner la contribution française au budget de l'UE (pas de montant)
-  armees: Acquérir du matériel militaire français, pôle public de l'armement (pas de budget dans les pages lues)
-  otan: Sortir de l'OTAN en commençant par son commandement intégré ; contre l'extension de la dissuasion à l'Europe (groupe
-    LFI, 2025)
-date: '2026'
-sources:
-- lfi-2026-synthese-chapitre-16-diplomatie
-- lfi-2026-synthese-chapitre-17-europe
-- touteleurope-2025-03-04-parapluie-nucleaire
+  institutions: Non-régression sociale et écologique, « droit d'objection souveraine » voté par le Parlement, refonte des traités soumise à référendum ; ni sortie de l'UE ni de l'euro
+  budget: Contribution française au budget de l'UE conditionnée (pas de montant) ; impôt sur les multinationales et protections douanières dans le prochain budget européen
+  marche: Suspension des accords de libre-échange et des règles de concurrence appliquées aux services publics ; « protectionnisme écologique et solidaire »
+  armees: Priorité aux « encapacitants » (renseignement, cyber, spatial), pôle public de l'armement ; pas de budget chiffré
+  otan: Sortie immédiate du commandement intégré, puis de l'OTAN « par étapes » ; refus des 5 % du PIB ; désarmement nucléaire multilatéral
+date: '2026-11-06'
+sources: [aec-2026-11-06-monde-ch1, aec-2026-11-06-monde-ch2]

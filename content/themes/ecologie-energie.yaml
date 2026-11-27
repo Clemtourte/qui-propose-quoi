@@ -138,7 +138,7 @@ raisonnements:
     candidats: [attal, glucksmann, philippe]
   - libelle: Nucléaire, et arrêt des soutiens ou de l'éolien (2022 pour Le Pen et Zemmour)
     candidats: [le-pen, retailleau, zemmour]
-  - libelle: Sortie du nucléaire (2022 pour Mélenchon, calendrier 2027 non documenté)
+  - libelle: Sortie progressive du nucléaire (Mélenchon, 100 % renouvelable au plus tard en 2060)
     candidats: [melenchon, tondelier]
 - question: Sortir des énergies fossiles, à quel rythme ?
   lectures:
@@ -159,8 +159,10 @@ raisonnements:
     candidats: [attal, glucksmann, tondelier]
   - libelle: Prix du carbone aux frontières, capture du carbone, électrification
     candidats: [philippe]
+  - libelle: −65 % d'émissions d'ici 2033 et sortie des fossiles avant 2050
+    candidats: [melenchon]
   - libelle: Pas de calendrier relevé dans nos entrées
-    candidats: [le-pen, melenchon, retailleau, zemmour]
+    candidats: [le-pen, retailleau, zemmour]
 recherches:
   avis: >-
     Recherché le 21 octobre 2026 : aucun avis d'institution (RTE, ADEME, Cour des comptes, Haut Conseil pour le

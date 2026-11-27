@@ -1,9 +1,9 @@
 candidat: melenchon
 theme: retraites
-phrase: Abroger la réforme de 2023 pour revenir à 62 ans, puis à 60 ans avec 40 annuités dans la suite du mandat.
+phrase: Abroger la réforme de 2023, puis revenir à la retraite à 60 ans à taux plein avec 40 annuités, et porter les pensions d'une carrière complète au niveau du Smic.
 reponses:
-  age-legal: 62 ans d'abord, puis 60 ans dans la suite du mandat
-  duree: 40 annuités
-  financement: Retour à 62 ans chiffré à 9 Md€ par LFI (14 octobre 2026) ; coût du retour à 60 ans non documenté
-date: 2026-10-14
-sources: [franceinfo-2026-08-27-debat-medef, franceinfo-2026-10-12-retraites-candidats, publicsenat-2026-10-14-contre-budget-lfi]
+  age-legal: Abrogation de la réforme de 2023, puis baisse de l'âge jusqu'à 60 ans à taux plein (« dans un premier temps à 62 ans », août 2026) ; calendrier non précisé dans le programme
+  duree: 40 annuités ; suppression de la décote ; trimestres validés au titre du RSA
+  financement: Retour à 62 ans chiffré à 9 Md€ par LFI (14 octobre 2026) ; programme sans chiffrage ; fin des avantages fiscaux de la capitalisation
+date: 2026-11-06
+sources: [aec-2026-11-06-securite-sociale-ch1, lcp-2026-11-06-programme-melenchon, franceinfo-2026-10-12-retraites-candidats, publicsenat-2026-10-14-contre-budget-lfi]

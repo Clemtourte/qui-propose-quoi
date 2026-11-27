@@ -215,8 +215,10 @@ raisonnements:
     candidats: [zemmour]
   - libelle: Défendre le collège unique, refuser « une école du tri »
     candidats: [tondelier]
+  - libelle: Abroger le « choc des savoirs » et les réformes du collège
+    candidats: [melenchon]
   - libelle: Pas d'examen d'entrée ni de redoublement relevés dans nos entrées
-    candidats: [glucksmann, le-pen, melenchon, philippe]
+    candidats: [glucksmann, le-pen, philippe]
 - question: Donner plus de liberté aux chefs d'établissement, est-ce utile ?
   lectures:
   - auteur: Cour des comptes, note de décembre 2021

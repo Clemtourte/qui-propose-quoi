@@ -93,8 +93,10 @@ raisonnements:
         candidats: [philippe]
       - libelle: Auteur de la loi de 2025, en partie censurée
         candidats: [attal]
+      - libelle: Revenir à la primauté de l'action éducative (ordonnance de 1945)
+        candidats: [melenchon]
       - libelle: Pas de position relevée sur ce point dans nos entrées
-        candidats: [glucksmann, melenchon, tondelier, zemmour]
+        candidats: [glucksmann, tondelier, zemmour]
   - question: Peine plus lourde, plus courte ou autre chose, qu'est-ce qui limite la récidive ?
     lectures:
       - auteur: Aurélie Ouss et Arnaud Philippe, Institut des politiques publiques, mars 2024
@@ -129,8 +131,10 @@ raisonnements:
         candidats: [philippe]
       - libelle: Numerus clausus et moratoire sur les nouvelles places
         candidats: [tondelier]
+      - libelle: Mécanisme contraignant de régulation carcérale
+        candidats: [melenchon]
       - libelle: Pas de position relevée sur ce point dans nos entrées
-        candidats: [attal, glucksmann, melenchon, retailleau]
+        candidats: [attal, glucksmann, retailleau]
   - question: Maintien de l'ordre et usage de la force, quel cadre ?
     lectures:
       - auteur: Défenseur des droits, fiche de novembre 2023 et avis du 26 juin 2026

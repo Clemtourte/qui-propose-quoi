@@ -2,12 +2,31 @@ candidat: melenchon
 theme: institutions-participation
 rubrique: participation
 nature: position
-titre: Assemblée constituante et référendum révocatoire
+titre: Assemblée constituante, référendum d'initiative citoyenne, fin du 49.3
+citation:
+  texte: Instaurer le référendum d'initiative citoyenne (RIC), par lequel les citoyens qui réunissent suffisamment de signatures peuvent révoquer des élus, proposer ou abroger une loi et modifier la Constitution
+  date: 2026-11-06
+  contexte: L'Avenir en commun, programme publié le 6 novembre 2026 (partie 5, chapitre 1)
 texte: >-
-  Selon la synthèse des contributions publiée par sa campagne le 17 juillet 2026, le programme actuel de La France
-  insoumise prévoit de réunir une assemblée constituante pour passer à la 6e République, son projet de Constitution
-  étant validé par référendum, d'instaurer le référendum révocatoire des élus, de reconnaître le vote blanc et de
-  recourir aux conventions citoyennes.
-date: '2026-07-17'
+  Le programme prévoit de convoquer un référendum (article 11) pour engager le processus constituant ; le projet de
+  Constitution de l'Assemblée constituante serait soumis à référendum. Il prévoit aussi le droit de vote à 16 ans, la
+  reconnaissance du vote blanc et le vote obligatoire, des parrainages citoyens à la place des 500 parrainages d'élus,
+  l'élection de l'Assemblée nationale à la proportionnelle, l'abolition des « votes forcés » comme l'article 49.3,
+  l'obligation pour l'Assemblée de débattre des pétitions de plus de 500 000 signatures, la transmission au bureau de
+  l'Assemblée des propositions des conventions citoyennes et le référendum obligatoire pour toute modification de la
+  Constitution ou tout nouveau traité européen. Le nombre de signatures nécessaires au RIC n'est pas précisé. Il prévoit
+  enfin un référendum national ouvrant la voie à l'accession de la Kanaky-Nouvelle-Calédonie à l'indépendance au
+  1er janvier 2028.
+questions: [referendum, initiative, conventions, institutions]
+date: '2026-11-06'
 sources:
+- aec-2026-11-06-6e-ch1
+- lcp-2026-11-06-programme-melenchon
 - lfi-2026-07-17-synthese-pouvoir-au-peuple
+appui:
+  faits: >-
+    « Depuis 2017, le « 49.3 » a été utilisé à 32 reprises » selon le programme, qui ne cite pas sa source.
+  raisonnement: >-
+    « La Ve République a fait son temps. » Le programme veut « un régime parlementaire stable et d'intervention
+    citoyenne », et présente l'intervention citoyenne comme « le cœur de notre programme ».
+  sources: [aec-2026-11-06-6e-ch1]

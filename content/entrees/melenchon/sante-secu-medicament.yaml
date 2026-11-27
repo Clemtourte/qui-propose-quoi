@@ -2,16 +2,31 @@ candidat: melenchon
 theme: sante
 rubrique: mesure
 nature: position
-titre: « 100 % Sécu », pôle public du médicament et lutte contre les déserts médicaux
-texte: 'Les pages de synthèse des contributions du programme de sa campagne (melenchon2027.fr) classent parmi les contributions
-  « déjà présentes dans le programme actuel » : « Instaurer le 100% Sécu » et « Créer un pôle public du médicament » (chapitre
-  15, « Une approche de santé globale »), puis « La lutte contre les déserts médicaux » et « La sécurité sociale intégrale
-  » (chapitre 7). Les pages lues ne détaillent ni le contenu ni le coût de ces mesures.'
+titre: « 100 % Sécu », arrêts maladie indemnisés à 100 % sans jour de carence, pôle public du médicament
+citation:
+  texte: Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale
+  date: 2026-11-06
+  contexte: L'Avenir en commun, programme publié le 6 novembre 2026 (partie 3, chapitre 1)
+texte: >-
+  Le programme prévoit une « cotisation sociale universelle » fusionnant cotisations et CSG, avec une part progressive ;
+  l'élection des administrateurs de la Sécurité sociale par les assurés ; la suppression des franchises médicales et
+  participations forfaitaires ; la fin des dépassements d'honoraires dans le secteur conventionné ; l'indemnisation des
+  arrêts maladie « à 100 % du salaire, la suppression des jours de carence et l'auto-déclaration pour les arrêts de courte
+  durée » ; l'intégration de l'aide médicale d'État au régime général. Médicaments : un pôle public chargé de relocaliser
+  la production, de constituer une réserve stratégique, de « nationaliser certaines filiales critiques » et d'assurer le
+  « contrôle des prix sur l'ensemble des produits de santé ». Le programme ne chiffre pas ces mesures.
 questions:
-- acces
 - assurance
 - medicaments
-date: '2026'
+date: 2026-11-06
 sources:
+- aec-2026-11-06-securite-sociale-ch1
+- aec-2026-11-06-futur-ch4
 - lfi-2026-synthese-chapitre-15-sante-globale
 - lfi-2026-synthese-chapitre-7-entraide
+appui:
+  raisonnement: >-
+    Il faut « construire la grande Sécu, sans reste à charge, gouvernée par les cotisants et les ayants droit », et
+    l'étendre « à d'autres domaines, comme l'alimentation ou les funérailles ». Le chapitre lu ne cite pas de donnée
+    chiffrée sur le coût des complémentaires.
+  sources: [aec-2026-11-06-securite-sociale-ch1]

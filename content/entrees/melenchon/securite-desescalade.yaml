@@ -2,24 +2,36 @@ candidat: melenchon
 theme: securite-justice
 rubrique: mesure
 nature: position
-titre: "Maintien de l'ordre : « retenue » et « désescalade »"
+titre: "Police : désescalade, LBD et tasers interdits, IGPN remplacée, BAC et Brav-M démantelées"
+citation:
+  texte: >-
+    Interdire les pistolets à impulsion électrique (tasers), les grenades de désencerclement, les lanceurs de balles de
+    défense (LBD) pour la police du quotidien ou la gestion des rassemblements, de sorte à favoriser une stratégie de
+    maintien de l'ordre basée sur la désescalade
+  date: 2026-11-06
+  contexte: L'Avenir en commun, programme publié le 6 novembre 2026 (partie 5, chapitre 2)
 texte: >-
-  La France insoumise défend « une doctrine de retenue et de désescalade » et veut « réhabiliter la doctrine française
-  du maintien de l'ordre fondée sur le triptyque : mise à distance des manifestants, intervention collective et sur
-  ordre, emploi graduel et réversible de la force ». Elle propose d'interdire l'usage des LBD « et autres grenades » et
-  de dissoudre la Brav-M. Son livret « Sécurité » de 2022 appelait à « refonder une police républicaine » et à
-  rétablir la police de proximité ; celui de 2027 doit paraître début novembre 2026.
-date: 2026-10-19
-sources: [lfi-2025-08-15-desintox-maintien-ordre, lcp-2026-10-19-maintien-ordre-propositions]
+  Le programme du 6 novembre 2026 prévoit aussi d'interdire la « nasse » en manifestation et les techniques
+  d'immobilisation comme le plaquage ventral, de remplacer l'IGPN et l'IGGN par une autorité indépendante rattachée au
+  Défenseur des droits, de porter à deux ans la formation des gardiens de la paix, de rétablir la police de proximité
+  et de « démanteler les brigades anticriminalité (BAC) ainsi que les brigades de répression des actions violentes
+  motorisées (BRAV-M) », d'intégrer les polices municipales dans une police de proximité « sans armes létales »,
+  d'abroger la loi dite « Cazeneuve » sur le refus d'obtempérer et d'interdire la reconnaissance faciale dans l'espace public.
+  Il fait de la criminalité organisée et de la délinquance financière une priorité, avec des effectifs spécialisés
+  renforcés et les moyens de la police scientifique doublés.
+questions: [maintien-ordre, police]
+date: 2026-11-06
+sources: [aec-2026-11-06-6e-ch2, lfi-2025-08-15-desintox-maintien-ordre, lcp-2026-10-19-maintien-ordre-propositions]
 appui:
   faits: >-
     La France insoumise écrit que la répression des gilets jaunes a causé « plus de 300 blessures à la tête, 25 éborgnements
     à la suite d'un tir de LBD et 5 membres arrachés », et cite l'Allemagne, où la police affiche des panneaux lumineux pour
-    expliquer ses actes à la foule. Bloc provisoire : le livret de 2027 est attendu en novembre 2026.
+    expliquer ses actes à la foule (2025).
   raisonnement: >-
     « La désescalade s'obtient aussi en amont avec l'instauration d'un dialogue entre les organisateurs d'une manifestation
-    et la préfecture. »
-  sources: [lfi-2025-08-15-desintox-maintien-ordre]
+    et la préfecture » (2025). Le programme veut une police « loyale et attachée aux principes de l'État de droit », dont la
+    mission prioritaire est de « protéger les personnes ».
+  sources: [lfi-2025-08-15-desintox-maintien-ordre, aec-2026-11-06-6e-ch2]
   donnees:
     - texte: >-
         Défenseur des droits (fiche de novembre 2023) : il recommande d'interdire le LBD 40x46 dans les opérations de maintien

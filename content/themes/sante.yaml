@@ -118,8 +118,10 @@ raisonnements:
     candidats: [zemmour]
   - libelle: Un assistant médical d'intelligence artificielle
     candidats: [attal]
+  - libelle: Réguler l'installation des médecins, centres de santé et médecins salariés publics
+    candidats: [melenchon]
   - libelle: Pas de mesure détaillée relevée dans nos entrées
-    candidats: [melenchon, philippe, retailleau]
+    candidats: [philippe, retailleau]
 - question: Les arrêts maladie coûtent-ils trop cher, et à cause de quoi ?
   lectures:
   - auteur: Caisse nationale d'assurance maladie et Cour des comptes, citées par Public Sénat, juillet 2025
@@ -146,8 +148,10 @@ raisonnements:
     candidats: [retailleau]
   - libelle: Un plan contre la « dérive », non détaillé
     candidats: [attal]
+  - libelle: Arrêts indemnisés à 100 % du salaire, sans jour de carence
+    candidats: [melenchon]
   - libelle: Pas de mesure relevée sur ce point dans nos entrées
-    candidats: [glucksmann, le-pen, melenchon, tondelier, zemmour]
+    candidats: [glucksmann, le-pen, tondelier, zemmour]
 - question: L'hôpital manque-t-il de lits, d'argent ou d'organisation ?
   lectures:
   - auteur: Drees, panorama du 9 juillet 2026, cité par l'AFP
@@ -169,10 +173,10 @@ raisonnements:
       Elle estime que les économies attendues sur les coûts hospitaliers et le parcours de soins (8,3 Md€ en 2031) ne reposent sur « aucune mesure détaillée ».
     sources: [idep-2026-10-06-contre-budget-rn]
   camps:
-  - libelle: Plus de personnels, de salaires et de lits (2022 pour Le Pen, Mélenchon et Zemmour)
+  - libelle: Plus de personnels, de salaires et de lits (2022 pour Le Pen et Zemmour)
     candidats: [le-pen, melenchon, tondelier, zemmour]
   - libelle: Changer le financement, moins de tarification à l'acte
-    candidats: [glucksmann, tondelier]
+    candidats: [glucksmann, melenchon, tondelier]
   - libelle: Gains d'efficience réinvestis, dépenses sans engagement chiffré
     candidats: [retailleau]
   - libelle: Pas de mesure relevée sur ce point dans nos entrées

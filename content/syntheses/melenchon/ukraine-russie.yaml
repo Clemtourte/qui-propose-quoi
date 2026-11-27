@@ -1,13 +1,9 @@
 candidat: melenchon
 theme: ukraine-russie
-phrase: Cessez-le-feu et paix négociée sous l'égide de l'ONU, retrait des troupes russes, refus que la France devienne cobelligérante,
-  réserves sur les frappes ukrainiennes en profondeur.
+phrase: Un cessez-le-feu et une paix négociée avec retrait des troupes russes, toute modification des frontières devant être validée par un vote des populations concernées, et le refus que la France devienne cobelligérante.
 reponses:
-  aide: Refuse que la France devienne cobelligérante ; « très imprudent » d'accepter les tirs ukrainiens en profondeur en
-    Russie (juin 2026)
-  negociation: Cessez-le-feu, retrait des troupes russes, négociations pour une paix durable, primauté de l'ONU
-date: '2026-06-18'
-sources:
-- lfi-2026-synthese-chapitre-16-diplomatie
-- franceinfo-2026-06-19-melenchon-frappes-barrot
-- franceinfo-2026-10-16-ukraine-enjeu-campagne
+  aide: Refuse que la France devienne cobelligérante ; « très imprudent » d'accepter les tirs ukrainiens en profondeur en Russie (juin 2026) ; le programme ne parle pas de l'aide
+  negociation: Cessez-le-feu, retrait des troupes russes, garanties de sécurité collective, frontières modifiées seulement par un vote des populations, OSCE rétablie après la paix
+  adhesion: Pas de mention de l'Ukraine ; veto au Conseil européen sur les projets d'élargissement cité parmi les leviers de négociation
+date: '2026-11-06'
+sources: [aec-2026-11-06-monde-ch2, aec-2026-11-06-monde-ch1, franceinfo-2026-06-19-melenchon-frappes-barrot, franceinfo-2026-10-16-ukraine-enjeu-campagne]

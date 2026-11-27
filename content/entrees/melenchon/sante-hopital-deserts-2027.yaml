@@ -1,0 +1,32 @@
+candidat: melenchon
+theme: sante
+rubrique: mesure
+nature: position
+titre: Urgences et maternités à moins de 30 minutes, fin de la tarification à l'acte, installation des médecins régulée
+texte: >-
+  Le programme du 6 novembre 2026 prévoit de remplacer l'objectif national des dépenses d'assurance maladie (Ondam) par
+  un « objectif national des besoins », de sortir de la tarification à l'acte à l'hôpital, de rouvrir progressivement des
+  urgences, des maternités et des Ehpad publics pour un service de santé « à moins de 30 minutes de chaque Français », et
+  un plan pluriannuel de recrutement des soignants, sans chiffre d'effectifs. Contre les déserts médicaux : centres de
+  santé publics, médecins salariés publics, « réguler l'installation des médecins », obligation de permanence des soins,
+  plus de places en faculté de médecine, interdiction de la détention de structures médicales par des fonds de
+  capital-investissement. Santé mentale : réouverture de lits de psychiatrie publics. Le programme de 2022 chiffrait à
+  100 000 le nombre d'hospitaliers supplémentaires ; ce chiffre ne figure pas dans le chapitre de 2027 lu.
+questions:
+- acces
+- hopital
+date: 2026-11-06
+sources:
+- aec-2026-11-06-futur-ch4
+appui:
+  faits: >-
+    « En vingt-cinq ans, l'hôpital public a perdu 80 000 lits » ; « 6 millions de personnes n'ont pas de médecin traitant
+    et plus d'un tiers de la population vit dans un désert médical ». Les sources de ces chiffres ne sont pas citées dans
+    le chapitre lu.
+  sources: [aec-2026-11-06-futur-ch4]
+  donnees:
+    - texte: >-
+        Drees, citée par l'AFP : 2 300 lits d'hospitalisation complète en moins en 2024 (−0,6 %), une baisse continue depuis
+        plus de vingt ans, tandis que l'hospitalisation de jour et à domicile progresse. Le total de 80 000 lits sur 25 ans
+        n'a pas été vérifié dans une donnée officielle.
+      sources: [afp-2026-07-lits-hopitaux-drees]

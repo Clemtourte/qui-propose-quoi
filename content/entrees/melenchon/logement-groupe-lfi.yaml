@@ -2,20 +2,43 @@ candidat: melenchon
 theme: logement
 rubrique: mesure
 nature: position
-titre: 200 000 logements publics, encadrement des loyers sur tout le territoire, garantie universelle des loyers (groupe
-  LFI)
-texte: 'Dans une brochure de mars 2026, le groupe parlementaire LFI à l''Assemblée nationale dit proposer notamment : «
-  la construction de 200 000 logements publics », « l''encadrement des loyers sur tout le territoire et à la baisse en zones
-  tendues », « la mise en place de la Garantie Universelle des Loyers », « l''interdiction des expulsions sans relogement
-  et l''abrogation de la loi Kasbarian-Bergé », « l''extension aux maires du pouvoir de réquisition des logements vacants
-  » et « la hausse du nombre de quotas de logements sociaux obligatoires, notamment à destination des jeunes et des personnes
-  en situation de handicap ». Le document cite une proposition de loi pour rendre effectif le droit au logement déposée
-  le 21 janvier 2020 par Jean-Luc Mélenchon. Ce n''est pas le programme de sa campagne, dont la nouvelle version est attendue
-  le 6 novembre 2026 ; ni le coût ni le calendrier ne sont donnés.'
+titre: 200 000 logements publics par an, gel puis encadrement des loyers, SRU à 30 %, 700 000 rénovations par an
+citation:
+  texte: Produire 200 000 logements publics par an et 30 000 logements jeunes pendant 5 ans aux normes écologiques les plus ambitieuses
+  date: 2026-11-06
+  contexte: L'Avenir en commun, programme publié le 6 novembre 2026 (partie 5, chapitre 3)
+texte: >-
+  Le programme prévoit aussi de « geler les loyers le temps de déployer un encadrement des loyers partout sur le
+  territoire et à la baisse dans les grandes villes », une garantie universelle des loyers, l'interdiction des expulsions
+  sans relogement public et l'abrogation de la loi Kasbarian, un seuil de logements sociaux relevé à 30 % (loi SRU), une
+  « Inspection du logement », un permis de louer, la réquisition des logements vides et une taxe progressive sur les
+  logements vacants, la limitation des meublés touristiques à 60 jours par an et un « plafond de 5 logements
+  transmissibles par héritage ». Rénovation : « refaire l'isolation d'au moins 700 000 logements par an », interdire
+  réellement la location des passoires thermiques, remplacer progressivement les chauffages au fioul et au gaz. En mars
+  2026, une brochure du groupe LFI parlait de « la construction de 200 000 logements publics », sans préciser par an.
+  Ni le coût ni le financement ne sont donnés.
+chiffres:
+- libelle: Logements publics produits par an
+  valeur: '200 000'
+  nature: position
+- libelle: Logements isolés par an
+  valeur: Au moins 700 000
+  nature: position
 questions:
 - offre
 - social
 - loyers
-date: 2026-03
+- renovation
+date: 2026-11-06
 sources:
+- aec-2026-11-06-6e-ch3
+- aec-2026-11-06-bifurcation-ch3
 - lfi-2026-03-groupe-mal-logement
+appui:
+  faits: >-
+    Le programme invoque le doublement du nombre de sans-domicile en dix ans, « près de 3 millions de ménages » en attente
+    d'un logement public, 4,2 millions de personnes mal logées et, pour la rénovation, « 10 000 personnes » mortes chaque
+    année de la précarité énergétique, sans citer ses sources dans les chapitres lus.
+  raisonnement: >-
+    La cause de la crise est d'« avoir confié le logement au marché ».
+  sources: [aec-2026-11-06-6e-ch3, aec-2026-11-06-bifurcation-ch3]

@@ -8,13 +8,18 @@ citation:
   date: 2026-08-27
   contexte: Débat des candidats organisé par le Medef, diffusé sur LCI
 texte: >-
-  Il propose d'abroger la réforme de 2023, puis de revenir à la retraite à 60 ans avec 40 annuités dans la suite
-  du mandat. Le coût du retour à 60 ans n'est pas chiffré dans les sources consultées.
+  Le programme publié le 6 novembre 2026 prévoit d'« abroger la réforme Macron passant l'âge de départ à la retraite à
+  64 ans, puis abaisser l'âge de départ jusqu'à restaurer le droit à la retraite à 60 ans à taux plein pour 40 annuités
+  de cotisations ». Il prévoit aussi de porter « a minima » toutes les pensions d'une carrière complète au niveau du
+  Smic revalorisé et le minimum vieillesse au seuil de pauvreté, de supprimer la décote, de valider des trimestres au
+  titre du RSA et de « supprimer les avantages fiscaux de la retraite par capitalisation pour financer le système par
+  répartition ». Le programme ne donne ni calendrier ni coût ; le coût du retour à 60 ans n'est pas chiffré dans les
+  sources consultées.
 chiffres:
   - libelle: Coût du retour à 62 ans, selon LFI (14 octobre 2026)
     valeur: 9 Md€
     nature: position
-questions: [financement]
+questions: [age-legal, duree, financement]
 reperes:
 - question: financement
   mesure: >-
@@ -26,15 +31,16 @@ reperes:
   sources:
   - insee-2026-05-29-comptes-apu-2025
   - insee-2026-01-13-bilan-demographique-2025
-date: 2026-08-27
-sources: [franceinfo-2026-08-27-debat-medef, franceinfo-2026-10-12-retraites-candidats, publicsenat-2026-10-14-contre-budget-lfi]
+date: 2026-11-06
+sources: [aec-2026-11-06-securite-sociale-ch1, lcp-2026-11-06-programme-melenchon, franceinfo-2026-08-27-debat-medef, franceinfo-2026-10-12-retraites-candidats, publicsenat-2026-10-14-contre-budget-lfi]
 appui:
   faits: Aucune donnée ni étude citée dans les sources lues, en dehors du coût de 9 Md€ annoncé par LFI.
   raisonnement: >-
     Il défend un principe : « Le temps libre des retraités, c'est du travail civique, du temps familial. Ce n'est
     pas du temps perdu ». Sur le financement du retour à 60 ans : « Une fois qu'on a regardé combien il faut, on
-    sait combien il faut prendre et on sait à qui ».
-  sources: [lcp-2026-09-16-retraites-candidats, franceinfo-2026-10-12-retraites-candidats]
+    sait combien il faut prendre et on sait à qui ». Le programme : « Nous pouvons le financer grâce au partage des
+    richesses et aux économies réalisées sur le coût du malheur. »
+  sources: [aec-2026-11-06-securite-sociale-ch1, lcp-2026-09-16-retraites-candidats, franceinfo-2026-10-12-retraites-candidats]
   donnees:
     - texte: >-
         Cour des comptes (20 février 2025, avant la suspension de la réforme de 2023) : avancer d'un an l'âge

@@ -2,24 +2,51 @@ candidat: melenchon
 theme: ecologie-energie
 rubrique: mesure
 nature: position
-titre: Renationaliser EDF et Engie ; sortie du nucléaire (2022)
+titre: 100 % d'énergies renouvelables au plus tard en 2060, fermeture progressive du nucléaire, arrêt des EPR2
+citation:
+  texte: >-
+    Atteindre le 100 % d'énergies renouvelables au plus tard en 2060, en commençant par organiser la sortie des énergies
+    fossiles avant 2050 par la montée en puissance des énergies renouvelables, la sobriété et l'efficacité énergétiques
+  date: 2026-11-06
+  contexte: L'Avenir en commun, programme publié le 6 novembre 2026 (partie 1, chapitre 3)
 texte: >-
-  Selon la synthèse publiée par sa campagne le 17 juillet 2026, le programme actuel prévoit d'« annuler la libéralisation
-  du marché de l'électricité et renationaliser EDF et Engie » et de mettre en place des tarifs réglementés de l'énergie
-  « avec des objectifs sociaux ». En 2022, il proposait de planifier le démantèlement des centrales nucléaires et
-  de développer l'éolien en mer comme alternative (LCP). Le calendrier de sortie du nucléaire pour 2027 n'est pas
-  documenté.
-questions: [nucleaire, prix]
-date: '2026-07-17'
+  Le programme prévoit de « planifier la fermeture progressive des centrales nucléaires existantes en ne prolongeant pas
+  au-delà de 60 ans leur durée de vie et arrêter le programme de nouveau nucléaire (EPR2) », de mettre fin au projet
+  d'enfouissement des déchets nucléaires, de rétablir des tarifs réglementés calculés sur les coûts de production, avec
+  la gratuité des premières quantités, d'annuler la libéralisation des marchés de l'électricité et du gaz, de créer un
+  pôle public de l'énergie avec EDF et de renationaliser Engie. Climat : inscrire la « règle verte » dans la
+  Constitution et viser une baisse de 65 % des émissions de gaz à effet de serre d'ici 2033. Selon LCP, le programme de
+  2022 visait 2030 pour les −65 % et 2050 pour le 100 % renouvelable.
+chiffres:
+- libelle: Baisse des émissions de gaz à effet de serre visée
+  valeur: −65 % d'ici 2033
+  nature: position
+- libelle: Part d'énergies renouvelables visée
+  valeur: 100 % au plus tard en 2060
+  nature: position
+questions: [nucleaire, renouvelables, prix, climat]
+date: 2026-11-06
 sources:
+- aec-2026-11-06-bifurcation-ch3
+- aec-2026-11-06-bifurcation-ch1
+- lcp-2026-11-06-programme-melenchon
 - lfi-2026-07-17-synthese-chapitre-13
-- lcp-2022-03-24-candidats-energie
 appui:
   faits: >-
-    La synthèse de campagne énonce la mesure sans chiffre. Bloc provisoire : le programme est attendu en novembre 2026.
-  sources: [lfi-2026-07-17-synthese-chapitre-13]
+    Le programme ne cite pas de scénario chiffré à l'appui du 100 % renouvelable dans les chapitres lus. Il écrit que
+    « le nucléaire n'est pas non plus une solution d'avenir » et que « Macron nous a fait perdre dix ans ».
+  raisonnement: >-
+    La « règle verte », « selon laquelle on ne prélève pas davantage sur la nature que ce qu'elle est en état de
+    reconstituer », inscrite dans la Constitution ; la planification écologique comme « méthode pour
+    gouverner par les besoins ».
+  sources: [aec-2026-11-06-bifurcation-ch3, aec-2026-11-06-bifurcation-ch1]
   donnees:
     - texte: >-
-        Autorité des marchés financiers, citée par l'AFP : depuis le retrait obligatoire du 8 juin 2023, l'État détient 100 % du
-        capital d'EDF, pour une opération chiffrée à 9,7 Md€. La part actuelle de l'État dans Engie n'a pas été vérifiée.
+        RTE, Futurs énergétiques 2050 (octobre 2021, compte rendu de la Banque des Territoires) : selon RTE, « construire
+        de nouveaux réacteurs nucléaires est pertinent », l'écart de coût étant de l'ordre de 10 Md€ par an, à cause des
+        réseaux et de la flexibilité ; RTE dit présenter les options sans en choisir une. L'horizon de 2060 retenu par le
+        programme n'est pas celui de cette étude.
+      sources: [banquedesterritoires-2021-10-25-rte-futurs-energetiques]
+    - texte: >-
+        Autorité des marchés financiers, citée par l'AFP : l'État détient 100 % du capital d'EDF depuis le 8 juin 2023.
       sources: [afp-2023-05-26-edf-retrait-obligatoire]

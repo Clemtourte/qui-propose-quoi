@@ -1,0 +1,45 @@
+candidat: melenchon
+theme: social
+rubrique: mesure
+nature: position
+titre: 35 heures, assurance chômage dès le premier jour, revenu au seuil de pauvreté pour tous
+citation:
+  texte: >-
+    Rétablir immédiatement la durée légale hebdomadaire du temps de travail à 35 heures (en majorant les heures
+    supplémentaires, cotisations incluses, à 25 % pour les quatre premières et 50 % au-delà), passer aux 32 heures dans
+    les métiers pénibles ou de nuit et favoriser leur généralisation par la négociation collective
+  date: 2026-11-06
+  contexte: L'Avenir en commun, programme publié le 6 novembre 2026 (partie 3, chapitre 1)
+texte: >-
+  Temps de travail : sixième semaine de congés payés pour tous, remise en cause des autorisations de travail le dimanche.
+  Chômage : annuler les réformes Macron sur l'éligibilité et le calcul de l'allocation, « indemniser les chômeurs dès le
+  premier jour de la fin de contrat », abroger la loi « France Travail » et l'obligation de 15 heures d'activité par
+  semaine pour les allocataires (chômage, ASS, RSA), supprimer l'obligation d'accepter une « offre raisonnable d'emploi ».
+  Garantie d'emploi : un emploi « au moins au SMIC revalorisé » dans un « secteur d'urgence » proposé à tout chômeur de
+  longue durée, sur la base du volontariat. Minima : une « garantie d'autonomie » portant le revenu mensuel de chaque
+  personne au seuil de pauvreté, « 1 337 euros pour une personne seule », et l'allocation aux adultes handicapés (AAH)
+  « à hauteur du SMIC ». Le programme ne chiffre aucune de ces mesures.
+questions:
+- temps
+- chomage
+- minima
+date: 2026-11-06
+sources:
+- aec-2026-11-06-securite-sociale-ch1
+- aec-2026-11-06-securite-sociale-ch2
+- lcp-2026-11-06-programme-melenchon
+appui:
+  faits: >-
+    Le programme invoque « 17 chômeurs » pour une offre d'emploi vacante, 14 000 morts par an liées au chômage et « plus de
+    15 % des Français » sous le seuil de pauvreté, sans citer ses sources dans le chapitre lu.
+  raisonnement: >-
+    La réduction du temps de travail est présentée comme « la politique la plus juste, la plus efficace et la moins
+    coûteuse pour lutter contre l'usure des salariés et le sous-emploi », et comme un enjeu de planification écologique
+    (moins de trajets domicile-travail).
+  sources: [aec-2026-11-06-securite-sociale-ch1]
+  donnees:
+    - texte: >-
+        Insee (juillet 2026) : en 2024, 15,4 % de la population vit sous le seuil de pauvreté, fixé à 1 337 € par mois et
+        par unité de consommation (60 % du niveau de vie médian), soit 9,8 millions de personnes en France métropolitaine,
+        le plus haut niveau depuis 1996. Le montant de la « garantie d'autonomie » correspond à ce seuil.
+      sources: [insee-2026-07-09-niveau-vie-pauvrete-2024]

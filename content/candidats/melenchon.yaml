@@ -12,18 +12,32 @@ en_30_secondes:
     Ancien membre du Parti socialiste et ministre sous Lionel Jospin, il fonde La France insoumise en 2016. Troisième
     au premier tour de 2022 (21,95 % des suffrages exprimés), il est candidat pour la quatrième fois, après 2012,
     2017 et 2022.
+  propose:
+  - Sortir des énergies fossiles avant 2050 et du nucléaire progressivement, pour 100 % d'énergies renouvelables au plus tard en 2060.
+  - Smic à 1 700 € net, retour aux 35 heures, retraite à 60 ans avec 40 annuités, « 100 % Sécu ».
+  - Une Assemblée constituante pour une 6e République, la sortie du commandement intégré de l'OTAN et la « désobéissance » aux règles européennes qui bloquent le programme.
   sources:
   - franceinfo-2026-10-08-portraits-candidats
   - conseil-constitutionnel-2022-04-13-premier-tour
+  - aec-2026-11-06-bifurcation-ch3
+  - aec-2026-11-06-economie-ch2
+  - aec-2026-11-06-securite-sociale-ch1
+  - aec-2026-11-06-6e-ch1
+  - aec-2026-11-06-monde-ch1
+  - aec-2026-11-06-monde-ch2
 vision:
 - titre: Priorités annoncées
   nature: position
-  texte: 'LFI présente un « cercle vertueux de la relance écologique et sociale ». Le programme remanié, dit de la « Nouvelle
-    France », aura six chapitres, dans cet ordre : écologie, économie, questions sociales, questions scientifiques, démocratie,
-    géopolitique. Clémence Guetté y voit une réponse à « une forme de crise de la civilisation humaine ». La synthèse de
-    juillet 2026 reprend le passage à une 6e République par une assemblée constituante.'
-  date: 2026-10-14
+  texte: 'Le programme publié le 6 novembre 2026 compte six parties, dans cet ordre : bifurcation écologique, économie
+    « au service des besoins », sécurité sociale, « goût du futur » (éducation, santé, numérique), 6e République, « monde
+    ordonné ». Dans son introduction, Jean-Luc Mélenchon écrit qu''il doit « répondre, pour le peuple de France, à la crise
+    de la civilisation humaine » et qu''« un programme, en phase avec ce moment du monde, doit commencer par la bifurcation
+    écologique ». Il oppose le « chacun pour soi », qu''il appelle « le suprémacisme », au « tous ensemble » défendu par le
+    programme. LCP note que la 6e République, première en 2022, passe en fin d''ouvrage.'
+  date: 2026-11-06
   sources:
+  - aec-2026-11-06-introduction
+  - lcp-2026-11-06-programme-melenchon
   - fortuneo-2026-10-14-economistes-contre-budget-lfi
   - lcp-2026-09-23-programme-nouvelle-france
   - lfi-2026-07-17-synthese-pouvoir-au-peuple
@@ -34,12 +48,16 @@ vision:
     Les recettes viennent surtout des plus riches et des grandes entreprises (héritages, niches fiscales, taxe Zucman, ISF,
     flat tax). Les dépenses incluent la suppression de la réforme des retraites, le Smic à 1 700 euros nets et le point
     d''indice. LFI veut aussi que la BCE gèle ou annule la dette française qu''elle détient. Éric Coquerel juge les recettes
-    « raisonnables » et « crédibles ».'
-  date: 2026-10-14
+    « raisonnables » et « crédibles ». Le programme du 6 novembre ne contient pas de chiffrage ; il met en avant une
+    « cotisation sociale élargie mettant aussi à contribution les revenus du capital » et la suspension des règles
+    européennes des 3 % de déficit.'
+  date: 2026-11-06
   sources:
   - lcp-2026-10-14-contre-budget-lfi
   - publicsenat-2026-10-14-contre-budget-lfi
   - fortuneo-2026-10-14-economistes-contre-budget-lfi
+  - aec-2026-11-06-introduction
+  - aec-2026-11-06-monde-ch1
 - titre: Ce qui est contesté
   nature: jugement
   auteur: Mathieu Plane (OFCE), Charlotte de Montpellier (ING), Alain Trannoy (EHESS), Sylvain Bersinger (Bersingéco), interrogés
@@ -64,12 +82,40 @@ vision:
   - franceinfo-2026-09-06-vof-melenchon-nobel
   - fortuneo-2026-10-14-economistes-contre-budget-lfi
   - lcp-2026-10-14-contre-budget-lfi
+- titre: Ce qui est contesté
+  nature: jugement
+  auteur: Nicolas Goldberg, responsable du pôle énergie de Terra Nova (think tank qui se présente comme progressiste)
+  texte: 'Note du 26 novembre 2026 sur le volet énergie : les objectifs sont « ambitieux », mais le programme « retient donc la
+    combinaison la plus coûteuse et la plus exigeante en rythme de déploiement » en écartant à la fois la prolongation
+    des réacteurs au-delà de 60 ans et les nouveaux réacteurs, « sans pour autant mentionner d''accélération souhaitée
+    sur l''éolien terrestre ou le solaire ». Il juge que la tranche gratuite de gaz « constitue une subvention directe à
+    la consommation d''énergie fossile » et que la renationalisation d''Engie coûterait « plusieurs dizaines de milliards
+    d''euros ». Conclusion : « un positionnement politique plus qu''un programme ? ».'
+  date: 2026-11-26
+  sources:
+  - terranova-2026-11-26-lfi-energie
+- titre: Ce qui est contesté
+  nature: position
+  texte: 'Réponse de la campagne de Jean-Luc Mélenchon : la note est « malhonnête » car elle ne porte que sur le
+    livre-programme, que compléteront « un plan thématique et un plan d''investissement productif » ; le programme vise
+    « une sortie des énergies fossiles en 2050 et de l''énergie nucléaire en 2060 », ce qui « exige évidemment le
+    déploiement massif du solaire et de l''éolien, terrestre comme maritime ». Sur le nucléaire : prolonger au-delà de
+    60 ans n''est pas « une obligation. C''est un choix politique, que nous assumons ».'
+  date: 2026-11-27
+  sources:
+  - melenchon2027-2026-11-reponse-terra-nova
 - titre: Où en est le programme
   nature: fait
-  texte: Programme attendu les 6 et 7 novembre 2026, chiffrage complet annoncé pour début 2027. L'Institut Montaigne annonce
-    pour le premier trimestre 2027 « l'analyse et le chiffrage des programmes des candidats ».
-  date: 2026-10-30
+  texte: Programme publié le 6 novembre 2026 (L'Avenir en commun, cinquième édition, 212 pages), présenté au Bourget le
+    7 novembre ; il compte 1 069 mesures, dont 238 nouvelles, selon LFI (LCP). Il ne contient pas de chiffrage ; le
+    chiffrage complet était annoncé en octobre pour début 2027. Des plans thématiques et des plans d'investissement
+    doivent le compléter, dont un sur l'énergie. L'Institut Montaigne annonce pour le premier trimestre 2027 « l'analyse
+    et le chiffrage des programmes des candidats ».
+  date: 2026-11-27
   sources:
+  - lcp-2026-11-06-programme-melenchon
+  - aec-2026-11-06-introduction
+  - melenchon2027-2026-11-reponse-terra-nova
   - lcp-2026-09-23-programme-nouvelle-france
   - lcp-2026-10-14-contre-budget-lfi
   - institutmontaigne-2026-10-06-reperes
@@ -77,10 +123,11 @@ recherches:
   discriminations: >-
     Même recherche pour les 8 candidats, le 1er novembre 2026, en un passage : moteur de recherche et articles lus. Périmètre : le candidat, les dirigeants nationaux et les parlementaires de son parti, ses proches collaborateurs. Retenus : condamnations pour racisme, antisémitisme ou discrimination, avec leur stade ; sanctions parlementaires ; propos cités mot pour mot ; parcours établi par la presse, avec la réponse de la personne. Les élus locaux sont hors périmètre. Liste non exhaustive.
   en_30_secondes: >-
-    Parcours recherché le 20 octobre 2026. Propositions principales : programme complet pas encore publié ou
-    pas encore traité ; la fiche reprend ses positions sur les thèmes déjà couverts.
+    Parcours recherché le 20 octobre 2026. Propositions principales tirées du programme publié le 6 novembre 2026,
+    lu chapitre par chapitre le 27 novembre 2026 : trois mesures mises en avant par le programme lui-même (ordre des
+    parties) et par LCP.
   vision: >-
-    Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Le contre-budget n'a pas été lu dans son document d'origine. Cette section sera reprise après la publication du programme, les 6 et 7 novembre 2026.
+    Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Le contre-budget n'a pas été lu dans son document d'origine. Reprise le 27 novembre 2026 après lecture du programme du 6 novembre (introduction et chapitres) et de la note de Terra Nova sur l'énergie, avec la réponse de la campagne.
   avis: >-
     Recherché le 19 octobre 2026 pour les retraites, la fiscalité et le budget, l'immigration : aucun avis
     d'institution sur son projet 2027 trouvé. Autres thèmes pas encore recherchés.
@@ -105,4 +152,4 @@ recherches:
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration (adversaires politiques
     nommés, économistes, syndicats et organisations) : aucune réaction attribuée trouvée.
-derniere_verification: 2026-10-30
+derniere_verification: 2026-11-27

@@ -2,15 +2,31 @@ candidat: melenchon
 theme: social
 rubrique: mesure
 nature: position
-titre: '« État d''urgence sociale » : Smic à 1 700 € net, échelle mobile des salaires, blocage du prix des carburants'
-texte: 'Le 12 septembre 2026, à la Fête de l''Humanité, il évoque la possibilité de « décréter l''État d''urgence sociale
-  ». Selon franceinfo (17 septembre), les mesures comprennent le blocage du prix du carburant, l''encadrement des marges
-  des distributeurs, un Smic à 1 700 € net, une échelle mobile des salaires (Aurélie Trouvé, LFI : « à chaque fois qu''il
-  y a des augmentations de prix, il y a des augmentations de salaires ») et la taxation des plus hautes fortunes. L''article
-  ne parle ni d''assurance chômage ni de minima sociaux. D''autres sources de campagne évoquent un Smic à 1 600 € net :
-  l''écart entre les deux montants n''est pas expliqué.'
+titre: '« État d''urgence sociale » : Smic à 1 700 € net, salaires indexés sur l''inflation, prix bloqués'
+citation:
+  texte: Porter immédiatement le SMIC mensuel à 1 700 euros net et indexer les salaires sur l'inflation dans le privé comme dans la fonction publique
+  date: 2026-11-06
+  contexte: L'Avenir en commun, programme publié le 6 novembre 2026 (partie 2, chapitre 2)
+texte: >-
+  Le programme reprend l'« état d'urgence sociale » annoncé le 12 septembre 2026 à la Fête de l'Humanité : « bloquer et
+  encadrer les prix des produits de première nécessité (alimentation, énergie, carburant) », interdire la
+  « réduflation », Smic à 1 700 € net et hausse des minima sociaux, point d'indice des fonctionnaires et aides au
+  logement (APL) revalorisés de 10 %. Il fixe aussi un « salaire maximal autorisé » pour limiter l'écart de 1 à 20
+  dans une entreprise et une durée minimale quotidienne de travail de 3 heures dans les secteurs qui recourent
+  massivement au temps partiel. En septembre, d'autres sources de campagne évoquaient un Smic à 1 600 € net ; le
+  programme retient 1 700 €. Il ne donne pas de coût.
 questions:
 - salaires
-date: '2026-09-12'
+date: 2026-11-06
 sources:
+- aec-2026-11-06-economie-ch2
+- lcp-2026-11-06-programme-melenchon
 - franceinfo-2026-09-17-etat-urgence-sociale
+appui:
+  faits: >-
+    Le programme écrit qu'« un salarié au SMIC gagne à peine plus que le seuil de pauvreté » et que 60 % des salariés au
+    Smic sont des femmes, sans citer de source dans le chapitre lu.
+  raisonnement: >-
+    Les deux crises inflationnistes depuis 2022 sont présentées comme un « véritable vol de salaire par la hausse des
+    prix » qui « doit être corrigé ».
+  sources: [aec-2026-11-06-economie-ch2]

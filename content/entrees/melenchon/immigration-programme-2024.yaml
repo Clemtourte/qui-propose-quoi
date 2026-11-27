@@ -2,22 +2,33 @@ candidat: melenchon
 theme: immigration
 rubrique: mesure
 nature: position
-titre: "Programme de 2024 : régularisations, carte de séjour de dix ans, droit du sol intégral"
+titre: "Régularisations, carte de séjour de dix ans, droit du sol intégral, fermeture des centres de rétention"
+citation:
+  texte: Régulariser les travailleurs, étudiants, parents d'enfants scolarisés sans papiers
+  date: 2026-11-06
+  contexte: L'Avenir en commun, programme publié le 6 novembre 2026 (partie 6, chapitre 3, « Pour une politique migratoire humaniste et réaliste »)
 texte: >-
-  Le programme du Nouveau Front populaire (législatives de 2024), republié sur son site de campagne, prévoit
-  d'abroger les lois asile et immigration de Macron, de régulariser les travailleurs, étudiants et parents
-  d'enfants scolarisés, d'instituer la carte de séjour de dix ans comme titre de référence, d'autoriser les
-  demandeurs d'asile à travailler et de garantir le droit du sol intégral. Ce programme de coalition est une
-  référence ancienne. L'édition 2025 de L'Avenir en commun, listée sur le même site, n'a pas pu être consultée
-  (pages indisponibles le 19 octobre 2026). Sa nouvelle version, programme « de la Nouvelle France », doit
-  paraître le 6 novembre 2026.
-date: 2024-06
-sources: [nfp-2024-contrat-legislature, lcp-2026-09-23-programme-nouvelle-france]
+  Le programme du 6 novembre 2026 prévoit de « faciliter l'accès aux visas et instituer la carte de séjour de dix ans
+  comme titre de séjour de référence », de refuser l'application du pacte européen sur la migration et l'asile, de
+  « garantir sans concession le droit d'asile », de fermer les centres de rétention administrative au profit
+  d'« alternatives plus humaines », de supprimer la liste des pays d'origine sûrs, d'abroger les dernières lois sur
+  l'asile et l'immigration et la « circulaire dite « Retailleau » », de garantir l'aide médicale d'État et de créer un
+  statut de « détresse environnementale ». Nationalité : « garantir le droit du sol intégral à tous les enfants nés en
+  France, le rétablir sur l'ensemble du territoire national et faciliter l'accès à la nationalité française » ; droit de
+  vote des étrangers aux élections locales. Ces mesures reprennent pour l'essentiel le programme du Nouveau Front
+  populaire de 2024. Le programme ne fixe pas de niveau d'immigration et ne parle pas du regroupement familial.
+questions: [asile, droit-du-sol]
+date: 2026-11-06
+sources: [aec-2026-11-06-monde-ch3, aec-2026-11-06-securite-sociale-ch4, nfp-2024-contrat-legislature]
 appui:
   faits: >-
-    Le programme de 2024 énonce les mesures sans citer de chiffre. Bloc provisoire : le programme attendu en novembre 2026
-    pourra exposer d'autres fondements.
-  sources: [nfp-2024-contrat-legislature]
+    Le chapitre lu énonce les mesures sans citer de chiffre sur l'immigration.
+  raisonnement: >-
+    « Les migrations sont un sujet trop sérieux pour les réduire à des surenchères. La première tâche est de permettre à
+    chacun de vivre chez soi, auprès de ses proches. Pour cela, il faut arrêter les guerres et les accords commerciaux
+    qui détruisent les économies et affronter le changement climatique. » Sur la nationalité : « Ceux qui naissent en
+    France sont légitimes à devenir Français : c'est le droit du sol, qui existe en France depuis 1515 ! »
+  sources: [aec-2026-11-06-monde-ch3, aec-2026-11-06-securite-sociale-ch4]
   donnees:
     - texte: >-
         Direction générale des étrangers en France, citée par Public Sénat : 28 610 régularisations en 2025 (−10,1 % sur un

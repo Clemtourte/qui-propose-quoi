@@ -2,10 +2,24 @@ candidat: melenchon
 theme: fiscalite-budget
 rubrique: mesure
 nature: position
-titre: Dette détenue par la Banque centrale européenne
+titre: Dette détenue par la Banque centrale européenne, circuit du Trésor
 texte: >-
-  Lors du débat du 27 août 2026, il propose, selon franceinfo, d'annuler une partie de la dette de la France
-  auprès de la BCE. Le 14 octobre 2026, le député LFI Éric Coquerel confirme la volonté d'« annuler, ou de geler »
-  la dette française détenue par la BCE.
-date: 2026-10-14
-sources: [franceinfo-2026-08-27-debat-medef, lcp-2026-10-14-contre-budget-lfi]
+  Lors du débat du 27 août 2026, il propose, selon franceinfo, d'annuler une partie de la dette de la France auprès de
+  la BCE. Le 14 octobre 2026, le député LFI Éric Coquerel confirme la volonté d'« annuler, ou de geler » la dette
+  française détenue par la BCE. Le programme du 6 novembre demande à l'UE que la BCE annule ou transforme « en dettes
+  perpétuelles à taux nul » la part de dette des États qu'elle détient, lui interdise de la revendre, et propose de
+  modifier le traité de fonctionnement de l'UE et le statut de la BCE pour qu'elle puisse acheter de la dette publique
+  « sans passer par les banques privées ». Il prévoit aussi de « réinstaurer un circuit du Trésor » et de mettre fin à
+  l'émission d'obligations indexées sur l'inflation. Il propose la « suspension pour tous des règles budgétaires des
+  3 % de déficit ».
+questions: [deficit]
+date: 2026-11-06
+sources: [aec-2026-11-06-economie-ch3, aec-2026-11-06-monde-ch1, lcp-2026-11-06-programme-melenchon, franceinfo-2026-08-27-debat-medef, lcp-2026-10-14-contre-budget-lfi]
+appui:
+  faits: >-
+    « Le patrimoine de l'État est pourtant supérieur à sa dette : en France, chaque enfant naît avec plus de 10 000 euros
+    d'actif public ! » La source de ce chiffre n'est pas citée dans le chapitre lu.
+  raisonnement: >-
+    La dette publique est présentée comme « instrumentalisée pour justifier les saignées budgétaires à répétition et les
+    privatisations » ; les dettes privées seraient « un plus grand danger ».
+  sources: [aec-2026-11-06-economie-ch3]

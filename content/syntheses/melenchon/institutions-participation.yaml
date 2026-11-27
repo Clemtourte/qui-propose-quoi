@@ -1,13 +1,14 @@
 candidat: melenchon
 theme: institutions-participation
 phrase: >-
-  Une assemblée constituante pour passer à la 6e République, sa Constitution validée par référendum, et le référendum
-  révocatoire des élus.
+  Une Assemblée constituante lancée par référendum pour passer à la 6e République, le référendum d'initiative citoyenne,
+  la proportionnelle et la fin du 49.3.
 reponses:
-  referendum: Nouvelle Constitution validée par référendum
-  initiative: Référendum révocatoire des élus
-  conventions: Recours aux conventions citoyennes
-  institutions: Assemblée constituante, 6e République ; reconnaissance du vote blanc
-date: '2026-07-17'
+  referendum: Référendum (article 11) pour lancer la Constituante, puis sur la nouvelle Constitution ; référendum obligatoire pour toute révision ou nouveau traité européen
+  initiative: RIC révocatoire, législatif, abrogatoire et constitutionnel ; débat obligatoire des pétitions de plus de 500 000 signatures
+  conventions: Propositions des conventions citoyennes présentées au bureau de l'Assemblée nationale
+  institutions: Assemblée constituante, proportionnelle, fin du 49.3, vote à 16 ans, vote blanc reconnu et vote obligatoire, parrainages citoyens
+date: '2026-11-06'
 sources:
-- lfi-2026-07-17-synthese-pouvoir-au-peuple
+- aec-2026-11-06-6e-ch1
+- lcp-2026-11-06-programme-melenchon

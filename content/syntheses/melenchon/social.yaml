@@ -1,8 +1,10 @@
 candidat: melenchon
 theme: social
-phrase: '« État d''urgence sociale » : Smic à 1 700 € net, échelle mobile des salaires, blocage du prix des carburants.'
+phrase: Smic à 1 700 € net tout de suite, retour aux 35 heures, revenu porté au seuil de pauvreté pour tous et abrogation des réformes de l'assurance chômage.
 reponses:
-  salaires: Smic à 1 700 € net et échelle mobile des salaires (« état d'urgence sociale », septembre 2026)
-date: '2026-09-12'
-sources:
-- franceinfo-2026-09-17-etat-urgence-sociale
+  salaires: Smic à 1 700 € net « immédiatement », salaires indexés sur l'inflation, écart maximal de 1 à 20 dans l'entreprise, point d'indice et APL relevés de 10 %
+  chomage: Annuler les réformes Macron de l'assurance chômage, indemniser dès le premier jour, abroger la loi « France Travail » et ses 15 heures d'activité
+  minima: « Garantie d'autonomie » portant chaque revenu au seuil de pauvreté (1 337 € pour une personne seule) ; AAH au niveau du Smic
+  temps: 35 heures rétablies, 32 heures dans les métiers pénibles ou de nuit, sixième semaine de congés payés
+date: 2026-11-06
+sources: [aec-2026-11-06-economie-ch2, aec-2026-11-06-securite-sociale-ch1, aec-2026-11-06-securite-sociale-ch2, lcp-2026-11-06-programme-melenchon]

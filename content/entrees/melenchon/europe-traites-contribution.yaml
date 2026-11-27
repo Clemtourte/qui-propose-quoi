@@ -2,15 +2,28 @@ candidat: melenchon
 theme: europe-defense
 rubrique: mesure
 nature: position
-titre: Conditionner la contribution française au budget de l'UE, « opt out » des traités, refus du libre-échange
-texte: 'Le chapitre 17 (« Europe ») de la synthèse des contributions du programme de sa campagne classe parmi les contributions
-  « déjà présentes dans le programme actuel » : « Le conditionnement de la contribution française au budget de l''Union
-  européenne », la possibilité d''« Opt Out » sur les dispositions des traités qui empêchent d''appliquer le programme,
-  en matière sociale comme environnementale, et « Abroger les accords de libre-échange déjà en vigueur ». Les pages lues
-  ne parlent ni du plan A et du plan B, ni de référendum, ni de défense européenne, et ne chiffrent pas la contribution.'
+titre: Rester dans l'UE et l'euro mais « désobéir aux règles bloquantes », contribution au budget européen conditionnée
+citation:
+  texte: >-
+    Avec nous, la France ne sortira ni de l'Union, ni de la zone euro ; elle appliquera, en revanche, sans aucune
+    concession, le programme choisi démocratiquement par son peuple, même si cela n'est pas permis par les traités.
+  date: 2026-11-06
+  contexte: L'Avenir en commun, programme publié le 6 novembre 2026 (partie 6, chapitre 1)
+texte: >-
+  Le programme propose une stratégie en quatre points : un « principe de non-régression écologique et sociale » (la
+  France ne transcrirait que les règles européennes plus protectrices que les siennes), un « droit d'objection
+  souveraine » voté par le Parlement pour suspendre certaines règles (semestre européen, libre circulation des
+  capitaux, règles de concurrence, accords de libre-échange, « Europe de la défense » conçue comme pilier de l'OTAN),
+  un « bloc de bifurcation » avec d'autres États (fin des règles des 3 %, sortie coordonnée du marché européen de
+  l'énergie, suspension de l'accord d'association UE-Israël), puis une refonte des traités soumise à référendum. Il
+  prévoit d'utiliser le droit de veto au Conseil et le « conditionnement de la contribution française au budget
+  européen », et assume « la désobéissance aux règles bloquantes, chaque fois que cela sera nécessaire ». Le montant de
+  la contribution n'est pas chiffré.
 questions:
 - institutions
 - budget
-date: '2026'
+- marche
+date: '2026-11-06'
 sources:
+- aec-2026-11-06-monde-ch1
 - lfi-2026-synthese-chapitre-17-europe

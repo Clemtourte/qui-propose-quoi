@@ -80,8 +80,10 @@ raisonnements:
         candidats: [attal, le-pen, philippe, retailleau, zemmour]
       - libelle: Se dit opposé à la capitalisation
         candidats: [glucksmann]
+      - libelle: Supprimer les avantages fiscaux de la capitalisation pour financer la répartition
+        candidats: [melenchon]
       - libelle: Pas de position relevée sur ce point
-        candidats: [melenchon, tondelier]
+        candidats: [tondelier]
   - question: Quel levier pour équilibrer le système ?
     lectures:
       - auteur: Conseil d'orientation des retraites, rapport annuel, juin 2026

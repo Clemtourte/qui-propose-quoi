@@ -2,19 +2,31 @@ candidat: melenchon
 theme: ukraine-russie
 rubrique: mesure
 nature: position
-titre: Cessez-le-feu et paix négociée sous l'égide de l'ONU, refus d'être cobelligérant, réserves sur les frappes en profondeur
-texte: La synthèse des contributions du programme de sa campagne (chapitre 16) indique, pour l'Ukraine, un cadre diplomatique
-  pour obtenir un cessez-le-feu, le retrait des troupes russes et l'ouverture de négociations pour une paix durable, et
-  réaffirme « la primauté de l'Organisation des Nations unies » ; elle refuse aussi toute intervention militaire sans mandat
-  de l'ONU. Le 18 juin 2026 sur France 2, il juge « très imprudent d'accepter que l'Ukraine fasse des tirs en profondeur
-  sur le territoire de la Russie » (franceinfo). En octobre 2026, franceinfo rapporte qu'il refuse que la France devienne
-  cobelligérante (« un danger immense dont nous ne voulons pas »). Les pages lues ne parlent ni du montant de l'aide, ni
-  des livraisons d'armes, ni des sanctions.
+titre: Cessez-le-feu et paix négociée, frontières modifiées seulement par un vote des populations, refus d'être cobelligérant
+citation:
+  texte: >-
+    En Ukraine, agir pour créer un cadre diplomatique permettant d'obtenir un cessez-le-feu, le retrait des troupes russes
+    et l'ouverture de négociations pour une paix durable reposant notamment sur des garanties de sécurité collective,
+    entre belligérants et avec le reste de l'Europe ; tout accord sur une modification des frontières devra être validé
+    par un vote des populations concernées
+  date: 2026-11-06
+  contexte: L'Avenir en commun, programme publié le 6 novembre 2026 (partie 6, chapitre 2)
+texte: >-
+  Le programme prévoit aussi, « une fois la paix revenue en Ukraine », de rétablir l'Organisation pour la sécurité et la
+  coopération en Europe (OSCE) comme cadre de garanties de sécurité pour l'Europe centrale et orientale, et la protection
+  des réacteurs nucléaires ukrainiens par une présence de l'ONU. Il refuse toute intervention militaire sans mandat de
+  l'ONU. Le 18 juin 2026 sur France 2, il juge « très imprudent d'accepter que l'Ukraine fasse des tirs en profondeur
+  sur le territoire de la Russie » (franceinfo). En octobre 2026, franceinfo rapporte qu'il refuse que la France
+  devienne cobelligérante (« un danger immense dont nous ne voulons pas »). Le programme ne parle ni de l'aide
+  militaire ou financière à l'Ukraine, ni des sanctions contre la Russie. Il ne parle pas nommément de l'adhésion de
+  l'Ukraine à l'UE, mais prévoit d'utiliser au Conseil européen le « droit de veto sur les accords de libre-échange ou
+  projet d'élargissement » parmi ses leviers de négociation.
 questions:
 - aide
 - negociation
-date: '2026-06-18'
+- adhesion
+date: '2026-11-06'
 sources:
-- lfi-2026-synthese-chapitre-16-diplomatie
+- aec-2026-11-06-monde-ch2
 - franceinfo-2026-06-19-melenchon-frappes-barrot
 - franceinfo-2026-10-16-ukraine-enjeu-campagne
