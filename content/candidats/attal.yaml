@@ -4,9 +4,13 @@ parti: Renaissance
 fiche: complete
 fonction: Secrétaire général de Renaissance, chef de file des députés Ensemble pour la République, ancien Premier ministre
 candidature:
-  texte: Candidature annoncée le 22 mai 2026 à Mur-de-Barrez (Aveyron).
-  date: 2026-05-22
-  sources: [lcp-2026-05-22-attal-candidature]
+  texte: >-
+    Candidature annoncée le 22 mai 2026 à Mur-de-Barrez (Aveyron). Le 17 novembre 2026, ses représentants, ceux de Bruno Retailleau et de David Lisnard acceptent le principe d'une primaire
+    ouverte de la droite et du centre en janvier 2027, à deux tours (17 et 24 ou 24 et 31 janvier), avec une
+    participation de deux euros ; une seconde réunion préparatoire a été reportée (Europe 1, 23 novembre). Édouard
+    Philippe refuse d'y participer. Au 27 novembre, modalités et périmètre non arrêtés.
+  date: 2026-11-23
+  sources: [lcp-2026-05-22-attal-candidature, europe1-2026-11-17-primaire-droite-centre, lcp-2026-11-18-primaire-droite-centre, europe1-2026-11-23-primaire-reunion-reportee]
 en_30_secondes:
   parcours: >-
     Premier ministre de janvier à septembre 2024, plusieurs fois ministre depuis 2017. Président du groupe Ensemble
@@ -110,7 +114,7 @@ recherches:
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration (adversaires politiques
     nommés, économistes, syndicats et organisations) : aucune réaction attribuée trouvée.
-derniere_verification: 2026-10-30
+derniere_verification: 2026-11-27
 absences:
   transparence-probite:
     statut: non_trouve
