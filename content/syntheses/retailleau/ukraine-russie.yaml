@@ -1,11 +1,12 @@
 candidat: retailleau
 theme: ukraine-russie
-phrase: 'Soutien affirmé à l''Ukraine : « Je refuserai toujours une politique qui laisserait penser [...] que l''agression
-  peut payer » (Kyiv, 20 mai 2026) ; aucun montant ni mesure précise.'
+phrase: Maintenir l'aide à l'Ukraine au même niveau et négocier quand Poutine sera « convaincu que militairement il ne peut pas gagner » ; « l'agression » ne doit pas « payer ».
 reponses:
-  negociation: Refuse une politique où « l'agression peut payer » et où « les frontières ne valent rien » (mai 2026), sans
-    proposition précise
-date: '2026-05-20'
+  aide: Maintenir l'aide au même niveau (BFMTV, début novembre 2026), sans montant
+  negociation: Négocier quand Poutine « aura été convaincu que militairement il ne peut pas gagner » ; refuse une politique où « l'agression peut payer » (mai 2026)
+  adhesion: Opposé à l'intégration de l'Ukraine au marché agricole européen
+date: 2026-11
 sources:
+- publicsenat-2026-11-16-ukraine-candidats
 - retailleau-2026-05-20-x-kyiv
 - ouestfrance-2026-09-07-ukraine-candidats

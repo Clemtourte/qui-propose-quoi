@@ -20,7 +20,18 @@ etat_des_lieux:
     occupés. Selon Euronews, les positions de fond ont peu évolué.
   date: '2026-10-22'
   sources:
+  - consilium-2026-11-27-conseil-europeen
   - euronews-2026-10-22-paix-financement-ukraine
+- nature: fait
+  texte: >-
+    Les 10 et 11 novembre 2026, des pourparlers entre l'Ukraine et la Russie, sous médiation américaine, se tiennent à
+    Abou Dhabi, les premiers depuis Genève en février. Volodymyr Zelensky salue une première journée « constructive et
+    assez substantielle ». Selon l'AFP, Moscou exige le retrait des troupes ukrainiennes de toute la région de Donetsk,
+    ce que Kyiv refuse ; Européens et Américains rappellent dans une déclaration commune que tout dispositif futur doit
+    respecter « la souveraineté, l'intégrité territoriale » de l'Ukraine. Aucun cessez-le-feu n'est conclu au 27 novembre
+    dans les sources lues.
+  date: 2026-11-10
+  sources: [rts-2026-11-10-abou-dhabi]
 - nature: fait
   texte: Les dirigeants de l'Union européenne ont décidé les 18 et 19 décembre 2025 un soutien de 90 Md€ à l'Ukraine pour
     2026-2027, financé par un emprunt commun de l'Union, faute d'accord sur l'utilisation des avoirs russes immobilisés
@@ -28,8 +39,9 @@ etat_des_lieux:
     remboursable seulement si la Russie verse des réparations ; 24 États membres y participent, la Hongrie, la Slovaquie
     et la République tchèque n'ayant pas à contribuer à son remboursement. Volodymyr Zelensky demande 70 Md€ supplémentaires
     d'aide militaire et financière pour 2027 ; les dirigeants de l'UE ont accepté de combler ce déficit, une dette commune
-    apparaissant comme l'option la plus probable (Euronews, 22 octobre 2026), et le sommet extraordinaire est prolongé aux
-    26 et 27 novembre.
+    apparaissant comme l'option la plus probable (Euronews, 22 octobre 2026). Au sommet extraordinaire des 26 et 27 novembre,
+    « 24 member states supported the proposal », selon le président du Conseil européen António Costa, la Bulgarie ne
+    participant qu'au volet non militaire ; la décision est renvoyée au Conseil européen de décembre.
   date: '2025-12-19'
   sources:
   - touteleurope-2025-12-19-pret-90-milliards-ukraine

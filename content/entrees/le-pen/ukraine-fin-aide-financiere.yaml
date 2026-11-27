@@ -14,7 +14,9 @@ texte: 'Le 16 septembre 2026 sur LCI, elle dit : « A proportion de ce que nous 
   Bardella (président du RN) déclarait : « En cas de victoire, la France sera fidèle au soutien à l''Ukraine », tout en
   s''opposant au prêt européen de 90 Md€ (franceinfo). Selon Euronews, Volodymyr Zelensky a répondu qu''elle ne maîtrisait
   pas certains détails de la coopération militaire franco-ukrainienne. Sa position sur les sanctions contre la Russie n''a
-  pas été trouvée dans des sources lues.'
+  pas été trouvée dans des sources lues. Le 16 novembre, elle s''entretient avec l''ambassadeur d''Ukraine en France et
+  dit espérer rencontrer Volodymyr Zelensky à Bruxelles ; elle n''a pas donné suite à son invitation à se rendre en
+  Ukraine (Public Sénat).'
 reperes:
 - question: aide
   mesure: 6 Md€ par an d'aide française à l'Ukraine, chiffre cité par Marine Le Pen
@@ -33,6 +35,7 @@ questions:
 - negociation
 date: '2026-10-14'
 sources:
+- publicsenat-2026-11-16-ukraine-candidats
 - franceinfo-2026-09-17-le-pen-ukraine-lci
 - franceinfo-2026-09-28-cout-aide-ukraine
 - euronews-2026-10-16-le-pen-ukraine
