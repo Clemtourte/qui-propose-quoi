@@ -4,9 +4,12 @@ parti: Reconquête
 fiche: complete
 fonction: Président de Reconquête
 candidature:
-  texte: "Candidature confirmée le 17 septembre 2026 sur BFMTV ; la déclaration officielle de candidature est annoncée pour l'automne."
-  date: 2026-09-17
-  sources: [lcp-2026-09-17-zemmour-candidature, europe1-2026-09-18-zemmour-immigration]
+  texte: >-
+    Candidature officialisée le 10 novembre 2026 au journal de 20 heures de TF1. Le 17 septembre sur BFMTV, il avait dit
+    qu'il serait candidat ; son entourage avait alors précisé qu'il ne s'agissait pas encore d'une déclaration formelle
+    (AFP).
+  date: 2026-11-10
+  sources: [sudradio-afp-2026-11-10-zemmour-candidature, euronews-2026-11-10-zemmour-candidature, lcp-2026-09-17-zemmour-candidature]
 en_30_secondes:
   parcours: >-
     Ancien éditorialiste et chroniqueur de télévision, notamment sur CNews. Il lance son parti, Reconquête, le 5
@@ -23,11 +26,15 @@ vision:
   texte: 'Discours du 13 septembre 2026 : il appelle à un « vote du sursaut et de la résurrection », présente l''intelligence
     artificielle comme « la troisième grande révolution industrielle de l''histoire de l''Occident » et veut relancer le
     nucléaire (six EPR d''ici à 2035, quatorze d''ici à 2045). Sur l''immigration : « Il faut la remigration », et « Des
-    robots à la place des immigrés » (BFMTV, 17 septembre).'
-  date: 2026-09-17
+    robots à la place des immigrés » (BFMTV, 17 septembre). Le 10 novembre sur TF1, il se présente pour « conserver une
+    France française », car « aucun candidat, aucun programme ne pouvait enrayer notre déclin », et vise « deux millions
+    d''immigrés en moins à la fin du quinquennat » (AFP). Il dit s''être jusqu''ici volontairement concentré sur le « grand
+    remplacement » et la « remigration », la « ligne économique » étant incarnée à ses côtés par Sarah Knafo.'
+  date: 2026-11-10
   sources:
   - europe1-2026-09-13-zemmour-rentree
   - publicsenat-2026-09-18-zemmour-candidature
+  - sudradio-afp-2026-11-10-zemmour-candidature
 - titre: Financement et arbitrages
   nature: position
   texte: Aucun budget présenté par le candidat n'a été trouvé. Il veut mobiliser « l'épargne des Européens et des Français
@@ -62,12 +69,13 @@ vision:
   - lessentieldeleco-2026-09-20-knafo
 - titre: Où en est le programme
   nature: fait
-  texte: Au 30 octobre 2026, aucun programme 2027 ni chiffrage trouvés. Sa déclaration de candidature officielle était annoncée
-    pour l'automne, « probablement en octobre » (Public Sénat, 18 septembre). L'Institut Montaigne annonce pour le premier
-    trimestre 2027 « l'analyse et le chiffrage des programmes des candidats ».
-  date: 2026-10-30
+  texte: Au 27 novembre 2026, aucun programme 2027 ni chiffrage publiés par le candidat n'ont été trouvés. Candidature
+    officialisée le 10 novembre ; le même soir, dans une émission sur YouTube, il se dit « très heureux que Sarah (...)
+    incarne de façon éclatante » à ses côtés une « ligne économique » pour faire baisser les dépenses publiques (AFP).
+    L'Institut Montaigne annonce pour le premier trimestre 2027 « l'analyse et le chiffrage des programmes des candidats ».
+  date: 2026-11-27
   sources:
-  - publicsenat-2026-09-18-zemmour-candidature
+  - sudradio-afp-2026-11-10-zemmour-candidature
   - institutmontaigne-2026-10-06-reperes
 recherches:
   discriminations: >-
@@ -106,7 +114,7 @@ recherches:
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration (adversaires politiques
     nommés, économistes, syndicats et organisations) : aucune réaction attribuée trouvée.
-derniere_verification: 2026-10-30
+derniere_verification: 2026-11-27
 absences:
   ukraine-russie:
     statut: programme_attendu

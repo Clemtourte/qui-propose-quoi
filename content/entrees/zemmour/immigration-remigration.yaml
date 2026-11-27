@@ -2,7 +2,7 @@ candidat: zemmour
 theme: immigration
 rubrique: mesure
 nature: position
-titre: "« Remigration » et expulsion des chômeurs de longue durée étrangers"
+titre: "« Remigration » : « deux millions d'immigrés en moins » en cinq ans, expulsion des chômeurs étrangers"
 citation:
   texte: Il faut renvoyer tous les étrangers qui sont dans les prisons françaises.
   date: 2026-09-17
@@ -11,9 +11,29 @@ texte: >-
   Il propose d'expulser les étrangers détenus, les délinquants étrangers (y compris sous bracelet électronique ou en
   travaux d'intérêt général), les personnes en situation irrégulière, les chômeurs étrangers de longue durée (après
   environ un an), y compris en situation régulière, et ceux qui vivent uniquement des aides sociales. Il défend la
-  « remigration » et estime que les robots pourraient à l'avenir remplacer la main-d'œuvre immigrée.
-date: 2026-09-17
-sources: [europe1-2026-09-18-zemmour-immigration, europe1-2026-09-13-zemmour-rentree]
+  « remigration » et estime que les robots pourraient à l'avenir remplacer la main-d'œuvre immigrée. Le 10 novembre 2026,
+  en officialisant sa candidature au journal de 20 heures de TF1, il défend une « immigration négative » : « deux
+  millions d'immigrés en moins à la fin du quinquennat », notamment en expulsant les délinquants étrangers détenus et
+  « les chômeurs étrangers de plus de six mois », même en situation régulière (AFP ; Euronews). Interrogé sur la
+  constitutionnalité de ces mesures, il promet un référendum sur « la politique migratoire globalement » (voir la
+  section sur la place laissée à la population).
+chiffres:
+  - libelle: Objectif d'immigrés en moins à la fin du quinquennat
+    valeur: 2 millions
+    nature: position
+reperes:
+- mesure: >-
+    « deux millions d'immigrés en moins à la fin du quinquennat »
+  equivalent: >-
+    environ 26 % des 7,7 millions d'immigrés vivant en France en 2024
+  calcul: >-
+    2 millions / 7,7 millions d'immigrés = 26 %. Base : Insee, 7,7 millions d'immigrés en 2024 (personnes nées étrangères
+    à l'étranger). Le candidat ne précise pas, dans les articles lus, s'il compte en immigrés au sens de l'Insee ou en
+    étrangers (6,0 millions en 2024, dont des personnes nées en France).
+  sources:
+  - insee-2025-10-07-immigres-etrangers-2024
+date: 2026-11-10
+sources: [sudradio-afp-2026-11-10-zemmour-candidature, euronews-2026-11-10-zemmour-candidature, europe1-2026-09-18-zemmour-immigration, europe1-2026-09-13-zemmour-rentree]
 appui:
   faits: >-
     « Il faut renvoyer tous les étrangers qui sont dans les prisons françaises. Ça fait 25% des prisons. » Il invoque aussi
