@@ -5,9 +5,12 @@ fiche: complete
 fonction: Président d'Horizons, ancien Premier ministre
 candidature:
   texte: >-
-    Candidature annoncée dans un entretien au Point, rapporté par l'AFP le 4 septembre 2024.
-  date: 2024-09
-  sources: [thelocal-2024-09-04-philippe-candidature]
+    Candidature annoncée dans un entretien au Point, rapporté par l'AFP le 4 septembre 2024. Il refuse de
+    participer à la primaire de la droite et du centre dont les équipes de Gabriel Attal, Bruno Retailleau et
+    David Lisnard ont accepté le principe le 17 novembre 2026 : « Je n'y participerai pas, point » (15 novembre,
+    rapporté par LCP).
+  date: 2026-11-18
+  sources: [thelocal-2024-09-04-philippe-candidature, lcp-2026-11-18-primaire-droite-centre, europe1-2026-11-17-primaire-droite-centre]
 en_30_secondes:
   parcours: >-
     Premier ministre d'Emmanuel Macron de 2017 à 2020 et maire du Havre, il fonde en 2021 Horizons, parti qu'il
@@ -49,12 +52,17 @@ vision:
   - franceinfo-2026-09-30-philippe-65-ans
 - titre: Où en est le programme
   nature: fait
-  texte: Au 30 octobre 2026, aucun document de chiffrage d'ensemble trouvé, ni d'analyse d'un économiste nommé sur ce plan.
+  texte: Le 18 novembre 2026, il présente en conférence de presse le « volume 1 » de son programme, qui réunit « pour la
+    première fois en totalité » ses mesures ; d'autres volumes sont annoncés « au fil de la campagne ». Le livret n'a pas
+    été lu (téléchargement soumis à la saisie de coordonnées personnelles) ; la page du site liste les titres des mesures.
+    Au 27 novembre 2026, aucun document de chiffrage d'ensemble trouvé, ni d'analyse d'un économiste nommé sur ce plan.
     Les articles lus n'indiquent ni le coût ni le financement de l'allocation familiale unique de 350 euros et de la réduction
     d'impôt d'environ 3 000 euros annoncées le 8 octobre. L'Institut Montaigne annonce pour le premier trimestre 2027 «
     l'analyse et le chiffrage des programmes des candidats ».
-  date: 2026-10-30
+  date: 2026-11-27
   sources:
+  - edouardphilippe-2026-11-18-programme-volume-1
+  - europe1-afp-2026-11-18-philippe-programme
   - edouardphilippe-2026-france-plus-prospere
   - franceinfo-2026-10-08-philippe-allocation-familiale
   - publicsenat-2026-10-09-politique-familiale
@@ -91,4 +99,4 @@ recherches:
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration (adversaires politiques
     nommés, économistes, syndicats et organisations) : aucune réaction attribuée trouvée.
-derniere_verification: 2026-10-30
+derniere_verification: 2026-11-27
