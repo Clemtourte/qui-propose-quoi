@@ -39,6 +39,15 @@ etat_des_lieux:
       43 milliards de mesures nouvelles.
     date: 2026-10-01
     sources: [touteleurope-2026-10-02-budget-2027]
+  - nature: fait
+    texte: >-
+      Le 4 novembre 2026, l'Assemblée nationale rejette la partie recettes du projet de loi de finances pour 2027 (458
+      voix contre, aucune pour), ce qui vaut rejet du texte en première lecture ; il est transmis au Sénat dans sa
+      version initiale, sans les amendements des députés. Le Sénat l'examine du 20 novembre au 9 décembre. Au 27 novembre,
+      le texte n'est pas adopté ; selon LCP, le gouvernement peut recourir au 49.3, ou, après le 17 décembre, aux
+      ordonnances, ou à une loi spéciale prolongeant le budget de 2026.
+    date: 2026-11-27
+    sources: [assemblee-2026-11-04-rejet-plf-2027, lcp-2026-11-05-budget-2027-etapes]
   - nature: jugement
     auteur: Haut Conseil des finances publiques, avis sur les PLF et PLFSS pour 2027, octobre 2026
     texte: >-

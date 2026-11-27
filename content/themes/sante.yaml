@@ -18,7 +18,7 @@ etat_des_lieux:
     (Ondam) est fixé à 278,7 Md€, soit +2,0 % à champ constant contre une tendance de +3,4 %. Le texte ajoute 5,1 Md€ d''économies
     (3,9 Md€ nettes de 1,2 Md€ de dépenses nouvelles) : médicaments 2,1 Md€, indemnités journalières (arrêts maladie) 1,0
     Md€, efficience de l''hôpital et du médico-social 0,9 Md€, remboursements et transferts aux complémentaires 0,7 Md€,
-    soins de ville 0,3 Md€. Selon l''annexe, le déficit remonterait à 17,0 Md€ en 2030. Le texte n''est pas adopté.'
+    soins de ville 0,3 Md€. Selon l''annexe, le déficit remonterait à 17,0 Md€ en 2030.'
   date: '2026-10-01'
   sources:
   - caducee-2026-10-05-plfss-2027
@@ -39,6 +39,17 @@ etat_des_lieux:
     sources:
     - insee-2026-05-29-comptes-apu-2025
     - insee-2026-01-13-bilan-demographique-2025
+- nature: fait
+  texte: >-
+    Le 23 octobre 2026, l'Assemblée nationale rejette la partie recettes du projet de loi de financement de la Sécurité
+    sociale pour 2027 (115 voix contre, 1 pour) ; le Sénat adopte sa propre version, qui revient notamment sur la
+    suspension de la réforme des retraites. Le 26 novembre, la commission mixte paritaire échoue ; une nouvelle lecture
+    s'ouvre à l'Assemblée, en séance à partir du 7 décembre. Au 27 novembre, le texte n'est pas adopté ; le gouvernement
+    peut recourir au 49.3 ou, passé le délai de 50 jours, aux ordonnances.
+  date: 2026-11-27
+  sources:
+  - lcp-2026-11-05-budget-2027-etapes
+  - publicsenat-2026-11-26-cmp-plfss-2027
 - nature: jugement
   auteur: Cour des comptes, publication du 20 octobre 2026
   texte: La Cour des comptes juge que les 3,9 Md€ d'économies sur l'Ondam en 2027 sont surtout paramétriques et que leur
