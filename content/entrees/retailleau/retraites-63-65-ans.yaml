@@ -15,7 +15,9 @@ texte: >-
   une cotisation de 1 % du salaire brut, répartie entre salarié et employeur. Son plan budgétaire du 12 octobre prévoit
   d'améliorer les comptes du système d'environ 42 milliards d'euros, dont 12 milliards issus de la réforme
   paramétrique (départ entre 63 et 65 ans avec décote), le reste venant de la capitalisation, du placement des
-  réserves, de la convergence sur l'Agirc-Arrco et de la fin des derniers régimes spéciaux (Public Sénat).
+  réserves, de la convergence sur l'Agirc-Arrco et de la fin des derniers régimes spéciaux (Public Sénat). Ce montant
+  diffère des 40 milliards d'économies cumulées sur cinq ans qu'il avait annoncés sur LCI le 22 septembre ; les
+  articles lus n'indiquent pas si les deux chiffres portent sur le même périmètre.
 chiffres:
   - libelle: Économies cumulées sur cinq ans, selon le candidat (LCI, 22 septembre 2026)
     valeur: 40 Md€

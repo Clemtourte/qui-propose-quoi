@@ -172,3 +172,15 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Nouveau type de page : fiche courte pour les candidats déclarés hors des huit (`/candidats/autres/<id>/`), listée à part sur la page Candidats, absente des pages thème et des comparaisons.
 - David Lisnard (Nouvelle Énergie) : candidature (31 mars 2026, Public Sénat), parcours (biographie de son parti, réélection à l'AMF le 25 novembre, Public Sénat), trois propositions principales (Grand Oral BFMTV-Le Figaro du 22 novembre et entretien au Figaro Magazine, comptes rendus de son parti ; Économie Matin pour les retraites), position sur la primaire et le RN, réactions d'Édouard Philippe et de Bruno Retailleau (franceinfo). Sondages non repris.
   - Revérification indépendante non faite (pas de sous-agent, conformément à la méthode).
+
+## 28 novembre 2026 (corrections après relecture extérieure)
+- Relecture du site par un lecteur sans connaissance du projet ; corrections des erreurs relevées, sans toucher aux questions d'équilibre entre candidats (en réflexion).
+- Fiches candidat : la note de recherche « Décisions de justice » n'est plus affichée deux fois.
+- Notes « Ce qui a été cherché » des 8 fiches mises en accord avec le contenu : soutiens et adversaires (la note disait « aucune réaction trouvée » au-dessus de réactions affichées), affirmations vérifiées, avis d'institutions, place laissée à la population et racisme et discriminations (ajouts du 28 novembre mentionnés pour les 8) ; renvoi erroné au thème Ukraine et Russie retiré chez Mélenchon. Notes des vérifications des 14 thèmes complétées de la même façon.
+- Date « Dernière vérification » : elle suit désormais la consultation la plus récente des sources de la page (les thèmes affichaient encore fin octobre ou le 1er novembre).
+- « Ses positions sur les 13 thèmes déjà traités » devient « Ses positions dans 13 des 14 thèmes du site » ; légende complétée par le sens des mentions de case vide ; « Pas de position trouvée sur ce point » devient « Pas de position publique trouvée sur ce point ».
+- Notes de sources : mentions d'outils retirées (navigateur, outil de lecture, erreur 403) ; les mentions de documents non lus sont conservées.
+- Page Recherche : message destiné au développeur remplacé par un message au lecteur.
+- Repères chiffrés : même séparateur partout, pour que le tableau de survol affiche les mêmes ratios pour chaque candidat ; tous les calculs refaits (justes aux arrondis près).
+- Retraites : Retailleau, les 40 Md€ (LCI, 22 septembre) et les 42 Md€ (plan du 12 octobre) sont distingués dans la carte et le tableau ; Tondelier, propos datés comme rapportés par franceinfo le 30 septembre (l'article les situe « début septembre »).
+- Libellés harmonisés : Jean-Noël Barrot, ministre de l'Europe et des Affaires étrangères ; Raphaël Glucksmann (Place publique).
