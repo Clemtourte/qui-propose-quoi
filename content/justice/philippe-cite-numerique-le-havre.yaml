@@ -30,8 +30,20 @@ etapes:
     Entendu toute la journée par deux juges, qui l'avaient convoqué comme témoin assisté, et placé sous ce statut.
     Son avocat : il « se félicite de cette décision favorable qui confirme qu'il n'y a rien à lui reprocher ». L'avocat
     de la plaignante : « Nous nous réjouissons que l'instruction suive son cours ».
+- date: '2026-11-24'
+  stade: enquete
+  juridiction: Parquet du Havre
+  decision: >-
+    Enquête distincte, connexe : à la suite d'un signalement de la lanceuse d'alerte au PNF (mai 2026), transmis au
+    parquet du Havre, une enquête pour détournement de fonds publics porte sur la prise en charge par la communauté
+    urbaine de plus de 28 000 € de frais d'avocats et de déplacements de témoins dans l'affaire de la Cité numérique
+    (France 3, AFP). Aucune personne mise en cause n'est nommée. La communauté urbaine dit n'avoir « pas connaissance »
+    de cette enquête et que ces missions « n'ont jamais porté sur la défense des élus » ; Édouard Philippe parle d'une
+    « vendetta judiciaire ».
 prochaine_etape: Instruction en cours ; le statut peut être modifié si des éléments nouveaux apparaissent.
 sources:
 - france3-2026-05-19-philippe-pnf
 - orange-2026-10-29-philippe-temoin-assiste
 - france3-2026-10-30-philippe-temoin-assiste
+- france3-2026-11-24-havre-nouvelle-enquete
+- franceinfo-2026-11-24-havre-enquete
