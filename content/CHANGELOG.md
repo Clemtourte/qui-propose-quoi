@@ -159,3 +159,11 @@ Déclarations et polémiques : période de recherche prolongée jusqu'au 27 nove
 - Éric Zemmour : propos sur Kylian Mbappé (BFMTV, 17 septembre), manqués lors de la passe d'octobre, et réactions (franceinfo).
 - Gabriel Attal, Raphaël Glucksmann, Bruno Retailleau, Marine Tondelier : aucune nouvelle déclaration répondant au critère (réaction nommée) ; leurs réactions aux propos d'autres candidats figurent sur les pages de ceux-ci.
   - Revérification indépendante non faite (pas de sous-agent, conformément à la méthode).
+
+## 28 novembre 2026 (lot 5)
+Décisions de justice : suites de novembre recherchées pour les huit candidats (presse, articles téléchargés et relus). Texte « ce qui a été cherché » mis à jour sur chaque fiche.
+- Éric Zemmour : affaire Pétain, pourvoi rejeté par la Cour de cassation le 24 novembre, condamnation définitive (franceinfo, Le Club des juristes, i24news). Nouvelle fiche : prêts de particuliers à Reconquête, placé sous le statut de témoin assisté le 27 novembre (franceinfo et AFP, confirmation du parquet de Paris).
+- Édouard Philippe : enquête connexe du parquet du Havre (24 novembre) sur la prise en charge de frais d'avocats par la communauté urbaine, ajoutée comme étape de l'affaire de la Cité numérique (France 3, franceinfo avec AFP).
+- Marine Le Pen : enquête sur des fuites présumées au profit du RN non retenue (elle ne vise ni la candidate ni ses campagnes), mention dans le texte du périmètre. Prochaine étape inchangée (questions prioritaires de constitutionnalité examinées le 16 décembre).
+- Gabriel Attal, Raphaël Glucksmann, Jean-Luc Mélenchon, Bruno Retailleau, Marine Tondelier : aucune nouvelle procédure ni décision trouvée en novembre.
+  - Revérification indépendante non faite (pas de sous-agent, conformément à la méthode).

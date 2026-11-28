@@ -464,3 +464,11 @@ Les entrées « participation » des fiches candidat (déjà publiées) servent 
 - **Le Petit Journal** (AFP sur Glucksmann) : la page indique une publication le 18 novembre à 16 h alors que le texte parle de propos tenus « jeudi », après l'intervention de Marine Tondelier le mercredi 18 au soir ; la source est datée du 19 novembre.
 - **À traiter dans la section Justice** (repéré pendant ce lot, pas encore vérifié) : enquête sur des fuites présumées du ministère de l'Intérieur au profit du RN (perquisition, remplacement du préfet Hugues Moutouh) ; Éric Zemmour « définitivement condamné » pour contestation de crime contre l'humanité (propos sur Pétain) et placé sous le statut de témoin assisté dans l'affaire des prêts à Reconquête ; enquête ouverte après un signalement visant l'agglomération du Havre présidée par Édouard Philippe.
 - **Pistes non lues** : Gabriel Attal et Teddy Riner sur l'Ukraine (25 novembre, source peu établie) ; Édouard Philippe et le « vote blanc » dans un duel Mélenchon-Le Pen (25 novembre) ; Marine Tondelier sur la porte-parole du gouvernement (2 novembre), réaction à une tierce personne.
+
+## Mise à jour du 28 novembre 2026 (lot 5)
+
+- **Zemmour, Pétain** : somme due aux parties civiles au titre des frais de cassation, 7 500 € au total (Le Club des juristes, i24news) ou 2 500 € (franceinfo). L'arrêt du 24 novembre n'a pas été lu sur le site de la Cour de cassation.
+- **Zemmour, prêts à Reconquête** : date exacte d'ouverture de l'information judiciaire (janvier 2025, sans jour). Réquisitions du parquet évoquées par l'avocat, contenu non connu.
+- **Philippe, enquête du parquet du Havre** : on ne sait pas qui est visé ; articles du Monde et du Poulpe non lus (payants). Si une personne est nommément mise en cause, en faire une fiche distincte.
+- **Le Pen, fuites présumées au profit du RN** : à reconsidérer si la candidate ou sa campagne venaient à être visées. Enquête du parquet européen sur les dépenses des eurodéputés RN et ID (perquisitions de l'été 2026) : même règle, non retenue à ce stade.
+- **Mélenchon, assistants parlementaires** : réquisitoire définitif du parquet (non-lieu ou renvoi) toujours attendu ; rien trouvé en novembre.
