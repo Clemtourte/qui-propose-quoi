@@ -167,3 +167,8 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Marine Le Pen : enquête sur des fuites présumées au profit du RN non retenue (elle ne vise ni la candidate ni ses campagnes), mention dans le texte du périmètre. Prochaine étape inchangée (questions prioritaires de constitutionnalité examinées le 16 décembre).
 - Gabriel Attal, Raphaël Glucksmann, Jean-Luc Mélenchon, Bruno Retailleau, Marine Tondelier : aucune nouvelle procédure ni décision trouvée en novembre.
   - Revérification indépendante non faite (pas de sous-agent, conformément à la méthode).
+
+## 28 novembre 2026 (fiche courte)
+- Nouveau type de page : fiche courte pour les candidats déclarés hors des huit (`/candidats/autres/<id>/`), listée à part sur la page Candidats, absente des pages thème et des comparaisons.
+- David Lisnard (Nouvelle Énergie) : candidature (31 mars 2026, Public Sénat), parcours (biographie de son parti, réélection à l'AMF le 25 novembre, Public Sénat), trois propositions principales (Grand Oral BFMTV-Le Figaro du 22 novembre et entretien au Figaro Magazine, comptes rendus de son parti ; Économie Matin pour les retraites), position sur la primaire et le RN, réactions d'Édouard Philippe et de Bruno Retailleau (franceinfo). Sondages non repris.
+  - Revérification indépendante non faite (pas de sous-agent, conformément à la méthode).

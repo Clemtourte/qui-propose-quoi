@@ -472,3 +472,11 @@ Les entrées « participation » des fiches candidat (déjà publiées) servent 
 - **Philippe, enquête du parquet du Havre** : on ne sait pas qui est visé ; articles du Monde et du Poulpe non lus (payants). Si une personne est nommément mise en cause, en faire une fiche distincte.
 - **Le Pen, fuites présumées au profit du RN** : à reconsidérer si la candidate ou sa campagne venaient à être visées. Enquête du parquet européen sur les dépenses des eurodéputés RN et ID (perquisitions de l'été 2026) : même règle, non retenue à ce stade.
 - **Mélenchon, assistants parlementaires** : réquisitoire définitif du parquet (non-lieu ou renvoi) toujours attendu ; rien trouvé en novembre.
+
+## Fiche courte David Lisnard (28 novembre 2026)
+
+- **Sources de parti** : les propositions viennent de comptes rendus publiés par Nouvelle Énergie (Grand Oral BFMTV-Le Figaro, entretien au Figaro Magazine) ; seules les retraites sont recoupées par la presse (Économie Matin). L'entretien du Figaro Magazine et l'émission n'ont pas été lus ou vus à la source. Les 720 000 postes, les 100 000 titres de séjour et les prisons à l'étranger sont donc à recouper.
+- **Programme thématique** du site de Nouvelle Énergie (« Découvrez notre programme par thématiques », carnets thématiques) non lu en entier.
+- **Date de candidature** : des agrégateurs citent une première annonce le 21 janvier 2026 (RTL, Europe 1), non lue ; la fiche retient le 31 mars 2026 (Public Sénat).
+- **Second tour Le Pen-Philippe** : son refus de donner une préférence n'est rapporté que par franceinfo, sans citation.
+- **Autres fiches courtes possibles** (non faites, à la demande de l'utilisateur) : Dominique de Villepin, Teddy Riner.
