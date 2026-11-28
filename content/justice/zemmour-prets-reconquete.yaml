@@ -1,0 +1,29 @@
+candidat: zemmour
+affaire: Prêts de particuliers au parti Reconquête (2021-2023)
+role: >-
+  Témoin assisté depuis le 27 novembre 2026, statut qui signifie qu'il n'est pas poursuivi pénalement à ce stade et qui
+  peut évoluer si de nouveaux éléments apparaissent (AFP) ; aucune mise en examen. Il conteste toute infraction.
+faits: >-
+  Information judiciaire ouverte à Paris sur des prêts accordés au parti Reconquête par des particuliers entre 2021 et
+  2023, à la suite d'un signalement de la Commission nationale des comptes de campagne et des financements politiques.
+  Chefs visés à l'ouverture : prêt à titre habituel d'une personne physique à un parti, acceptation par un parti de tels
+  prêts, versement de dons annuels supérieurs à 7 500 € par une personne physique.
+stade: enquete
+definitive: false
+etapes:
+- date: 2025-01
+  stade: enquete
+  juridiction: Parquet de Paris
+  decision: Ouverture d'une information judiciaire, confiée à des juges d'instruction.
+- date: '2026-11-27'
+  stade: enquete
+  juridiction: Juge d'instruction, Paris
+  decision: >-
+    Convoqué en vue d'une éventuelle mise en examen, il est placé sous le statut de témoin assisté « du chef
+    d'acceptation par un parti de prêts effectués à titre habituel par une personne physique » (parquet de Paris). Son
+    avocat, Olivier Pardo : « en dépit des réquisitions du parquet, le juge d'instruction a estimé qu'il n'y avait pas
+    d'indices graves ou concordants pour le poursuivre ».
+prochaine_etape: Instruction en cours.
+sources:
+- franceinfo-2026-11-27-zemmour-temoin-assiste
+- lagazette-afp-2026-11-27-zemmour-prets
