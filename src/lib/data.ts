@@ -23,10 +23,19 @@ export const entryAnchor = (entryId: string) => `mesure-${entryId.replace(/\//g,
 
 const frCollator = new Intl.Collator('fr', { sensitivity: 'base' });
 
-/** Candidates in alphabetical order by last name — never by poll score. */
-export async function getCandidats() {
+async function allCandidats() {
   const all = await getCollection('candidats', ({ data }) => showDemo || !data.demo);
   return all.sort((a, b) => frCollator.compare(a.data.nom, b.data.nom));
+}
+
+/** The candidates followed in full, in alphabetical order by last name — never by poll score. */
+export async function getCandidats() {
+  return (await allCandidats()).filter((c) => c.data.fiche === 'complete');
+}
+
+/** Other declared candidates with a short profile: kept out of theme pages and comparisons. */
+export async function getCandidatsCourts() {
+  return (await allCandidats()).filter((c) => c.data.fiche === 'courte');
 }
 
 export async function getThemes() {

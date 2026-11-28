@@ -1,0 +1,36 @@
+prenom: David
+nom: Lisnard
+parti: Nouvelle Énergie
+fiche: courte
+fonction: Maire de Cannes, président de l'Association des maires de France (AMF)
+candidature:
+  texte: >-
+    Candidat déclaré. Le 31 mars 2026, sur France 2, il quitte Les Républicains, dont il était vice-président, et
+    confirme sa candidature : « Je quitte LR parce que le parti n'a pas levé ses ambiguïtés, notamment vis-à-vis de la
+    macronie » (Public Sénat).
+  date: 2026-03-31
+  sources: [publicsenat-2026-04-01-lisnard-candidature]
+en_30_secondes:
+  parcours: >-
+    57 ans. Diplômé de Sciences Po Bordeaux, ancien directeur de cabinet d'un député et gérant du commerce familial.
+    Maire de Cannes depuis 2014, réélu en 2020 et en 2026. Président de l'AMF depuis 2021, réélu le 25 novembre 2026
+    avec 72 % des voix. Il préside Nouvelle Énergie, parti créé en 2013 et étendu au plan national en 2021, qui se présente
+    comme « une droite à part entière, authentiquement libérale, réformatrice, décentralisatrice ». Huit députés LR ont appelé le 26 novembre à le soutenir
+    plutôt que Bruno Retailleau.
+  propose:
+  - Retirer environ 720 000 postes des fonctions administratives en cinq ans, dont 300 000 réaffectés au terrain (400 000 à 450 000 postes en moins), réécrire le droit autour de principes généraux et créer un contrat de travail unique à la place du CDI et du CDD.
+  - Retraite à 65 ans avec 43 ans et demi de cotisation, puis 3 points de cotisation sur 27 à 28 orientés vers la capitalisation ; réforme détaillée annoncée pour décembre ou janvier.
+  - Moins de 100 000 titres de séjour par an, un référendum sur l'immigration, l'atténuation de peine des mineurs ramenée à 20 % au plus, la responsabilité pénale à 16 ans et des places de prison louées à l'étranger.
+  sources:
+  - nouvelleenergie-2026-11-biographie-lisnard
+  - publicsenat-2026-11-25-lisnard-amf
+  - franceinfo-2026-11-27-retailleau-deputes-lisnard
+  - nouvelleenergie-2026-11-23-grand-oral
+  - economiematin-2026-11-22-lisnard-retraites
+  - nouvelleenergie-2026-11-27-figaro-magazine
+recherches:
+  fiche: >-
+    Recherché le 28 novembre 2026 : site de Nouvelle Énergie (biographie, comptes rendus d'entretiens), presse
+    (Public Sénat, franceinfo, Économie Matin). Le programme thématique annoncé sur le site du parti n'a pas été lu
+    en entier ; les sondages ne sont pas repris, comme pour tous les candidats.
+derniere_verification: 2026-11-28

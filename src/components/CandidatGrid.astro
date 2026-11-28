@@ -4,16 +4,18 @@ import Initiales from './Initiales.astro';
 
 interface Props {
   candidats: CollectionEntry<'candidats'>[];
+  /** Path prefix of the profile pages (short profiles live under /candidats/autres/). */
+  base?: string;
 }
 
-const { candidats } = Astro.props;
+const { candidats, base = '/candidats/' } = Astro.props;
 ---
 
 <ul class="grid">
   {
     candidats.map((c) => (
       <li>
-        <a href={`/candidats/${c.id}/`}>
+        <a href={`${base}${c.id}/`}>
           <Initiales prenom={c.data.prenom} nom={c.data.nom} size="sm" />
           <span class="txt">
             <span class="nom">

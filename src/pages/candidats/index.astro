@@ -1,9 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CandidatGrid from '../../components/CandidatGrid.astro';
-import { getCandidats } from '../../lib/data';
+import { getCandidats, getCandidatsCourts } from '../../lib/data';
 
 const candidats = await getCandidats();
+const courts = await getCandidatsCourts();
 ---
 
 <Base title="Candidats">
@@ -11,5 +12,27 @@ const candidats = await getCandidats();
     <h1>Candidats</h1>
     <p class="muted">Ordre alphabétique.</p>
     <CandidatGrid candidats={candidats} />
+
+    {
+      courts.length > 0 && (
+        <section class="autres" aria-labelledby="autres">
+          <h2 id="autres">Autres candidats déclarés</h2>
+          <p class="muted">
+            Fiche courte : candidature, parcours, principales propositions et prises de position, avec leurs sources.
+            Ces candidats n'apparaissent pas dans les pages thème.
+          </p>
+          <CandidatGrid candidats={courts} base="/candidats/autres/" />
+        </section>
+      )
+    }
   </div>
 </Base>
+
+<style>
+  .autres {
+    margin-top: 2.5rem;
+  }
+  .autres h2 {
+    font-size: 1.3rem;
+  }
+</style>
