@@ -1,0 +1,21 @@
+candidat: le-pen
+theme: fiscalite-budget
+declaration:
+  texte: >-
+    Nous voulons arrêter de subventionner les associations politisées. En droit français, une association qui fait de la
+    politique ça s'appelle un parti politique
+  date: 2026-11-16
+  contexte: Débat organisé par TF1 et LCI avec les Restos du cœur
+verificateur: franceinfo (Le vrai du faux)
+verdict: >-
+  « Il n'est pas possible d'arrêter de subventionner une association parce qu'elle est jugée "politisée". Cette
+  accusation n'a pas de fondements juridiques, cela porterait atteinte à la liberté d'association et la liberté
+  d'expression »
+resume: >-
+  L'État et les collectivités n'ont en revanche « aucune obligation de subventionner des associations » et peuvent ne
+  pas renouveler une subvention sans donner de raison : en juin 2026, la mairie RN de Carpentras n'a pas renouvelé celle
+  du Planning familial. Une subvention peut être retirée si l'association ne respecte pas le « contrat d'engagement
+  républicain » (ordre public, laïcité), sous le contrôle du juge : en 2022, le tribunal administratif a donné tort au
+  préfet de la Vienne, qui voulait retirer la sienne à Alternatiba Poitiers.
+date_verification: 2026-11-18
+sources: [franceinfo-2026-11-18-vdf-associations]
