@@ -57,7 +57,7 @@ export const ABSENCE_LABELS = {
 } as const;
 
 /** Wording for a question left unanswered by a candidate who has a summary on the theme. */
-export const SANS_REPONSE = 'Pas de position trouvée sur ce point';
+export const SANS_REPONSE = 'Pas de position publique trouvée sur ce point';
 
 /** Empty-cell status of a candidate on a theme: the declared record, else "pas encore cherché". */
 export function absenceSur(candidat: CollectionEntry<'candidats'>, themeId: string) {

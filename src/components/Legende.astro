@@ -1,10 +1,11 @@
 ---
-// Explains the three labels used across the site (fact, position, opinion).
+// Explains the three labels used across the site (fact, position, opinion) and the empty-cell wordings.
 import NatureTag from './NatureTag.astro';
+import { ABSENCE_LABELS, SANS_REPONSE } from '../lib/data';
 ---
 
 <details class="legende" data-pagefind-ignore>
-  <summary>Comment lire les étiquettes</summary>
+  <summary>Comment lire les étiquettes et les cases vides</summary>
   <dl>
     <div>
       <dt><NatureTag nature="fait" /></dt>
@@ -20,6 +21,28 @@ import NatureTag from './NatureTag.astro';
         L'avis d'une autre personne ou organisation (adversaire, syndicat, économiste…), toujours nommée. À ne pas
         confondre avec une décision de justice, présentée dans la section « Décisions de justice ».
       </dd>
+    </div>
+  </dl>
+  <p class="vides-titre">Quand une case est vide, la mention dit pourquoi&nbsp;:</p>
+  <dl class="vides">
+    <div>
+      <dt>{ABSENCE_LABELS.non_trouve}</dt>
+      <dd>
+        Cherché, rien trouvé : ni programme, ni déclaration du candidat sur ce sujet. « {SANS_REPONSE} » : même
+        chose pour une seule question d'un thème.
+      </dd>
+    </div>
+    <div>
+      <dt>{ABSENCE_LABELS.programme_attendu}</dt>
+      <dd>Le candidat annonce un programme sur ce sujet, pas encore rendu public.</dd>
+    </div>
+    <div>
+      <dt>{ABSENCE_LABELS.pas_cherche}</dt>
+      <dd>Ce point n'a pas encore été recherché pour ce site ; l'absence ne dit rien du candidat.</dd>
+    </div>
+    <div>
+      <dt>Rien trouvé</dt>
+      <dd>Une section cherchée sans résultat ; ce qui a été cherché est indiqué dessous.</dd>
     </div>
   </dl>
 </details>
@@ -50,6 +73,13 @@ import NatureTag from './NatureTag.astro';
   }
   dd {
     margin: 0;
+  }
+  .vides-titre {
+    margin: 0.9rem 0 0;
+    font-weight: 600;
+  }
+  .vides dt {
+    font-style: italic;
   }
   @media (max-width: 479px) {
     dl div {

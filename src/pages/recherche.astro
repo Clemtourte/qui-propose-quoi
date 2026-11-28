@@ -15,8 +15,9 @@ import Base from '../layouts/Base.astro';
     </header>
     <div id="recherche"></div>
     <p class="muted indispo" hidden>
-      La recherche n'est disponible que sur le site construit (<code>npm run build</code> puis
-      <code>npm run preview</code>).
+      La recherche n'est pas disponible sur cette version du site. Les thèmes et les candidats restent accessibles par
+      le menu.
+      {/* Dev note: the Pagefind index only exists after `npm run build`; test with `npm run preview`. */}
     </p>
     <noscript><p class="muted">La recherche a besoin de JavaScript.</p></noscript>
   </div>

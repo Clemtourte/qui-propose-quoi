@@ -10,6 +10,11 @@ interface Props {
 }
 
 const { sources, derniereVerification, replie = false } = Astro.props;
+// The page's stated date is a floor: a source consulted later means the page was checked later,
+// so the most recent consultation date wins and the date never lags behind the content.
+const derniere = derniereVerification
+  ? [derniereVerification, ...sources.map((s) => s.data.date_consultation)].sort().at(-1)
+  : undefined;
 const Conteneur = replie ? 'details' : 'div';
 const TYPE_LABELS = {
   primaire: 'Source primaire',
@@ -21,7 +26,7 @@ const TYPE_LABELS = {
 
 <section class="sources" aria-labelledby="sources-titre" data-pagefind-ignore>
   <h2 id="sources-titre">Sources</h2>
-  {derniereVerification && <p class="muted">Dernière vérification : {formatDate(derniereVerification)}.</p>}
+  {derniere && <p class="muted">Dernière vérification : {formatDate(derniere)}.</p>}
   <Conteneur>
     {replie && <summary>Voir {sources.length > 1 ? `les ${sources.length} sources` : 'la source'}</summary>}
     <ol>
