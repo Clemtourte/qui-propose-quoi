@@ -157,6 +157,40 @@ const themes = defineCollection({
     // Key questions used as columns of the overview table and rows of the comparator.
     questions: z.array(z.object({ id: z.string(), libelle: z.string() })).default([]),
     raisonnements: z.array(raisonnement).default([]),
+    // Chart of the overview: one row per candidate on a shared axis, for one key question with a numeric answer.
+    // `legende` names exactly what is measured; `repere` is an optional reference line (today's value), fully labelled.
+    graphique: z
+      .object({
+        question: z.string(),
+        titre: z.string(),
+        legende: z.string(),
+        unite: z.string(),
+        min: z.number(),
+        max: z.number(),
+        repere: z.object({ valeur: z.number(), libelle: z.string(), sources: sourcesList }).optional(),
+      })
+      .optional(),
+    // Chart of the opening "état des lieux": a few dated values per series, each series on its own scale.
+    // Values must already be stated in the état des lieux texts (checked); projections are marked as such.
+    etat_graphique: z
+      .object({
+        titre: z.string(),
+        legende: z.string(),
+        auteur: z.string(),
+        series: z
+          .array(
+            z.object({
+              libelle: z.string(),
+              unite: z.string(),
+              points: z
+                .array(z.object({ annee: z.number(), valeur: z.number(), projection: z.boolean().default(false) }))
+                .min(2),
+            }),
+          )
+          .min(1),
+        sources: sourcesList,
+      })
+      .optional(),
     // What was searched for each section of the theme page, shown when the section is empty.
     recherches: z.record(z.string(), z.string()).default({}),
     derniere_verification: fuzzyDate.optional(),
@@ -230,6 +264,14 @@ const syntheses = defineCollection({
     theme: reference('themes'),
     phrase: z.string(),
     reponses: z.record(z.string(), z.string()).default({}),
+    // Quick-read layer: a few words per key question, shown in the overview table with the full answer one click
+    // away. Same compression rule for every candidate; `npm run check` ties each one to a full answer.
+    courtes: z.record(z.string(), z.string()).default({}),
+    // Numbers drawn on the theme's comparison chart, by question id. `libelle` is the row text; without `min` the row
+    // shows the text only (e.g. no legal age at all). Each number must appear in the full answer (checked).
+    valeurs: z
+      .record(z.string(), z.object({ min: z.number().optional(), max: z.number().optional(), libelle: z.string() }))
+      .default({}),
     date: fuzzyDate,
     sources: sourcesList,
   }),

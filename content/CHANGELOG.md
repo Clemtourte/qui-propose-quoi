@@ -198,3 +198,9 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Ajouts : 12 synthèses de thème, 16 entrées (mesures, bilan à Cannes, participation, critique attribuée), vision d'ensemble (priorités, financement, écarts entre documents), recherches par section, Proche-Orient et probité marqués « non trouvé ». 32 sources ajoutées.
 - Section « Racisme et discriminations » recherchée avec le périmètre commun : aucune condamnation trouvée. Propos du 19 octobre 2026 sur le 17 octobre 1961 (LCI) ajoutés dans « Déclarations et polémiques », avec sa réponse du 21 octobre à l'AFP et les réactions de dirigeants de l'AMF (L'Express repris par Orange ; BFMTV avec AFP, articles lus).
 - La fiche passe de « courte » à « complète » ; liste des pages candidat mise à jour dans CLAUDE.md.
+
+## 11 décembre 2026 (maquette de lecture, branche maquette-lecture)
+- Page Retraites seulement, pour validation avant extension : valeurs courtes dans le tableau « En un coup d'œil » (réponse complète dépliable), avec la même règle pour les 9 candidats (« avec exceptions » quand la réponse prévoit des exceptions, attributions « selon le RN », « selon LFI », « selon lui » conservées, chiffres de Bruno Retailleau du 22 septembre et du 12 octobre gardés distincts).
+- Graphique « Âge de départ proposé » : règle générale de chaque candidat hors exceptions, une ligne par candidat dans l'ordre alphabétique, une seule couleur ; ligne de référence à 64 ans (Service-Public.fr) ; ligne textuelle pour Gabriel Attal (suppression de l'âge légal).
+- Graphique de l'état des lieux : dépenses et déficit des retraites, 2025 et projections du COR (scénario de référence), chaque série sur sa propre échelle, projections marquées.
+- Contrôles ajoutés à `npm run check` : chaque valeur courte et chaque chiffre de graphique renvoient à une réponse complète qui contient ce chiffre ; chaque valeur du graphique de l'état des lieux figure dans le texte de l'état des lieux.

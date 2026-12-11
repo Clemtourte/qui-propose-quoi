@@ -4,5 +4,10 @@ phrase: "Abroger la réforme de 2023 : 62 ans, 60 ans pour les carrières commen
 reponses:
   age-legal: 62 ans ; 60 ans pour un début de carrière avant 20 ans ou un métier pénible ; objectif ultime 60 ans
   financement: CSG rendue progressive et augmentée d'un point (programme du parti)
+courtes:
+  age-legal: 62 ans, avec exceptions
+  financement: CSG progressive, un point de plus
+valeurs:
+  age-legal: {min: 62, libelle: "62 ans, avec exceptions (carrières longues, pénibilité)"}
 date: 2026-09-16
 sources: [lcp-2026-09-16-retraites-candidats, lopinion-2026-07-13-programme-ecologistes, franceinfo-2026-08-27-debat-medef]

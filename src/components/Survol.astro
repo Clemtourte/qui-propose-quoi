@@ -57,9 +57,28 @@ const { questions, parCandidat, themeId } = Astro.props;
               // Links to the measure card detailing this answer, else to the candidate's card.
               const detail = mesures.find((e) => e.data.questions.includes(q.id));
               const repere = mesures.flatMap((e) => e.data.reperes.filter((x) => x.question === q.id))[0];
+              const lien = detail ? `#${entryAnchor(detail.id)}` : `#carte-${c.id}`;
+              const courte = synthese?.data.courtes[q.id];
+              // Quick-read layer: a few words, the full answer one click away (no script, works on phones).
+              if (courte) {
+                return (
+                  <td data-q={q.id}>
+                    <details class="court">
+                      <summary>{typo(courte)}</summary>
+                      <p>{typo(r)}</p>
+                      {repere && (
+                        <p class="repere">
+                          {typo(repere.mesure)} : {typo(repere.equivalent.split(' ; ')[0])}
+                        </p>
+                      )}
+                      <a class="vers" href={lien}>Détail et sources ↓</a>
+                    </details>
+                  </td>
+                );
+              }
               return (
                 <td data-q={q.id}>
-                  <a class="cellule" href={detail ? `#${entryAnchor(detail.id)}` : `#carte-${c.id}`}>
+                  <a class="cellule" href={lien}>
                     {typo(r)}
                   </a>
                   {repere && (
@@ -147,6 +166,35 @@ const { questions, parCandidat, themeId } = Astro.props;
   .cellule:hover {
     color: var(--accent);
     text-decoration-style: solid;
+  }
+  .court > summary {
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+  }
+  .court > summary::-webkit-details-marker {
+    display: none;
+  }
+  .court > summary::after {
+    content: ' +';
+    color: var(--muted);
+    font-weight: 400;
+  }
+  .court[open] > summary::after {
+    content: ' −';
+  }
+  .court > summary:hover {
+    color: var(--accent);
+  }
+  .court p {
+    margin: 0.4rem 0 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  .vers {
+    display: inline-block;
+    margin-top: 0.3rem;
+    font-size: 0.8rem;
   }
   .repere {
     display: block;

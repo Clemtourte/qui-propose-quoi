@@ -5,5 +5,11 @@ reponses:
   age-legal: Entre 60 et 62 ans selon l'âge du premier emploi stable (cinq catégories) ; taux plein sans condition à 67 ans ; abrogation de la réforme de 2023 au 1er janvier 2028
   duree: 160 à 168 trimestres selon la catégorie ; un trimestre validé par un mi-temps, sans critère de salaire
   financement: Coût annoncé de 18,6 Md€, 10,1 Md€ nets ; 12 Md€ par an de cotisations réorientées vers la capitalisation ; déficit du système divisé par deux d'ici 2032, selon le RN
+courtes:
+  age-legal: 60 à 62 ans selon le premier emploi
+  duree: 160 à 168 trimestres
+  financement: 18,6 Md€ (10,1 nets), selon le RN
+valeurs:
+  age-legal: {min: 60, max: 62, libelle: "60 à 62 ans selon l'âge du premier emploi stable"}
 date: 2026-11-17
 sources: [franceinfo-2026-11-17-reforme-retraites-rn, euronews-2026-11-17-reforme-retraites-rn]

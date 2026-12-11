@@ -4,5 +4,10 @@ phrase: Un âge minimal de départ à 63 ans, le taux plein à 65 ans et une par
 reponses:
   age-legal: 63 ans minimum (décote de 7 % par an) ; taux plein à 65 ans
   financement: 40 Md€ d'économies cumulées sur cinq ans selon le candidat (22 septembre), environ 42 Md€ d'amélioration des comptes dans son plan budgétaire (12 octobre) ; capitalisation financée par une cotisation de 1 % du brut (piste)
+courtes:
+  age-legal: 63 ans, taux plein à 65
+  financement: 40 Md€ (sept.), 42 Md€ (oct.), selon lui
+valeurs:
+  age-legal: {min: 63, libelle: "63 ans minimum avec décote, taux plein à 65 ans"}
 date: 2026-09-22
 sources: [lcp-2026-09-23-retailleau-retraites, publicsenat-2026-10-12-retailleau-economies]

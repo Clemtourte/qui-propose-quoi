@@ -5,5 +5,11 @@ reponses:
   age-legal: Abrogation de la réforme de 2023, puis baisse de l'âge jusqu'à 60 ans à taux plein (« dans un premier temps à 62 ans », août 2026) ; calendrier non précisé dans le programme
   duree: 40 annuités ; suppression de la décote ; trimestres validés au titre du RSA
   financement: Retour à 62 ans chiffré à 9 Md€ par LFI (14 octobre 2026) ; programme sans chiffrage ; fin des avantages fiscaux de la capitalisation
+courtes:
+  age-legal: 62 ans, puis 60 ans
+  duree: 40 annuités
+  financement: 9 Md€ pour 62 ans, selon LFI
+valeurs:
+  age-legal: {min: 60, libelle: "60 ans à terme, 62 ans dans un premier temps"}
 date: 2026-11-06
 sources: [aec-2026-11-06-securite-sociale-ch1, lcp-2026-11-06-programme-melenchon, franceinfo-2026-10-12-retraites-candidats, publicsenat-2026-10-14-contre-budget-lfi]

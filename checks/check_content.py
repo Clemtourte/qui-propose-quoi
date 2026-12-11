@@ -17,6 +17,7 @@ Usage: uv run python checks/check_content.py [content_dir]
 
 from __future__ import annotations
 
+import re
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -110,6 +111,18 @@ def check_sourced(item: dict, where: str, data: dict, report: Report, used: set[
         report.warn(where, "uniquement des sources de type agrégateur (à confirmer)")
 
 
+def fr_number(value: float) -> str:
+    """A number as written in French text: 64, 14,1."""
+    return str(int(value)) if float(value).is_integer() else str(value).replace(".", ",")
+
+
+def mentions(text: str, value: float | None) -> bool:
+    """True if `text` contains `value` as a whole number (60 does not match 160 or 60,5)."""
+    if value is None:
+        return False
+    return re.search(rf"(?<![\d,]){re.escape(fr_number(value))}(?![\d]|,\d)", text) is not None
+
+
 def check_ref(collection: str, ref: str | None, where: str, data: dict, report: Report) -> None:
     if ref is not None and ref not in data[collection]:
         report.error(where, f"{collection} inexistant « {ref} »")
@@ -166,9 +179,46 @@ def run_checks(data: dict) -> Report:
     for eid, s in data["syntheses"].items():
         theme = data["themes"].get(s.get("theme"), {})
         questions = {q["id"] for q in theme.get("questions") or []}
-        for q in s.get("reponses") or {}:
+        reponses = s.get("reponses") or {}
+        for q in reponses:
             if q not in questions:
                 report.error(f"syntheses/{eid}", f"question « {q} » absente du thème")
+        # The short and numeric layers only condense a full answer: never a value without its text.
+        for q in s.get("courtes") or {}:
+            if q not in reponses:
+                report.error(f"syntheses/{eid}", f"valeur courte « {q} » sans réponse complète")
+        for q, v in (s.get("valeurs") or {}).items():
+            if q not in reponses:
+                report.error(f"syntheses/{eid}", f"chiffre de graphique « {q} » sans réponse complète")
+                continue
+            for key in ("min", "max"):
+                if v.get(key) is not None and not mentions(str(reponses[q]), v[key]):
+                    report.error(f"syntheses/{eid}", f"chiffre {key}={v[key]} absent de la réponse « {q} »")
+
+    for tid, t in data["themes"].items():
+        where = f"themes/{tid}"
+        questions = {q["id"] for q in t.get("questions") or []}
+        g = t.get("graphique")
+        if g:
+            if g.get("question") not in questions:
+                report.error(f"{where} (graphique)", f"question « {g.get('question')} » absente du thème")
+            repere = g.get("repere")
+            if repere:
+                check_sourced(repere, f"{where} (graphique, repère)", data, report, used, False)
+                if not mentions(str(repere.get("libelle", "")), repere.get("valeur")):
+                    report.error(f"{where} (graphique, repère)", "valeur absente du libellé")
+        eg = t.get("etat_graphique")
+        if eg:
+            check_sourced(eg, f"{where} (etat_graphique)", data, report, used, False)
+            # Every plotted value must already be written in the état des lieux, never entered only in the chart.
+            textes = " ".join(str(i.get("texte", "")) for i in t.get("etat_des_lieux") or [])
+            for serie in eg.get("series") or []:
+                for p in serie.get("points") or []:
+                    if not mentions(textes, p.get("valeur")):
+                        report.error(
+                            f"{where} (etat_graphique)",
+                            f"{serie.get('libelle')} {p.get('annee')} : {p.get('valeur')} absent de l'état des lieux",
+                        )
 
     for aid, a in data["avis"].items():
         where = f"avis/{aid}"

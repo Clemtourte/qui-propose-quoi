@@ -151,3 +151,57 @@ def test_absence_contradicting_a_synthesis_is_an_error(tmp_path):
         {"candidat": "dupont", "theme": "retraites", "phrase": "x", "sources": ["presse-1"]},
     )
     assert any("case déclarée vide alors qu'une synthèse existe" in e for e in errors_for(base))
+
+
+def synthesis(base: Path, **extra) -> None:
+    data = {
+        "candidat": "dupont",
+        "theme": "retraites",
+        "reponses": {"age": "60 ans, puis 62 ans"},
+        "sources": ["presse-1"],
+    }
+    data.update(extra)
+    write(base, "syntheses/dupont/retraites.yaml", data)
+
+
+def test_short_value_without_full_answer_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    synthesis(base, reponses={}, courtes={"age": "60 ans"})
+    assert any("valeur courte « age » sans réponse complète" in e for e in errors_for(base))
+
+
+def test_chart_number_must_appear_in_full_answer(tmp_path):
+    base = minimal_content(tmp_path)
+    synthesis(base, valeurs={"age": {"min": 60, "max": 62, "libelle": "x"}})
+    assert errors_for(base) == []
+    synthesis(base, valeurs={"age": {"min": 61, "libelle": "x"}})
+    assert any("chiffre min=61 absent" in e for e in errors_for(base))
+
+
+def test_number_is_matched_whole():
+    from check_content import mentions
+
+    assert mentions("de 160 à 168 trimestres", 160)
+    assert not mentions("de 160 à 168 trimestres", 60)
+    assert mentions("déficit de 0,9 point", 0.9)
+    assert not mentions("14,2 %", 14)
+
+
+def test_etat_chart_value_must_be_written_in_etat_des_lieux(tmp_path):
+    base = minimal_content(tmp_path)
+    theme = {
+        "titre": "Retraites",
+        "ordre": 1,
+        "questions": [{"id": "age"}],
+        "etat_des_lieux": [{"nature": "fait", "texte": "Dépenses : 14,1 % du PIB.", "sources": ["presse-1"]}],
+        "etat_graphique": {
+            "sources": ["presse-1"],
+            "series": [
+                {"libelle": "Dépenses", "points": [{"annee": 2025, "valeur": 14.1}, {"annee": 2070, "valeur": 15.3}]}
+            ],
+        },
+    }
+    write(base, "themes/retraites.yaml", theme)
+    errors = errors_for(base)
+    assert any("Dépenses 2070 : 15.3 absent" in e for e in errors)
+    assert not any("2025" in e for e in errors)

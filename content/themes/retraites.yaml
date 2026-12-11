@@ -49,6 +49,43 @@ etat_des_lieux:
       1964 à 1968). Estimations publiées avant la suspension de la réforme de 2023.
     date: 2025-02-20
     sources: [ccomptes-2025-02-20-situation-retraites]
+graphique:
+  question: age-legal
+  titre: Âge de départ proposé
+  legende: >-
+    Âge à partir duquel on pourrait partir à la retraite selon la règle générale proposée par chaque candidat, hors
+    exceptions (carrières longues, santé, pénibilité). Une barre indique une fourchette ; le détail est dans le tableau
+    et les cartes.
+  unite: ans
+  min: 59
+  max: 66
+  repere:
+    valeur: 64
+    libelle: >-
+      64 ans : âge légal aujourd'hui pour les personnes nées à partir de 1969 (62 ans et 9 mois pour celles nées en 1964,
+      la hausse prévue en 2023 étant suspendue jusqu'en 2028)
+    sources: [servicepublic-2026-02-27-suspension-retraites]
+etat_graphique:
+  titre: Dépenses et déficit des retraites, 2025 et projections
+  legende: >-
+    2025 : données du COR. 2045 et 2070 : projections du COR dans son scénario de référence, à réglementation inchangée
+    (suspension de la réforme de 2023 incluse), avec 1,45 enfant par femme et un solde migratoire de +150 000 personnes
+    par an.
+  auteur: Conseil d'orientation des retraites, rapport annuel, juin 2026
+  series:
+    - libelle: Dépenses de retraite
+      unite: "% du PIB"
+      points:
+        - {annee: 2025, valeur: 14.1}
+        - {annee: 2045, valeur: 14.2, projection: true}
+        - {annee: 2070, valeur: 15.3, projection: true}
+    - libelle: Déficit du système de retraite
+      unite: point de PIB
+      points:
+        - {annee: 2025, valeur: 0.2}
+        - {annee: 2045, valeur: 0.9, projection: true}
+        - {annee: 2070, valeur: 2.4, projection: true}
+  sources: [cor-2026-06-rapport-annuel-synthese]
 raisonnements:
   - question: Répartition ou capitalisation ?
     lectures:

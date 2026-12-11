@@ -8,6 +8,12 @@ reponses:
   duree: 45 annuités
   financement: Sans hausse des cotisations ni baisse des pensions ; capitalisation collective pour tous les salariés et plan
     d'épargne retraite avec 500 € versés par l'État ; gestion confiée aux partenaires sociaux une fois l'équilibre revenu
+courtes:
+  age-legal: 65 ans, avec exceptions
+  duree: 45 annuités
+  financement: Sans hausse des cotisations
+valeurs:
+  age-legal: {min: 65, libelle: "65 ans, avec exceptions (santé, carrières longues)"}
 date: '2026-11-18'
 sources:
 - edouardphilippe-2026-11-programme-retraites

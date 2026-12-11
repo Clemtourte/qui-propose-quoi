@@ -11,6 +11,8 @@ import SourceList from '../../components/SourceList.astro';
 import NatureTag from '../../components/NatureTag.astro';
 import Legende from '../../components/Legende.astro';
 import Initiales from '../../components/Initiales.astro';
+import GraphiqueCandidats from '../../components/GraphiqueCandidats.astro';
+import GraphiqueEtat from '../../components/GraphiqueEtat.astro';
 import { getEntry } from 'astro:content';
 import { getThemes, getThemeData, entryAnchor, absenceSur, typo, formatDate } from '../../lib/data';
 
@@ -80,6 +82,7 @@ const nom = (id: string) => {
           </ul>
         )
       }
+      {t.etat_graphique && <GraphiqueEtat config={t.etat_graphique} />}
       {
         etat.length ? (
           chiffres.length > 0 ? (
@@ -113,6 +116,7 @@ const nom = (id: string) => {
           <p class="muted note">
             <NatureTag nature="position" /> Ce que déclarent les candidats. Détail et sources dans les cartes plus bas.
           </p>
+          {t.graphique && <GraphiqueCandidats config={t.graphique} parCandidat={parCandidat} themeId={theme.id} />}
           <Survol questions={t.questions} parCandidat={parCandidat} themeId={theme.id} />
         </section>
       )

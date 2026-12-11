@@ -1,0 +1,232 @@
+---
+// Comparison chart of a theme's overview: one row per candidate (alphabetical), each answer placed on a shared axis.
+// One neutral colour for everyone. The row text always states the answer, so the chart never relies on the marks alone.
+import { getEntry } from 'astro:content';
+import { typo, absenceSur, SANS_REPONSE, type CandidatTheme } from '../lib/data';
+
+interface Props {
+  config: {
+    question: string;
+    titre: string;
+    legende: string;
+    unite: string;
+    min: number;
+    max: number;
+    repere?: { valeur: number; libelle: string; sources: Array<{ id: string; collection: 'sources' }> };
+  };
+  parCandidat: CandidatTheme[];
+  themeId: string;
+}
+
+const { config: g, parCandidat, themeId } = Astro.props;
+const pct = (v: number) => `${(((v - g.min) / (g.max - g.min)) * 100).toFixed(2)}%`;
+const graduations = Array.from({ length: g.max - g.min + 1 }, (_, i) => g.min + i);
+const source = g.repere ? await getEntry(g.repere.sources[0]) : undefined;
+
+const lignes = parCandidat.map(({ candidat: c, synthese }) => {
+  const v = synthese?.data.valeurs[g.question];
+  const a = synthese ? null : absenceSur(c, themeId);
+  return {
+    id: c.id,
+    nom: `${c.data.prenom} ${c.data.nom}`,
+    min: v?.min,
+    max: v?.max ?? v?.min,
+    texte: v ? v.libelle : a ? a.label : SANS_REPONSE,
+    vide: !v,
+    complet: synthese?.data.reponses[g.question],
+  };
+});
+---
+
+<figure class="graphe" aria-labelledby={`graphe-${g.question}-titre`}>
+  <figcaption>
+    <h3 id={`graphe-${g.question}-titre`}>{typo(g.titre)}</h3>
+    <p class="legende">{typo(g.legende)}</p>
+  </figcaption>
+
+  <div class="axe" aria-hidden="true">
+    <span class="nom-vide"></span>
+    <span class="graduations">
+      {graduations.map((n) => <span style={`left:${pct(n)}`}>{n}</span>)}
+    </span>
+  </div>
+
+  <ol class="lignes">
+    {
+      lignes.map((l) => (
+        <li class:list={['ligne', { vide: l.vide }]} title={l.complet}>
+          <a class="nom" href={`#carte-${l.id}`}>
+            {l.nom}
+          </a>
+          <span class="piste" aria-hidden="true" style={`--pas:calc(100% / ${g.max - g.min})`}>
+            {g.repere && <span class="ref" style={`left:${pct(g.repere.valeur)}`} />}
+            {l.min !== undefined && l.max !== undefined && l.max > l.min && (
+              <span class="plage" style={`left:${pct(l.min)};width:calc(${pct(l.max)} - ${pct(l.min)})`} />
+            )}
+            {l.min !== undefined && <span class="point" style={`left:${pct(l.min)}`} />}
+            {l.max !== undefined && l.min !== undefined && l.max > l.min && (
+              <span class="point" style={`left:${pct(l.max)}`} />
+            )}
+          </span>
+          <span class="valeur">{typo(l.texte)}</span>
+        </li>
+      ))
+    }
+  </ol>
+
+  {
+    g.repere && (
+      <p class="note-ref">
+        <span class="trait" aria-hidden="true" />
+        <span>
+          {typo(g.repere.libelle)}
+          {source && (
+            <>
+              {' '}
+              (
+              <a href={source.data.url} target="_blank" rel="noopener noreferrer">
+                {source.data.media}
+              </a>
+              )
+            </>
+          )}
+          .
+        </span>
+      </p>
+    )
+  }
+</figure>
+
+<style>
+  .graphe {
+    margin: 0 0 1.5rem;
+    padding: 1rem 1rem 0.75rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  figcaption h3 {
+    font-size: 1.05rem;
+    margin: 0 0 0.25rem;
+  }
+  .legende {
+    margin: 0 0 1rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  /* Name column, then the plot column; the axis row and every candidate row share these two columns. */
+  .axe,
+  .ligne {
+    display: grid;
+    grid-template-columns: 9.5rem 1fr;
+    column-gap: 1rem;
+    align-items: center;
+  }
+  .graduations {
+    position: relative;
+    height: 1.2rem;
+    margin: 0 0.5rem;
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+  .graduations span {
+    position: absolute;
+    transform: translateX(-50%);
+  }
+  .lignes {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .ligne {
+    grid-template-rows: auto auto;
+    padding: 0.35rem 0;
+    border-top: 1px solid var(--line);
+  }
+  .ligne:hover {
+    background: var(--accent-bg);
+  }
+  .nom {
+    grid-row: 1 / span 2;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--text);
+    text-decoration: none;
+  }
+  .nom:hover {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+  /* The track: hairline gridlines at every unit, the reference line, then the marks. */
+  .piste {
+    position: relative;
+    height: 20px;
+    margin: 0 0.5rem;
+    background-image: linear-gradient(to right, var(--line) 1px, transparent 1px);
+    background-size: var(--pas) 100%;
+    background-repeat: repeat-x;
+    border-right: 1px solid var(--line);
+  }
+  .ref {
+    position: absolute;
+    top: -6px;
+    bottom: -6px;
+    width: 0;
+    border-left: 1.5px dashed var(--muted);
+  }
+  .plage {
+    position: absolute;
+    top: 6px;
+    height: 8px;
+    background: var(--accent);
+    border-radius: 4px;
+  }
+  .point {
+    position: absolute;
+    top: 3px;
+    width: 14px;
+    height: 14px;
+    margin-left: -7px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 2px var(--surface);
+  }
+  .valeur {
+    margin: 0.15rem 0.5rem 0;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .vide .valeur {
+    font-style: italic;
+  }
+  .note-ref {
+    display: flex;
+    gap: 0.6rem;
+    align-items: baseline;
+    margin: 0.75rem 0 0;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .trait {
+    flex: none;
+    width: 1.5rem;
+    border-top: 1.5px dashed var(--muted);
+    transform: translateY(-0.25em);
+  }
+  /* Phones: the name sits above its track. */
+  @media (max-width: 599px) {
+    .axe,
+    .ligne {
+      grid-template-columns: 1fr;
+    }
+    .nom-vide {
+      display: none;
+    }
+    .nom {
+      grid-row: auto;
+    }
+    .graphe {
+      padding: 0.85rem 0.75rem 0.6rem;
+    }
+  }
+</style>
