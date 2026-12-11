@@ -8,9 +8,11 @@ candidature:
     Candidature annoncée le 22 mai 2026 à Mur-de-Barrez (Aveyron). Le 17 novembre 2026, ses représentants, ceux de Bruno Retailleau et de David Lisnard acceptent le principe d'une primaire
     ouverte de la droite et du centre en janvier 2027, à deux tours (17 et 24 ou 24 et 31 janvier), avec une
     participation de deux euros ; une seconde réunion préparatoire a été reportée (Europe 1, 23 novembre). Édouard
-    Philippe refuse d'y participer. Au 27 novembre, modalités et périmètre non arrêtés.
-  date: 2026-11-23
-  sources: [lcp-2026-05-22-attal-candidature, europe1-2026-11-17-primaire-droite-centre, lcp-2026-11-18-primaire-droite-centre, europe1-2026-11-23-primaire-reunion-reportee]
+    Philippe refuse d'y participer. Le 30 novembre, un dîner réunissant les quatre candidats de la droite et du
+    centre chez Gérard Larcher, président du Sénat, s'achève sans accord : « les divergences entre les participants,
+    tant sur la méthode de départage que sur la faisabilité de débats préalables, demeurent » (Gérard Larcher, sur X).
+  date: 2026-11-30
+  sources: [lcp-2026-05-22-attal-candidature, europe1-2026-11-17-primaire-droite-centre, lcp-2026-11-18-primaire-droite-centre, europe1-2026-11-23-primaire-reunion-reportee, publicsenat-2026-12-01-diner-larcher-primaire]
 en_30_secondes:
   parcours: >-
     Premier ministre de janvier à septembre 2024, plusieurs fois ministre depuis 2017. Président du groupe Ensemble
@@ -111,7 +113,7 @@ recherches:
     Recherché le 29 octobre puis le 28 novembre 2026 (moteur de recherche, pages des candidats sur franceinfo, puis lecture des articles) : déclarations du candidat du 1er septembre au 27 novembre 2026 ayant suscité au moins une réaction nommée dans la presse, avec ces réactions. Les positions déjà saisies dans les thèmes ne sont pas répétées. Les réactions anonymes (« entourage ») ne sont pas reprises. Non retenu, hors période : sa réaction à une campagne de désinformation prorusse (été 2026). Du 29 octobre au 27 novembre, aucune déclaration répondant à ce critère n'a été trouvée ; ses critiques de Marine Le Pen au débat du 16 novembre figurent sur la page de celle-ci. Piste non retenue : sa réaction aux propos de Teddy Riner sur l'Ukraine (25 novembre), connue par une seule source peu établie.
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ».
-derniere_verification: 2026-11-27
+derniere_verification: 2026-12-11
 absences:
   transparence-probite:
     statut: non_trouve
