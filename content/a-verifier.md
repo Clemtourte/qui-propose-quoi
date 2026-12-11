@@ -483,7 +483,7 @@ Les entrées « participation » des fiches candidat (déjà publiées) servent 
 
 ## Actualité et fiche complète David Lisnard (11 décembre 2026)
 
-- **Vote des Écologistes** : résultat attendu le 13 décembre. Si l'accord est approuvé, Marine Tondelier retire sa candidature : décider du sort de sa fiche (complète, courte ou archivée) et mettre à jour sa candidature, celle de Mélenchon et CLAUDE.md.
+- **Vote des Écologistes** : résultat attendu le 13 décembre. Si l'accord est approuvé, Marine Tondelier retire sa candidature : décision prise le 11 décembre, sa fiche passe alors en fiche courte (`fiche: courte`) ; mettre à jour sa candidature, celle de Mélenchon et CLAUDE.md. Si l'accord est rejeté, la fiche reste complète.
 - **Cassation de Marine Le Pen** : audience sur les QPC le 16 décembre. Vérifier si une QPC est transmise (audience fixée début juin 2027) ou non (audience le 4 mars 2027). Le communiqué de la Cour de cassation n'a pas été ouvert (Euronews seul).
 - **Accord LFI–Écologistes** : contenu connu par LCP seul, document de 13 pages non ouvert. Date d'annonce : « lundi soir » 30 novembre selon LCP ; d'autres résumés parlent d'une signature le 1er décembre, non lus.
 - **Dîner Larcher** : Public Sénat (avec AFP) seul. Les positions de Philippe (débats, février) et de Lisnard (refus de débats sans primaire) viennent « d'entourages de participants ».
