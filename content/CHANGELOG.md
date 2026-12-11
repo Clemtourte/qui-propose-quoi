@@ -184,3 +184,17 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Repères chiffrés : même séparateur partout, pour que le tableau de survol affiche les mêmes ratios pour chaque candidat ; tous les calculs refaits (justes aux arrondis près).
 - Retraites : Retailleau, les 40 Md€ (LCI, 22 septembre) et les 42 Md€ (plan du 12 octobre) sont distingués dans la carte et le tableau ; Tondelier, propos datés comme rapportés par franceinfo le 30 septembre (l'article les situe « début septembre »).
 - Libellés harmonisés : Jean-Noël Barrot, ministre de l'Europe et des Affaires étrangères ; Raphaël Glucksmann (Place publique).
+
+## 11 décembre 2026 (actualité)
+- Primaire de la droite et du centre : dîner du 30 novembre chez Gérard Larcher sans accord (Public Sénat, avec AFP, article lu) ; candidatures d'Attal, Retailleau, Philippe et Lisnard mises à jour.
+- Accord de coalition LFI–Les Écologistes annoncé le 30 novembre (LCP, contenu du document de 13 pages ; France 24, vote des adhérents du 10 au 13 décembre) : candidatures de Tondelier et de Mélenchon mises à jour ; entrée sur l'accord et entrée de réactions (Jadot, Mamère, Glucksmann) ajoutées chez Tondelier ; l'entrée du 18 novembre ne dit plus qu'aucun accord n'a été trouvé.
+- Le Pen, assistants parlementaires : calendrier de la Cour de cassation (communiqué du 10 décembre rapporté par Euronews) ajouté à la prochaine étape.
+- Dates de dernière vérification portées au 11 décembre pour Attal, Le Pen, Lisnard, Mélenchon, Philippe, Retailleau et Tondelier.
+
+## 11 décembre 2026 (David Lisnard, fiche complète)
+- Programme en ligne de Nouvelle Énergie lu en entier : trois axes (non datés, rédaction estimée à 2021 d'après les données citées) et pages thématiques non datées (immigration, sécurité, santé, éducation). Chaque élément tiré de ces textes est marqué comme antérieur à 2026 ou non daté.
+- Positions récentes lues dans les comptes rendus publiés par son parti (Grand Oral BFMTV-Le Figaro du 22 novembre, JT de France 2 du 25 novembre, C à vous du 26 novembre, Figaro Magazine, tribune au Figaro du 17 novembre, France Industrie du 2 décembre, L'Heure de vérité du 10 décembre) et dans ses pages de questions-réponses (citations datées).
+- Presse : franceinfo (déchéance de nationalité, 10 décembre) et Public Sénat (analyse du juriste Nicolas Hervieu, 11 décembre).
+- Ajouts : 12 synthèses de thème, 16 entrées (mesures, bilan à Cannes, participation, critique attribuée), vision d'ensemble (priorités, financement, écarts entre documents), recherches par section, Proche-Orient et probité marqués « non trouvé ». 32 sources ajoutées.
+- Section « Racisme et discriminations » recherchée avec le périmètre commun : aucune condamnation trouvée. Propos du 19 octobre 2026 sur le 17 octobre 1961 (LCI) ajoutés dans « Déclarations et polémiques », avec sa réponse du 21 octobre à l'AFP et les réactions de dirigeants de l'AMF (L'Express repris par Orange ; BFMTV avec AFP, articles lus).
+- La fiche passe de « courte » à « complète » ; liste des pages candidat mise à jour dans CLAUDE.md.

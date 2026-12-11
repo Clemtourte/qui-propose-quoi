@@ -1,15 +1,18 @@
 prenom: David
 nom: Lisnard
 parti: Nouvelle Énergie
-fiche: courte
+fiche: complete
 fonction: Maire de Cannes, président de l'Association des maires de France (AMF)
 candidature:
   texte: >-
     Candidat déclaré. Le 31 mars 2026, sur France 2, il quitte Les Républicains, dont il était vice-président, et
     confirme sa candidature : « Je quitte LR parce que le parti n'a pas levé ses ambiguïtés, notamment vis-à-vis de la
-    macronie » (Public Sénat).
-  date: 2026-03-31
-  sources: [publicsenat-2026-04-01-lisnard-candidature]
+    macronie » (Public Sénat). Après le dîner sans accord organisé par Gérard Larcher le 30 novembre avec Gabriel
+    Attal, Édouard Philippe et Bruno Retailleau : « Je plaide depuis des mois pour une grande primaire ouverte. Elle
+    est toujours refusée par un des candidats » (sur X, cité par Public Sénat). Selon des entourages de participants,
+    il s'y est opposé à des débats qui ne seraient pas sanctionnés par une primaire.
+  date: 2026-11-30
+  sources: [publicsenat-2026-04-01-lisnard-candidature, publicsenat-2026-12-01-diner-larcher-primaire]
 en_30_secondes:
   parcours: >-
     57 ans. Diplômé de Sciences Po Bordeaux, ancien directeur de cabinet d'un député et gérant du commerce familial.
@@ -18,19 +21,107 @@ en_30_secondes:
     comme « une droite à part entière, authentiquement libérale, réformatrice, décentralisatrice ». Huit députés LR ont appelé le 26 novembre à le soutenir
     plutôt que Bruno Retailleau.
   propose:
-  - Retirer environ 720 000 postes des fonctions administratives en cinq ans, dont 300 000 réaffectés au terrain (400 000 à 450 000 postes en moins), réécrire le droit autour de principes généraux et créer un contrat de travail unique à la place du CDI et du CDD.
-  - Retraite à 65 ans avec 43 ans et demi de cotisation, puis 3 points de cotisation sur 27 à 28 orientés vers la capitalisation ; réforme détaillée annoncée pour décembre ou janvier.
-  - Moins de 100 000 titres de séjour par an, un référendum sur l'immigration, l'atténuation de peine des mineurs ramenée à 20 % au plus, la responsabilité pénale à 16 ans et des places de prison louées à l'étranger.
+  - 80 milliards d'euros d'économies la première année et au moins 200 milliards par an en fin de quinquennat, rendus surtout en salaire net ; 750 000 postes administratifs supprimés, dont 300 000 agents réaffectés au terrain ; un contrat de travail unique à la place du CDI et du CDD.
+  - Retraite à 65 ans avec 43 ans et demi de cotisation, puis une part de capitalisation obligatoire (3 points de cotisation sur 27 à 28) ; réforme détaillée annoncée pour décembre ou janvier.
+  - Moins de 100 000 titres de séjour par an par une révision constitutionnelle et un référendum, la responsabilité pénale à 16 ans, 20 000 places de prison de plus et la fin de la carte scolaire en ville.
   sources:
   - nouvelleenergie-2026-11-biographie-lisnard
   - publicsenat-2026-11-25-lisnard-amf
   - franceinfo-2026-11-27-retailleau-deputes-lisnard
   - nouvelleenergie-2026-11-23-grand-oral
-  - economiematin-2026-11-22-lisnard-retraites
+  - nouvelleenergie-2026-12-11-heure-de-verite
+  - nouvelleenergie-qr-dette
   - nouvelleenergie-2026-11-27-figaro-magazine
+vision:
+- titre: Priorités annoncées
+  nature: position
+  texte: >-
+    Le 25 novembre, selon le compte rendu de son parti, il annonce trois priorités : relancer la prospérité et la production
+    de richesses, rétablir l'ordre et la sécurité, redonner à la France une ambition éducative ; avec un gouvernement
+    d'environ quinze ministres et un « ministère du Savoir ». Il veut transformer l'« État-providence paralysé et
+    paralysant » en « État-performance », recentré sur le régalien (tribune au Figaro, 17 novembre). Sa formule de
+    campagne : « Que chaque Français puisse être propriétaire de sa vie et que la France redevienne propriétaire de son
+    destin » (10 décembre).
+  date: 2026-12-10
+  sources: [nouvelleenergie-2026-11-27-france2-20h, nouvelleenergie-2026-11-17-tribune-retraites, nouvelleenergie-2026-12-11-heure-de-verite]
+- titre: Financement d'ensemble et arbitrages
+  nature: position
+  texte: >-
+    Le projet repose sur la baisse de la dépense publique : 80 milliards d'euros d'économies la première année, au moins
+    200 milliards par an à la fin du quinquennat (3 juillet 2026) ; il dit en avoir « documenté » 200 milliards, avec un
+    objectif de 300 milliards (29 août). En janvier 2026, il répartissait 200 milliards ainsi : 120 en pouvoir d'achat, 40 en
+    baisse des impôts de production, 40 en baisse de la dette. Sa condition : « réduire d'abord la dépense, parce
+    qu'autrement, on endette ». La réorganisation de la fonction publique rapporterait près de 30 milliards en année pleine
+    (10 décembre). Le détail des économies documentées n'a pas été trouvé dans les pages lues ; il annonce en présenter les
+    mécanismes et le calendrier à partir de janvier.
+  date: 2026-12-10
+  sources: [nouvelleenergie-qr-dette, nouvelleenergie-qr-programme-chiffre, nouvelleenergie-qr-impots, nouvelleenergie-2026-12-11-heure-de-verite, nouvelleenergie-2026-12-04-salon-de-provence]
+- titre: Écarts entre ses documents
+  nature: fait
+  texte: >-
+    La page immigration du programme en ligne de son parti, non datée, prévoit de « diviser par huit la délivrance de titres
+    de séjour » ; en entretien (27 novembre, 10 décembre), il vise « moins de 100 000 » entrées par an. Avec les 380 000
+    titres qu'il cite pour 2025, une division par huit donnerait environ 47 500. Sur la fonction publique, il parle de 720 000
+    postes administratifs le 22 et le 26 novembre, puis de 750 000 le 10 décembre, selon les comptes rendus de son parti. Sur les
+    retraites, le programme du parti, antérieur à 2026, prévoit de faire évoluer tous les régimes au-delà d'un socle minimal
+    vers la capitalisation (environ 40 % des retraites) ; en novembre 2026, il parle de 3 points de cotisation sur 27 à 28,
+    et de 25 à 30 % de capitalisation à terme.
+  date: 2026-12-10
+  sources: [nouvelleenergie-programme-immigration, nouvelleenergie-2026-11-27-figaro-magazine, nouvelleenergie-2026-12-11-heure-de-verite, nouvelleenergie-2026-11-23-grand-oral, nouvelleenergie-2026-11-27-c-a-vous, nouvelleenergie-programme-ambition-francaise]
 recherches:
   fiche: >-
-    Recherché le 28 novembre 2026 : site de Nouvelle Énergie (biographie, comptes rendus d'entretiens), presse
-    (Public Sénat, franceinfo, Économie Matin). Le programme thématique annoncé sur le site du parti n'a pas été lu
-    en entier ; les sondages ne sont pas repris, comme pour tous les candidats.
-derniere_verification: 2026-11-28
+    Fiche courte le 28 novembre 2026, passée en fiche complète le 11 décembre 2026 : programme en ligne de Nouvelle Énergie
+    lu en entier (trois axes, non datés et antérieurs à 2026, et pages thématiques non datées), comptes rendus d'émissions et
+    de discours publiés par le parti en novembre et décembre 2026, pages de questions-réponses du parti (citations datées),
+    presse (Public Sénat, franceinfo). Une partie des positions récentes n'est connue que par les comptes rendus de son parti ;
+    les émissions n'ont pas été regardées. Les sondages ne sont pas repris, comme pour tous les candidats.
+  en_30_secondes: >-
+    Parcours recherché le 28 novembre 2026. Propositions principales mises à jour le 11 décembre 2026 d'après L'Heure de
+    vérité (France 2, 10 décembre), le Grand Oral BFMTV-Le Figaro (22 novembre) et l'entretien au Figaro Magazine.
+  vision: >-
+    Recherché le 11 décembre 2026 (programme en ligne, comptes rendus et pages de questions-réponses du parti) : priorités
+    annoncées, financement d'ensemble et écarts entre documents. Aucune critique nommée portant sur la cohérence d'ensemble ou
+    le financement de son projet n'a été trouvée dans les articles lus.
+  avis: >-
+    Recherché le 11 décembre 2026 : aucun avis d'institution sur son projet 2027 trouvé. Pas de recherche systématique
+    institution par institution.
+  verifications: >-
+    Recherché le 11 décembre 2026 (moteur de recherche, rubriques « Vrai ou faux » de franceinfo) : aucune vérification d'une
+    affirmation du candidat ou d'une mesure de son programme trouvée. Public Sénat relève le 11 décembre qu'il a cité un
+    « article 45 » du Code civil qui n'existe pas (voir l'entrée sur la déchéance de nationalité).
+  justice: >-
+    Recherché le 11 décembre 2026 dans la presse : procédures pénales visant personnellement le candidat, en cours ou ayant
+    donné lieu à une décision depuis 2017. Aucune trouvée. Ne sont pas retenues les plaintes sans ouverture d'enquête connue,
+    les procédures où le candidat est plaignant ou victime, ni les procédures civiles.
+  participation: >-
+    Recherché le 11 décembre 2026 dans le programme et les déclarations publiées par son parti : référendum, initiative
+    populaire, réforme des institutions. Rien trouvé sur les conventions citoyennes, le 49.3 ou les ordonnances.
+  declarations: >-
+    Recherché le 28 novembre puis le 11 décembre 2026 (presse, site du parti) : déclarations sur la primaire, les alliances,
+    Marine Le Pen, et propos ayant suscité des réactions depuis le 1er septembre 2026 (17 octobre 1961).
+  discriminations: >-
+    Recherché le 11 décembre 2026, avec le périmètre appliqué aux 8 autres candidats (moteur de recherche et articles lus) :
+    le candidat, les dirigeants nationaux et les parlementaires de son parti, ses proches collaborateurs. Retenus :
+    condamnations pour racisme, antisémitisme ou discrimination, avec leur stade ; sanctions parlementaires ; propos cités
+    mot pour mot ; parcours établi par la presse, avec la réponse de la personne. Pour Nouvelle Énergie : aucune
+    condamnation de ce type trouvée dans ce périmètre. Ses propos du 19 octobre 2026 sur le 17 octobre 1961 sont présentés
+    dans « Déclarations et polémiques ». Des messages de 2010 et 2011 qui lui sont attribués, ressortis par des députés LFI
+    selon la presse, n'ont pas été lus. Une absence ne prouve rien.
+  soutiens: >-
+    Recherché le 28 novembre puis le 11 décembre 2026 : réactions d'adversaires politiques nommés (Édouard Philippe, Bruno
+    Retailleau) et d'un juriste (Nicolas Hervieu). Pas d'économiste ni de syndicat trouvé sur son programme.
+absences:
+  proche-orient:
+    statut: non_trouve
+    note: >-
+      Recherché le 11 décembre 2026 (presse, programme et pages de questions-réponses de son parti) : aucune déclaration ni
+      proposition sur Israël, Gaza, la Palestine ou l'Iran trouvée dans les sources lues.
+  transparence-probite:
+    statut: non_trouve
+    note: >-
+      Recherché le 11 décembre 2026 (presse, programme de son parti) : aucune proposition sur l'inéligibilité des élus
+      condamnés, la HATVP ou le lobbying. Le programme de son parti, antérieur à 2026, qualifie seulement la « moralisation de
+      la vie politique » de « véritable monstre du Loch Ness de notre débat démocratique » et envisage un délit de recel de
+      violation du secret de l'instruction.
+    sources: [nouvelleenergie-programme-maitre-de-notre-destin, nouvelleenergie-programme-ambition-francaise]
+derniere_verification: 2026-12-11

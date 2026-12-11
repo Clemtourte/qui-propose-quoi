@@ -480,3 +480,18 @@ Les entrées « participation » des fiches candidat (déjà publiées) servent 
 - **Date de candidature** : des agrégateurs citent une première annonce le 21 janvier 2026 (RTL, Europe 1), non lue ; la fiche retient le 31 mars 2026 (Public Sénat).
 - **Second tour Le Pen-Philippe** : son refus de donner une préférence n'est rapporté que par franceinfo, sans citation.
 - **Autres fiches courtes possibles** (non faites, à la demande de l'utilisateur) : Dominique de Villepin, Teddy Riner.
+
+## Actualité et fiche complète David Lisnard (11 décembre 2026)
+
+- **Vote des Écologistes** : résultat attendu le 13 décembre. Si l'accord est approuvé, Marine Tondelier retire sa candidature : décider du sort de sa fiche (complète, courte ou archivée) et mettre à jour sa candidature, celle de Mélenchon et CLAUDE.md.
+- **Cassation de Marine Le Pen** : audience sur les QPC le 16 décembre. Vérifier si une QPC est transmise (audience fixée début juin 2027) ou non (audience le 4 mars 2027). Le communiqué de la Cour de cassation n'a pas été ouvert (Euronews seul).
+- **Accord LFI–Écologistes** : contenu connu par LCP seul, document de 13 pages non ouvert. Date d'annonce : « lundi soir » 30 novembre selon LCP ; d'autres résumés parlent d'une signature le 1er décembre, non lus.
+- **Dîner Larcher** : Public Sénat (avec AFP) seul. Les positions de Philippe (débats, février) et de Lisnard (refus de débats sans primaire) viennent « d'entourages de participants ».
+- **Polémique Mediapart sur Jean-Luc Mélenchon** (messages antisémites relayés sur Facebook, révélations du 10 décembre, réponse : des « erreurs ») : vue seulement dans un paragraphe de France 24, non traitée. À traiter dans « Déclarations et polémiques » avec la même grille que pour les autres candidats.
+- **Lisnard, sources de parti** : la plupart des positions récentes ne sont connues que par les comptes rendus et pages de questions-réponses de Nouvelle Énergie ; les émissions n'ont pas été regardées. À recouper par la presse, en priorité : 750 000 contre 720 000 postes, désindexation au-dessus de 2 200 euros, 20 000 places de prison, assurance « dès le premier euro ».
+- **Lisnard, écart sur l'immigration** : « diviser par huit » (page de programme non datée) contre « moins de 100 000 » (entretiens de novembre et décembre). Signalé dans sa vision d'ensemble.
+- **Lisnard, logement** : seule source lue, le programme antérieur à 2026 (suppression de l'article 55 de la loi SRU). Un article de SeLoger (suppression du DPE, 500 000 logements par an) est bloqué par un contrôle anti-robot, non lu ; une dépêche AFP du 7 décembre (Fondation pour le logement) n'a pas été lue.
+- **Lisnard, bilan à Cannes** : chiffres donnés par lui seul (dette, fiscalité, effectifs). Chercher un rapport de la chambre régionale des comptes ou les données de la DGFiP.
+- **Lisnard, vérifications et avis** : aucune vérification de fact-checkeur ni aucun avis d'institution trouvé. Refaire la passe franceinfo et AFP Factuel à la prochaine veille.
+- **Retraites de Lisnard** : réforme détaillée annoncée pour décembre ou janvier ; meeting à Lyon le 13 décembre.
+- **Lisnard, 17 octobre 1961** : la citation complète (« Je n'en ai rien à foutre, rien à cirer. Je n'étais pas né… ») vient de L'Express seul ; BFMTV confirme « je m'en fous », « rien à cirer » et « c'était en 61 ». L'émission n'a pas été regardée. Des messages de 2010 et 2011 qui lui sont attribués, ressortis par des députés LFI, n'ont pas été lus.

@@ -1,0 +1,27 @@
+candidat: lisnard
+theme: fiscalite-budget
+rubrique: mesure
+nature: position
+titre: 80 milliards d'économies la première année, 200 milliards par an en fin de quinquennat
+citation:
+  texte: on documente deux cent milliards de baisse de dépenses. L'objectif, c'est trois cent milliards.
+  date: 2026-08-29
+  contexte: Discours de rentrée au campus de La Gagne (Cannes), cité par son parti
+texte: >-
+  Il vise 80 milliards d'euros d'économies dès la première année, puis au moins 200 milliards par an à la fin du quinquennat
+  (meeting de Saint-Raphaël, 3 juillet 2026). Le 10 décembre, il chiffre la réorganisation de la fonction publique : 750 000
+  postes « bureaucratiques » en moins, 300 000 agents réaffectés au terrain, soit 450 000 postes en moins et près de 30
+  milliards d'euros d'économies en année pleine. Le 22 novembre, il parlait de 720 000 postes retirés et de 400 000 à 450 000
+  postes en moins. Il présente les économies comme le fruit d'une réorganisation (procédures, agences, intelligence
+  artificielle) et non de « coupes aveugles », selon son parti. Le détail des 200 milliards documentés n'a pas été trouvé dans
+  les pages lues ; il annonce en présenter « les mécanismes, le calendrier » à partir de janvier.
+chiffres:
+  - libelle: Économies visées la première année, selon le candidat
+    valeur: 80 Md€
+    nature: position
+  - libelle: Économies visées par an en fin de quinquennat, selon le candidat
+    valeur: au moins 200 Md€
+    nature: position
+questions: [budget]
+date: 2026-12-10
+sources: [nouvelleenergie-qr-dette, nouvelleenergie-qr-programme-chiffre, nouvelleenergie-2026-12-11-heure-de-verite, nouvelleenergie-2026-11-23-grand-oral, nouvelleenergie-2026-12-04-salon-de-provence]

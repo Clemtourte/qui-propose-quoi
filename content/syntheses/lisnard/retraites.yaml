@@ -1,0 +1,12 @@
+candidat: lisnard
+theme: retraites
+phrase: Retraite à 65 ans avec 43 ans et demi de cotisation, puis une part de capitalisation obligatoire financée par la baisse de la dépense publique.
+reponses:
+  age-legal: 65 ans
+  duree: 43 ans et demi
+  financement: >-
+    3 points de cotisation sur 27 à 28 orientés vers la capitalisation (22 novembre) ; un point de PIB par an pour la
+    transition, pour 25 à 30 % de capitalisation à terme (26 novembre) ; désindexation partielle et provisoire des pensions
+    au-dessus de 2 200 euros (10 décembre) ; modalités annoncées pour décembre ou janvier
+date: 2026-12-10
+sources: [nouvelleenergie-2026-11-23-grand-oral, nouvelleenergie-2026-11-27-c-a-vous, nouvelleenergie-2026-12-11-heure-de-verite, nouvelleenergie-2026-11-17-tribune-retraites]

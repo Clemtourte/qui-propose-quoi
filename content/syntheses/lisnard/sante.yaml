@@ -1,0 +1,14 @@
+candidat: lisnard
+theme: sante
+phrase: Supprimer les agences régionales de santé, rendre aux maires la présidence des hôpitaux et laisser choisir entre l'Assurance maladie et un assureur qui rembourse « dès le premier euro ».
+reponses:
+  acces: >-
+    Actes mieux remboursés dans les zones sous-dotées ; communautés de soins dans les anciens chefs-lieux de canton ;
+    accès direct aux infirmiers, kinésithérapeutes et pharmaciens ; deux fois plus d'étudiants en médecine d'ici 2030
+  hopital: Suppression des ARS, missions confiées aux préfets et aux élus ; les maires président les conseils d'administration des hôpitaux
+  assurance: >-
+    Choix entre l'Assurance maladie et un assureur couvrant dès le premier euro, avec un panier de soins garanti, sans
+    franchise ; moins de frais de gestion entre Sécurité sociale et complémentaires
+  medicaments: Un consortium pharmaceutique européen sur le modèle d'Airbus
+date: 2026-12-10
+sources: [nouvelleenergie-2026-12-11-heure-de-verite, nouvelleenergie-programme-sante, nouvelleenergie-qr-hopital]

@@ -1,0 +1,21 @@
+candidat: lisnard
+theme: retraites
+rubrique: mesure
+nature: position
+titre: 65 ans, 43 ans et demi de cotisation et une part de capitalisation obligatoire
+citation:
+  texte: Il faut inventer un autre système qui protège les retraités mais qui ne plante pas les jeunes.
+  date: 2026-11-25
+  contexte: Journal de 20 heures de France 2, cité par son parti
+texte: >-
+  Il défend deux réformes. La première rétablit l'équilibre du système actuel : âge légal à 65 ans, 43 ans et demi de
+  cotisation, emploi des seniors. La seconde crée un système mixte : sur 27 à 28 points de cotisation retraite, 24 resteraient
+  à la répartition et 3 iraient à la capitalisation (22 novembre) ; en consacrant l'équivalent d'un point de PIB par an à la
+  transition, la capitalisation atteindrait à terme 25 à 30 % (26 novembre). Dans sa tribune au Figaro (17 novembre), il
+  propose de faire converger les règles du public et du privé, de mettre fin aux régimes spéciaux, de désindexer certaines
+  années les pensions les plus élevées et de revenir sur l'abattement fiscal de 10 % des retraités ; il refuse d'aligner leur
+  CSG sur celle des actifs. Le 10 décembre, il évoque une désindexation partielle et provisoire des pensions au-dessus de
+  2 200 euros. Il annonce le détail du financement pour décembre ou janvier.
+questions: [age-legal, duree, financement]
+date: 2026-12-10
+sources: [nouvelleenergie-2026-11-23-grand-oral, nouvelleenergie-2026-11-27-c-a-vous, nouvelleenergie-2026-11-27-france2-20h, nouvelleenergie-2026-11-17-tribune-retraites, nouvelleenergie-2026-12-11-heure-de-verite, economiematin-2026-11-22-lisnard-retraites]
