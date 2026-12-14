@@ -22,9 +22,14 @@ const id = candidat.id;
 
 const themes = await getThemes();
 const themeById = new Map(themes.map((t) => [t.id, { id: t.id, titre: t.data.titre }]));
-const entrees = (await getCollection('entrees', ({ data }) => data.candidat.id === id)).sort((a, b) =>
-  b.data.date.localeCompare(a.data.date),
-);
+// Statements and reactions only: programme measures of a candidate moved to a short profile (e.g. after a withdrawal)
+// stay in the data but are not listed here.
+const entrees = (
+  await getCollection(
+    'entrees',
+    ({ data }) => data.candidat.id === id && (data.rubrique === 'declaration' || data.rubrique === 'soutien_adversaire'),
+  )
+).sort((a, b) => b.data.date.localeCompare(a.data.date));
 const sources = await collectSources([c.candidature, c.en_30_secondes, ...entrees.map((e) => e.data)]);
 ---
 

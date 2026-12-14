@@ -1,16 +1,18 @@
 prenom: Marine
 nom: Tondelier
 parti: Les Écologistes
-fiche: complete
+fiche: courte
 fonction: Secrétaire nationale des Écologistes
 candidature:
   texte: >-
-    Candidate des Écologistes. Le 21 septembre 2026, le conseil fédéral du parti a renvoyé le choix définitif
-    à un vote des adhérents du 10 au 13 décembre 2026. Le 30 novembre, elle annonce un accord de coalition avec
-    La France insoumise autour de la candidature de Jean-Luc Mélenchon. Si les adhérents l'approuvent, elle retirera
-    sa candidature et soutiendra Jean-Luc Mélenchon (France 24, 10 décembre). Résultat du vote attendu le 13 décembre.
-  date: 2026-12-10
-  sources: [publicsenat-2026-09-21-ecologistes-report, franceinfo-2026-11-19-tondelier-lfi-reactions, lcp-2026-12-01-accord-lfi-ecologistes, france24-2026-12-10-ecologistes-vote-accord]
+    Candidature retirée le 13 décembre 2026. Ce jour-là, les adhérents des Écologistes approuvent « à 67 % des
+    suffrages exprimés », avec 75 % de participation, l'accord de coalition qu'elle a conclu le 30 novembre avec La France
+    insoumise autour de la candidature de Jean-Luc Mélenchon (vote électronique du 10 au 13 décembre). « Je quitte la
+    course à l'Élysée, mais sûrement pas le débat présidentiel », déclare-t-elle (France 24, avec AFP). L'accord réserve
+    95 circonscriptions aux Écologistes pour de prochaines législatives (Public Sénat). Elle reste secrétaire nationale
+    du parti.
+  date: 2026-12-13
+  sources: [publicsenat-2026-12-13-ecologistes-coalition-67, france24-2026-12-13-ecologistes-ralliement-melenchon, lcp-2026-12-01-accord-lfi-ecologistes]
 en_30_secondes:
   parcours: >-
     Secrétaire nationale des Écologistes depuis 2022, conseillère régionale des Hauts-de-France et conseillère municipale
@@ -96,4 +98,4 @@ recherches:
     1er mai 2026 dans « Déclarations et polémiques »).
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ». Aucune réaction attribuée trouvée.
-derniere_verification: 2026-12-11
+derniere_verification: 2026-12-14

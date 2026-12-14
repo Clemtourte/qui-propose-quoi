@@ -198,3 +198,7 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Ajouts : 12 synthèses de thème, 16 entrées (mesures, bilan à Cannes, participation, critique attribuée), vision d'ensemble (priorités, financement, écarts entre documents), recherches par section, Proche-Orient et probité marqués « non trouvé ». 32 sources ajoutées.
 - Section « Racisme et discriminations » recherchée avec le périmètre commun : aucune condamnation trouvée. Propos du 19 octobre 2026 sur le 17 octobre 1961 (LCI) ajoutés dans « Déclarations et polémiques », avec sa réponse du 21 octobre à l'AFP et les réactions de dirigeants de l'AMF (L'Express repris par Orange ; BFMTV avec AFP, articles lus).
 - La fiche passe de « courte » à « complète » ; liste des pages candidat mise à jour dans CLAUDE.md.
+
+## 14 décembre 2026 (vote des Écologistes)
+- Accord de coalition LFI–Les Écologistes approuvé le 13 décembre à 67 % des suffrages exprimés, avec 75 % de participation (Public Sénat ; France 24 avec AFP, articles lus). Marine Tondelier retire sa candidature : sa fiche passe en fiche courte, comme décidé le 11 décembre. Candidature de Jean-Luc Mélenchon et entrée sur l'accord mises à jour.
+- Fiche courte : la page n'affiche plus que les déclarations et les réactions (les mesures de programme restent dans les données). Pages thème : les débats « Pourquoi ils ne sont pas d'accord » ne citent plus que les candidats suivis thème par thème.
