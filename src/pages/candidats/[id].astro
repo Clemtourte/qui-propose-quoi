@@ -86,6 +86,9 @@ const syntheses = (await getCollection('syntheses', ({ data }) => data.candidat.
   .filter((x) => x.theme)
   .sort((a, b) => a.theme!.data.ordre - b.theme!.data.ordre);
 const showSyntheses = !c.en_30_secondes?.propose.length && syntheses.length > 0;
+// Quick-read lines: when present, the full presentation folds into a <details>; otherwise the page is unchanged.
+const essentiel = c.en_30_secondes?.essentiel ?? [];
+const Pli = essentiel.length > 0 ? 'details' : 'div';
 
 const sources = await collectSources([
   c.candidature,
@@ -130,6 +133,42 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
 
     <section class="trente" aria-labelledby="s1">
       <h2 id="s1"><span class="num" data-pagefind-ignore>1</span> En 30 secondes</h2>
+      {
+        // Quick-read layer: three short lines first, the full presentation and the positions by theme folded below.
+        essentiel.length > 0 && (
+          <div class="essentiel">
+            <NatureTag nature="position" />
+            <ul>
+              {essentiel.map((l) => (
+                <li>{typo(l)}</li>
+              ))}
+            </ul>
+            <p class="muted renvoi">Résumé de ses propositions principales ; le texte complet et les sources sont juste en dessous.</p>
+          </div>
+        )
+      }
+      {
+        essentiel.length > 0 && syntheses.length > 0 && (
+          <details class="pliable">
+            <summary>
+              {syntheses.length === themes.length
+                ? `Ses positions sur les ${themes.length} thèmes du site`
+                : `Ses positions dans ${syntheses.length} des ${themes.length} thèmes du site`}
+            </summary>
+            <ul class="par-theme">
+              {syntheses.map(({ s, theme }) => (
+                <li>
+                  <a href={`/themes/${theme!.id}/`}>{theme!.data.titre}</a>
+                  <span>{typo(s.data.phrase)}</span>
+                </li>
+              ))}
+            </ul>
+            <SourceRefs sources={[...new Map(syntheses.flatMap((x) => x.s.data.sources).map((x) => [x.id, x])).values()]} />
+          </details>
+        )
+      }
+      <Pli class:list={['presentation', { pliable: essentiel.length > 0 }]}>
+      {essentiel.length > 0 && <summary>Candidature, parcours et propositions en détail</summary>}
       <div class="candidature">
         <NatureTag nature="fait" />
         <p>{c.candidature.texte}</p>
@@ -178,10 +217,11 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
           )
         )
       }
+      </Pli>
     </section>
 
     <div class="sections">
-      <Section id="vision" numero={numero('vision')} titre="Vision d'ensemble et cohérence" count={vision.length} recherche={r.vision} open={vision.length > 0}>
+      <Section id="vision" numero={numero('vision')} titre="Vision d'ensemble et cohérence" count={vision.length} recherche={r.vision}>
         {vision.map((v) => <Item {...v} />)}
       </Section>
 
@@ -381,6 +421,56 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
   }
   .positions {
     margin-top: 0.5rem;
+  }
+  /* Quick-read layer: three short lines in a larger size, then folded blocks. */
+  .essentiel ul {
+    margin: 0.5rem 0 0;
+    padding-left: 1.2rem;
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.45;
+  }
+  .essentiel li {
+    margin-bottom: 0.35rem;
+  }
+  .renvoi {
+    margin: 0.5rem 0 0.25rem;
+    font-size: 0.85rem;
+  }
+  .pliable {
+    border-top: 1px solid var(--line);
+    margin-top: 0.75rem;
+  }
+  .pliable > summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--accent);
+    padding: 0.6rem 0;
+  }
+  .pliable[open] > summary {
+    margin-bottom: 0.5rem;
+  }
+  .par-theme {
+    list-style: none;
+    margin: 0 0 0.75rem;
+    padding: 0;
+  }
+  .par-theme li {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    gap: 0.75rem;
+    padding: 0.45rem 0;
+    border-top: 1px solid var(--line);
+    font-size: 0.92rem;
+  }
+  .par-theme a {
+    font-weight: 600;
+  }
+  @media (max-width: 599px) {
+    .par-theme li {
+      grid-template-columns: 1fr;
+      gap: 0.1rem;
+    }
   }
   .positions > summary {
     cursor: pointer;

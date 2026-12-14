@@ -125,6 +125,9 @@ const candidats = defineCollection({
         parcours: z.string(),
         // Empty until the programme is published: the page then shows the theme summaries instead.
         propose: z.array(z.string()).max(3).default([]),
+        // Quick-read layer of the page: up to three lines of a few words, condensed from `propose`. When present, the
+        // page leads with them and folds the full presentation below; every figure must appear in `propose` (checked).
+        essentiel: z.array(z.string()).max(3).default([]),
         sources: sourcesList,
       })
       .optional(),

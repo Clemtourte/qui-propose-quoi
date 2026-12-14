@@ -145,6 +145,16 @@ def run_checks(data: dict) -> Report:
             check_sourced(c["en_30_secondes"], f"{where} (en_30_secondes)", data, report, used, demo)
         for i, item in enumerate(c.get("vision") or []):
             check_sourced(item, f"{where} (vision[{i}])", data, report, used, demo)
+        # The quick-read lines only condense the main proposals: each figure they give must be written there.
+        trente = c.get("en_30_secondes") or {}
+        complet = " ".join(str(p) for p in trente.get("propose") or [])
+        for ligne in trente.get("essentiel") or []:
+            if not complet:
+                report.error(f"{where} (essentiel)", "lignes courtes sans propositions principales")
+                break
+            for nombre in re.findall(r"\d+(?:[  ]\d{3})*(?:,\d+)?", str(ligne)):
+                if not re.search(rf"(?<![\d,]){re.escape(nombre)}(?![\d]|,\d)", complet):
+                    report.error(f"{where} (essentiel)", f"chiffre « {nombre} » absent des propositions principales")
 
     for cid, c in data["candidats"].items():
         for tid, absence in (c.get("absences") or {}).items():

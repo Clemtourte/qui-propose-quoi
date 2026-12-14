@@ -205,3 +205,22 @@ def test_etat_chart_value_must_be_written_in_etat_des_lieux(tmp_path):
     errors = errors_for(base)
     assert any("Dépenses 2070 : 15.3 absent" in e for e in errors)
     assert not any("2025" in e for e in errors)
+
+
+def test_quick_read_figures_must_come_from_main_proposals(tmp_path):
+    base = minimal_content(tmp_path)
+    candidat = {
+        "nom": "Dupont",
+        "fiche": "complete",
+        "candidature": {"sources": ["presse-1"]},
+        "en_30_secondes": {
+            "sources": ["presse-1"],
+            "propose": ["Retraite à 65 ans et 250 000 postes en moins."],
+            "essentiel": ["Retraite à 65 ans", "250 000 postes en moins"],
+        },
+    }
+    write(base, "candidats/dupont.yaml", candidat)
+    assert errors_for(base) == []
+    candidat["en_30_secondes"]["essentiel"] = ["Retraite à 64 ans"]
+    write(base, "candidats/dupont.yaml", candidat)
+    assert any("chiffre « 64 » absent" in e for e in errors_for(base))
