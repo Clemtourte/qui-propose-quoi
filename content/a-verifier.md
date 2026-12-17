@@ -3,13 +3,17 @@
 Points incertains ou non documentés. Mettre à jour à chaque passe de recherche.
 
 ## Statut des candidatures (relevé le 19 octobre 2026)
-- **Le Pen** : pourvoi en cassation formé après l'arrêt d'appel du 7 juillet 2026 ; QPC examinées le 16 décembre 2026 (Orange / L'Express, 17 octobre 2026, ouvert et publié dans la section Justice). Suivre la décision. Prévoir l'hypothèse d'un remplacement par Jordan Bardella sans la présumer.
+- **Le Pen** : pourvoi en cassation formé après l'arrêt d'appel du 7 juillet 2026 ; QPC non renvoyées au Conseil constitutionnel le 16 décembre 2026 (France 24 avec AFP, Public Sénat). Examen du pourvoi le 4 mars 2027, décision fin mars ou début avril. Suivre un éventuel retrait du pourvoi (possible jusqu'au 4 mars) et la décision. Communiqué de la Cour de cassation du 16 décembre non ouvert (cité par France 24). Prévoir l'hypothèse d'un remplacement par Jordan Bardella sans la présumer.
 - **Le Pen** : peines d'appel publiées d'après Public Sénat et Le Club des juristes (amende de 100 000 € maintenue selon ce dernier seul) ; à confirmer sur l'arrêt ou le communiqué de la cour d'appel.
 - **Tondelier** : le conseil fédéral du 21 septembre 2026 a renvoyé le choix définitif à un vote des adhérents (10-13 décembre 2026, LCP ne mentionne que le 13). Suivre le résultat.
 - **Philippe** : date exacte de l'entretien au *Point* (septembre 2024) ; ajouter l'entretien original comme source primaire.
 - **Glucksmann** : 66,13 % (Toute l'Europe) contre 66,17 % (agrégateur repere2027.fr). Confirmer par le communiqué officiel de la primaire.
 - **Retailleau** : participation « environ 60 % » (Public Sénat) ; un chiffre de 60,01 % circule, à confirmer par le communiqué LR.
 - **Zemmour** : formulation exacte de l'annonce sur BFMTV divergente selon les sources (« Je serai candidat à l'élection présidentielle » selon LCP ; « Vous avez compris, je serai candidat à la présidentielle » selon un résumé de recherche). Citation non publiée tant que non recoupée.
+
+## Pistes repérées le 17 décembre 2026 (non lues, à vérifier avant publication)
+- **Mélenchon** : Clémentine Autain appelle les militants de L'Après à soutenir sa candidature (LCP, avec AFP) ; vote des militants annoncé jusqu'au 15 décembre, résultat non trouvé.
+- **Lisnard** : meeting à Lyon le 14 décembre (Public Sénat), propositions annoncées à comparer avec sa fiche.
 
 ## Autres candidats déclarés (fiches courtes)
 Repérés via Wikipédia, à confirmer un par un par une source de presse : Arthaud (LO), Batho (Génération écologie), Becht, Bertrand, Bouamrane, Cazeneuve (La Convention), Dupont-Aignan (DLF), Lisnard, Platret, Polony, Roussel (PCF), Ruffin (Debout !).
