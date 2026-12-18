@@ -259,7 +259,7 @@ const syntheses = defineCollection({
     // away. Same compression rule for every candidate; `npm run check` ties each one to a full answer and its figures.
     // Rules: « avec exceptions » when the answer has exceptions; attributions kept (« selon le RN », « selon lui »);
     // separate figures stay separate; hedges and conditions kept (« à terme », « voire », « dans un premier temps »);
-    // no word or figure absent from the full answer; no short value when the full answer is already short.
+    // no word or figure absent from the full answer; no short value when the full answer is already short (70 characters or less, checked).
     courtes: z.record(z.string(), z.string()).default({}),
     date: fuzzyDate,
     sources: sourcesList,

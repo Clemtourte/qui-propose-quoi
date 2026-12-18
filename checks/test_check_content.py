@@ -164,12 +164,21 @@ def synthesis(base: Path, **extra) -> None:
     write(base, "syntheses/dupont/retraites.yaml", data)
 
 
+LONG_ANSWER = "60 ans dans un premier temps, puis 62 ans pour les carrières commencées après 25 ans"
+
+
 def test_short_value_figures_must_come_from_full_answer(tmp_path):
     base = minimal_content(tmp_path)
-    synthesis(base, courtes={"age": "60 puis 62 ans"})
+    synthesis(base, reponses={"age": LONG_ANSWER}, courtes={"age": "60 puis 62 ans"})
     assert errors_for(base) == []
-    synthesis(base, courtes={"age": "61 ans"})
+    synthesis(base, reponses={"age": LONG_ANSWER}, courtes={"age": "61 ans"})
     assert any("chiffre « 61 » de la valeur courte « age » absent" in e for e in errors_for(base))
+
+
+def test_short_value_of_a_short_answer_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    synthesis(base, courtes={"age": "60 puis 62 ans"})
+    assert any("valeur courte « age » inutile" in e for e in errors_for(base))
 
 
 def test_short_value_without_full_answer_is_an_error(tmp_path):

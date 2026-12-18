@@ -116,6 +116,10 @@ def fr_number(value: float) -> str:
     return str(int(value)) if float(value).is_integer() else str(value).replace(".", ",")
 
 
+# A full answer up to this length fits in a table cell: a short value would only repeat it.
+LONGUEUR_SANS_COURTE = 70
+
+
 def chiffres_absents(court: str, complet: str) -> list[str]:
     """Figures written in a condensed text (as typed, e.g. "250 000" or "2,5") that the full text does not contain."""
     return [
@@ -207,6 +211,11 @@ def run_checks(data: dict) -> Report:
             if q not in reponses:
                 report.error(f"syntheses/{eid}", f"valeur courte « {q} » sans réponse complète")
                 continue
+            if len(str(reponses[q])) <= LONGUEUR_SANS_COURTE:
+                report.error(
+                    f"syntheses/{eid}",
+                    f"valeur courte « {q} » inutile : la réponse complète fait au plus {LONGUEUR_SANS_COURTE} caractères",
+                )
             for nombre in chiffres_absents(str(courte), str(reponses[q])):
                 report.error(
                     f"syntheses/{eid}", f"chiffre « {nombre} » de la valeur courte « {q} » absent de la réponse"
