@@ -1,0 +1,19 @@
+candidat: le-pen
+soutien: bardella
+theme: immigration
+declaration:
+  texte: Lorsque vous faites rentrer 500.000 personnes chaque année dans votre pays, [...] naturellement que ça crée des tensions
+  date: '2026-11-10'
+  contexte: Jordan Bardella, président du Rassemblement national, sur BFMTV, à propos de la politique d'immigration de la France
+verificateur: AFP Factuel
+verdict: Un chiffre « issu d'un calcul biaisé »
+resume: >-
+  Jordan Bardella additionne titres de séjour, étudiants, demandes d'asile et mineurs non accompagnés. Les premiers
+  titres de séjour délivrés en 2025 (377 462, dont 116 835 pour des étudiants) et les demandes d'asile (145 270)
+  font un peu plus de 500 000. Mais l'addition compte certaines personnes deux fois, explique François Héran
+  (Collège de France) : les titres d'une année incluent les protections accordées à des demandes d'asile déposées
+  les années précédentes. L'OCDE compte 333 700 immigrés permanents arrivés en 2025, l'Insee 313 000 immigrés arrivés
+  en 2024 avec l'intention de rester au moins un an. Le chiffre a aussi été repris par Bruno Retailleau, Éric
+  Zemmour, Olivier Marleix et Philippe de Villiers, selon l'AFP.
+date_verification: '2026-11-16'
+sources: [afp-factuel-2026-11-16-bardella-500000-immigres]

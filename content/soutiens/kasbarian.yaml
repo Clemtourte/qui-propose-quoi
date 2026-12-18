@@ -1,0 +1,22 @@
+prenom: Guillaume
+nom: Kasbarian
+candidat: lisnard
+role: ancien ministre, député
+ralliement:
+  texte: >-
+    Le 6 décembre 2026, dans une interview au Figaro, ce député du groupe Ensemble pour la République annonce soutenir
+    David Lisnard et quitter Renaissance : « Je vais tirer les conséquences de ce soutien en quittant Renaissance. »
+  date: 2026-12-06
+  sources: [franceinfo-2026-12-06-kasbarian-metzdorf-lisnard]
+fonctions:
+  - intitule: Ministre de la Fonction publique, de la Simplification et de la Transformation de l'action publique
+    debut: 2024-09-21
+    fin: 2024-12
+    sources: [moneyvox-afp-2024-09-22-kasbarian-fonction-publique, publicsenat-2025-01-18-senat-carence-indemnisation]
+  - intitule: Ministre délégué chargé du Logement
+    debut: 2024-02-08
+    fin: 2024-09-21
+    sources: [maireinfo-2024-02-09-gouvernement-attal-complet, moneyvox-afp-2024-09-22-kasbarian-fonction-publique]
+recherche: >-
+  Fonctions nationales exercées depuis 2012, textes portés et mesures appliquées (deux au plus par fonction), polémiques ayant suscité au moins une réaction nommée, affirmations vérifiées par AFP Factuel, Les Décodeurs et franceinfo depuis le 1er janvier 2026, décisions de justice (18 décembre 2026). Député depuis 2017, il a aussi porté comme député la loi dite « anti-squat » de 2023, non détaillée ici
+  (fonction de député, hors du périmètre commun).
