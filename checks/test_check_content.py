@@ -233,3 +233,25 @@ def test_quick_read_figures_must_come_from_main_proposals(tmp_path):
     candidat["en_30_secondes"]["essentiel"] = ["Retraite à 64 ans"]
     write(base, "candidats/dupont.yaml", candidat)
     assert any("chiffre « 64 » absent" in e for e in errors_for(base))
+
+
+def test_supporter_of_another_candidate_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    write(base, "candidats/martin.yaml", {"nom": "Martin", "fiche": "complete", "candidature": {"sources": ["presse-1"]}})
+    write(
+        base,
+        "soutiens/durand.yaml",
+        {"nom": "Durand", "candidat": "martin", "ralliement": {"sources": ["presse-1"]}},
+    )
+    write(
+        base,
+        "entrees/dupont/soutien.yaml",
+        {"candidat": "dupont", "soutien": "durand", "nature": "fait", "sources": ["presse-1"]},
+    )
+    assert any("rattaché à un autre candidat" in e for e in errors_for(base))
+
+
+def test_supporter_without_source_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    write(base, "soutiens/durand.yaml", {"nom": "Durand", "candidat": "dupont", "ralliement": {"sources": []}})
+    assert any("soutiens/durand (ralliement)" in e for e in errors_for(base))

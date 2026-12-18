@@ -20,7 +20,11 @@ import {
   issueJustice,
   typo,
   entryAnchor,
+  formatDate,
 } from '../../lib/data';
+// « depuis mai 2024 » or « février 2024 – septembre 2024 », from fuzzy dates.
+const formatPeriode = (debut: string, fin?: string) =>
+  fin ? `${formatDate(debut)} – ${formatDate(fin)}` : `depuis ${formatDate(debut)}`;
 
 export async function getStaticPaths() {
   const candidats = await getCandidats();
@@ -35,7 +39,9 @@ const vision = visible(c.vision);
 const themes = await getThemes();
 const themeById = new Map(themes.map((t) => [t.id, { id: t.id, titre: t.data.titre }]));
 
-const entrees = await getCollection('entrees', ({ data }) => data.candidat.id === id);
+const toutesEntrees = await getCollection('entrees', ({ data }) => data.candidat.id === id);
+// Entries about a leading supporter are shown in that person's block only, never in the candidate's own sections.
+const entrees = toutesEntrees.filter((e) => !e.data.soutien);
 const byRubrique = (r: string) =>
   entrees.filter((e) => e.data.rubrique === r).sort((a, b) => b.data.date.localeCompare(a.data.date));
 
@@ -63,9 +69,22 @@ const soutiens = byRubrique('soutien_adversaire');
 const avis = (await getCollection('avis', ({ data }) => data.candidats.some((x) => x.id === id))).sort((a, b) =>
   b.data.date.localeCompare(a.data.date),
 );
-const verifications = (await getCollection('verifications', ({ data }) => data.candidat.id === id)).sort((a, b) =>
+const toutesVerifications = (await getCollection('verifications', ({ data }) => data.candidat.id === id)).sort((a, b) =>
   b.data.declaration.date.localeCompare(a.data.declaration.date),
 );
+const verifications = toutesVerifications.filter((v) => !v.data.soutien);
+
+// Leading supporters (alphabetical, like candidates), each with their own record, statements and checked claims.
+const soutiensPremierPlan = (await getCollection('soutiens', ({ data }) => data.candidat.id === id))
+  .sort((a, b) => a.data.nom.localeCompare(b.data.nom, 'fr'))
+  .map((s) => ({
+    s,
+    entrees: toutesEntrees
+      .filter((e) => e.data.soutien?.id === s.id)
+      .sort((a, b) => b.data.date.localeCompare(a.data.date)),
+    verifications: toutesVerifications.filter((v) => v.data.soutien?.id === s.id),
+  }));
+const nbSoutiens = soutiensPremierPlan.length;
 // Most recent step first, so ongoing cases come before old ones.
 const lastStep = (j: { data: { etapes: { date: string }[] } }) =>
   j.data.etapes.map((e) => e.date).sort().at(-1) ?? '';
@@ -96,21 +115,22 @@ const sources = await collectSources([
   c.en_30_secondes,
   ...(showSyntheses ? syntheses.map((x) => x.s.data) : []),
   ...vision,
-  ...entrees.map((e) => e.data),
+  ...toutesEntrees.map((e) => e.data),
   ...avis.map((a) => a.data),
-  ...verifications.map((v) => v.data),
+  ...toutesVerifications.map((v) => v.data),
+  ...soutiensPremierPlan.flatMap(({ s }) => [s.data.ralliement, ...s.data.fonctions]),
   ...justice.map((j) => j.data),
 ]);
 
 const r = c.recherches;
-const itemProps = (e: (typeof entrees)[number]) => ({
+const itemProps = (e: (typeof toutesEntrees)[number]) => ({
   ...e.data,
   id: entryAnchor(e.id),
   theme: e.data.theme ? themeById.get(e.data.theme.id) : undefined,
 });
 
 // Institution opinions are hidden while empty (decision of 29 Oct. 2026); later sections are renumbered.
-const ordreSections = ['vision', 'programme', ...(avis.length ? ['avis'] : []), 'bilan', 'verifications', 'justice', 'discriminations', 'participation', 'declarations', 'soutiens'];
+const ordreSections = ['vision', 'programme', ...(avis.length ? ['avis'] : []), 'bilan', 'verifications', 'justice', 'discriminations', 'participation', 'declarations', 'entourage', 'soutiens'];
 const numero = (s: string) => ordreSections.indexOf(s) + 2;
 ---
 
@@ -340,6 +360,46 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
         {declarations.map((e) => <Item {...itemProps(e)} />)}
       </Section>
 
+      <Section
+        id="entourage"
+        numero={numero('entourage')}
+        titre="Ses soutiens de premier plan : bilans et propos"
+        count={nbSoutiens}
+        recherche={r.entourage}
+      >
+        <p class="intro-entourage">
+          Personnes qui soutiennent publiquement le candidat et qui ont exercé une fonction nationale depuis 2012 (ministre,
+          chef de parti, président de groupe parlementaire) ou ont un rôle officiel dans sa campagne. Leur bilan et leurs
+          propos sont les leurs, pas ceux du candidat.
+        </p>
+        {
+          soutiensPremierPlan.map(({ s, entrees: es, verifications: vs }) => (
+            <section class="personne" id={`soutien-${s.id}`}>
+              <h3>
+                {s.data.prenom} {s.data.nom}
+                <span class="role"> · {s.data.role}</span>
+              </h3>
+              <p class="ralliement">
+                <NatureTag nature="fait" /> {typo(s.data.ralliement.texte)} <SourceRefs sources={s.data.ralliement.sources} />
+              </p>
+              {s.data.fonctions.length > 0 && (
+                <ul class="fonctions">
+                  {s.data.fonctions.map((f) => (
+                    <li>
+                      {typo(f.intitule)} ({formatPeriode(f.debut, f.fin)}) <SourceRefs sources={f.sources} />
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {es.map((e) => <Item {...itemProps(e)} />)}
+              {vs.map((v) => <VerifCard verification={v} />)}
+              {es.length === 0 && vs.length === 0 && <p class="nd small">Aucun bilan ni propos retenu à ce stade.</p>}
+              <p class="cherche small"><strong>Ce qui a été cherché :</strong> {s.data.recherche}</p>
+            </section>
+          ))
+        }
+      </Section>
+
       <Section id="soutiens" numero={numero('soutiens')} titre="Ce qu'en disent soutiens et adversaires" count={soutiens.length} recherche={r.soutiens}>
         {soutiens.map((e) => <Item {...itemProps(e)} />)}
       </Section>
@@ -350,6 +410,35 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
 </Base>
 
 <style>
+  .intro-entourage {
+    color: var(--muted);
+    max-width: var(--measure);
+  }
+  .personne {
+    border-left: 3px solid var(--line);
+    padding-left: 1rem;
+    margin: 1.5rem 0;
+  }
+  .personne h3 {
+    margin: 0 0 0.4rem;
+    font-size: 1.15rem;
+  }
+  .personne .role {
+    font-weight: 400;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .fonctions {
+    margin: 0.4rem 0 0.8rem;
+    padding-left: 1.2rem;
+    font-size: 0.92rem;
+  }
+  .personne .small {
+    font-size: 0.85rem;
+  }
+  .personne .cherche {
+    color: var(--muted);
+  }
   .hero {
     margin-bottom: 1.5rem;
   }

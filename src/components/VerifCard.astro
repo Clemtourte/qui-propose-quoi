@@ -12,6 +12,10 @@ interface Props {
 const { verification, showCandidat = false } = Astro.props;
 const v = verification.data;
 const candidat = showCandidat ? await getEntry(v.candidat) : undefined;
+// On theme pages, a statement by a supporter is labelled with that person's name, never shown as the candidate's own
+// (on the candidate page it sits in the supporter's own block).
+const soutien = v.soutien ? await getEntry(v.soutien) : undefined;
+const deCandidat = (prenom: string, nom: string) => (/^[AEIOUÉÈH]/i.test(prenom) ? `d'${prenom} ${nom}` : `de ${prenom} ${nom}`);
 // French contraction of « de » before the checker's name: « des Décodeurs », « du Monde », « d'AFP Factuel ».
 const deVerificateur = (nom: string) =>
   nom.startsWith('Les ') ? `des ${nom.slice(4)}`
@@ -22,12 +26,19 @@ const deVerificateur = (nom: string) =>
 
 <article class="card">
   {
-    candidat && (
+    soutien && candidat ? (
       <p class="qui">
-        <a href={`/candidats/${candidat.id}/`}>
-          {candidat.data.prenom} {candidat.data.nom}
-        </a>
+        {soutien.data.prenom} {soutien.data.nom}, {soutien.data.role}, soutien{' '}
+        <a href={`/candidats/${candidat.id}/`}>{deCandidat(candidat.data.prenom, candidat.data.nom)}</a>
       </p>
+    ) : (
+      candidat && (
+        <p class="qui">
+          <a href={`/candidats/${candidat.id}/`}>
+            {candidat.data.prenom} {candidat.data.nom}
+          </a>
+        </p>
+      )
     )
   }
   <blockquote>« {v.declaration.texte} »</blockquote>

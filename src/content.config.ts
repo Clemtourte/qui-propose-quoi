@@ -207,12 +207,37 @@ const institutions = defineCollection({
   }),
 });
 
+// A leading supporter of a candidate. Rule, same for all: national function held since 2012 (minister, party leader,
+// president of a parliamentary group) or official role in the campaign (spokesperson, campaign director). Their own
+// record, statements and checked claims are entries carrying `soutien`, shown in a block of their own on the candidate
+// page, never mixed with the candidate's. Someone who changes camp gets a new dated record, not an overwrite.
+const soutiens = defineCollection({
+  loader: yaml('./content/soutiens'),
+  schema: z.object({
+    prenom: z.string(),
+    nom: z.string(),
+    candidat: reference('candidats'),
+    // Why the person falls under the rule, in a few words (« ancien Premier ministre », « porte-parole de campagne »).
+    role: z.string(),
+    // When and how the support was given.
+    ralliement: z.object({ texte: z.string(), date: fuzzyDate, sources: sourcesList }),
+    // National functions since 2012, most recent first.
+    fonctions: z
+      .array(z.object({ intitule: z.string(), debut: fuzzyDate, fin: fuzzyDate.optional(), sources: sourcesList }))
+      .default([]),
+    // What was searched for this person, shown under the block (same scope for every supporter).
+    recherche: z.string(),
+  }),
+});
+
 // The base unit: one candidate x one theme x one measure, statement, record item...
 const entrees = defineCollection({
   loader: yaml('./content/entrees'),
   schema: z
     .object({
       candidat: reference('candidats'),
+      // Set when the entry is about one of the candidate's leading supporters, not the candidate.
+      soutien: reference('soutiens').optional(),
       theme: reference('themes').optional(),
       rubrique: z.enum(['mesure', 'bilan', 'promesse', 'participation', 'declaration', 'soutien_adversaire', 'discriminations']),
       // Also listed (as a link) under "Place laissée à la population" on the candidate page.
@@ -283,6 +308,8 @@ const verifications = defineCollection({
   loader: yaml('./content/verifications'),
   schema: z.object({
     candidat: reference('candidats'),
+    // Set when the checked statement was made by one of the candidate's leading supporters.
+    soutien: reference('soutiens').optional(),
     theme: reference('themes').optional(),
     declaration: quote,
     verificateur: z.string(),
@@ -338,4 +365,5 @@ export const collections = {
   avis,
   verifications,
   justice,
+  soutiens,
 };

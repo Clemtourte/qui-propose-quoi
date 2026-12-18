@@ -184,7 +184,8 @@ export async function getThemeData(theme: CollectionEntry<'themes'>) {
   const onTheme = (d: { theme?: { id: string }; candidat: { id: string } }) =>
     d.theme?.id === theme.id && ids.has(d.candidat.id);
 
-  const entrees = await getCollection('entrees', ({ data }) => onTheme(data));
+  // Entries about a supporter stay on the candidate page, in the supporters' block.
+  const entrees = await getCollection('entrees', ({ data }) => onTheme(data) && !data.soutien);
   const syntheses = await getCollection('syntheses', ({ data }) => onTheme(data));
   const avis = (
     await getCollection('avis', ({ data }) => data.theme?.id === theme.id && data.candidats.some((c) => ids.has(c.id)))

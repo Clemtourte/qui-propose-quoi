@@ -36,6 +36,7 @@ COLLECTIONS = (
     "avis",
     "verifications",
     "justice",
+    "soutiens",
 )
 
 
@@ -198,6 +199,19 @@ def run_checks(data: dict) -> Report:
             check_ref("candidats", e.get("candidat"), where, data, report)
             check_ref("themes", e.get("theme"), where, data, report)
             check_sourced(e, where, data, report, used, e.get("candidat") in demos)
+            # A supporter's record is shown on the page of the candidate they support, never on another's.
+            if e.get("soutien"):
+                check_ref("soutiens", e["soutien"], where, data, report)
+                soutien = data["soutiens"].get(e["soutien"])
+                if soutien and soutien.get("candidat") != e.get("candidat"):
+                    report.error(where, f"soutien « {e['soutien']} » rattaché à un autre candidat")
+
+    for sid, s in data["soutiens"].items():
+        where, demo = f"soutiens/{sid}", s.get("candidat") in demos
+        check_ref("candidats", s.get("candidat"), where, data, report)
+        check_sourced(s.get("ralliement") or {}, f"{where} (ralliement)", data, report, used, demo)
+        for i, fonction in enumerate(s.get("fonctions") or []):
+            check_sourced(fonction, f"{where} (fonctions[{i}])", data, report, used, demo)
 
     for eid, s in data["syntheses"].items():
         theme = data["themes"].get(s.get("theme"), {})
