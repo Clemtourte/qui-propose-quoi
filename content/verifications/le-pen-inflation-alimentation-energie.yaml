@@ -1,0 +1,11 @@
+candidat: le-pen
+theme: social
+declaration:
+  texte: "L'inflation, elle a été de 33 % sur l'alimentation dans les dix dernières années et de 62 % sur l'énergie."
+  date: '2026-11-16'
+  contexte: "Débat sur la précarité sur LCI"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Vrai »"
+resume: "Selon l'Insee, les prix de l'alimentation ont augmenté de 35 % et ceux de l'énergie de 60 % entre 2015 et le premier semestre 2026."
+date_verification: '2026-11-17'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

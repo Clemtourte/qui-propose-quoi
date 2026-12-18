@@ -1,0 +1,11 @@
+candidat: le-pen
+theme: fiscalite-budget
+declaration:
+  texte: "Nous sommes les seuls à avoir demandé, le 5 novembre, à ce qu'il réunisse le Congrès précisément pour faire voter une règle d'or. Maintenant"
+  date: '2026-11-22'
+  contexte: "Entretien sur France 2 et France Inter"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "Jordan Bardella a bien demandé le 5 novembre 2026 un vote rapide d'une règle d'or budgétaire. Attal, Philippe et Retailleau y sont favorables dans leur programme sans avoir exigé un vote immédiat. Les Décodeurs relèvent un revirement : en 2012, Marine Le Pen rejetait ce type de règle."
+date_verification: '2026-11-23'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

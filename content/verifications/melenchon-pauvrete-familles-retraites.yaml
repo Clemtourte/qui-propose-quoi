@@ -1,0 +1,11 @@
+candidat: melenchon
+theme: social
+declaration:
+  texte: "Une maman solo sur trois est pauvre, un jeune de moins de 30 ans est pauvre, un retraité sur dix est pauvre."
+  date: '2026-11-16'
+  contexte: "Débat sur la précarité sur LCI"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "Selon l'Insee, 34 % des familles monoparentales sont sous le seuil de pauvreté, et environ un retraité sur dix ; près d'un jeune de 18 à 29 ans sur cinq l'est aussi (18,6 %). Le taux de pauvreté des retraités reste inférieur à celui de la population (15,4 %)."
+date_verification: '2026-11-17'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

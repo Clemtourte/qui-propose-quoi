@@ -1,0 +1,10 @@
+candidat: glucksmann
+declaration:
+  texte: "L'Empire ottoman a refusé l'adoption de l'imprimerie. Le résultat, c'est qu'une civilisation florissante s'est effondrée et a été dépecée."
+  date: '2026-12-04'
+  contexte: "Débat sur l'intelligence artificielle sur BFM-TV"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Faux »"
+resume: "L'imprimerie ne s'est généralisée dans le monde arabe qu'au XIXe siècle, mais aucune trace d'une interdiction par les sultans n'a été retrouvée, et la chute de l'Empire en 1922 a des causes multiples, selon les historiens cités."
+date_verification: '2026-12-07'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

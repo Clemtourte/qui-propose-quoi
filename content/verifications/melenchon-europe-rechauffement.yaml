@@ -1,0 +1,11 @@
+candidat: melenchon
+theme: ecologie-energie
+declaration:
+  texte: "Le continent se réchauffe plus vite que les autres parties du monde [et] la mer Méditerranée se réchauffe plus vite que les autres mers du monde."
+  date: '2026-07-02'
+  contexte: "Conférence de presse, à propos des canicules"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "Selon le rapport 2025 de Copernicus et de l'Organisation météorologique mondiale, l'Europe s'est réchauffée deux fois plus vite que la moyenne mondiale depuis 1980, et la Méditerranée 20 % plus vite que la moyenne."
+date_verification: '2026-09-29'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

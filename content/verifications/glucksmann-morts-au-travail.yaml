@@ -1,0 +1,11 @@
+candidat: glucksmann
+theme: social
+declaration:
+  texte: "La France est le leader européen des morts au travail"
+  date: '2026-09-23'
+  contexte: "Débat de la primaire de la gauche"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "Selon Eurostat (2024), la France a le taux d'accidents du travail mortels le plus élevé de l'Union : 3,61 pour 100 000 emplois, contre 1,65 en moyenne. Eurostat signale une réserve : le système français compte aussi des décès survenus au travail sans que le travail en soit la cause principale."
+date_verification: '2026-09-23'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

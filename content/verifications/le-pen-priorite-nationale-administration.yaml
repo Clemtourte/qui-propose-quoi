@@ -1,0 +1,11 @@
+candidat: le-pen
+theme: immigration
+declaration:
+  texte: "Dans l'administration française, ce sont des Français qui sont embauchés"
+  date: '2026-09-16'
+  contexte: "Sur LCI, à propos de la « priorité nationale »"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Trompeur »"
+resume: "Seuls les emplois dits de souveraineté (police, diplomatie, défense…) sont réservés aux Français : il s'agit d'une exclusion, pas d'une priorité. Les autres postes de fonctionnaire sont ouverts aux Européens ; les étrangers non européens en restent exclus sauf exceptions, comme les enseignants-chercheurs ou les médecins hospitaliers."
+date_verification: '2026-11-05'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

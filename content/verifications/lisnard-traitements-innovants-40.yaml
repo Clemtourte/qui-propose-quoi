@@ -1,0 +1,11 @@
+candidat: lisnard
+theme: sante
+declaration:
+  texte: "Aujourd'hui, 40 % des traitements innovants ne viennent plus sur le marché français parce que notre système est obsolète"
+  date: '2026-12-10'
+  contexte: "Sur France 2"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Contestable »"
+resume: "Le chiffre vient d'un rapport de la fédération européenne de l'industrie pharmaceutique (EFPIA) : 60 % des 168 médicaments étudiés sont accessibles en France, contre 46 % en moyenne dans l'Union, mais 93 % en Allemagne. L'Assurance maladie critique la méthode, qui compte des médicaments pas forcément innovants."
+date_verification: '2026-12-11'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

@@ -1,0 +1,11 @@
+candidat: attal
+theme: social
+declaration:
+  texte: "Le problème qu'on a en France, c'est moins le niveau du smic, qui est plutôt supérieur à la plupart de nos voisins"
+  date: '2026-11-02'
+  contexte: "Entretien sur TF1"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "Selon Eurostat (juillet 2026), le smic est le sixième de l'Union, en valeur comme en pouvoir d'achat : loin derrière le Luxembourg, l'Irlande ou l'Allemagne, mais devant l'Espagne ou le Portugal. Ces comparaisons ne tiennent pas compte du temps de travail."
+date_verification: '2026-12-01'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

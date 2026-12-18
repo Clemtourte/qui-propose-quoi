@@ -1,0 +1,11 @@
+candidat: glucksmann
+theme: education
+declaration:
+  texte: "La France (…) est aujourd'hui l'école qui reproduit le plus les inégalités sociales dans toute l'Union européenne"
+  date: '2026-10-01'
+  contexte: "Deuxième débat de la primaire de la gauche, sur France 2"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "L'enquête PISA classe la France parmi les pays de l'OCDE où l'origine sociale pèse le plus sur les résultats scolaires, sans qu'elle soit la dernière ; l'écart entre élèves favorisés et défavorisés dépasse encore 90 points."
+date_verification: '2026-11-01'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

@@ -1,0 +1,11 @@
+candidat: le-pen
+theme: immigration
+declaration:
+  texte: "Il y a probablement près d'un million et demi de clandestins en France"
+  date: '2026-09-16'
+  contexte: "Sur LCI"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Non étayé »"
+resume: "Le ministère de l'intérieur n'a pas de chiffrage des étrangers en situation irrégulière. Les estimations partent souvent des bénéficiaires de l'aide médicale de l'État (465 000 en 2024), en retirant les mineurs et en ajoutant ceux qui n'y recourent pas, sans approcher le chiffre avancé."
+date_verification: '2026-11-04'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

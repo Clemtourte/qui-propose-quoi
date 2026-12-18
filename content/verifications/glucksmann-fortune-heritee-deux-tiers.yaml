@@ -1,0 +1,11 @@
+candidat: glucksmann
+theme: fiscalite-budget
+declaration:
+  texte: "Il y a 50 ans, les deux tiers de la fortune des Français, c'était le produit de leur travail et seulement un tiers le produit de leur héritage. Désormais, c'est l'exact inverse."
+  date: '2026-09-21'
+  contexte: "Entretien sur franceinfo"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "Selon une étude du Conseil d'analyse économique (2021), fondée notamment sur les travaux de Thomas Piketty, le patrimoine hérité représente environ 60 % du patrimoine total, contre 35 % dans les années 1970."
+date_verification: '2026-12-11'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

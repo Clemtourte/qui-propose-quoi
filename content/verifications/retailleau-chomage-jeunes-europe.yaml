@@ -1,0 +1,16 @@
+candidat: retailleau
+theme: social
+declaration:
+  texte: Il faut se réveiller, on est le pays européen où les jeunes sont les plus concernés par le chômage
+  date: '2026-11-19'
+  contexte: Grand oral de l'égalité des chances organisé par la fondation Break Poverty
+verificateur: AFP Factuel
+verdict: "« L'affirmation est exagérée »"
+resume: >-
+  En juin 2026, selon Eurostat, le taux de chômage des moins de 25 ans était de 21,4 % en France, au-dessus de la
+  moyenne de l'Union européenne (15,7 %) : la France est dans le premier tiers du classement, mais loin de la tête.
+  Elle fait mieux que l'Espagne (23,4 %), l'Estonie (24,1 %), la Suède (25,6 %) et la Roumanie (30,8 %). L'Insee
+  relève une insertion des jeunes moins favorable qu'en moyenne européenne (13 % de jeunes de 15 à 29 ans ni en
+  emploi, ni en études, ni en formation en 2024, contre 11 %), en partie à cause d'un chômage général plus élevé.
+date_verification: '2026-11-20'
+sources: [afp-factuel-2026-11-20-retailleau-chomage-jeunes]

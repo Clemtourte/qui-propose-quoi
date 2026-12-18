@@ -1,0 +1,16 @@
+candidat: philippe
+theme: securite-justice
+declaration:
+  texte: Nous avons des procédures qui sont trop lentes, beaucoup plus lentes qu'ailleurs. Pas simplement en matière pénale. En matière civile, en matière commerciale, en matière familiale
+  date: '2026-11-12'
+  contexte: Journée « Nos services publics » de franceinfo, 12 novembre 2026
+verificateur: franceinfo (Vrai ou faux)
+verdict: « en effet », à mettre « en perspective »
+resume: >-
+  Selon la Commission européenne pour l'efficacité de la justice (Cepej), les délais français dépassent la médiane
+  européenne en matière civile, administrative et pénale : un an pour un procès en appel au pénal, trois fois la
+  médiane. Les tribunaux français ont aussi moins de magistrats : chaque procureur reçoit près de 2 030 affaires par an,
+  contre 430 en moyenne en Europe.
+date_verification: '2026-11-13'
+sources:
+- franceinfo-2026-11-13-vof-nos-services-publics

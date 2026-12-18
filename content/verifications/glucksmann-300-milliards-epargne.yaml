@@ -1,0 +1,11 @@
+candidat: glucksmann
+theme: europe-defense
+declaration:
+  texte: "300 milliards d'épargne européenne partent chaque année aux Etats-Unis"
+  date: '2026-12-04'
+  contexte: "Débat sur l'intelligence artificielle sur BFM-TV"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "Le chiffre vient du rapport d'Enrico Letta (2024), repris par la Banque de France et la Commission. C'est un ordre de grandeur : l'excédent d'épargne de l'Union, qui sort vers l'étranger, oscille entre 250 et 400 milliards d'euros par an."
+date_verification: '2026-12-07'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

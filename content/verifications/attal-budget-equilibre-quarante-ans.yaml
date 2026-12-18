@@ -1,0 +1,11 @@
+candidat: attal
+theme: fiscalite-budget
+declaration:
+  texte: "Notre pays n'a pas voté de budget à l'équilibre depuis quarante ans"
+  date: '2026-09-20'
+  contexte: "Émission « Franc-jeu » sur France Inter"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Vrai »"
+resume: "Le dernier budget à l'équilibre remonte à 1974 (excédent de 0,1 % du PIB) ; depuis, le déficit a le plus souvent dépassé 3 %."
+date_verification: '2026-11-05'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

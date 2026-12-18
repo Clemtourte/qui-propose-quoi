@@ -1,0 +1,11 @@
+candidat: melenchon
+theme: fiscalite-budget
+declaration:
+  texte: "[La France] est le pays record du monde pour ce qui est de l'épargne"
+  date: '2026-11-12'
+  contexte: "Grand oral sur les services publics, sur franceinfo"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Exagéré »"
+resume: "Selon Eurostat, six pays de l'Union font mieux en 2025, dont l'Irlande (19,9 % contre 17,4 % pour la France). Les comparaisons de taux d'épargne restent délicates, car elles dépendent des systèmes de retraite et de protection sociale."
+date_verification: '2026-11-12'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

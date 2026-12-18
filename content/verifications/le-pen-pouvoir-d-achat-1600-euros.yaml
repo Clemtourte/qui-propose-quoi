@@ -1,0 +1,11 @@
+candidat: le-pen
+theme: social
+declaration:
+  texte: "D'après l'Institut français d'économie, une famille de deux adultes et deux enfants a perdu 1600 euros de pouvoir d'achat en deux ans."
+  date: '2026-10-06'
+  contexte: "Conférence de presse du RN"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Exagéré »"
+resume: "La baisse du pouvoir d'achat est réelle, mais l'Institut français d'économie l'estime, dans un calcul fait pour Le Monde, à 1 200 euros depuis 2024 pour une famille de deux adultes et deux enfants, et à 600 euros pour un adulte seul."
+date_verification: '2026-12-11'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

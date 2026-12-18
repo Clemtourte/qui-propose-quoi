@@ -1,0 +1,11 @@
+candidat: lisnard
+theme: immigration
+declaration:
+  texte: "En 2025, ç'a été un record, on a délivré en France (…) presque 400 000 titres de séjour (…), dont seulement 17 % étaient des titres de séjour de travail. (…) C'est presque deux fois la Corse"
+  date: '2026-09-25'
+  contexte: "Meeting à Benfeld (Bas-Rhin)"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Approximatif »"
+resume: "Le record des quinze dernières années date de 2021 (383 000 titres), gonflé par les Britanniques après le Brexit ; hors cette année, 2025 est bien un record (377 000, chiffres provisoires). La part des titres pour motif économique est de 13,5 %, et non 17 %. Et la Corse compte 360 000 habitants : c'est environ une fois, pas deux."
+date_verification: '2026-11-05'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

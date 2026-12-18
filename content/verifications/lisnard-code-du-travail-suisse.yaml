@@ -1,0 +1,18 @@
+candidat: lisnard
+theme: social
+declaration:
+  texte: Pourquoi on a plus de 4 000 pages de Code du Travail ? Pourquoi en Suisse il y a moins de 100 pages ?
+  date: '2026-12'
+  contexte: Podcast Legend, début décembre 2026, à l'appui de sa proposition d'un contrat de travail unique remplaçant le CDI et le CDD
+verificateur: franceinfo (Vrai ou faux)
+verdict: la comparaison avec un présumé Code du travail suisse « est trompeuse »
+resume: >-
+  Les 4 000 pages correspondent à l'édition annotée des éditions Dalloz, destinée aux avocats et aux juges, avec
+  environ 20 000 annotations (jurisprudence, arrêtés, textes européens). Les seuls articles législatifs et
+  réglementaires (plus de 11 000 articles) occupent entre 1 700 et 3 000 pages selon la mise en page. La Suisse n'a
+  pas de code unique : le droit du travail y est réparti entre plusieurs lois fédérales et ordonnances. franceinfo
+  retient qu'il est vrai que le code français est très détaillé et, selon plusieurs spécialistes, que la loi suisse
+  est plus sobre et laisse davantage d'interprétation aux juges.
+date_verification: '2026-12-15'
+sources:
+- franceinfo-2026-12-15-vof-lisnard-code-travail

@@ -1,0 +1,11 @@
+candidat: le-pen
+theme: fiscalite-budget
+declaration:
+  texte: "Chaque fois que vous [Gabriel Attal] avez fait des économies, c'était en réalité des impositions."
+  date: '2026-11-16'
+  contexte: "Débat sur la précarité sur LCI, face à Gabriel Attal"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Faux »"
+resume: "Premier ministre de janvier à septembre 2024, Gabriel Attal a gelé et réduit des dépenses de l'État, et s'est engagé à ne pas augmenter les impôts ; c'est son successeur Michel Barnier qui a ensuite décidé des hausses."
+date_verification: '2026-11-17'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

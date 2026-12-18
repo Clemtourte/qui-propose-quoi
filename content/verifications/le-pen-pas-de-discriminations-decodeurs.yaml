@@ -1,0 +1,11 @@
+candidat: le-pen
+theme: immigration
+declaration:
+  texte: "Non, il n'y a pas de discrimination en France."
+  date: '2026-11-08'
+  contexte: "Émission « 60 Minutes » de la chaîne américaine CBS"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Faux »"
+resume: "Selon le baromètre du Défenseur des droits (2025), plus de neuf personnes sur dix estiment qu'il existe des discriminations à l'embauche, l'origine perçue en étant le premier motif. Les tests par candidatures fictives confirment un désavantage pour les noms d'origine étrangère, en particulier maghrébine."
+date_verification: '2026-11-09'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

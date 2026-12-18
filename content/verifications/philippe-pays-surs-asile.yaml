@@ -1,0 +1,11 @@
+candidat: philippe
+theme: immigration
+declaration:
+  texte: "Savez-vous combien il y a de pays sûrs [pour la] France (…) ? Très peu. Trois, je crois. Et je crois qu'il y en a sept au niveau européen."
+  date: '2026-10-08'
+  contexte: "Sur France 2"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Faux »"
+resume: "Depuis juin 2026, l'Union a une liste commune de 15 pays d'origine sûrs (sept désignés explicitement, plus huit pays candidats à l'adhésion), à laquelle la France en ajoute quatre : 19 pays au total pour les autorités françaises."
+date_verification: '2026-11-12'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

@@ -1,0 +1,11 @@
+candidat: retailleau
+theme: immigration
+declaration:
+  texte: "Le chômage touche quasiment deux fois plus les étrangers que les nationaux."
+  date: '2026-09-08'
+  contexte: "Sur CNews"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Approximatif »"
+resume: "Il n'existe pas de chiffre récent et fiable sur le chômage des étrangers ; les derniers chiffres de l'Insee retrouvés (2017) donnent bien plus du double de celui des Français. Pour les immigrés, mieux suivis, l'écart est un peu moindre en 2025 : 12,5 % contre 7,1 % pour les non-immigrés."
+date_verification: '2026-11-11'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

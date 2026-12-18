@@ -1,0 +1,11 @@
+candidat: attal
+theme: securite-justice
+declaration:
+  texte: "Si on a pu commander ces Canadair nouveaux quand j'étais premier ministre (…) c'est parce que des moyens ont été débloqués dans la [loi de programmation du ministère de l'intérieur] (…) LFI a voté contre cette loi"
+  date: '2026-07-15'
+  contexte: "Sur BFM-TV"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Trompeur »"
+resume: "LFI a bien voté contre cette loi de 2022, comme les écologistes et les communistes. Mais le texte ne mentionnait pas les hélicoptères et allait bien au-delà de la sécurité civile ; LFI s'opposait surtout à d'autres mesures, comme l'extension des amendes forfaitaires délictuelles."
+date_verification: '2026-09-29'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

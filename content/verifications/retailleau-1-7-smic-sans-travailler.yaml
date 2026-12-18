@@ -1,0 +1,11 @@
+candidat: retailleau
+theme: social
+declaration:
+  texte: "Le montant total des aides qu'ils perçoivent n'est pas négligeable : 1,7 smic, soit pratiquement l'équivalent des revenus du travail de leurs voisins de palier"
+  date: '2026-01-07'
+  contexte: "Tribune dans L'Opinion, à propos d'un couple sans emploi avec deux enfants"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt faux »"
+resume: "Le calcul ajoute des aides qui ne dépendent pas de l'activité, comme les allocations familiales ou les tarifs sociaux de cantine et de transport. Selon un document de travail de l'OFCE (2025), travailler, même au smic, rapporte toujours plus que le RSA et les aides, quelle que soit la composition du foyer."
+date_verification: '2026-01-08'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

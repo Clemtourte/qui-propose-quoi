@@ -1,0 +1,17 @@
+candidat: retailleau
+theme: securite-justice
+declaration:
+  texte: On fait des peines très longues parce qu'on les prononce tard. Quand il y a un crime, la moyenne c'est je crois 11 mois
+  date: '2026-11-12'
+  contexte: Journée « Nos services publics » de franceinfo, 12 novembre 2026
+verificateur: franceinfo (Vrai ou faux)
+verdict: chiffre exact, mais « le candidat Les Républicains se trompe sur son interprétation »
+resume: >-
+  La durée moyenne des peines de prison est passée de sept ou huit mois (2004-2016) à 11 mois en 2024 (ministère de la
+  Justice). Selon la Cour des comptes, citée par franceinfo, cet allongement ne tient pas à un retard des jugements :
+  des juges prononcent des peines plus longues pour qu'elles ne soient pas aménageables. Les peines sont aussi plus
+  souvent exécutées dès le procès (57 % en 2024 contre 33 % en 2020) ; franceinfo conclut que la justice est devenue
+  plus sévère ces dernières années.
+date_verification: '2026-11-13'
+sources:
+- franceinfo-2026-11-13-vof-nos-services-publics

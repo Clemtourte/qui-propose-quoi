@@ -1,0 +1,11 @@
+candidat: retailleau
+theme: fiscalite-budget
+declaration:
+  texte: "Encore plus d'impôts, ce n'est pas ce qui permettra de faire reculer la pauvreté. La preuve, on n'a jamais eu autant d'impôts en France."
+  date: '2026-11-16'
+  contexte: "Débat sur la précarité sur LCI"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Trompeur »"
+resume: "La France a bien le taux de prélèvements obligatoires le plus élevé de l'Union (46 % du PIB en 2025, selon Eurostat) et la pauvreté y augmente depuis le milieu des années 2000. Mais ce taux a globalement baissé de 2016 à 2024 avant de remonter en 2025 : on ne peut donc pas en conclure que les hausses d'impôts n'ont pas freiné la pauvreté."
+date_verification: '2026-11-17'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

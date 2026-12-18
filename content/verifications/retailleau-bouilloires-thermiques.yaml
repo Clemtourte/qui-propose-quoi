@@ -1,0 +1,11 @@
+candidat: retailleau
+theme: ecologie-energie
+declaration:
+  texte: "40 % de ceux classés A ou B sont des bouilloires thermiques"
+  date: '2026-08-09'
+  contexte: "Entretien à La Tribune Dimanche, à propos de la rénovation des logements"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "Le diagnostic de performance énergétique ne mesure que le confort d'hiver. Une étude du cabinet Pouget Consultants pour le syndicat IGNES (juin 2026) estime qu'un tiers des logements classés A ou B sont des bouilloires thermiques en été."
+date_verification: '2026-09-29'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

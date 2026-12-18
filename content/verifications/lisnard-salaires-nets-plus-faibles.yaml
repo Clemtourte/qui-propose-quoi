@@ -1,0 +1,11 @@
+candidat: lisnard
+theme: social
+declaration:
+  texte: "Permettre notamment aux salariés les plus modestes aujourd'hui de ne plus avoir les salaires nets les plus faibles d'Union européenne"
+  date: '2026-12-10'
+  contexte: "Sur France 2"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Faux »"
+resume: "Selon Eurostat, quel que soit le mode de comparaison, la France n'est pas dernière : en juillet 2026, son salaire minimum était le sixième de l'Union, devant l'Espagne et le Portugal. Les données de niveau de vie placent aussi la France parmi les pays au niveau de vie élevé, avec un taux de pauvreté de 16 %."
+date_verification: '2026-12-11'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

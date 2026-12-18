@@ -1,0 +1,11 @@
+candidat: melenchon
+theme: fiscalite-budget
+declaration:
+  texte: "Aujourd'hui, 37 % des gens n'ont aucun héritage, donc ils ne sont pas concernés par ce débat"
+  date: '2026-09-11'
+  contexte: "Entretien à L'Humanité, sur la taxation des héritages"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Vrai »"
+resume: "Le chiffre vient d'une étude de l'Insee (avril 2026) sur les ménages dont la personne de référence a 70 ans ou plus. Tous âges confondus, la part de Français n'ayant jamais hérité est plus élevée encore : 59 %. Les Décodeurs ont corrigé leur verdict de « faux » en « vrai » le 17 décembre 2026."
+date_verification: '2026-11-13'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

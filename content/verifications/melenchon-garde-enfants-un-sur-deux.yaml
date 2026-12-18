@@ -1,0 +1,15 @@
+candidat: melenchon
+theme: social
+declaration:
+  texte: Un parent sur deux reste sans solution, 160 000 personnes n'ont pas de solutions et ne peuvent pas retourner au travail
+  date: '2026-11-12'
+  contexte: Journée « Nos services publics » de franceinfo, 12 novembre 2026, à l'appui d'un service public de la petite enfance
+verificateur: franceinfo (Vrai ou faux)
+verdict: « Il y a du vrai et du faux »
+resume: >-
+  Le chiffre de 150 000 à 160 000 personnes au chômage qui ne pourraient reprendre un emploi qu'avec une solution
+  d'accueil pour un enfant de moins de 3 ans figure dans un rapport du Haut Conseil de la famille (2023). Selon ce
+  rapport, cela représente « un parent sur cinq », non « un parent sur deux ».
+date_verification: '2026-11-13'
+sources:
+- franceinfo-2026-11-13-vof-nos-services-publics

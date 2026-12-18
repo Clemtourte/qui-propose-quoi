@@ -1,0 +1,17 @@
+candidat: glucksmann
+theme: education
+declaration:
+  texte: Aujourd'hui un enseignant français en primaire est plus mal payé qu'un enseignant portugais ou slovène
+  date: '2026-11-12'
+  contexte: Journée « Nos services publics » de franceinfo, 12 novembre 2026
+verificateur: franceinfo (Vrai ou faux)
+verdict: « C'est partiellement vrai »
+resume: >-
+  Selon l'OCDE (« Regards sur l'éducation 2026 »), le salaire statutaire des enseignants français est inférieur à celui
+  des Portugais et des Slovènes à partir de dix ans d'expérience, mais pas en début de carrière. Primes comprises
+  (zone prioritaire, professeur principal), les enseignants français sont mieux payés que les Slovènes, et que les
+  Portugais au lycée, et passent au-dessus de la moyenne de l'OCDE. Une vérification antérieure de la même phrase
+  (2 octobre 2026) figure aussi sur cette page.
+date_verification: '2026-11-13'
+sources:
+- franceinfo-2026-11-13-vof-nos-services-publics

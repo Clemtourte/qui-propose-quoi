@@ -1,0 +1,17 @@
+candidat: philippe
+theme: fiscalite-budget
+declaration:
+  texte: On a respecté cette règle deux fois au cours des vingt dernières années. Il se trouve que j'étais Premier ministre, c'était en 2018 et en 2019 donc je m'en souviens
+  date: '2026-12-09'
+  contexte: BFMTV, à propos de la règle européenne des 3 % de déficit public
+verificateur: franceinfo (Vrai ou faux)
+verdict: « c'est faux »
+resume: >-
+  Selon les données de l'Insee citées par franceinfo, le déficit public a été de 2,3 % du PIB en 2018 et 2,4 % en 2019,
+  mais aussi de 2,7 % en 2006 et 3 % en 2007 (Dominique de Villepin puis François Fillon à Matignon) : quatre fois en
+  vingt ans, non deux. La rédaction cite aussi l'économiste François Ecalle, pour qui l'« effort structurel » des
+  premières années du gouvernement Philippe a été « légèrement négatif », et la Cour des comptes (2022), selon laquelle
+  la composante structurelle du déficit, hors charge d'intérêts, « s'est dégradée » entre 2017 et 2019.
+date_verification: '2026-12-10'
+sources:
+- franceinfo-2026-12-10-vof-philippe-deficit-3

@@ -1,0 +1,11 @@
+candidat: philippe
+theme: education
+declaration:
+  texte: "Ce taux [d'échec en licence] a diminué de 8 points avec Parcoursup à la fin de la première année de licence."
+  date: '2026-11-12'
+  contexte: "Entretien sur franceinfo"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "Selon les chiffres officiels, 59 % des étudiants ne passaient pas en deuxième année en 2016-2017, contre 51 % en 2023-2024. Un rapport du Sénat (2023) rappelle que la réforme du lycée et la crise sanitaire ont aussi joué."
+date_verification: '2026-12-14'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

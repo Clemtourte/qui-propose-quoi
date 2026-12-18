@@ -1,0 +1,16 @@
+candidat: attal
+theme: education
+declaration:
+  texte: Je crois qu'il y a une trentaine d'années, un enseignant gagnait l'équivalent de 2,6 fois le smic. Aujourd'hui, il gagne l'équivalent de 1,9 fois le smic.
+  date: '2026-11-12'
+  contexte: Journée « Nos services publics » de franceinfo, 12 novembre 2026
+verificateur: franceinfo (Vrai ou faux)
+verdict: « Les chiffres de Gabriel Attal sont vrais, bien qu'ils soient partiels »
+resume: >-
+  Les chiffres viennent d'un rapport du Sénat sur le projet de loi de finances 2023 : un professeur certifié avec
+  quinze ans de carrière gagnait 2,6 fois le Smic en 1990 et 1,9 fois en 2020. La tendance vaut pour tous les
+  enseignants ; elle est proportionnellement plus forte en fin de carrière, et les professeurs des écoles débutants
+  gagnent 1,5 fois le Smic.
+date_verification: '2026-11-13'
+sources:
+- franceinfo-2026-11-13-vof-nos-services-publics

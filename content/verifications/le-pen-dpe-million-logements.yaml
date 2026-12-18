@@ -1,0 +1,11 @@
+candidat: le-pen
+theme: logement
+declaration:
+  texte: "Le 1er janvier 2028, ce seraient plus d'un million de logements supplémentaires qui sortiraient du marché"
+  date: '2026-09-13'
+  contexte: "Discours de rentrée à Hénin-Beaumont, à propos des diagnostics de performance énergétique"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Exagéré »"
+resume: "Environ 453 000 logements classés G sont interdits à la location depuis 2025, et 693 000 classés F devraient l'être en 2028. Mais la révision du calcul du DPE a fait sortir un million de résidences principales des classes F et G en 2026 et 2027."
+date_verification: '2026-12-07'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

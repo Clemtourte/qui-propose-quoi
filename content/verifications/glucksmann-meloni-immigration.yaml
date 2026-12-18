@@ -1,0 +1,11 @@
+candidat: glucksmann
+theme: immigration
+declaration:
+  texte: "Mme Meloni, elle a pris le pouvoir en promettant d'envoyer les sous-marins pour couler les navires, et derrière elle fait venir 500 000 travailleurs immigrés"
+  date: '2026-10-04'
+  contexte: "Troisième débat de la primaire de la gauche, sur BFM-TV"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Vrai »"
+resume: "Un décret signé en juillet 2025 par le gouvernement italien autorise près de 500 000 entrées de travailleurs entre 2026 et 2028, pour répondre au vieillissement et aux pénuries de main-d'œuvre."
+date_verification: '2026-10-04'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

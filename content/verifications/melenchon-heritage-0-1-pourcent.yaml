@@ -1,0 +1,11 @@
+candidat: melenchon
+theme: fiscalite-budget
+declaration:
+  texte: "A partir de 12 millions, on prend tout. A qui on prend tout ? 0,1 % de la population totale du pays."
+  date: '2026-09-11'
+  contexte: "Entretien à L'Humanité, sur sa proposition de taxer à 100 % les héritages au-delà de 12 millions d'euros"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "Le chiffre extrapole légèrement une note du Conseil d'analyse économique (2021), selon laquelle les 0,1 % d'héritiers les mieux dotés reçoivent en moyenne 13 millions d'euros au cours de leur vie ; la part concernée est donc un peu supérieure à 0,1 %."
+date_verification: '2026-11-13'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

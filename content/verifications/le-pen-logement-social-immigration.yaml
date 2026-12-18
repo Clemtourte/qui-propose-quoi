@@ -1,0 +1,11 @@
+candidat: le-pen
+theme: logement
+declaration:
+  texte: "[Le logement social] n'est plus considéré comme un dispositif social pour les familles françaises dans le besoin, mais comme un dispositif au bénéfice prioritaire d'une immigration incessante et anarchique."
+  date: '2026-09-13'
+  contexte: "Discours de rentrée à Hénin-Beaumont"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Faux »"
+resume: "Selon l'Union sociale pour l'habitat, 16 % des locataires du parc social sont étrangers ; en 2025, 75 % des logements ont été attribués à des ménages français, dont le taux d'attribution (14 %) est un peu plus élevé que celui des étrangers."
+date_verification: '2026-09-22'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

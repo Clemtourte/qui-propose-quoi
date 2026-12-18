@@ -1,0 +1,17 @@
+candidat: le-pen
+theme: immigration
+declaration:
+  texte: Non non, ça n'existe pas ça (...) Non, il n'y a pas de discriminations en France
+  date: '2026-11-08'
+  contexte: Émission « 60 Minutes » de la chaîne américaine CBS, à une question sur le lien entre chômage des étrangers et discriminations à l'embauche
+verificateur: AFP Factuel
+verdict: "Une affirmation « contredite par plusieurs études réalisées ces dernières années »"
+resume: >-
+  Selon le baromètre du Défenseur des droits et de l'OIT (enquête de 2024 publiée en décembre 2025), 53 % des
+  personnes perçues comme noires, arabes ou maghrébines rapportent une discrimination liée à l'origine, un risque
+  2,8 fois plus élevé que pour les personnes perçues comme blanches. Le testing de la Dares (2019-2021), repris par
+  l'Insee, montre qu'à qualité comparable une candidature suggérant une origine maghrébine a 31,5 % de chances de
+  moins d'être contactée. Les derniers chiffres de l'Insee (2020) donnent un chômage de 18,4 % pour les étrangers
+  hors UE, 6,9 % pour ceux de l'UE et 7,5 % pour les Français.
+date_verification: '2026-11-10'
+sources: [afp-factuel-2026-11-10-le-pen-discriminations]

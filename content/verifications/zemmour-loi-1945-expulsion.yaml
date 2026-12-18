@@ -1,0 +1,11 @@
+candidat: zemmour
+theme: immigration
+declaration:
+  texte: "Il y a un article du code des étrangers qui date, je pense, de 1945, et qui dit que tout étranger qui pèse sur les finances publiques doit être expulsé"
+  date: '2026-09-17'
+  contexte: "Sur BFM-TV"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Faux »"
+resume: "L'ordonnance de 1945 visait les étrangers menaçant « le crédit public », c'est-à-dire la confiance dans la monnaie et le Trésor, pas ceux qui manquent de ressources ; le Conseil d'État l'a confirmé en 1975."
+date_verification: '2026-09-22'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

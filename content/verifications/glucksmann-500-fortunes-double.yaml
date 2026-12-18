@@ -1,0 +1,11 @@
+candidat: glucksmann
+theme: fiscalite-budget
+declaration:
+  texte: "Les 500 plus grandes fortunes de ce pays ont doublé leur patrimoine depuis dix ans."
+  date: '2026-11-16'
+  contexte: "Débat sur la précarité sur LCI"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Sous-estimé »"
+resume: "Les 9,9 millions de personnes pauvres qu'il cite correspondent aux chiffres de l'Insee pour 2024. Selon l'Observatoire des inégalités, le patrimoine des 500 familles les plus riches a même été multiplié par 2,5 entre 2015 et 2025."
+date_verification: '2026-11-17'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

@@ -1,0 +1,11 @@
+candidat: attal
+theme: education
+declaration:
+  texte: "À l'entrée en sixième, vous avez un élève sur six qui n'est pas capable de lire 90 mots en une minute"
+  date: '2026-11-12'
+  contexte: "Débat sur franceinfo"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Vrai »"
+resume: "Selon le ministère de l'éducation (2025), 15 % des élèves entrant en sixième lisent moins de 90 mots par minute, le niveau attendu en fin de CE2 ; 61 % atteignent le niveau attendu en sixième."
+date_verification: '2026-12-03'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

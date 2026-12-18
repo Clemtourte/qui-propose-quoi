@@ -1,0 +1,11 @@
+candidat: attal
+theme: social
+declaration:
+  texte: "Le taux de chômage est au plus bas depuis quarante ans, le taux de chômage des jeunes est au plus bas depuis quarante ans"
+  date: '2026-07-02'
+  contexte: "Émission « Les Dossiers » de Gaspard G., sur YouTube et le site de TF1"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Trompeur »"
+resume: "Le point bas de 7,2 % atteint fin 2022 avait déjà été observé début 2008, pas il y a quarante ans. Le chômage est depuis remonté à 8,3 % au deuxième trimestre 2026, un niveau qui reste inférieur à la plupart de ceux de la décennie 2010."
+date_verification: '2026-11-06'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

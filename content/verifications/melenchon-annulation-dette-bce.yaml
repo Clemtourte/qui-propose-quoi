@@ -1,0 +1,17 @@
+candidat: melenchon
+theme: fiscalite-budget
+declaration:
+  texte: Cette annulation ne coûterait rien à personne. Juste un jeu d'écriture dans le bilan de la banque centrale
+  date: '2026-08-13'
+  contexte: Réponse aux critiques sur sa proposition d'annuler les 18 % de la dette de l'État détenus par la Banque de France pour le compte de la BCE
+verificateur: AFP Factuel
+verdict: Une opération « théoriquement possible » qui « se heurterait au contenu des traités européens et à l'indépendance de la BCE »
+resume: >-
+  La Banque de France détenait 469 milliards d'euros de dette de l'État au 31 mai 2026, sur 2 613 milliards. Comme
+  l'État est son seul actionnaire, l'annulation serait globalement neutre d'un point de vue comptable, confirment
+  des économistes, qui doutent de son intérêt : la hausse de la charge de la dette ne vient pas de cette part selon
+  Anthony Morlet-Lavidalie (Rexecode). Seul le Conseil des gouverneurs de la BCE pourrait la décider, ce que François
+  Ecalle (Fipeco) juge hautement improbable faute de consensus européen. Jézabel Couppey-Soubeyran (Paris 1), qui
+  soutient l'idée, la juge possible mais reconnaît « une vraie difficulté politique ».
+date_verification: '2026-09-11'
+sources: [afp-factuel-2026-09-11-melenchon-annulation-dette]

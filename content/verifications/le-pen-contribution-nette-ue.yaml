@@ -1,0 +1,11 @@
+candidat: le-pen
+theme: europe-defense
+declaration:
+  texte: "On verse 26 milliards à l'UE, dont 10 milliards de contribution nette."
+  date: '2026-09-16'
+  contexte: "Sur LCI"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "La contribution de la France au budget européen était bien de 26 milliards d'euros en 2025. La contribution nette se situait entre 6,4 et 9,5 milliards selon la méthode, et entre 4,2 et 7,2 milliards en comptant le plan de relance européen ; la notion même est critiquée par de nombreux spécialistes."
+date_verification: '2026-12-10'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

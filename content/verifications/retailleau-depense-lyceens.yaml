@@ -1,0 +1,11 @@
+candidat: retailleau
+theme: education
+declaration:
+  texte: "Sur les lycées, par exemple, et pour les lycéens, c'est 27 % de plus par rapport à la moyenne de l'OCDE."
+  date: '2026-10-08'
+  contexte: "Sur LCI"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "Selon l'OCDE, la France dépensait en 2023 environ 27,7 % de plus que la moyenne pour ses lycées, dépenses privées comprises ; la seule dépense publique est supérieure de 23,8 %. La dépense par élève est en revanche inférieure à la moyenne en primaire et au collège."
+date_verification: '2026-11-07'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

@@ -1,0 +1,11 @@
+candidat: lisnard
+theme: immigration
+declaration:
+  texte: "Les étudiants ? Il faut savoir que c'est la principale source d'immigration qui devient clandestine. (…) je crois que – on vérifiera les chiffres – c'est les deux tiers."
+  date: '2026-12-10'
+  contexte: "Sur France 2"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Non étayé »"
+resume: "Aucun chiffre fiable ne mesure la part d'étudiants étrangers qui restent en France sans titre. Une étude du ministère de l'intérieur (2025) montre que deux tiers des étudiants arrivés en 2015 n'avaient plus de titre de séjour huit ans plus tard, mais on ignore s'ils sont partis ou restés."
+date_verification: '2026-12-14'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

@@ -1,0 +1,16 @@
+candidat: retailleau
+theme: social
+declaration:
+  texte: "Le montant total des aides qu'ils perçoivent n'est pas négligeable : 1,7 smic, soit pratiquement l'équivalent des revenus du travail de leurs voisins de palier, un couple de salariés"
+  date: '2026-01-07'
+  contexte: Tribune dans L'Opinion, à propos d'un couple sans emploi avec deux enfants vivant en HLM ; le même jour, il parle de « 1,5 Smic » dans Les Echos
+verificateur: AFP Factuel
+verdict: "« Un calcul douteux »"
+resume: >-
+  Le calcul de LR (2 375 euros par mois) additionne RSA, APL et allocations à des aides ponctuelles ou facultatives
+  (permis de conduire, équipement ménager, tarifs sociaux) comptées comme si elles étaient permanentes. L'économiste
+  Muriel Pucci (Paris 1) juge le chiffre « très surestimé » et « trompeur » : un foyer au Smic touche aussi des aides,
+  comme la prime d'activité. Selon ses calculs, un couple sans emploi perçoit de 60 à 67 % de ce que perçoit un couple
+  dont les deux parents travaillent au Smic. Une étude récente de l'OFCE conclut aussi que le travail rapporte plus.
+date_verification: '2026-01-15'
+sources: [afp-factuel-2026-01-15-retailleau-smic-sans-travailler]

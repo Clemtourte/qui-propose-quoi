@@ -1,0 +1,11 @@
+candidat: le-pen
+theme: immigration
+declaration:
+  texte: "Cela fait des années que tous les pays [de l'Union européenne] ont retrouvé des contrôles [aux frontières] qui sont (…) devenus au fur et à mesure du temps permanents."
+  date: '2026-09-16'
+  contexte: "Sur LCI"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Exagéré »"
+resume: "Selon la Commission européenne, huit pays, dont la France, appliquent actuellement des contrôles à leurs frontières intérieures, et ces contrôles sont provisoires : l'accord de Schengen les prévoit en dernier recours en cas de menace grave pour l'ordre public."
+date_verification: '2026-11-06'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

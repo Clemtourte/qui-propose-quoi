@@ -1,0 +1,11 @@
+candidat: melenchon
+theme: fiscalite-budget
+declaration:
+  texte: "Le total du déficit aujourd'hui, c'est le total des cadeaux fiscaux qui ont été faits."
+  date: '2026-08-27'
+  contexte: "Débat aux universités d'été du Medef"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Faux »"
+resume: "Selon une étude de l'OFCE (2024), entre un quart et la moitié des déficits de 2017 à 2023 s'expliquent par les baisses d'impôts ; le reste tient surtout aux dépenses de crise (Covid, bouclier tarifaire). Un de ses auteurs, Xavier Ragot, jugeait en 2025 ce constat toujours valable."
+date_verification: '2026-12-02'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

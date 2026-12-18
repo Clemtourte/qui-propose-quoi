@@ -1,0 +1,11 @@
+candidat: melenchon
+theme: education
+declaration:
+  texte: "Ce sont les régions qui dirigent le plan de développement des formations professionnelles."
+  date: '2026-11-16'
+  contexte: "Débat sur la précarité sur LCI"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Ce n'est plus le cas »"
+resume: "La formation professionnelle reste juridiquement une compétence régionale, mais la loi de 2018, effective en 2021, a confié la régulation à un établissement national, France compétences, et libéralisé l'offre : les régions ont perdu leur pouvoir de régulation."
+date_verification: '2026-11-17'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

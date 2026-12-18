@@ -1,0 +1,11 @@
+candidat: le-pen
+theme: fiscalite-budget
+declaration:
+  texte: "Le Mozart de la finance [a créé] 1 350 milliards de dette supplémentaires en l'espace de neuf ans"
+  date: '2026-09-16'
+  contexte: "Sur LCI"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Trompeur »"
+resume: "L'ordre de grandeur est exact : la dette est passée de 2 256 à 3 596 milliards d'euros entre mars 2017 et juin 2026, soit de 101 % à 119 % du PIB. Mais la formule en fait le seul fait d'Emmanuel Macron, alors que les crises (Covid, énergie) y ont aussi largement contribué, en plus de ses baisses d'impôts."
+date_verification: '2026-12-10'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

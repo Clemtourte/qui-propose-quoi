@@ -1,0 +1,11 @@
+candidat: melenchon
+theme: social
+declaration:
+  texte: "Il n'y en a plus [de cotisations patronales] jusqu'à trois fois le smic."
+  date: '2026-11-16'
+  contexte: "Débat sur la précarité sur LCI"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Faux »"
+resume: "Les allègements sont concentrés au niveau du smic, où le taux de cotisation patronale tombe à 4 % selon le simulateur de l'Urssaf ; il remonte ensuite fortement, autour de 30 % à 1,5 smic, puis plus lentement."
+date_verification: '2026-12-08'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

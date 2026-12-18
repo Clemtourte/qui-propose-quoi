@@ -1,0 +1,10 @@
+candidat: attal
+declaration:
+  texte: "Il y a des pays qui ont déjà programmé la formation de l'intégralité de leur population active. La Finlande, par exemple."
+  date: '2026-12-04'
+  contexte: "Débat sur l'intelligence artificielle sur BFM-TV"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Faux »"
+resume: "Les Décodeurs n'ont trouvé aucune trace d'un tel plan : la Finlande prévoit d'équiper son administration d'une plateforme d'IA d'ici 2031, et une étude nationale montre que la majorité des salariés des grandes entreprises ont reçu moins de quatre heures de formation."
+date_verification: '2026-12-07'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

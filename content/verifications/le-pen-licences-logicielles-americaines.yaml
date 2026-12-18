@@ -1,0 +1,10 @@
+candidat: le-pen
+declaration:
+  texte: "80 % (…) des licences – et ça, c'est la Cour des comptes qui le dit –, des licences bureautiques ou des licences collaboratives de l'Etat sont américaines."
+  date: '2026-12-04'
+  contexte: "Débat sur l'intelligence artificielle sur BFM-TV"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Plutôt vrai »"
+resume: "Il n'y a pas de décompte de toutes les licences de l'État, mais la Cour des comptes a calculé que 80 % des achats de licences bureautiques ou collaboratives des ministères en 2025 portaient sur des produits Microsoft ou assimilés ; une commission d'enquête parlementaire arrive à 79 %."
+date_verification: '2026-12-07'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]

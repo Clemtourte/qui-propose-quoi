@@ -1,0 +1,11 @@
+candidat: le-pen
+theme: logement
+declaration:
+  texte: "Le logement (…) représente, lorsqu'il est lié aux dépenses en énergie qu'il génère, au bas mot, un tiers du budget des ménages."
+  date: '2026-09-14'
+  contexte: "Discours à Hénin-Beaumont"
+verificateur: Les Décodeurs (Le Monde)
+verdict: "« Exagéré »"
+resume: "Selon l'Insee, les ménages consacrent en moyenne 16,8 % de leurs revenus au logement, énergie comprise et aides déduites, moins qu'il y a dix ans. Le tiers est atteint pour les 25 % les plus modestes (32,1 %), une part en hausse."
+date_verification: '2026-12-08'
+sources: [lemonde-2026-12-14-verificateur-decodeurs]
