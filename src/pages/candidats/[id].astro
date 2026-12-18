@@ -86,9 +86,10 @@ const syntheses = (await getCollection('syntheses', ({ data }) => data.candidat.
   .filter((x) => x.theme)
   .sort((a, b) => a.theme!.data.ordre - b.theme!.data.ordre);
 const showSyntheses = !c.en_30_secondes?.propose.length && syntheses.length > 0;
-// Quick-read lines: when present, the full presentation folds into a <details>; otherwise the page is unchanged.
+// Quick-read layer, same layout for every candidate: short lines (or the mention that no programme is published yet),
+// then the positions by theme and the full presentation, both folded.
 const essentiel = c.en_30_secondes?.essentiel ?? [];
-const Pli = essentiel.length > 0 ? 'details' : 'div';
+const programmePublie = (c.en_30_secondes?.propose.length ?? 0) > 0;
 
 const sources = await collectSources([
   c.candidature,
@@ -135,7 +136,7 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
       <h2 id="s1"><span class="num" data-pagefind-ignore>1</span> En 30 secondes</h2>
       {
         // Quick-read layer: up to five short lines first, the full presentation and the positions by theme folded below.
-        essentiel.length > 0 && (
+        essentiel.length > 0 ? (
           <div class="essentiel">
             <NatureTag nature="position" />
             <ul>
@@ -145,10 +146,16 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
             </ul>
             <p class="muted renvoi">Résumé de ses propositions principales ; le texte complet et les sources sont juste en dessous.</p>
           </div>
+        ) : (
+          !programmePublie && (
+            <p class="muted renvoi sans-programme">
+              Programme complet pas encore publié : ses positions connues, thème par thème, sont juste en dessous.
+            </p>
+          )
         )
       }
       {
-        essentiel.length > 0 && syntheses.length > 0 && (
+        syntheses.length > 0 && (
           <details class="pliable">
             <summary>
               {syntheses.length === themes.length
@@ -167,8 +174,8 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
           </details>
         )
       }
-      <Pli class:list={['presentation', { pliable: essentiel.length > 0 }]}>
-      {essentiel.length > 0 && <summary>Candidature, parcours et propositions en détail</summary>}
+      <details class="presentation pliable">
+      <summary>{programmePublie ? 'Candidature, parcours et propositions en détail' : 'Candidature et parcours'}</summary>
       <div class="candidature">
         <NatureTag nature="fait" />
         <p>{c.candidature.texte}</p>
@@ -198,26 +205,9 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
               ))}
             </ul>
           </div>
-        ) : (
-          showSyntheses && (
-            <div class="resume">
-              <NatureTag nature="position" />
-              <details class="positions">
-                <summary>{syntheses.length === themes.length ? `Ses positions sur les ${themes.length} thèmes du site` : `Ses positions dans ${syntheses.length} des ${themes.length} thèmes du site`}</summary>
-                <ul class="propose">
-                  {syntheses.map(({ s, theme }) => (
-                    <li>
-                      <a href={`/themes/${theme!.id}/`}>{theme!.data.titre}</a>&nbsp;: {typo(s.data.phrase)}
-                    </li>
-                  ))}
-                </ul>
-                <SourceRefs sources={[...new Map(syntheses.flatMap((x) => x.s.data.sources).map((x) => [x.id, x])).values()]} />
-              </details>
-            </div>
-          )
-        )
+        ) : null
       }
-      </Pli>
+      </details>
     </section>
 
     <div class="sections">
@@ -419,9 +409,6 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
     font-weight: 600;
     margin-bottom: 0.4rem;
   }
-  .positions {
-    margin-top: 0.5rem;
-  }
   /* Quick-read layer: up to five short lines in a larger size, then folded blocks. */
   .essentiel ul {
     margin: 0.5rem 0 0;
@@ -436,6 +423,9 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
   .renvoi {
     margin: 0.5rem 0 0.25rem;
     font-size: 0.85rem;
+  }
+  .sans-programme {
+    font-size: 0.95rem;
   }
   .pliable {
     border-top: 1px solid var(--line);
@@ -471,13 +461,6 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
       grid-template-columns: 1fr;
       gap: 0.1rem;
     }
-  }
-  .positions > summary {
-    cursor: pointer;
-    font-weight: 600;
-    color: var(--accent);
-    padding: 0.4rem 0;
-    margin-bottom: 0.5rem;
   }
   .propose {
     margin: 0;

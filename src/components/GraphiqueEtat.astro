@@ -16,6 +16,9 @@ interface Props {
 
 const { config: g } = Astro.props;
 const sources = (await Promise.all(g.sources.map((s) => getEntry(s)))).filter((s) => !!s);
+const points = g.series.flatMap((s) => s.points);
+const aProjection = points.some((p) => p.projection);
+const aConstat = points.some((p) => !p.projection);
 const nombre = (v: number) => v.toLocaleString('fr-FR', { maximumFractionDigits: 1 });
 ---
 
@@ -24,9 +27,15 @@ const nombre = (v: number) => v.toLocaleString('fr-FR', { maximumFractionDigits:
     <h3>{typo(g.titre)}</h3>
     <p class="legende">{typo(g.legende)}</p>
     {
-      g.series.some((s) => s.points.some((p) => p.projection)) && (
+      // Key for the lighter columns, naming only the kinds of values the chart actually has.
+      aProjection && (
         <p class="cle" aria-hidden="true">
-          <span class="pastille" /> constat <span class="pastille projection" /> projection
+          {aConstat && (
+            <>
+              <span class="pastille" /> constat
+            </>
+          )}
+          <span class:list={['pastille', 'projection', { seule: !aConstat }]} /> prévision ou projection
         </p>
       )
     }
@@ -109,6 +118,9 @@ const nombre = (v: number) => v.toLocaleString('fr-FR', { maximumFractionDigits:
   .pastille.projection {
     opacity: 0.45;
     margin-left: 0.6rem;
+  }
+  .pastille.projection.seule {
+    margin-left: 0;
   }
   /* Small multiples side by side, also on phones: each series keeps its own scale. */
   .multiples {

@@ -256,7 +256,10 @@ const syntheses = defineCollection({
     phrase: z.string(),
     reponses: z.record(z.string(), z.string()).default({}),
     // Quick-read layer: a few words per key question, shown in the overview table with the full answer one click
-    // away. Same compression rule for every candidate; `npm run check` ties each one to a full answer.
+    // away. Same compression rule for every candidate; `npm run check` ties each one to a full answer and its figures.
+    // Rules: « avec exceptions » when the answer has exceptions; attributions kept (« selon le RN », « selon lui »);
+    // separate figures stay separate; hedges and conditions kept (« à terme », « voire », « dans un premier temps »);
+    // no word or figure absent from the full answer; no short value when the full answer is already short.
     courtes: z.record(z.string(), z.string()).default({}),
     date: fuzzyDate,
     sources: sourcesList,

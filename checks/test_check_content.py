@@ -164,6 +164,14 @@ def synthesis(base: Path, **extra) -> None:
     write(base, "syntheses/dupont/retraites.yaml", data)
 
 
+def test_short_value_figures_must_come_from_full_answer(tmp_path):
+    base = minimal_content(tmp_path)
+    synthesis(base, courtes={"age": "60 puis 62 ans"})
+    assert errors_for(base) == []
+    synthesis(base, courtes={"age": "61 ans"})
+    assert any("chiffre « 61 » de la valeur courte « age » absent" in e for e in errors_for(base))
+
+
 def test_short_value_without_full_answer_is_an_error(tmp_path):
     base = minimal_content(tmp_path)
     synthesis(base, reponses={}, courtes={"age": "60 ans"})

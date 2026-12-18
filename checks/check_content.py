@@ -116,11 +116,21 @@ def fr_number(value: float) -> str:
     return str(int(value)) if float(value).is_integer() else str(value).replace(".", ",")
 
 
+def chiffres_absents(court: str, complet: str) -> list[str]:
+    """Figures written in a condensed text (as typed, e.g. "250 000" or "2,5") that the full text does not contain."""
+    return [
+        nombre
+        for nombre in re.findall(r"\d+(?:[  ]\d{3})*(?:,\d+)?", court)
+        if not re.search(rf"(?<![\d,]){re.escape(nombre)}(?![\d]|,\d)", complet)
+    ]
+
+
 def mentions(text: str, value: float | None) -> bool:
     """True if `text` contains `value` as a whole number (60 does not match 160 or 60,5)."""
     if value is None:
         return False
-    return re.search(rf"(?<![\d,]){re.escape(fr_number(value))}(?![\d]|,\d)", text) is not None
+    # "17,0" in the text matches the value 17.
+    return re.search(rf"(?<![\d,]){re.escape(fr_number(value))}(?:,0+)?(?![\d]|,\d)", text) is not None
 
 
 def check_ref(collection: str, ref: str | None, where: str, data: dict, report: Report) -> None:
@@ -152,9 +162,8 @@ def run_checks(data: dict) -> Report:
             if not complet:
                 report.error(f"{where} (essentiel)", "lignes courtes sans propositions principales")
                 break
-            for nombre in re.findall(r"\d+(?:[  ]\d{3})*(?:,\d+)?", str(ligne)):
-                if not re.search(rf"(?<![\d,]){re.escape(nombre)}(?![\d]|,\d)", complet):
-                    report.error(f"{where} (essentiel)", f"chiffre « {nombre} » absent des propositions principales")
+            for nombre in chiffres_absents(str(ligne), complet):
+                report.error(f"{where} (essentiel)", f"chiffre « {nombre} » absent des propositions principales")
 
     for cid, c in data["candidats"].items():
         for tid, absence in (c.get("absences") or {}).items():
@@ -194,9 +203,14 @@ def run_checks(data: dict) -> Report:
             if q not in questions:
                 report.error(f"syntheses/{eid}", f"question « {q} » absente du thème")
         # The short layer only condenses a full answer: never a value without its text.
-        for q in s.get("courtes") or {}:
+        for q, courte in (s.get("courtes") or {}).items():
             if q not in reponses:
                 report.error(f"syntheses/{eid}", f"valeur courte « {q} » sans réponse complète")
+                continue
+            for nombre in chiffres_absents(str(courte), str(reponses[q])):
+                report.error(
+                    f"syntheses/{eid}", f"chiffre « {nombre} » de la valeur courte « {q} » absent de la réponse"
+                )
 
     for tid, t in data["themes"].items():
         where = f"themes/{tid}"

@@ -81,7 +81,7 @@ const memeTexte = (a: string, b: string) => normaliser(a) === normaliser(b);
               }
               return (
                 <td data-q={q.id}>
-                  <a class:list={['cellule', { fort: !!courte }]} href={lien}>
+                  <a class="cellule" href={lien}>
                     {typo(r)}
                   </a>
                   {repere && (
@@ -161,14 +161,12 @@ const memeTexte = (a: string, b: string) => normaliser(a) === normaliser(b);
       width: 38%;
     }
   }
+  /* Answer with nothing more to unfold: same weight as the unfoldable short ones, a link to the detail. */
   .cellule {
+    font-weight: 600;
     color: inherit;
     text-decoration: underline dotted var(--muted);
     text-underline-offset: 3px;
-  }
-  /* Short answer with nothing more to unfold: same weight as the unfoldable ones, a link to the detail. */
-  .cellule.fort {
-    font-weight: 600;
   }
   .cellule:hover {
     color: var(--accent);
