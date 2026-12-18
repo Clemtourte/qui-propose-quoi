@@ -12,6 +12,12 @@ interface Props {
 const { verification, showCandidat = false } = Astro.props;
 const v = verification.data;
 const candidat = showCandidat ? await getEntry(v.candidat) : undefined;
+// French contraction of « de » before the checker's name: « des Décodeurs », « du Monde », « d'AFP Factuel ».
+const deVerificateur = (nom: string) =>
+  nom.startsWith('Les ') ? `des ${nom.slice(4)}`
+  : nom.startsWith('Le ') ? `du ${nom.slice(3)}`
+  : /^[AEIOUÉÈH]/i.test(nom) ? `d'${nom}`
+  : `de ${nom}`;
 ---
 
 <article class="card">
@@ -27,7 +33,7 @@ const candidat = showCandidat ? await getEntry(v.candidat) : undefined;
   <blockquote>« {v.declaration.texte} »</blockquote>
   <p class="muted small">{formatDate(v.declaration.date)}, {v.declaration.contexte}</p>
   <p class="verdict">
-    <span class="label">Verdict de {v.verificateur}</span>
+    <span class="label">Verdict {deVerificateur(v.verificateur)}</span>
     <strong>{v.verdict}</strong>
     <span class="muted small">({formatDate(v.date_verification)})</span>
   </p>
