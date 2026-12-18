@@ -3,13 +3,17 @@
 Points incertains ou non documentés. Mettre à jour à chaque passe de recherche.
 
 ## Statut des candidatures (relevé le 19 octobre 2026)
-- **Le Pen** : pourvoi en cassation formé après l'arrêt d'appel du 7 juillet 2026 ; QPC examinées le 16 décembre 2026 (Orange / L'Express, 17 octobre 2026, ouvert et publié dans la section Justice). Suivre la décision. Prévoir l'hypothèse d'un remplacement par Jordan Bardella sans la présumer.
+- **Le Pen** : pourvoi en cassation formé après l'arrêt d'appel du 7 juillet 2026 ; QPC non renvoyées au Conseil constitutionnel le 16 décembre 2026 (France 24 avec AFP, Public Sénat). Examen du pourvoi le 4 mars 2027, décision fin mars ou début avril. Suivre un éventuel retrait du pourvoi (possible jusqu'au 4 mars) et la décision. Communiqué de la Cour de cassation du 16 décembre non ouvert (cité par France 24). Prévoir l'hypothèse d'un remplacement par Jordan Bardella sans la présumer.
 - **Le Pen** : peines d'appel publiées d'après Public Sénat et Le Club des juristes (amende de 100 000 € maintenue selon ce dernier seul) ; à confirmer sur l'arrêt ou le communiqué de la cour d'appel.
 - **Tondelier** : le conseil fédéral du 21 septembre 2026 a renvoyé le choix définitif à un vote des adhérents (10-13 décembre 2026, LCP ne mentionne que le 13). Suivre le résultat.
 - **Philippe** : date exacte de l'entretien au *Point* (septembre 2024) ; ajouter l'entretien original comme source primaire.
 - **Glucksmann** : 66,13 % (Toute l'Europe) contre 66,17 % (agrégateur repere2027.fr). Confirmer par le communiqué officiel de la primaire.
 - **Retailleau** : participation « environ 60 % » (Public Sénat) ; un chiffre de 60,01 % circule, à confirmer par le communiqué LR.
 - **Zemmour** : formulation exacte de l'annonce sur BFMTV divergente selon les sources (« Je serai candidat à l'élection présidentielle » selon LCP ; « Vous avez compris, je serai candidat à la présidentielle » selon un résumé de recherche). Citation non publiée tant que non recoupée.
+
+## Pistes repérées le 17 décembre 2026 (non lues, à vérifier avant publication)
+- **Mélenchon** : Clémentine Autain appelle les militants de L'Après à soutenir sa candidature (LCP, avec AFP) ; vote des militants annoncé jusqu'au 15 décembre, résultat non trouvé.
+- **Lisnard** : meeting à Lyon le 14 décembre (Public Sénat), propositions annoncées à comparer avec sa fiche.
 
 ## Autres candidats déclarés (fiches courtes)
 Repérés via Wikipédia, à confirmer un par un par une source de presse : Arthaud (LO), Batho (Génération écologie), Becht, Bertrand, Bouamrane, Cazeneuve (La Convention), Dupont-Aignan (DLF), Lisnard, Platret, Polony, Roussel (PCF), Ruffin (Debout !).
@@ -483,11 +487,11 @@ Les entrées « participation » des fiches candidat (déjà publiées) servent 
 
 ## Actualité et fiche complète David Lisnard (11 décembre 2026)
 
-- **Vote des Écologistes** : résultat attendu le 13 décembre. Si l'accord est approuvé, Marine Tondelier retire sa candidature : décision prise le 11 décembre, sa fiche passe alors en fiche courte (`fiche: courte`) ; mettre à jour sa candidature, celle de Mélenchon et CLAUDE.md. Si l'accord est rejeté, la fiche reste complète.
+- **Vote des Écologistes** : réglé le 14 décembre. Accord approuvé à 67 % des suffrages exprimés (participation 75 %, selon le parti), Marine Tondelier retire sa candidature ; fiche passée en courte, candidatures de Tondelier et de Mélenchon et CLAUDE.md mis à jour (Public Sénat, France 24). Public Sénat dit « 67 % des votants », France 24 cite Marine Tondelier : « 67 % des suffrages exprimés » ; la seconde formule est retenue.
 - **Cassation de Marine Le Pen** : audience sur les QPC le 16 décembre. Vérifier si une QPC est transmise (audience fixée début juin 2027) ou non (audience le 4 mars 2027). Le communiqué de la Cour de cassation n'a pas été ouvert (Euronews seul).
 - **Accord LFI–Écologistes** : contenu connu par LCP seul, document de 13 pages non ouvert. Date d'annonce : « lundi soir » 30 novembre selon LCP ; d'autres résumés parlent d'une signature le 1er décembre, non lus.
 - **Dîner Larcher** : Public Sénat (avec AFP) seul. Les positions de Philippe (débats, février) et de Lisnard (refus de débats sans primaire) viennent « d'entourages de participants ».
-- **Polémique Mediapart sur Jean-Luc Mélenchon** (messages antisémites relayés sur Facebook, révélations du 10 décembre, réponse : des « erreurs ») : vue seulement dans un paragraphe de France 24, non traitée. À traiter dans « Déclarations et polémiques » avec la même grille que pour les autres candidats.
+- **Polémique Mediapart sur Jean-Luc Mélenchon** : non traitée. Public Sénat (13 décembre, lu) en donne un récit précis : révélations du mercredi 9 décembre, au moins six publications à caractère antisémite, complotiste ou issues de comptes d'extrême droite relayées entre juin et septembre sur ses deux comptes Facebook ; l'enquête n'établit pas qu'il en est l'auteur ni qu'il les a volontairement partagées ; LFI évoque des erreurs de modération et des « erreurs de transmission ». Mediapart (payant) non lu. À traiter dans « Déclarations et polémiques » avec la même grille que pour les autres candidats.
 - **Lisnard, sources de parti** : la plupart des positions récentes ne sont connues que par les comptes rendus et pages de questions-réponses de Nouvelle Énergie ; les émissions n'ont pas été regardées. À recouper par la presse, en priorité : 750 000 contre 720 000 postes, désindexation au-dessus de 2 200 euros, 20 000 places de prison, assurance « dès le premier euro ».
 - **Lisnard, écart sur l'immigration** : « diviser par huit » (page de programme non datée) contre « moins de 100 000 » (entretiens de novembre et décembre). Signalé dans sa vision d'ensemble.
 - **Lisnard, logement** : seule source lue, le programme antérieur à 2026 (suppression de l'article 55 de la loi SRU). Un article de SeLoger (suppression du DPE, 500 000 logements par an) est bloqué par un contrôle anti-robot, non lu ; une dépêche AFP du 7 décembre (Fondation pour le logement) n'a pas été lue.

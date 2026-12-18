@@ -30,14 +30,26 @@ etapes:
   decision: >-
     Pourvoi formé. Il suspend l'exécution des peines pénales, mais pas celle des condamnations civiles. Treize pourvois
     ont été reçus dans ce dossier.
+- date: '2026-12-16'
+  stade: cassation
+  juridiction: Cour de cassation (chambre criminelle)
+  decision: >-
+    Les questions prioritaires de constitutionnalité (QPC) ne sont pas renvoyées au Conseil constitutionnel. Elles
+    portaient sur l'article 432-15 du Code pénal (détournement de fonds publics par une « personne chargée d'une
+    mission de service public »), que la défense jugeait trop imprécis pour s'appliquer à des députés européens. Les
+    QPC identiques de sept autres personnes condamnées et du Rassemblement national ne sont pas renvoyées non plus.
 prochaine_etape: >-
-  Examen des questions prioritaires de constitutionnalité (QPC) le 16 décembre 2026. Selon un communiqué de la Cour
-  de cassation du 10 décembre, si aucune QPC n'est transmise au Conseil constitutionnel, l'examen du pourvoi « devrait
-  se tenir » le 4 mars 2027 et la décision serait rendue environ quatre semaines plus tard, soit fin mars ou début
-  avril ; si une QPC est transmise, l'audience pourrait être fixée début juin 2027, après l'élection. Le parquet général
-  préconise de ne pas transmettre les QPC (Euronews, 10 décembre 2026).
+  Examen des pourvois le 4 mars 2027 (communiqué de la Cour de cassation du 16 décembre, cité par France 24 avec
+  l'AFP) ; décision attendue environ quatre semaines plus tard, soit fin mars ou début avril, avant le premier tour.
+  Marine Le Pen peut retirer son pourvoi jusqu'au 4 mars (France 24) ; la condamnation d'appel deviendrait alors
+  définitive (Public Sénat). En cas de cassation de l'arrêt d'appel, la portée de l'inéligibilité prononcée en première instance est
+  discutée : selon Didier Guérin, ancien président de la chambre criminelle de la Cour de cassation (Le Monde, 28
+  octobre 2026, cité par Public Sénat), elle continuerait de s'appliquer jusqu'à un nouveau procès en appel ; France 24
+  rapporte la même lecture d'après une source proche de la Cour de cassation.
 sources:
 - publicsenat-2026-07-07-le-pen-appel
 - leclubdesjuristes-2026-07-09-le-pen-pourvoi
 - orange-2026-10-17-le-pen-cassation
 - euronews-2026-12-10-le-pen-cassation-4-mars
+- france24-2026-12-16-le-pen-qpc-non-renvoyees
+- publicsenat-2026-12-16-le-pen-qpc-rejetee

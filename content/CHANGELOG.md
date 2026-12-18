@@ -207,3 +207,11 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Page candidat (maquette sur Édouard Philippe, dont le programme est publié sur son site) : « L'essentiel » en trois lignes courtes tirées de ses propositions principales, puis deux blocs repliés, « Ses positions sur les 14 thèmes du site » et « Candidature, parcours et propositions en détail » (avec les sources). Les autres fiches gardent l'affichage actuel tant que leurs trois lignes ne sont pas écrites.
 - Pour toutes les fiches : la section « Vision d'ensemble et cohérence » est désormais repliée par défaut, comme les autres.
 - Contrôle ajouté : chaque chiffre des trois lignes courtes doit figurer dans les propositions principales.
+
+## 14 décembre 2026 (vote des Écologistes)
+- Accord de coalition LFI–Les Écologistes approuvé le 13 décembre à 67 % des suffrages exprimés, avec 75 % de participation (Public Sénat ; France 24 avec AFP, articles lus). Marine Tondelier retire sa candidature : sa fiche passe en fiche courte, comme décidé le 11 décembre. Candidature de Jean-Luc Mélenchon et entrée sur l'accord mises à jour.
+- Fiche courte : la page n'affiche plus que les déclarations et les réactions (les mesures de programme restent dans les données). Pages thème : les débats « Pourquoi ils ne sont pas d'accord » ne citent plus que les candidats suivis thème par thème.
+
+## 17 décembre 2026 (actualité)
+- Le Pen, assistants parlementaires : la Cour de cassation ne renvoie pas les QPC au Conseil constitutionnel (16 décembre ; France 24 avec AFP, Public Sénat, articles lus). Étape ajoutée ; prochaine étape réécrite (examen du pourvoi le 4 mars 2027, retrait possible jusqu'à cette date, lecture attribuée de Didier Guérin sur l'inéligibilité de première instance en cas de cassation).
+- Déploiement : le site en ligne n'était plus mis à jour depuis le 28 novembre (échec de l'étape de déploiement Cloudflare depuis le 14 décembre) ; corrigé le 16 décembre par un fichier de configuration Wrangler.

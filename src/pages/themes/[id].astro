@@ -40,6 +40,11 @@ const chiffres = await Promise.all(
     }),
   ),
 );
+// Camps of a debate list only candidates followed theme by theme (a short profile has no card on this page).
+const suivis = (camps: Array<{ libelle: string; candidats: Array<{ id: string }> }>) =>
+  camps
+    .map((c) => ({ ...c, candidats: c.candidats.filter((x) => candidats.some((k) => k.id === x.id)) }))
+    .filter((c) => c.candidats.length > 0);
 const nom = (id: string) => {
   const c = candidats.find((x) => x.id === id)!;
   return `${c.data.prenom} ${c.data.nom}`;
@@ -195,11 +200,11 @@ const nom = (id: string) => {
                 {r.lectures.map((l) => (
                   <Item nature={l.nature} auteur={l.auteur} texte={l.texte} date={l.date} sources={l.sources} />
                 ))}
-                {r.camps.length > 0 && (
+                {suivis(r.camps).length > 0 && (
                   <div class="camps">
                     <NatureTag nature="position" />
                     <ul>
-                      {r.camps.map((c) => (
+                      {suivis(r.camps).map((c) => (
                         <li>
                           {typo(c.libelle)}&nbsp;:{' '}
                           {c.candidats.map((x, i) => (

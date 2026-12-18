@@ -1,0 +1,11 @@
+// Déploiement Cloudflare : site 100 % statique, servi depuis dist/ (sortie d'astro build + pagefind).
+// Ce fichier évite que `wrangler deploy` lance sa configuration automatique,
+// qui ajoute l'adaptateur @astrojs/cloudflare et fait échouer le build.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "qui-propose-quoi",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}

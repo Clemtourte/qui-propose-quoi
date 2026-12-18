@@ -6,10 +6,10 @@ fonction: Fondateur et chef de file de La France insoumise
 candidature:
   texte: >-
     Candidature annoncée le 3 mai 2026 au journal de 20 heures de TF1. Le 30 novembre, La France insoumise et Les
-    Écologistes annoncent un accord de coalition pour soutenir sa candidature, soumis au vote des adhérents écologistes
-    du 10 au 13 décembre (LCP, France 24).
-  date: 2026-11-30
-  sources: [lcp-2026-05-03-melenchon-candidature, lcp-2026-12-01-accord-lfi-ecologistes, france24-2026-12-10-ecologistes-vote-accord]
+    Écologistes annoncent un accord de coalition pour soutenir sa candidature. Les adhérents écologistes l'approuvent le
+    13 décembre à 67 % des suffrages exprimés ; Marine Tondelier retire sa candidature (Public Sénat, France 24).
+  date: 2026-12-13
+  sources: [lcp-2026-05-03-melenchon-candidature, lcp-2026-12-01-accord-lfi-ecologistes, publicsenat-2026-12-13-ecologistes-coalition-67, france24-2026-12-13-ecologistes-ralliement-melenchon]
 en_30_secondes:
   parcours: >-
     Ancien membre du Parti socialiste et ministre sous Lionel Jospin, il fonde La France insoumise en 2016. Troisième
@@ -152,4 +152,4 @@ recherches:
     Recherché le 29 octobre puis le 28 novembre 2026 (moteur de recherche, pages des candidats sur franceinfo, puis lecture des articles) : déclarations du candidat du 1er septembre au 27 novembre 2026 ayant suscité au moins une réaction nommée dans la presse, avec ces réactions. Les positions déjà saisies dans les thèmes ne sont pas répétées. Les réactions anonymes (« entourage ») ne sont pas reprises. Les autres entrées de cette section viennent des passes sur les thèmes. Non retenu : la mise en garde de l'Arcom à France Culture pour un montage de ses propos (il y est visé, il n'en est pas l'auteur).
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ».
-derniere_verification: 2026-12-11
+derniere_verification: 2026-12-14
