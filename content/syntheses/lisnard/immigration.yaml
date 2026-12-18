@@ -14,5 +14,10 @@ reponses:
   droit-du-sol: >-
     Fin de l'automaticité du droit du sol ; déchéance de nationalité pour des binationaux récemment naturalisés auteurs
     d'actes de délinquance graves ou répétés
+courtes:
+  niveau: "Moins de 100 000 titres de séjour par an"
+  famille: "Sous conditions de ressources et d'intégration"
+  asile: "Demandes traitées hors de France"
+  droit-du-sol: "Fin de l'automaticité"
 date: 2026-12-10
 sources: [nouvelleenergie-2026-12-11-heure-de-verite, nouvelleenergie-2026-11-27-figaro-magazine, nouvelleenergie-programme-immigration, nouvelleenergie-qr-referendum-immigration, franceinfo-2026-12-10-lisnard-decheance-nationalite]

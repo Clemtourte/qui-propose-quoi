@@ -5,6 +5,10 @@ reponses:
   aide: Maintenir l'aide au même niveau (BFMTV, début novembre 2026), sans montant
   negociation: Négocier quand Poutine « aura été convaincu que militairement il ne peut pas gagner » ; refuse une politique où « l'agression peut payer » (mai 2026)
   adhesion: Opposé à l'intégration de l'Ukraine au marché agricole européen
+courtes:
+  aide: "Aide maintenue au même niveau, sans montant"
+  negociation: "Négocier quand Poutine sera convaincu de ne pas pouvoir gagner"
+  adhesion: "Contre l'entrée dans le marché agricole"
 date: 2026-11
 sources:
 - publicsenat-2026-11-16-ukraine-candidats

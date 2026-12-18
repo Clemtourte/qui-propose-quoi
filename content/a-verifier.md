@@ -15,6 +15,10 @@ Points incertains ou non documentés. Mettre à jour à chaque passe de recherch
 - **Mélenchon** : Clémentine Autain appelle les militants de L'Après à soutenir sa candidature (LCP, avec AFP) ; vote des militants annoncé jusqu'au 15 décembre, résultat non trouvé.
 - **Lisnard** : meeting à Lyon le 14 décembre (Public Sénat), propositions annoncées à comparer avec sa fiche.
 
+## Format de lecture (18 décembre 2026)
+- **Mélenchon** : ses propositions principales (et donc « L'essentiel ») disent « retraite à 60 ans avec 40 annuités », alors que la synthèse des retraites dit 62 ans dans un premier temps, puis 60 ans. Vérifier le programme et harmoniser.
+- **Réponses courtes** : relues par le rédacteur seul ; une relecture indépendante des 250 valeurs n'a pas été faite.
+
 ## Autres candidats déclarés (fiches courtes)
 Repérés via Wikipédia, à confirmer un par un par une source de presse : Arthaud (LO), Batho (Génération écologie), Becht, Bertrand, Bouamrane, Cazeneuve (La Convention), Dupont-Aignan (DLF), Lisnard, Platret, Polony, Roussel (PCF), Ruffin (Debout !).
 

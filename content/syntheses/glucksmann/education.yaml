@@ -6,6 +6,9 @@ phrase: >-
 reponses:
   salaires: +10 % pour tous, jusqu'à +25 % en milieu de carrière dans le primaire (« 6 milliards en tout » selon lui)
   classes: Moins d'élèves par classe en primaire ; la baisse démographique sert à mieux encadrer, pas à fermer des classes
+courtes:
+  salaires: "+10 % pour tous, jusqu'à +25 % en primaire"
+  classes: "Moins d'élèves en primaire, sans fermer de classes"
 date: '2026-08-30'
 sources:
 - franceinfo-2026-08-30-glucksmann-enseignants

@@ -4,5 +4,8 @@ phrase: "Une réponse « extrêmement ferme » aux violences, la lutte contre l'
 reponses:
   maintien-ordre: Réponse « extrêmement ferme » ; interroge le faible nombre de policiers sur le terrain (octobre 2026)
   police: Laisser aux maires le choix d'armer la police municipale et d'installer la vidéosurveillance (novembre 2025)
+courtes:
+  maintien-ordre: "Réponse « extrêmement ferme »"
+  police: "Aux maires de choisir d'armer la police municipale"
 date: 2026-10-19
 sources: [afp-2026-10-19-glucksmann-violences, publicsenat-2025-11-19-glucksmann-narcotrafic]

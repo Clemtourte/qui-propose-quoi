@@ -11,6 +11,11 @@ reponses:
     places de prison ; magistrats interdits de syndicat ; instructions individuelles du garde des Sceaux aux procureurs
   mineurs: Excuse de minorité levée et comparution immédiate pour les faits liés au narcotrafic ; établissements de réinsertion
     et de soin
+courtes:
+  maintien-ordre: "Assignations à résidence des « casseurs »"
+  police: "Reconnaissance faciale ciblée, pouvoir de sanction des maires"
+  peines: "Courtes peines dès la première infraction, 30 000 places"
+  mineurs: "Excuse de minorité levée pour le narcotrafic"
 date: '2026-11-18'
 sources:
 - edouardphilippe-2026-11-programme-securite

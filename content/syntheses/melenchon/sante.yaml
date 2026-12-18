@@ -6,5 +6,10 @@ reponses:
   hopital: Fin de la tarification à l'acte, réouverture d'urgences, de maternités et de lits de psychiatrie, plan pluriannuel de recrutement (sans effectif chiffré)
   assurance: « 100 % Sécu », suppression des franchises, fin des dépassements d'honoraires, arrêts maladie indemnisés à 100 % sans jour de carence
   medicaments: Pôle public du médicament, relocalisation, contrôle des prix, nationalisation de « certaines filiales critiques »
+courtes:
+  acces: "Installation des médecins régulée"
+  hopital: "Fin de la tarification à l'acte, réouvertures"
+  assurance: "« 100 % Sécu », franchises supprimées"
+  medicaments: "Pôle public du médicament"
 date: 2026-11-06
 sources: [aec-2026-11-06-securite-sociale-ch1, aec-2026-11-06-futur-ch4]

@@ -4,5 +4,7 @@ phrase: Réduire « drastiquement » l'immigration par référendum, ce qui supp
 reponses:
   niveau: Réduire « drastiquement » l'immigration
   asile: Examen des demandes d'asile hors des frontières (dépend d'une révision constitutionnelle, selon Public Sénat)
+courtes:
+  asile: "Examen hors des frontières (révision constitutionnelle requise, selon Public Sénat)"
 date: 2026-10-12
 sources: [publicsenat-2026-02-13-retailleau-referendum, publicsenat-2026-10-12-retailleau-economies]

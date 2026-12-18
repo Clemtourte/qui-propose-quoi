@@ -6,6 +6,9 @@ phrase: >-
 reponses:
   nucleaire: 'En 2022 : 14 EPR (reprise en 2027 non documentée)'
   renouvelables: 'En 2022 : aucun nouveau projet éolien ; aides redirigées vers les renouvelables thermiques'
+courtes:
+  nucleaire: "En 2022 : 14 EPR"
+  renouvelables: "En 2022 : aucun nouveau projet éolien"
 date: '2022-03-29'
 sources:
 - linfodurable-2022-03-29-zemmour-ecologie

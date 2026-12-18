@@ -5,6 +5,8 @@ phrase: 'Pas de programme logement trouvé pour 2027. En 2022 : supprimer la loi
 reponses:
   social: Supprimer la loi SRU (2022) ; exclure les étrangers du logement social (position rapportée par Europe 1, septembre
     2026)
+courtes:
+  social: "Loi SRU supprimée (2022) ; étrangers exclus, selon Europe 1"
 date: '2026-09-14'
 sources:
 - europe1-2022-01-06-zemmour-sru

@@ -8,6 +8,11 @@ reponses:
   renouvelables: Au moins doubler les capacités installées d'ici 2035, par des contrats État-régions, surtout sur financement privé
   prix: Prix de l'électricité pas plus rapide que l'inflation, moratoire sur les hausses de taxes ; chèque énergie de 500 € (6 millions de familles) ou 200 € (10 millions)
   climat: Neutralité carbone en 2050, état d'urgence écologique inscrit dans la Constitution, loi de programmation écologique
+courtes:
+  nucleaire: "Réacteurs existants prolongés ; nouveaux EPR non mentionnés"
+  renouvelables: "Capacités au moins doublées d'ici 2035"
+  prix: "Électricité pas plus vite que l'inflation"
+  climat: "Neutralité carbone en 2050"
 date: 2026-11-09
 sources:
 - glucks2027-2026-11-09-livret-revolution-ecologique

@@ -10,6 +10,11 @@ reponses:
   autorite: >-
     En 2024 : élèves exclus deux fois orientés vers des structures spécialisées ; remplacement obligatoire des
     enseignants absents. En 2022 : uniforme du primaire à la 3e
+courtes:
+  salaires: "En 2022 : +3 % par an"
+  classes: "En 2022 : dédoublement en CP et grande section"
+  college: "En 2024 : retour des séries au bac"
+  autorite: "En 2024 : élèves exclus orientés ailleurs ; en 2022 : uniforme"
 date: '2026-08-31'
 sources:
 - publicsenat-2026-08-31-candidats-ecole

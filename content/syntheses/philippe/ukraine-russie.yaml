@@ -6,6 +6,11 @@ reponses:
   negociation: Déployer des troupes européennes en Ukraine après la guerre pour dissuader une nouvelle attaque
   adhesion: L'Ukraine « a vocation à intégrer l'OTAN et à être arrimée solidement à l'Union européenne »
   sanctions: Pour la saisie des avoirs russes gelés, selon Public Sénat (novembre 2026)
+courtes:
+  aide: "« Toute sa part », sans montant"
+  negociation: "Troupes européennes après la guerre"
+  adhesion: "Vocation à intégrer l'OTAN, arrimée à l'UE"
+  sanctions: "Pour la saisie des avoirs gelés, selon Public Sénat"
 date: '2026-11-18'
 sources:
 - publicsenat-2026-11-16-ukraine-candidats

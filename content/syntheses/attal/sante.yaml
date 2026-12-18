@@ -4,6 +4,9 @@ phrase: Un assistant médical d'intelligence artificielle pour chaque Français.
 reponses:
   acces: Assistant médical IA pour chaque Français (site de campagne) ; en 2024, accès direct à des spécialistes à l'essai et 16 000 places en 2e année de médecine en 2027
   assurance: Plan contre la « dérive des arrêts maladie », non détaillé ; en 2024, sanction de 5 euros pour un rendez-vous non honoré
+courtes:
+  acces: "Assistant médical IA pour chaque Français"
+  assurance: "Plan contre la « dérive des arrêts maladie »"
 date: '2026'
 sources:
 - attalpresident-2026-assistant-medical-ia

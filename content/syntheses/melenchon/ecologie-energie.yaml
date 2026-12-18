@@ -8,6 +8,11 @@ reponses:
   renouvelables: 100 % d'énergies renouvelables au plus tard en 2060, avec stockage, sobriété et efficacité
   prix: Tarifs réglementés calculés sur les coûts de production, premières quantités gratuites, fin de la libéralisation des marchés, Engie renationalisé
   climat: −65 % d'émissions d'ici 2033, sortie des fossiles avant 2050, « règle verte » dans la Constitution, 700 000 logements isolés par an
+courtes:
+  nucleaire: "Fermeture progressive, arrêt de l'EPR2"
+  renouvelables: "100 % au plus tard en 2060"
+  prix: "Tarifs réglementés, premières quantités gratuites"
+  climat: "−65 % d'émissions d'ici 2033"
 date: 2026-11-06
 sources:
 - aec-2026-11-06-bifurcation-ch3

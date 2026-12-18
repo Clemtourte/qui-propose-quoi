@@ -5,5 +5,9 @@ reponses:
   niveau: Pas d'objectif chiffré ; visas facilités, carte de séjour de dix ans comme titre de référence
   asile: Droit d'asile garanti « sans concession », refus du pacte européen sur la migration et l'asile, fin de la liste des pays d'origine sûrs, centres de rétention fermés
   droit-du-sol: Droit du sol intégral pour tous les enfants nés en France, rétabli « sur l'ensemble du territoire national » ; accès à la nationalité facilité ; vote des étrangers aux élections locales
+courtes:
+  niveau: "Pas d'objectif chiffré ; visas facilités"
+  asile: "Droit d'asile garanti « sans concession »"
+  droit-du-sol: "Droit du sol intégral, vote local des étrangers"
 date: 2026-11-06
 sources: [aec-2026-11-06-monde-ch3, aec-2026-11-06-securite-sociale-ch4]

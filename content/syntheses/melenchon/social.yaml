@@ -6,5 +6,10 @@ reponses:
   chomage: Annuler les réformes Macron de l'assurance chômage, indemniser dès le premier jour, abroger la loi « France Travail » et ses 15 heures d'activité
   minima: « Garantie d'autonomie » portant chaque revenu au seuil de pauvreté (1 337 € pour une personne seule) ; AAH au niveau du Smic
   temps: 35 heures rétablies, 32 heures dans les métiers pénibles ou de nuit, sixième semaine de congés payés
+courtes:
+  salaires: "Smic à 1 700 € net « immédiatement »"
+  chomage: "Réformes Macron annulées"
+  minima: "« Garantie d'autonomie » au seuil de pauvreté"
+  temps: "35 heures rétablies, 32 dans les métiers pénibles"
 date: 2026-11-06
 sources: [aec-2026-11-06-economie-ch2, aec-2026-11-06-securite-sociale-ch1, aec-2026-11-06-securite-sociale-ch2, lcp-2026-11-06-programme-melenchon]

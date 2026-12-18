@@ -9,6 +9,10 @@ reponses:
   institutions: >-
     Après une censure du Conseil constitutionnel, possibilité de « redonner la parole aux Français » ; « Charte
     de l'ordre républicain »
+courtes:
+  referendum: "Article 11 étendu, référendums sur l'immigration"
+  initiative: "RIP à environ 2,5 millions de signatures"
+  institutions: "« Redonner la parole aux Français » après une censure"
 date: '2026-09-03'
 sources:
 - publicsenat-2026-09-03-retailleau-constitution

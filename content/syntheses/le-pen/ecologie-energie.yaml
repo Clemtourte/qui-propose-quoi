@@ -8,6 +8,10 @@ reponses:
     En 2022 : centrales prolongées jusqu'à 60 ans, cinq paires d'EPR (2031) et cinq paires d'EPR 2 (2036)
   renouvelables: 'En 2022 : projets éoliens stoppés, éoliennes démantelées ; contre la PPE de 2026'
   prix: 'En 2022 : baisse de la TVA sur l''énergie ; sortie du marché européen libéralisé'
+courtes:
+  nucleaire: "En 2022 : cinq paires d'EPR, puis cinq d'EPR 2"
+  renouvelables: "En 2022 : éolien stoppé et démantelé"
+  prix: "En 2022 : TVA réduite, sortie du marché européen"
 date: '2026-02-12'
 sources:
 - publicsenat-2022-03-14-le-pen-energie

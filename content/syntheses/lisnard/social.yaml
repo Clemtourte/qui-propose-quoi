@@ -13,5 +13,10 @@ reponses:
   temps: >-
     Accords d'entreprise pouvant déroger à la durée légale, heures supplémentaires majorées de 10 % par défaut ; contrat de
     travail unique remplaçant le CDI et le CDD, avec des droits croissant avec l'ancienneté
+courtes:
+  salaires: "+250 € net pour 2 500 €, selon lui"
+  chomage: "Pour la dégressivité (2024)"
+  minima: "Allocation unique plafonnée"
+  temps: "Accords d'entreprise, contrat de travail unique"
 date: 2026-12-02
 sources: [nouvelleenergie-qr-allocation-unique, nouvelleenergie-qr-assurance-chomage, nouvelleenergie-qr-35-heures, nouvelleenergie-qr-salaires, nouvelleenergie-2026-12-04-france-industrie, nouvelleenergie-qr-programme-chiffre, nouvelleenergie-2026-11-27-c-a-vous]

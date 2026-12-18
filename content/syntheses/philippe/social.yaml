@@ -10,6 +10,11 @@ reponses:
     suspendu pour les délinquants condamnés
   temps: Temps de travail fixé par accord d'entreprise, fin des 35 heures obligatoires ; temps partiel parental à 80 % payé
     100 % pendant deux mois
+courtes:
+  salaires: "Heures au-delà de 35 heures sans impôt ni cotisations"
+  chomage: "12 mois d'indemnisation pour les moins de 50 ans"
+  minima: "Allocation familiale unique de 350 €"
+  temps: "Fixé par accord d'entreprise"
 date: '2026-11-18'
 sources:
 - edouardphilippe-2026-11-programme-travail

@@ -5,6 +5,8 @@ phrase: TVA réduite sur l'énergie, TVA nulle sur 100 produits et impôt sur le
 reponses:
   salaires: 'Contre-budget : TVA sur les énergies réduite (12,2 Md€), TVA nulle sur 100 produits, pas d''impôt sur le revenu
     pour les moins de 30 ans jusqu''à 4 Smic'
+courtes:
+  salaires: "TVA réduite sur l'énergie, nulle sur 100 produits"
 date: '2026-10-06'
 sources:
 - idep-2026-10-06-contre-budget-rn

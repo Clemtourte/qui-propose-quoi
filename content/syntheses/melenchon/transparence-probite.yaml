@@ -5,6 +5,10 @@ reponses:
   ineligibilite: Appliquer la loi rendant inéligible toute personne condamnée pour corruption ; plan national contre la corruption
   controle: Agendas publics des ministres et des bureaux des assemblées ; plafond des dons aux partis abaissé ; HATVP non mentionnée
   lobbying: Lobbyistes interdits au Parlement, pantouflage interdit, dix ans d'interdiction d'exercer dans le même secteur, cabinets de conseil exclus des politiques publiques
+courtes:
+  ineligibilite: "Inéligibilité pour corruption appliquée"
+  controle: "Agendas publics, dons plafonnés"
+  lobbying: "Lobbyistes interdits au Parlement, pantouflage interdit"
 date: '2026-11-06'
 sources:
 - aec-2026-11-06-6e-ch1

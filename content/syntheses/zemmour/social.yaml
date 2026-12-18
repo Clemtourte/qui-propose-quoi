@@ -5,6 +5,8 @@ phrase: Pas de programme social trouvé. Sarah Knafo propose de réserver les pr
 reponses:
   minima: Réserver les prestations sociales non contributives aux Français, jusqu'à 20 Md€ selon Sarah Knafo (voir fiscalité
     et budget)
+courtes:
+  minima: "Prestations non contributives réservées aux Français"
 date: '2026-09-18'
 sources:
 - franceinfo-2026-09-18-knafo-budget

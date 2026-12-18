@@ -14,5 +14,10 @@ reponses:
   climat: >-
     La lutte contre la part humaine du réchauffement est jugée « vitale », par la décarbonation, la recherche et la
     croissance ; principe de précaution remplacé par un principe de responsabilité dans la Constitution
+courtes:
+  nucleaire: "Réacteurs prolongés, EPR et petits réacteurs"
+  renouvelables: "Pour l'autoconsommation"
+  prix: "Nucléaire sorti de la réglementation européenne"
+  climat: "Lutte jugée « vitale », principe de responsabilité"
 date: 2026-12-02
 sources: [nouvelleenergie-2026-12-04-france-industrie, nouvelleenergie-qr-nucleaire, nouvelleenergie-qr-climat, nouvelleenergie-programme-renouveau-civique]

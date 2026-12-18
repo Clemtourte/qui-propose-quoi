@@ -8,6 +8,10 @@ reponses:
   reconnaissance: Souveraineté de l'État de Palestine sur l'ensemble des territoires occupés depuis 1967, en tenant compte d'autres options (« État binational égalitaire, par exemple ») ; il demandait en juillet 2025 « Pourquoi en septembre et pas maintenant ? »
   gaza: Cessez-le-feu, fin du blocus et de la colonisation, sanctions contre le gouvernement Netanyahou, embargo sur les armes et biens à double usage, suspension de l'accord d'association UE-Israël ; parle de « génocide »
   iran: Refuser toute participation à la guerre menée par les États-Unis et Israël contre l'Iran, cessez-le-feu dans le Golfe, nouvel accord sur le nucléaire iranien négocié à l'ONU
+courtes:
+  reconnaissance: "Souveraineté palestinienne sur les territoires occupés depuis 1967"
+  gaza: "Sanctions, embargo sur les armes ; parle de « génocide »"
+  iran: "Refus de participer à la guerre, cessez-le-feu"
 date: '2026-11-06'
 sources:
 - aec-2026-11-06-monde-ch2

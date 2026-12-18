@@ -9,6 +9,10 @@ reponses:
     (2025)
   assurance: Mutualiser les systèmes d'information de l'assurance maladie et des complémentaires ; plan de prévention hors
     ONDAM (2025)
+courtes:
+  acces: "Maisons de santé, dispensaires (2025)"
+  hopital: "Fin de la tarification à l'acte (2025)"
+  assurance: "Systèmes d'information mutualisés (2025)"
 date: '2025'
 sources:
 - placepublique-2025-acte-1

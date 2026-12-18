@@ -5,6 +5,10 @@ reponses:
   armees: 250 000 réservistes, service national obligatoire et universel (option militaire ou civile), drones et munitions massifiés, nouvelle LPM (pas de budget)
   marche: Achever le marché unique, union des marchés de capitaux, protéger le marché européen face à la Chine, prix du carbone aux frontières
   otan: Préférence européenne pour les armements (au moins 1 % du PIB des pays de l'UE) ; « dissuasion nucléaire modernisée » ; l'Ukraine « a vocation à intégrer l'OTAN »
+courtes:
+  armees: "250 000 réservistes, service national obligatoire"
+  marche: "Achever le marché unique, protéger face à la Chine"
+  otan: "Préférence européenne, « dissuasion modernisée »"
 date: '2026-11-18'
 sources:
 - edouardphilippe-2026-11-programme-defense

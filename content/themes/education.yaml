@@ -113,6 +113,21 @@ etat_des_lieux:
   chiffres_cles:
   - valeur: 1 550 sur 6 700
     libelle: collèges à faible mixité sociale en 2024-2025, selon la méthode de la Cour des comptes
+etat_graphique:
+  titre: >-
+    Selon la DEPP, le premier degré passerait de 6,15 millions d'élèves en 2025 à 5,22 millions en 2035
+  legende: >-
+    Écoles maternelles et élémentaires. 2025 : constat ; 2026 : prévision pour la rentrée ; 2035 : scénario
+    intermédiaire de la DEPP.
+  auteur: Direction de l'évaluation, de la prospective et de la performance (DEPP), avril 2026
+  series:
+    - libelle: Élèves du premier degré
+      unite: millions
+      points:
+        - {annee: 2025, valeur: 6.15}
+        - {annee: 2026, valeur: 6.02, projection: true}
+        - {annee: 2035, valeur: 5.22, projection: true}
+  sources: [depp-2026-04-ni-26-09-projections-2035]
 raisonnements:
 - question: Les enseignants sont-ils mal payés, et les augmenter suffira-t-il ?
   lectures:

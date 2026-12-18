@@ -57,6 +57,20 @@ etat_des_lieux:
   date: '2026-10-01'
   sources:
   - empruntis-2026-10-13-plf-2027-logement
+etat_graphique:
+  titre: >-
+    Selon la Fondation pour le logement, les logements sociaux financés sont passés de 124 000 en 2016 à environ
+    95 000 en 2025
+  legende: Hors ANRU et outre-mer. La valeur de 2025 est arrondie (« environ 95 000 »).
+  auteur: Fondation pour le logement, rapport du 3 février 2026
+  series:
+    - libelle: Logements sociaux financés
+      unite: milliers
+      points:
+        - {annee: 2016, valeur: 124}
+        - {annee: 2024, valeur: 85}
+        - {annee: 2025, valeur: 95}
+  sources: [fondation-logement-2026-02-reml-cahier-1]
 recherches:
   avis: 'Recherché le 22 octobre 2026 : aucun avis d''institution sur une mesure proposée par un candidat (Cour des comptes,
     Anah, Ancols, Haut Conseil pour le climat, instituts). La réaction de l''Union sociale pour l''habitat à la proposition

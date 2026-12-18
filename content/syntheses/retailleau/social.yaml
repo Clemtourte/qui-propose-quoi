@@ -7,6 +7,10 @@ reponses:
   chomage: Relancer la réforme de l'assurance chômage de Gabriel Attal ; durcir la rupture conventionnelle
   minima: RSA, prime d'activité et ASS fusionnés, 15 heures d'activité obligatoires, aides plafonnées à 70 % du Smic
   temps: Seuil annuel de 1 607 à 1 623 heures
+courtes:
+  chomage: "Relancer la réforme d'Attal"
+  minima: "Aides fusionnées, plafonnées à 70 % du Smic"
+  temps: "De 1 607 à 1 623 heures par an"
 date: '2026-01-07'
 sources:
 - publicsenat-2026-01-07-retailleau-travail

@@ -8,6 +8,11 @@ reponses:
   initiative: RIC révocatoire, législatif, abrogatoire et constitutionnel ; débat obligatoire des pétitions de plus de 500 000 signatures
   conventions: Propositions des conventions citoyennes présentées au bureau de l'Assemblée nationale
   institutions: Assemblée constituante, proportionnelle, fin du 49.3, vote à 16 ans, vote blanc reconnu et vote obligatoire, parrainages citoyens
+courtes:
+  referendum: "Pour lancer la Constituante, puis l'adopter"
+  initiative: "RIC révocatoire, législatif, abrogatoire, constitutionnel"
+  conventions: "Propositions présentées à l'Assemblée"
+  institutions: "Constituante, proportionnelle, fin du 49.3"
 date: '2026-11-06'
 sources:
 - aec-2026-11-06-6e-ch1

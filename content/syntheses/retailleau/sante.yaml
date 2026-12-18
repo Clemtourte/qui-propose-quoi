@@ -4,6 +4,8 @@ phrase: Environ 4 Md€ d'économies sur les arrêts maladie et un jour de caren
   des dépenses de santé n'est pas chiffrée.
 reponses:
   assurance: 4 Md€ d'économies sur les arrêts maladie (réexamens périodiques) ; jour de carence dans le privé
+courtes:
+  assurance: "4 Md€ d'économies sur les arrêts maladie"
 date: '2026-10-12'
 sources:
 - publicsenat-2026-10-12-retailleau-economies

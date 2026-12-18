@@ -7,6 +7,10 @@ reponses:
   hopital: 'En 2022 : fin immédiate des fermetures de lits, +10 % de salaire net pour les infirmières'
   assurance: 'En 2022 : fin de l''AME, cartes Vitale biométriques. Contre-budget 2026 : AME remplacée par l''AMU, lutte
     contre les dépenses indues'
+courtes:
+  acces: "En 2022 : consultations modulées selon le lieu"
+  hopital: "En 2022 : fin des fermetures de lits"
+  assurance: "AME remplacée par l'AMU (contre-budget 2026)"
 date: '2026-10-06'
 sources:
 - idep-2026-10-06-contre-budget-rn

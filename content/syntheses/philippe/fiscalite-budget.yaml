@@ -9,6 +9,10 @@ reponses:
     un quart par la croissance ; 250 000 postes de fonctionnaires en moins'
   impots: Aucun nouvel impôt pendant cinq ans ; 50 Md€ d'impôts de production en moins contre 50 Md€ d'aides ; heures au-delà
     de 35 heures exonérées ; zéro impôt sur le revenu pour les classes moyennes les trois premières années de l'enfant
+courtes:
+  deficit: "Sous 2,5 % du PIB en fin de quinquennat"
+  budget: "« Près de 150 milliards d'économies »"
+  impots: "Aucun nouvel impôt pendant cinq ans"
 date: '2026-11-18'
 sources:
 - edouardphilippe-2026-11-programme-comptes-publics

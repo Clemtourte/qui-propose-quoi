@@ -8,6 +8,9 @@ reponses:
   institutions: >-
     Proportionnelle ; investiture du Premier ministre par un vote de confiance ; financement des partis par un «
     fléchage » choisi par les citoyens
+courtes:
+  conventions: "Convention sur l'immigration, vote du Parlement"
+  institutions: "Proportionnelle, Premier ministre investi par un vote"
 date: '2026-05-28'
 sources:
 - franceinfo-2025-06-23-glucksmann-vision

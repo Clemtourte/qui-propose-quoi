@@ -4,5 +4,8 @@ phrase: Accueillir moins pour accueillir mieux, en donnant la priorité à l'imm
 reponses:
   niveau: Réduire (« accueillir moins pour accueillir mieux ») ; rejette un moratoire de trois ans sur les entrées
   famille: Durcir les conditions, allonger la durée de résidence requise
+courtes:
+  niveau: "Réduire ; rejette un moratoire"
+  famille: "Conditions durcies"
 date: 2026-05-26
 sources: [franceinfo-2026-05-26-attal-immigration, europe1-2026-05-26-attal-immigration]

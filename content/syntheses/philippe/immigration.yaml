@@ -9,6 +9,10 @@ reponses:
   asile: Liste de pays sûrs votée chaque année par le Parlement, fin de l'asile à vie, demandes suspendues à Mayotte et en
     Guyane, « centres de retour » à l'étranger
   droit-du-sol: Suspension à Mayotte ; ailleurs maintenu, mais nationalité « plus jamais automatique »
+courtes:
+  niveau: "Immigration légale divisée par deux"
+  asile: "Pays sûrs votés chaque année, fin de l'asile à vie"
+  droit-du-sol: "Suspendu à Mayotte, ailleurs maintenu"
 date: '2026-11-18'
 sources:
 - edouardphilippe-2026-11-programme-immigration

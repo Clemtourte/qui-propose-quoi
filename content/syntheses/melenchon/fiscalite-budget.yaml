@@ -5,5 +5,9 @@ reponses:
   deficit: 5 % du PIB dans le budget rectificatif d'octobre, selon LFI ; le programme demande la suspension des règles des 3 % et l'annulation ou le gel de la dette détenue par la BCE
   budget: 106,4 Md€ de recettes nouvelles, 81,7 Md€ de dépenses nouvelles, 25 Md€ affectés à la réduction de la dette (budget rectificatif d'octobre) ; programme sans chiffrage
   impots: Impôt sur le revenu à 14 tranches, ISF climatique, taxe Zucman de 2 %, suppression de la flat tax, héritage maximal de 12 M€, exonération des héritages sous 150 000 €
+courtes:
+  deficit: "5 % du PIB (budget rectificatif), selon LFI"
+  budget: "106,4 Md€ de recettes, 81,7 Md€ de dépenses nouvelles"
+  impots: "14 tranches d'impôt, ISF climatique, taxe Zucman"
 date: 2026-11-06
 sources: [aec-2026-11-06-economie-ch2, aec-2026-11-06-economie-ch3, lcp-2026-10-14-contre-budget-lfi, publicsenat-2026-10-14-contre-budget-lfi]

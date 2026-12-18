@@ -5,6 +5,8 @@ phrase: Rejet de la rallonge de 36 Md€ de la loi de programmation militaire pa
 reponses:
   armees: 'Juin 2026 : « Nous ferons des économies, nous créerons de la richesse et nous financerons la nouvelle LPM » (sénateurs
     LR contre la rallonge de 36 Md€)'
+courtes:
+  armees: "Financer la nouvelle LPM par des économies (juin 2026)"
 date: '2026-06-03'
 sources:
 - publicsenat-2026-06-03-lpm-senat-rejette-rallonge

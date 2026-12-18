@@ -7,6 +7,11 @@ reponses:
   social: Priorité d'accès pour les Français ; abrogation de la loi SRU ; vente de HLM aux Français
   loyers: APL réservées aux Français ; expulsion des « familles délinquantes » du parc social
   renovation: MaPrimeRénov' remplacée par « 100 % rénov » (prêt à taux zéro) ; fin des diagnostics de performance énergétique
+courtes:
+  offre: "Foncier public gratuit, fin du ZAN"
+  social: "Priorité aux Français, loi SRU abrogée"
+  loyers: "APL réservées aux Français"
+  renovation: "« 100 % rénov », fin des DPE"
 date: '2026-09-13'
 sources:
 - batiweb-2026-09-14-le-pen-logement

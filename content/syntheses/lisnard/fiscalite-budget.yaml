@@ -12,5 +12,9 @@ reponses:
     60 % des économies rendues en salaire net (250 € par mois pour un revenu de 2 500 €, selon lui), 20 % en baisse des
     impôts de production, à commencer par la C3S ; CSG des actifs ramenée de 9,2 % à 6,6 % ; suppression des droits de
     succession en ligne directe
+courtes:
+  deficit: "Pas d'objectif chiffré trouvé"
+  budget: "80 Md€ d'économies, puis au moins 200 Md€ par an"
+  impots: "Économies rendues en salaire net, CSG des actifs à 6,6 %"
 date: 2026-12-10
 sources: [nouvelleenergie-qr-dette, nouvelleenergie-qr-salaires, nouvelleenergie-qr-programme-chiffre, nouvelleenergie-2026-12-11-heure-de-verite, nouvelleenergie-2026-12-04-france-industrie, nouvelleenergie-qr-succession, nouvelleenergie-programme-maitre-de-notre-destin]

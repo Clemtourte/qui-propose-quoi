@@ -7,6 +7,11 @@ reponses:
   social: Relever les objectifs nationaux annuels de logements sociaux, par contrats territoriaux (2025)
   loyers: Encadrer les loyers en zone très tendue, étendre Visale, abroger la loi Kasbarian, « logement d'abord » (2025)
   renovation: Accélérer la rénovation des passoires thermiques, simplifier les normes, matériaux biosourcés (2025)
+courtes:
+  offre: "Fonds foncier, Bail Réel Solidaire (2025)"
+  social: "Objectifs annuels relevés (2025)"
+  loyers: "Encadrement en zone très tendue (2025)"
+  renovation: "Rénovation des passoires accélérée (2025)"
 date: '2025'
 sources:
 - placepublique-2025-acte-1

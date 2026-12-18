@@ -3,5 +3,7 @@ theme: immigration
 phrase: "La « remigration » : « deux millions d'immigrés en moins à la fin du quinquennat », par l'expulsion des étrangers détenus, délinquants, en situation irrégulière ou au chômage depuis plus de six mois."
 reponses:
   niveau: "« Immigration négative » : deux millions d'immigrés en moins en cinq ans (10 novembre 2026)"
+courtes:
+  niveau: "Deux millions d'immigrés en moins en cinq ans"
 date: 2026-11-10
 sources: [sudradio-afp-2026-11-10-zemmour-candidature, euronews-2026-11-10-zemmour-candidature, europe1-2026-09-18-zemmour-immigration]

@@ -12,6 +12,11 @@ reponses:
   autorite: >-
     Conseil de discipline dès le primaire, barème national des sanctions ; absences courtes remplacées sur place par
     l'établissement
+courtes:
+  salaires: "+200 € net, jusqu'à +500 € en milieu de carrière"
+  classes: "Moins de 20 élèves en primaire"
+  college: "Certificat en fin de CM2, redoublement rétabli"
+  autorite: "Conseil de discipline dès le primaire"
 date: '2026-09-09'
 sources:
 - franceinfo-2026-08-25-attal-ecole

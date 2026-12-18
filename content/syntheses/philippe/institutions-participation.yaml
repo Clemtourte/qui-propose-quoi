@@ -6,6 +6,9 @@ phrase: >-
 reponses:
   referendum: Règle d'or budgétaire inscrite dans la Constitution par référendum ; non exclu sur l'immigration si la Constitution doit être révisée
   institutions: Une vingtaine d'ordonnances en session extraordinaire en juillet 2027 ; suppression du Cese et de la Commission nationale du débat public
+courtes:
+  referendum: "Règle d'or ; immigration non exclue"
+  institutions: "Une vingtaine d'ordonnances en juillet 2027"
 date: '2026-11-18'
 sources:
 - edouardphilippe-2026-11-programme-comptes-publics

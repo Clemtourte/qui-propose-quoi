@@ -24,8 +24,6 @@ etat_des_lieux:
   - caducee-2026-10-05-plfss-2027
   - cdc-2026-10-20-securite-sociale-redressement-2027
   chiffres_cles:
-  - valeur: 12,7 Md€
-    libelle: déficit prévu des régimes obligatoires de base de la Sécurité sociale en 2027 (21,8 Md€ attendus en 2026)
   - valeur: 278,7 Md€
     libelle: objectif de dépenses d'assurance maladie (Ondam) pour 2027, en hausse de 2,0 %
   reperes:
@@ -95,6 +93,22 @@ etat_des_lieux:
   - valeur: 75,7 %
     libelle: des Français vivent sur un territoire à accès aux soins insuffisant, selon le zonage du Gouvernement (Sénat,
       mai 2026)
+etat_graphique:
+  titre: >-
+    Selon le projet de loi de financement pour 2027, le déficit de la Sécurité sociale passerait de 21,8 Md€ en 2026
+    à 12,7 Md€ en 2027, puis remonterait à 17,0 Md€ en 2030
+  legende: >-
+    Régimes obligatoires de base. 2026 : montant attendu pour l'année ; 2027 : objectif du projet de loi ; 2030 :
+    projection de son annexe.
+  auteur: Projet de loi de financement de la Sécurité sociale pour 2027, déposé le 1er octobre 2026
+  series:
+    - libelle: Déficit de la Sécurité sociale
+      unite: Md€
+      points:
+        - {annee: 2026, valeur: 21.8, projection: true}
+        - {annee: 2027, valeur: 12.7, projection: true}
+        - {annee: 2030, valeur: 17, projection: true}
+  sources: [caducee-2026-10-05-plfss-2027]
 raisonnements:
 - question: Vais-je trouver un médecin près de chez moi ?
   lectures:

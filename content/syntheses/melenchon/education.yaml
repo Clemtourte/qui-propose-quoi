@@ -8,6 +8,11 @@ reponses:
   classes: Moins de 19 élèves par classe, priorité aux maternelles et à l'éducation prioritaire ; plan de recrutement sans effectif chiffré dans le programme
   college: Abroger le « choc des savoirs » et les réformes du collège et du lycée, rétablir le bac national, scolarité obligatoire jusqu'à 18 ans
   autorite: Fin du « nouveau management public », liberté pédagogique réaffirmée ; nouvelle carte scolaire et malus pour le privé sous contrat qui contribue à la ségrégation
+courtes:
+  salaires: "Rattrapage du point d'indice depuis 2010"
+  classes: "Moins de 19 élèves par classe"
+  college: "« Choc des savoirs » abrogé, bac national"
+  autorite: "Liberté pédagogique, malus pour le privé qui contribue à la ségrégation"
 date: '2026-11-06'
 sources:
 - aec-2026-11-06-futur-ch2

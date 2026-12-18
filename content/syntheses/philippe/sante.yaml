@@ -10,6 +10,11 @@ reponses:
     plafonnés
   medicaments: Prime aux médicaments dont les principes actifs sont fabriqués dans l'UE ; anciens médicaments réévalués plus
     souvent
+courtes:
+  acces: "« Obligation de solidarité » d'une semaine par an"
+  hopital: "Recrutement plus libre, rémunération au mérite"
+  assurance: "Trois jours de carence pour tous"
+  medicaments: "Prime aux médicaments fabriqués dans l'UE"
 date: '2026-11-26'
 sources:
 - edouardphilippe-2026-11-programme-sante

@@ -10,6 +10,11 @@ reponses:
   loyers: Encadrement des loyers laissé aux maires ; procédures d'impayés raccourcies ; IFI supprimé pour les logements loués
     à l'année
   renovation: Moratoire sur les paliers de la RE2020 et sur l'interdiction de louer les passoires thermiques pendant le quinquennat
+courtes:
+  offre: "400 000 logements par an"
+  social: "Bailleurs regroupés, surloyers systématiques"
+  loyers: "Encadrement laissé aux maires"
+  renovation: "Moratoire sur l'interdiction de louer les passoires"
 date: '2026-11-20'
 sources:
 - edouardphilippe-2026-11-programme-logement

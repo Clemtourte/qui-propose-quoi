@@ -4,6 +4,8 @@ phrase: Pas de proposition présidentielle trouvée. Eurodéputé, il jugeait en
   européen après le Qatargate « pas suffisantes à long terme ».
 reponses:
   lobbying: 'En 2023 (Parlement européen) : réformes après le Qatargate « pas suffisantes à long terme »'
+courtes:
+  lobbying: "Réformes post-Qatargate « pas suffisantes » (2023)"
 date: 2023-09
 sources:
 - touteleurope-2024-05-30-qatargate-transparence-parlement-europeen

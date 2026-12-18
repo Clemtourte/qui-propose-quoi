@@ -5,6 +5,9 @@ phrase: Fin de l'aide financière six mois après son élection, faute de moyens
 reponses:
   aide: 'Aide financière maintenue six mois puis arrêtée (coût cité : 6 Md€ par an) ; formation et matériel conservés'
   negociation: « Une grande conférence pour la paix » menant à « un règlement diplomatique »
+courtes:
+  aide: "Aide financière arrêtée après six mois"
+  negociation: "« Une grande conférence pour la paix »"
 date: '2026-10-14'
 sources:
 - franceinfo-2026-09-17-le-pen-ukraine-lci

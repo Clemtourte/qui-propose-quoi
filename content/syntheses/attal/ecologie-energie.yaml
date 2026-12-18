@@ -8,6 +8,11 @@ reponses:
   renouvelables: Contre le moratoire sur l'éolien et le solaire (juin 2025)
   prix: TVA à 5,5 % sur les voitures électriques ; « compte épargne carbone-transition »
   climat: Loi de programmation écologique tous les cinq ans
+courtes:
+  nucleaire: "Relance, avec les renouvelables"
+  renouvelables: "Contre un moratoire (juin 2025)"
+  prix: "TVA à 5,5 % sur les voitures électriques"
+  climat: "Loi de programmation tous les cinq ans"
 date: '2025-07-22'
 sources:
 - linfodurable-2025-07-22-attal-nouvelle-donne
