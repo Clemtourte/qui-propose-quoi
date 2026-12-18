@@ -12,7 +12,5 @@ courtes:
   age-legal: 65 ans
   duree: 43 ans et demi
   financement: 3 points de cotisation capitalisés
-valeurs:
-  age-legal: {min: 65, libelle: "65 ans"}
 date: 2026-12-10
 sources: [nouvelleenergie-2026-11-23-grand-oral, nouvelleenergie-2026-11-27-c-a-vous, nouvelleenergie-2026-12-11-heure-de-verite, nouvelleenergie-2026-11-17-tribune-retraites]

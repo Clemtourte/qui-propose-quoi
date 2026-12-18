@@ -7,7 +7,5 @@ reponses:
 courtes:
   age-legal: 62 ans, avec exceptions
   financement: CSG progressive, un point de plus
-valeurs:
-  age-legal: {min: 62, libelle: "62 ans, avec exceptions (carrières longues, pénibilité)"}
 date: 2026-09-16
 sources: [lcp-2026-09-16-retraites-candidats, lopinion-2026-07-13-programme-ecologistes, franceinfo-2026-08-27-debat-medef]

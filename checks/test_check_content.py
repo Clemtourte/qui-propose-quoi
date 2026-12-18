@@ -170,14 +170,6 @@ def test_short_value_without_full_answer_is_an_error(tmp_path):
     assert any("valeur courte « age » sans réponse complète" in e for e in errors_for(base))
 
 
-def test_chart_number_must_appear_in_full_answer(tmp_path):
-    base = minimal_content(tmp_path)
-    synthesis(base, valeurs={"age": {"min": 60, "max": 62, "libelle": "x"}})
-    assert errors_for(base) == []
-    synthesis(base, valeurs={"age": {"min": 61, "libelle": "x"}})
-    assert any("chiffre min=61 absent" in e for e in errors_for(base))
-
-
 def test_number_is_matched_whole():
     from check_content import mentions
 

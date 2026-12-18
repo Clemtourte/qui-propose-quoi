@@ -125,9 +125,10 @@ const candidats = defineCollection({
         parcours: z.string(),
         // Empty until the programme is published: the page then shows the theme summaries instead.
         propose: z.array(z.string()).max(3).default([]),
-        // Quick-read layer of the page: up to three lines of a few words, condensed from `propose`. When present, the
-        // page leads with them and folds the full presentation below; every figure must appear in `propose` (checked).
-        essentiel: z.array(z.string()).max(3).default([]),
+        // Quick-read layer of the page: up to five lines of one idea each (same rule for every candidate), condensed
+        // from `propose`. When present, the page leads with them and folds the full presentation below; every figure
+        // must appear in `propose` (checked).
+        essentiel: z.array(z.string()).max(5).default([]),
         sources: sourcesList,
       })
       .optional(),
@@ -160,19 +161,6 @@ const themes = defineCollection({
     // Key questions used as columns of the overview table and rows of the comparator.
     questions: z.array(z.object({ id: z.string(), libelle: z.string() })).default([]),
     raisonnements: z.array(raisonnement).default([]),
-    // Chart of the overview: one row per candidate on a shared axis, for one key question with a numeric answer.
-    // `legende` names exactly what is measured; `repere` is an optional reference line (today's value), fully labelled.
-    graphique: z
-      .object({
-        question: z.string(),
-        titre: z.string(),
-        legende: z.string(),
-        unite: z.string(),
-        min: z.number(),
-        max: z.number(),
-        repere: z.object({ valeur: z.number(), libelle: z.string(), sources: sourcesList }).optional(),
-      })
-      .optional(),
     // Chart of the opening "état des lieux": a few dated values per series, each series on its own scale.
     // Values must already be stated in the état des lieux texts (checked); projections are marked as such.
     etat_graphique: z
@@ -270,11 +258,6 @@ const syntheses = defineCollection({
     // Quick-read layer: a few words per key question, shown in the overview table with the full answer one click
     // away. Same compression rule for every candidate; `npm run check` ties each one to a full answer.
     courtes: z.record(z.string(), z.string()).default({}),
-    // Numbers drawn on the theme's comparison chart, by question id. `libelle` is the row text; without `min` the row
-    // shows the text only (e.g. no legal age at all). Each number must appear in the full answer (checked).
-    valeurs: z
-      .record(z.string(), z.object({ min: z.number().optional(), max: z.number().optional(), libelle: z.string() }))
-      .default({}),
     date: fuzzyDate,
     sources: sourcesList,
   }),

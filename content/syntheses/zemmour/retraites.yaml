@@ -7,7 +7,5 @@ reponses:
 courtes:
   age-legal: 64 voire 65 ans
   financement: Capitalisation progressive
-valeurs:
-  age-legal: {min: 64, max: 65, libelle: "« 64 voire 65 ans »"}
 date: 2026-09-30
 sources: [franceinfo-2026-09-30-retraites-candidats, franceinfo-2026-09-18-knafo-budget]

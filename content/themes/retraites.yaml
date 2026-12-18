@@ -27,11 +27,6 @@ etat_des_lieux:
       complémentaires) est en déficit de 5,1 milliards d'euros, soit 0,2 point de PIB, hors charges et produits financiers.
     date: 2026-06
     sources: [cor-2026-06-rapport-annuel-synthese]
-    chiffres_cles:
-      - valeur: "14,1 % du PIB"
-        libelle: "dépenses de retraite en 2025"
-      - valeur: "5,1 milliards d'euros"
-        libelle: "déficit du système de retraite en 2025"
   - nature: jugement
     auteur: Conseil d'orientation des retraites, rapport annuel, juin 2026
     texte: >-
@@ -49,28 +44,13 @@ etat_des_lieux:
       1964 à 1968). Estimations publiées avant la suspension de la réforme de 2023.
     date: 2025-02-20
     sources: [ccomptes-2025-02-20-situation-retraites]
-graphique:
-  question: age-legal
-  titre: Âge de départ proposé
-  legende: >-
-    Âge à partir duquel on pourrait partir à la retraite selon la règle générale proposée par chaque candidat, hors
-    exceptions (carrières longues, santé, pénibilité). Une barre indique une fourchette ; le détail est dans le tableau
-    et les cartes.
-  unite: ans
-  min: 59
-  max: 66
-  repere:
-    valeur: 64
-    libelle: >-
-      64 ans : âge légal aujourd'hui pour les personnes nées à partir de 1969 (62 ans et 9 mois pour celles nées en 1964,
-      la hausse prévue en 2023 étant suspendue jusqu'en 2028)
-    sources: [servicepublic-2026-02-27-suspension-retraites]
 etat_graphique:
-  titre: Dépenses et déficit des retraites, 2025 et projections
+  titre: >-
+    Selon les projections du COR, les dépenses de retraite passeraient de 14,1 % à 15,3 % du PIB d'ici 2070, et le
+    déficit de 0,2 à 2,4 points de PIB
   legende: >-
-    2025 : données du COR. 2045 et 2070 : projections du COR dans son scénario de référence, à réglementation inchangée
-    (suspension de la réforme de 2023 incluse), avec 1,45 enfant par femme et un solde migratoire de +150 000 personnes
-    par an.
+    2025 : constat. 2045 et 2070 : scénario de référence du COR, à réglementation inchangée ; ses hypothèses sont
+    dans l'état des lieux complet, plus bas.
   auteur: Conseil d'orientation des retraites, rapport annuel, juin 2026
   series:
     - libelle: Dépenses de retraite

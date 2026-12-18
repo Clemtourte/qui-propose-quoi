@@ -134,7 +134,7 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
     <section class="trente" aria-labelledby="s1">
       <h2 id="s1"><span class="num" data-pagefind-ignore>1</span> En 30 secondes</h2>
       {
-        // Quick-read layer: three short lines first, the full presentation and the positions by theme folded below.
+        // Quick-read layer: up to five short lines first, the full presentation and the positions by theme folded below.
         essentiel.length > 0 && (
           <div class="essentiel">
             <NatureTag nature="position" />
@@ -422,7 +422,7 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
   .positions {
     margin-top: 0.5rem;
   }
-  /* Quick-read layer: three short lines in a larger size, then folded blocks. */
+  /* Quick-read layer: up to five short lines in a larger size, then folded blocks. */
   .essentiel ul {
     margin: 0.5rem 0 0;
     padding-left: 1.2rem;

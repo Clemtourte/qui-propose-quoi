@@ -9,7 +9,5 @@ courtes:
   age-legal: Plus d'âge légal
   duree: Critère central
   financement: 1 000 € de l'État à la naissance, capitalisés
-valeurs:
-  age-legal: {libelle: "Suppression de l'âge légal : pas d'âge minimal"}
 date: 2026-10-12
 sources: [lcp-2026-09-16-retraites-candidats, franceinfo-2026-10-12-retraites-candidats]

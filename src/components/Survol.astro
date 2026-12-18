@@ -10,6 +10,8 @@ interface Props {
 }
 
 const { questions, parCandidat, themeId } = Astro.props;
+const normaliser = (s: string) => s.toLowerCase().replace(/[\s.,;:]+/g, ' ').trim();
+const memeTexte = (a: string, b: string) => normaliser(a) === normaliser(b);
 ---
 
 <div class="survol-bloc" data-survol>
@@ -60,7 +62,8 @@ const { questions, parCandidat, themeId } = Astro.props;
               const lien = detail ? `#${entryAnchor(detail.id)}` : `#carte-${c.id}`;
               const courte = synthese?.data.courtes[q.id];
               // Quick-read layer: a few words, the full answer one click away (no script, works on phones).
-              if (courte) {
+              // When the short value says the same as the full answer, there is nothing to unfold: plain cell.
+              if (courte && !memeTexte(courte, r)) {
                 return (
                   <td data-q={q.id}>
                     <details class="court">
@@ -78,7 +81,7 @@ const { questions, parCandidat, themeId } = Astro.props;
               }
               return (
                 <td data-q={q.id}>
-                  <a class="cellule" href={lien}>
+                  <a class:list={['cellule', { fort: !!courte }]} href={lien}>
                     {typo(r)}
                   </a>
                   {repere && (
@@ -162,6 +165,10 @@ const { questions, parCandidat, themeId } = Astro.props;
     color: inherit;
     text-decoration: underline dotted var(--muted);
     text-underline-offset: 3px;
+  }
+  /* Short answer with nothing more to unfold: same weight as the unfoldable ones, a link to the detail. */
+  .cellule.fort {
+    font-weight: 600;
   }
   .cellule:hover {
     color: var(--accent);

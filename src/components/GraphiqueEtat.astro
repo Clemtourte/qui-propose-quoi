@@ -23,6 +23,13 @@ const nombre = (v: number) => v.toLocaleString('fr-FR', { maximumFractionDigits:
   <figcaption>
     <h3>{typo(g.titre)}</h3>
     <p class="legende">{typo(g.legende)}</p>
+    {
+      g.series.some((s) => s.points.some((p) => p.projection)) && (
+        <p class="cle" aria-hidden="true">
+          <span class="pastille" /> constat <span class="pastille projection" /> projection
+        </p>
+      )
+    }
   </figcaption>
   <div class="multiples">
     {
@@ -38,10 +45,7 @@ const nombre = (v: number) => v.toLocaleString('fr-FR', { maximumFractionDigits:
                 <li class:list={{ projection: p.projection }}>
                   <span class="val">{nombre(p.valeur)}</span>
                   <span class="barre" style={`--r:${(p.valeur / haut).toFixed(4)}`} aria-hidden="true" />
-                  <span class="annee">
-                    {p.annee}
-                    {p.projection && <span class="proj">projection</span>}
-                  </span>
+                  <span class="annee">{p.annee}</span>
                   <span class="sr">
                     {s.libelle} {p.annee} : {nombre(p.valeur)} {s.unite}
                     {p.projection ? ', projection' : ''}.
@@ -82,14 +86,37 @@ const nombre = (v: number) => v.toLocaleString('fr-FR', { maximumFractionDigits:
     margin: 0 0 0.25rem;
   }
   .legende {
-    margin: 0 0 1rem;
+    margin: 0 0 0.5rem;
     font-size: 0.85rem;
     color: var(--muted);
   }
+  /* Key for the lighter projection columns, instead of a label under each year (too wide side by side on phones). */
+  .cle {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0 0 1rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .pastille {
+    display: inline-block;
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+  .pastille.projection {
+    opacity: 0.45;
+    margin-left: 0.6rem;
+  }
+  /* Small multiples side by side, also on phones: each series keeps its own scale. */
   .multiples {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+    gap: 1.25rem;
+    /* Titles of different lengths: the column charts still share one baseline. */
+    align-items: end;
   }
   .serie-titre {
     margin: 0 0 0.5rem;
@@ -109,7 +136,7 @@ const nombre = (v: number) => v.toLocaleString('fr-FR', { maximumFractionDigits:
     grid-auto-flow: column;
     grid-auto-columns: 1fr;
     align-items: end;
-    height: 9.5rem;
+    height: 8rem;
     border-bottom: 1px solid var(--line);
   }
   .colonnes li {
@@ -127,7 +154,7 @@ const nombre = (v: number) => v.toLocaleString('fr-FR', { maximumFractionDigits:
   }
   .barre {
     display: block;
-    width: 24px;
+    width: 22px;
     /* Same scale for every column of the series: the tallest value fills the space left above the value label. */
     height: calc((100% - 1.6rem) * var(--r));
     background: var(--accent);
@@ -147,11 +174,8 @@ const nombre = (v: number) => v.toLocaleString('fr-FR', { maximumFractionDigits:
     color: var(--muted);
     line-height: 1.25;
   }
-  .proj {
-    font-size: 0.7rem;
-  }
   .serie {
-    padding-bottom: 2.4rem;
+    padding-bottom: 1.6rem;
   }
   .source {
     margin: 0.25rem 0 0;

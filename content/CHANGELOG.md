@@ -215,3 +215,9 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 ## 17 décembre 2026 (actualité)
 - Le Pen, assistants parlementaires : la Cour de cassation ne renvoie pas les QPC au Conseil constitutionnel (16 décembre ; France 24 avec AFP, Public Sénat, articles lus). Étape ajoutée ; prochaine étape réécrite (examen du pourvoi le 4 mars 2027, retrait possible jusqu'à cette date, lecture attribuée de Didier Guérin sur l'inéligibilité de première instance en cas de cassation).
 - Déploiement : le site en ligne n'était plus mis à jour depuis le 28 novembre (échec de l'étape de déploiement Cloudflare depuis le 14 décembre) ; corrigé le 16 décembre par un fichier de configuration Wrangler.
+
+## 18 décembre 2026 (maquette de lecture, après relecture)
+- Graphique « Âge de départ proposé » retiré : la colonne « Âge légal de départ » du tableau donne la même information, plus précisément. Les valeurs chiffrées qui ne servaient qu'à ce graphique sont retirées des synthèses, ainsi que leurs contrôles.
+- État des lieux des retraites : les cartes « dépenses » et « déficit » (qui répétaient le graphique, avec une autre unité pour le déficit) sont retirées ; le graphique porte un titre attribué au COR qui énonce les chiffres, une légende courte et une clé constat / projection ; les deux séries sont côte à côte, aussi sur téléphone.
+- Tableau « En un coup d'œil » : quand la valeur courte est identique à la réponse complète, la case n'est plus dépliable (elle renvoie directement au détail).
+- « L'essentiel » : jusqu'à cinq lignes d'une idée chacune, même règle pour tous les candidats ; Édouard Philippe passe de trois lignes doubles à cinq lignes simples, toutes tirées de ses propositions principales.

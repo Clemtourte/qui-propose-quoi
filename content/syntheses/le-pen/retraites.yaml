@@ -9,7 +9,5 @@ courtes:
   age-legal: 60 à 62 ans selon le premier emploi
   duree: 160 à 168 trimestres
   financement: 18,6 Md€ (10,1 nets), selon le RN
-valeurs:
-  age-legal: {min: 60, max: 62, libelle: "60 à 62 ans selon l'âge du premier emploi stable"}
 date: 2026-11-17
 sources: [franceinfo-2026-11-17-reforme-retraites-rn, euronews-2026-11-17-reforme-retraites-rn]
