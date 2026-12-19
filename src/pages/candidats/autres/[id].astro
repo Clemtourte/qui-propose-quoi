@@ -50,8 +50,11 @@ const sources = await collectSources([c.candidature, c.en_30_secondes, ...entree
       </div>
       {c.fonction && <p class="fonction">{c.fonction}</p>}
       <p class="courte" data-pagefind-ignore>
-        Fiche courte : ce candidat n'est pas suivi thème par thème sur ce site, et il n'apparaît pas dans les
-        comparaisons.
+        {
+          c.genre === 'f'
+            ? "Fiche courte : cette candidate n'est pas suivie thème par thème sur ce site, et elle n'apparaît pas dans les comparaisons."
+            : "Fiche courte : ce candidat n'est pas suivi thème par thème sur ce site, et il n'apparaît pas dans les comparaisons."
+        }
       </p>
       <Legende />
     </header>

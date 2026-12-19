@@ -1,5 +1,6 @@
 # Fictional candidate used to validate the design. Hidden in production builds.
 prenom: Dominique
+genre: m
 nom: Modèle
 parti: "[EXEMPLE] Mouvement fictif"
 fiche: complete

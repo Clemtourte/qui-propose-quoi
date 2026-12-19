@@ -17,11 +17,16 @@ const {
   indexType,
 } = Astro.props;
 const path = Astro.url.pathname;
+const fullTitle = title === SITE_NAME ? title : `${title} · ${SITE_NAME}`;
+// Absolute URL for link previews (site set in astro.config.mjs). Previews only show where the page is reachable
+// without signing in: behind Cloudflare Access, preview bots get the login page.
+const canonical = Astro.site ? new URL(path, Astro.site).href : undefined;
 const nav = [
   { href: '/themes/', label: 'Thèmes' },
   { href: '/candidats/', label: 'Candidats' },
   { href: '/sources/', label: 'Sources' },
   { href: '/recherche/', label: 'Recherche' },
+  { href: '/a-propos/', label: 'À propos' },
 ];
 ---
 
@@ -33,7 +38,16 @@ const nav = [
     <meta name="robots" content="noindex, nofollow, noarchive" />
     <meta name="description" content={description} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>{title === SITE_NAME ? title : `${title} · ${SITE_NAME}`}</title>
+    <title>{fullTitle}</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Qui propose quoi · 2027" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
   </head>
   <body>
     <a class="skip" href="#contenu">Aller au contenu</a>
@@ -74,6 +88,7 @@ const nav = [
         <p>
           Premier tour le 18 avril 2027, second tour le 2 mai 2027. Chaque information renvoie à sa source.
         </p>
+        <p><a href="/a-propos/">Qui fait ce site, et comment</a> · <a href="/sources/">Toutes les sources</a></p>
       </div>
     </footer>
   </body>
@@ -139,7 +154,8 @@ const nav = [
   }
   nav ul {
     display: flex;
-    gap: 1.25rem;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -164,5 +180,8 @@ const nav = [
     color: var(--muted);
     font-size: 0.9rem;
     padding-block: 1.5rem;
+  }
+  .site-footer a {
+    color: var(--muted);
   }
 </style>

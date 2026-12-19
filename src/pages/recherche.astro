@@ -1,7 +1,32 @@
 ---
 // Full-text search over candidate and theme pages. The index is built by Pagefind after
 // `astro build` (see the build script), so it only exists on the built site, not in `astro dev`.
+//
+// Pagefind's default UI was replaced (audit of 19 Dec. 2026): when a word is unknown, Pagefind falls back to shorter
+// and shorter prefixes, so "xylophonezz" returned every page containing "X". Results are now kept only when each
+// searched word starts a word of the page (accents and case ignored). The query lives in the URL (?q=), and a
+// misspelt name gets a "Vouliez-vous dire" link computed against the names and themes of the site.
+import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import { getThemes, showDemo } from '../lib/data';
+
+const candidats = await getCollection('candidats', ({ data }) => showDemo || !data.demo);
+const soutiens = await getCollection('soutiens');
+const institutions = await getCollection('institutions', ({ id }) => showDemo || !id.startsWith('exemple'));
+const themes = await getThemes();
+// Proper names and theme words used for spelling suggestions, in their display form.
+const lexique = [
+  ...new Set(
+    [
+      ...candidats.flatMap((c) => [c.data.prenom, c.data.nom, c.data.parti]),
+      ...soutiens.flatMap((s) => [s.data.prenom, s.data.nom]),
+      ...institutions.flatMap((i) => [i.data.nom, i.data.sigle ?? '']),
+      ...themes.map((t) => t.data.titre),
+    ]
+      .flatMap((s) => s.split(/[\s,'’()/]+/))
+      .filter((w) => w.length >= 4 && !w.includes('[')),
+  ),
+].sort();
 ---
 
 <Base title="Recherche" description="Rechercher un mot, une mesure ou un nom dans les pages candidat et thème.">
@@ -13,7 +38,19 @@ import Base from '../layouts/Base.astro';
         Un mot, une mesure, un nom, un chiffre&nbsp;: la recherche porte sur les pages candidat et les pages thème.
       </p>
     </header>
-    <div id="recherche"></div>
+    <form class="cherche" role="search" action="/recherche/" method="get">
+      <label class="visually-hidden" for="q">Rechercher dans le site</label>
+      <input id="q" name="q" type="search" autocomplete="off" placeholder="Un mot, une mesure, un nom…" />
+      <button type="submit">Rechercher</button>
+    </form>
+    <fieldset class="filtres">
+      <legend class="visually-hidden">Type de page</legend>
+      <label><input type="radio" name="type" value="" checked /> Tout</label>
+      <label><input type="radio" name="type" value="Thème" /> Thèmes</label>
+      <label><input type="radio" name="type" value="Candidat" /> Candidats</label>
+    </fieldset>
+    <p class="etat" aria-live="polite"></p>
+    <ol class="resultats"></ol>
     <p class="muted indispo" hidden>
       La recherche n'est pas disponible sur cette version du site. Les thèmes et les candidats restent accessibles par
       le menu.
@@ -21,42 +58,245 @@ import Base from '../layouts/Base.astro';
     </p>
     <noscript><p class="muted">La recherche a besoin de JavaScript.</p></noscript>
   </div>
-  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
-  <script is:inline src="/pagefind/pagefind-ui.js"></script>
-  <script is:inline>
-    (() => {
-      if (typeof PagefindUI === 'undefined') {
-        document.querySelector('.indispo').hidden = false;
+  <script type="application/json" id="lexique" set:html={JSON.stringify(lexique)} />
+  <script is:inline type="module">
+    const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const mots = (s) => norm(s).split(/[^a-z0-9]+/).filter(Boolean);
+    // A searched word matches a word of the page that starts with it. Long words may differ by their last two
+    // letters (plural, feminine, verb ending): « retraité » finds « retraites ».
+    const racine = (t) => (t.length >= 6 ? t.slice(0, t.length - 2) : t);
+
+    function distance(a, b) {
+      const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+      for (let j = 1; j <= b.length; j++) d[0][j] = j;
+      for (let i = 1; i <= a.length; i++)
+        for (let j = 1; j <= b.length; j++)
+          d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      return d[a.length][b.length];
+    }
+
+    const lexique = JSON.parse(document.getElementById('lexique').textContent).map((w) => ({ w, n: norm(w) }));
+    /** Closest name or theme word to a misspelt word, if close enough. */
+    function proche(terme) {
+      if (terme.length < 4) return null;
+      const max = terme.length <= 5 ? 1 : 2;
+      let best = null;
+      for (const { w, n } of lexique) {
+        if (n === terme) return null;
+        const d = distance(terme, n);
+        if (d <= max && (!best || d < best.d)) best = { w, d };
+      }
+      return best?.w ?? null;
+    }
+
+    const form = document.querySelector('.cherche');
+    const input = document.getElementById('q');
+    const etat = document.querySelector('.etat');
+    const liste = document.querySelector('.resultats');
+    const typeChoisi = () => document.querySelector('input[name="type"]:checked').value;
+
+    let pagefind;
+    try {
+      pagefind = await import(/* @vite-ignore */ '/pagefind/pagefind.js');
+      await pagefind.init();
+    } catch {
+      document.querySelector('.indispo').hidden = false;
+      form.hidden = true;
+      document.querySelector('.filtres').hidden = true;
+    }
+
+    const el = (tag, props = {}, ...enfants) => {
+      const e = Object.assign(document.createElement(tag), props);
+      e.append(...enfants);
+      return e;
+    };
+
+    let tour = 0;
+    async function chercher(q) {
+      const mon = ++tour;
+      const termes = mots(q);
+      liste.replaceChildren();
+      etat.replaceChildren();
+      if (!pagefind || termes.length === 0) return;
+      const type = typeChoisi();
+      const reponse = await pagefind.search(q, type ? { filters: { Type: type } } : {});
+      const donnees = await Promise.all(reponse.results.map((r) => r.data()));
+      if (mon !== tour) return;
+
+      // Keep a page (and a sub-section) only when every searched word starts one of its matched words.
+      const valide = (mot) => termes.some((t) => mots(mot).some((m) => m.startsWith(racine(t))));
+      const couvre = (d, locations) => {
+        const texte = d.content.split(/\s+/);
+        const trouves = locations.map((i) => texte[i] ?? '');
+        return termes.every((t) => trouves.some((m) => mots(m).some((x) => x.startsWith(racine(t)))));
+      };
+      const pages = donnees.filter((d) => couvre(d, d.locations));
+
+      if (pages.length === 0) {
+        etat.append(`Aucun résultat pour « ${q.trim()} ».`);
+        const corrige = termes.map((t) => proche(t) ?? t);
+        const suggestion = termes.some((t, i) => corrige[i] !== t)
+          ? termes.map((t, i) => (corrige[i] !== t ? corrige[i] : t)).join(' ')
+          : null;
+        if (suggestion) {
+          const lien = el('a', { href: `?q=${encodeURIComponent(suggestion)}`, textContent: suggestion });
+          lien.addEventListener('click', (ev) => {
+            ev.preventDefault();
+            lancer(suggestion, true);
+          });
+          etat.append(' Vouliez-vous dire ', lien, ' ?');
+        }
         return;
       }
-      const ui = new PagefindUI({
-        element: '#recherche',
-        showSubResults: true,
-        showImages: false,
-        autofocus: true,
-      });
-      // Searches sent from the home page form arrive as ?q=...
-      const q = new URLSearchParams(location.search).get('q');
-      if (q) ui.triggerSearch(q);
-    })();
+
+      etat.append(`${pages.length} ${pages.length > 1 ? 'pages' : 'page'} pour « ${q.trim()} ».`);
+      for (const d of pages) {
+        const extrait = el('p', { className: 'extrait' });
+        extrait.innerHTML = d.excerpt;
+        const sous = (d.sub_results ?? [])
+          .filter((s) => s.url !== d.url && s.locations?.some((i) => valide(d.content.split(/\s+/)[i] ?? '')))
+          .slice(0, 3)
+          .map((s) => {
+            const p = el('p', { className: 'extrait' });
+            p.innerHTML = s.excerpt;
+            return el('li', {}, el('a', { href: s.url, textContent: s.title }), p);
+          });
+        liste.append(
+          el(
+            'li',
+            { className: 'resultat' },
+            el('p', { className: 'type', textContent: d.filters?.Type?.[0] ?? '' }),
+            el('h2', {}, el('a', { href: d.url, textContent: d.meta.title })),
+            extrait,
+            sous.length ? el('ul', { className: 'sous' }, ...sous) : '',
+          ),
+        );
+      }
+    }
+
+    // The query lives in the URL: a search can be shared, and the back button brings it back.
+    function lancer(q, nouvelleEntree) {
+      input.value = q;
+      const url = new URL(location.href);
+      if (q.trim()) url.searchParams.set('q', q.trim());
+      else url.searchParams.delete('q');
+      const type = typeChoisi();
+      if (type) url.searchParams.set('type', type);
+      else url.searchParams.delete('type');
+      if (url.href !== location.href) history[nouvelleEntree ? 'pushState' : 'replaceState'](null, '', url);
+      chercher(q);
+    }
+
+    function depuisUrl() {
+      const params = new URLSearchParams(location.search);
+      const type = params.get('type') ?? '';
+      const radio = document.querySelector(`input[name="type"][value="${CSS.escape(type)}"]`);
+      if (radio) radio.checked = true;
+      input.value = params.get('q') ?? '';
+      chercher(input.value);
+    }
+
+    let attente;
+    input.addEventListener('input', () => {
+      clearTimeout(attente);
+      attente = setTimeout(() => lancer(input.value, false), 250);
+    });
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      clearTimeout(attente);
+      lancer(input.value, true);
+    });
+    document.querySelectorAll('input[name="type"]').forEach((r) => r.addEventListener('change', () => lancer(input.value, true)));
+    window.addEventListener('popstate', depuisUrl);
+    depuisUrl();
+    if (!input.value) input.focus();
   </script>
 </Base>
 
-<style is:global>
-  #recherche {
-    --pagefind-ui-scale: 0.9;
-    --pagefind-ui-primary: var(--accent);
-    --pagefind-ui-text: var(--text);
-    --pagefind-ui-background: var(--surface);
-    --pagefind-ui-border: var(--line);
-    --pagefind-ui-tag: var(--accent-bg);
-    --pagefind-ui-border-width: 1px;
-    --pagefind-ui-border-radius: var(--radius);
-    --pagefind-ui-font: var(--font-sans);
-    margin-top: 1.5rem;
+<style>
+  .cherche {
+    display: flex;
+    gap: 0.5rem;
+    margin: 1.5rem 0 0.75rem;
   }
-  #recherche mark {
+  .cherche input {
+    flex: 1;
+    min-width: 0;
+    font: inherit;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 0.6rem 0.8rem;
+  }
+  .cherche input:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 1px;
+  }
+  .cherche button {
+    font: inherit;
+    font-weight: 600;
+    color: var(--surface);
+    background: var(--accent);
+    border: 0;
+    border-radius: var(--radius);
+    padding: 0.6rem 1rem;
+    cursor: pointer;
+  }
+  .filtres {
+    border: 0;
+    padding: 0;
+    margin: 0 0 1rem;
+    display: flex;
+    gap: 1rem;
+    font-size: 0.9rem;
+  }
+  .filtres label {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    cursor: pointer;
+  }
+  .etat {
+    font-weight: 600;
+  }
+  .resultats {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .resultats :global(.resultat) {
+    border-top: 1px solid var(--line);
+    padding-top: 1rem;
+  }
+  .resultats :global(.type) {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    margin: 0;
+  }
+  .resultats :global(h2) {
+    font-size: 1.15rem;
+    margin: 0.15rem 0 0.35rem;
+  }
+  .resultats :global(.extrait) {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--muted);
+  }
+  .resultats :global(mark) {
     background: var(--accent-bg);
     color: inherit;
+  }
+  .resultats :global(.sous) {
+    margin: 0.5rem 0 0;
+    padding-left: 1rem;
+    border-left: 2px solid var(--line);
+    list-style: none;
+    display: grid;
+    gap: 0.5rem;
+    font-size: 0.92rem;
   }
 </style>

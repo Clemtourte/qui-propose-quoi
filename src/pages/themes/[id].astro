@@ -229,21 +229,29 @@ const nom = (id: string) => {
           </Section>
         )
       }
-      <Section id="verifications" titre="Affirmations vérifiées" count={verifications.length} recherche={t.recherches.verifications}>
-        {verifications.map((v) => <VerifCard verification={v} showCandidat />)}
-      </Section>
-      <Section id="promesses" titre="Promesses passées" count={promesses.length} recherche={t.recherches.promesses}>
-        {
-          promesses.map((e) => (
-            <div class="promesse-bloc">
-              <p class="promesse-qui">
-                <a href={`/candidats/${e.data.candidat.id}/`}>{nom(e.data.candidat.id)}</a>
-              </p>
-              <Item {...e.data} theme={undefined} qui={nom(e.data.candidat.id)} />
-            </div>
-          ))
-        }
-      </Section>
+      {
+        // Theme-level sections are hidden while empty (audit of 19 Dec. 2026): an empty heading on every theme read as
+        // unfinished. Candidate cards and candidate pages keep their "Rien trouvé" / "Pas encore cherché" states.
+        verifications.length > 0 && (
+          <Section id="verifications" titre="Affirmations vérifiées" count={verifications.length} recherche={t.recherches.verifications}>
+            {verifications.map((v) => <VerifCard verification={v} showCandidat />)}
+          </Section>
+        )
+      }
+      {
+        promesses.length > 0 && (
+          <Section id="promesses" titre="Promesses passées" count={promesses.length} recherche={t.recherches.promesses}>
+            {promesses.map((e) => (
+              <div class="promesse-bloc">
+                <p class="promesse-qui">
+                  <a href={`/candidats/${e.data.candidat.id}/`}>{nom(e.data.candidat.id)}</a>
+                </p>
+                <Item {...e.data} theme={undefined} qui={nom(e.data.candidat.id)} />
+              </div>
+            ))}
+          </Section>
+        )
+      }
     </div>
 
     <SourceList sources={sources} derniereVerification={t.derniere_verification} replie />

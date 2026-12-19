@@ -42,6 +42,19 @@ export async function getThemes() {
   return (await getCollection('themes')).sort((a, b) => a.data.ordre - b.data.ordre);
 }
 
+/** Most recent check of the data: latest verification date of a page or consultation date of a source. */
+export async function derniereMiseAJour(): Promise<string> {
+  const candidats = await allCandidats();
+  const themes = await getThemes();
+  const sources = await getCollection('sources', ({ id }) => showDemo || !id.startsWith('exemple-'));
+  const dates = [
+    ...candidats.map((c) => c.data.derniere_verification),
+    ...themes.map((t) => t.data.derniere_verification),
+    ...sources.map((s) => s.data.date_consultation),
+  ].filter((d): d is string => !!d);
+  return dates.sort().at(-1)!;
+}
+
 /** Number of candidates with a summary on each theme: tells documented themes from coming ones. */
 export async function getCouverture(themes: CollectionEntry<'themes'>[], candidats: CollectionEntry<'candidats'>[]) {
   const ids = new Set(candidats.map((c) => c.id));
@@ -231,4 +244,33 @@ export async function getThemeData(theme: CollectionEntry<'themes'>) {
   ]);
 
   return { candidats, parCandidat, etat, avis, verifications, promesses, sources };
+}
+
+// Workshop notes kept in the data (what was read, what could not be opened) but not shown to readers (audit of
+// 19 Dec. 2026). A clause is dropped when it talks about the reading itself; the rest of the note stays.
+const NOTE_ATELIER =
+  /(?<!\p{L})(re)?lu(e|s|es)?(?!\p{L})|été ouverte?|non ouverte?|pu être ouverte?|inaccessible|extraction|recouper|directement|maintenance|erreur \d{3}|retrouvée?|relevée?s?|premiers caractères|réservée? aux abonnés|payant|tronqué|à vérifier|à ajouter|à ne pas|ne pas en tirer|parcourue?s?/iu;
+
+/** Public part of a source note, without the clauses about how much of the source was read. */
+export function notePublique(note: string | undefined): string | undefined {
+  if (!note) return undefined;
+  const texte = note.replace(/\s+/g, ' ').trim();
+  if (!NOTE_ATELIER.test(texte)) return texte;
+  const clauses = texte
+    // A workshop remark in brackets goes, the sentence around it stays.
+    .replace(/\s*\([^()]*\)/g, (m) => (NOTE_ATELIER.test(m) ? '' : m))
+    .split(/(?<=\.)\s+|\s+;\s+/)
+    .map((c) => {
+      let clause = c.trim().replace(/\.$/, '');
+      // "Rapport de la Cour des comptes, lu par ce compte rendu" keeps its first part.
+      for (;;) {
+        const m = clause.match(/^(.*),\s([^,()]*)$/);
+        if (!m || !NOTE_ATELIER.test(m[2])) break;
+        clause = m[1];
+      }
+      return clause;
+    })
+    .filter((c) => c && !NOTE_ATELIER.test(c));
+  if (clauses.length === 0) return undefined;
+  return clauses.map((c) => c.charAt(0).toUpperCase() + c.slice(1)).join('. ') + '.';
 }

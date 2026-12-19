@@ -3,8 +3,9 @@ import Base from '../layouts/Base.astro';
 import ThemeGrid from '../components/ThemeGrid.astro';
 import CandidatGrid from '../components/CandidatGrid.astro';
 import Legende from '../components/Legende.astro';
-import { getCandidats, getCouverture, getThemes } from '../lib/data';
+import { derniereMiseAJour, formatDate, getCandidats, getCouverture, getThemes } from '../lib/data';
 
+const miseAJour = await derniereMiseAJour();
 const themes = await getThemes();
 const candidats = await getCandidats();
 const couverture = await getCouverture(themes, candidats);
@@ -18,6 +19,9 @@ const couverture = await getCouverture(themes, candidats);
       <p class="lead">
         Les programmes, les bilans et les déclarations, comparés thème par thème. Les faits, les positions des
         candidats et les opinions des autres sont toujours séparés, et chaque information renvoie à sa source.
+      </p>
+      <p class="apropos">
+        <a href="/a-propos/">Qui fait ce site, et comment</a> · Dernière mise à jour&nbsp;: {formatDate(miseAJour)}
       </p>
       <form class="cherche" action="/recherche/" method="get" role="search">
         <label class="visually-hidden" for="q">Rechercher dans le site</label>
@@ -48,6 +52,11 @@ const couverture = await getCouverture(themes, candidats);
     font-family: var(--font-serif);
     font-size: clamp(1.05rem, 2.6vw, 1.2rem);
     color: var(--muted);
+  }
+  .apropos {
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin-top: -0.25rem;
   }
   .cherche {
     display: flex;

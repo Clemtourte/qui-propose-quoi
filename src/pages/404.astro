@@ -1,0 +1,27 @@
+---
+// Served for unknown addresses (wrangler.jsonc: assets.not_found_handling = "404-page").
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Page introuvable" description="Cette page n'existe pas ou a changé d'adresse.">
+  <div class="wrap prose">
+    <p class="eyebrow">Erreur 404</p>
+    <h1>Cette page n'existe pas</h1>
+    <p class="muted">L'adresse est peut-être mal saisie, ou la page a changé d'adresse.</p>
+    <ul class="pistes">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/themes/">Tous les thèmes</a></li>
+      <li><a href="/candidats/">Tous les candidats</a></li>
+      <li><a href="/recherche/">Rechercher dans le site</a></li>
+    </ul>
+  </div>
+</Base>
+
+<style>
+  .pistes {
+    padding-left: 1.25rem;
+    display: grid;
+    gap: 0.4rem;
+    margin-top: 1.5rem;
+  }
+</style>

@@ -1,18 +1,243 @@
 ---
-import { getCollection } from 'astro:content';
+// Every source cited on a visible page, once per address, with where it is cited. Filterable by theme, candidate and
+// text (audit of 19 Dec. 2026). Sources cited nowhere visible (demo data, measures of a short profile) are left out.
+import { getCollection, type CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import SourceList from '../components/SourceList.astro';
-import { showDemo } from '../lib/data';
+import { formatDate, getThemes, notePublique, showDemo } from '../lib/data';
 
-const sources = (await getCollection('sources', ({ id }) => showDemo || !id.startsWith('exemple-'))).sort((a, b) =>
-  b.data.date_publication.localeCompare(a.data.date_publication),
+const candidats = await getCollection('candidats', ({ data }) => showDemo || !data.demo);
+const visibles = new Map(candidats.map((c) => [c.id, c]));
+const themes = await getThemes();
+const courte = (id: string) => visibles.get(id)?.data.fiche === 'courte';
+
+/** Every source reference found anywhere in a record. */
+function refs(v: unknown, acc = new Set<string>()): Set<string> {
+  if (Array.isArray(v)) v.forEach((x) => refs(x, acc));
+  else if (v && typeof v === 'object') {
+    const o = v as Record<string, unknown>;
+    if (o.collection === 'sources' && typeof o.id === 'string') acc.add(o.id);
+    else Object.values(o).forEach((x) => refs(x, acc));
+  }
+  return acc;
+}
+
+type Cite = { candidats: Set<string>; themes: Set<string> };
+const cites = new Map<string, Cite>();
+function noter(data: unknown, candidatIds: string[], themeId?: string) {
+  const ids = candidatIds.filter((id) => visibles.has(id));
+  if (candidatIds.length > 0 && ids.length === 0) return;
+  for (const s of refs(data)) {
+    const c = cites.get(s) ?? { candidats: new Set(), themes: new Set() };
+    ids.forEach((id) => c.candidats.add(id));
+    if (themeId) c.themes.add(themeId);
+    cites.set(s, c);
+  }
+}
+
+for (const c of candidats) noter(c.data, [c.id]);
+for (const t of themes) noter(t.data, [], t.id);
+// A short profile shows its statements and reactions only, never measures or theme summaries.
+for (const e of await getCollection('entrees')) {
+  const id = e.data.candidat.id;
+  if (courte(id) && e.data.rubrique !== 'declaration' && e.data.rubrique !== 'soutien_adversaire') continue;
+  noter(e.data, [id], e.data.soutien || courte(id) ? undefined : e.data.theme?.id);
+}
+for (const s of await getCollection('syntheses')) if (!courte(s.data.candidat.id)) noter(s.data, [s.data.candidat.id], s.data.theme.id);
+for (const v of await getCollection('verifications')) noter(v.data, [v.data.candidat.id], v.data.theme?.id);
+for (const a of await getCollection('avis')) noter(a.data, a.data.candidats.map((c) => c.id), a.data.theme?.id);
+for (const j of await getCollection('justice')) noter(j.data, [j.data.candidat.id]);
+for (const s of await getCollection('soutiens')) noter(s.data, [s.data.candidat.id]);
+
+// One entry per address: the same article saved twice under two ids is shown once, with both sets of citations.
+const cle = (url: string) => {
+  const u = new URL(url);
+  u.hash = '';
+  [...u.searchParams.keys()].filter((k) => k.startsWith('utm_')).forEach((k) => u.searchParams.delete(k));
+  return `${u.host.replace(/^www\./, '')}${u.pathname.replace(/\/$/, '')}${u.search}`.toLowerCase();
+};
+const groupes = new Map<string, { source: CollectionEntry<'sources'>; cite: Cite }>();
+for (const s of await getCollection('sources', ({ id }) => cites.has(id))) {
+  const k = cle(s.data.url);
+  const g = groupes.get(k);
+  const cite = cites.get(s.id)!;
+  if (!g) groupes.set(k, { source: s, cite: { candidats: new Set(cite.candidats), themes: new Set(cite.themes) } });
+  else {
+    cite.candidats.forEach((x) => g.cite.candidats.add(x));
+    cite.themes.forEach((x) => g.cite.themes.add(x));
+  }
+}
+const liste = [...groupes.values()].sort((a, b) =>
+  b.source.data.date_publication.localeCompare(a.source.data.date_publication),
 );
+
+const ordreCandidats = [...candidats].sort((a, b) => a.data.nom.localeCompare(b.data.nom, 'fr'));
+const nomCandidat = (id: string) => `${visibles.get(id)!.data.prenom} ${visibles.get(id)!.data.nom}`;
+const lienCandidat = (id: string) => (courte(id) ? `/candidats/autres/${id}/` : `/candidats/${id}/`);
+const titreTheme = new Map(themes.map((t) => [t.id, t.data.titre]));
+const TYPE_LABELS = {
+  primaire: 'Source primaire',
+  presse: 'Presse',
+  institution: 'Institution',
+  agregateur: 'Agrégateur',
+};
+const norm = (s: string) =>
+  s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
 ---
 
-<Base title="Sources">
+<Base title="Sources" description="Toutes les sources citées sur le site, par thème et par candidat.">
   <div class="wrap prose">
     <h1>Toutes les sources</h1>
-    <p class="muted">{sources.length} sources, de la plus récente à la plus ancienne.</p>
-    <SourceList sources={sources} />
+    <p class="muted">
+      {liste.length} sources citées sur le site, de la plus récente à la plus ancienne. Chaque source n'apparaît qu'une
+      fois, avec les pages où elle est citée.
+    </p>
+
+    <form class="filtres" role="search" onsubmit="return false">
+      <div class="champ texte">
+        <label for="f-texte">Rechercher</label>
+        <input id="f-texte" type="search" placeholder="Titre, média, auteur…" autocomplete="off" />
+      </div>
+      <div class="champ">
+        <label for="f-theme">Thème</label>
+        <select id="f-theme">
+          <option value="">Tous les thèmes</option>
+          {themes.map((t) => <option value={t.id}>{t.data.titre}</option>)}
+        </select>
+      </div>
+      <div class="champ">
+        <label for="f-candidat">Candidat</label>
+        <select id="f-candidat">
+          <option value="">Tous les candidats</option>
+          {ordreCandidats.map((c) => <option value={c.id}>{c.data.prenom} {c.data.nom}</option>)}
+        </select>
+      </div>
+    </form>
+    <p class="compte muted" aria-live="polite"></p>
+
+    <ol class="liste">
+      {
+        liste.map(({ source: s, cite }) => {
+          const note = notePublique(s.data.note);
+          const th = [...cite.themes].sort((a, b) => (titreTheme.get(a) ?? '').localeCompare(titreTheme.get(b) ?? '', 'fr'));
+          const ca = ordreCandidats.map((c) => c.id).filter((id) => cite.candidats.has(id));
+          return (
+            <li
+              data-themes={th.join(' ')}
+              data-candidats={ca.join(' ')}
+              data-texte={norm(`${s.data.titre} ${s.data.media} ${s.data.auteur ?? ''} ${note ?? ''}`)}
+            >
+              <a href={s.data.url} target="_blank" rel="noopener noreferrer">
+                {s.data.titre}
+              </a>
+              <span class="muted">
+                {` · ${s.data.media}${s.data.auteur ? `, ${s.data.auteur}` : ''}, ${formatDate(s.data.date_publication)} · ${TYPE_LABELS[s.data.type]}${s.data.orientation ? ` (${s.data.orientation})` : ''} · consulté le ${formatDate(s.data.date_consultation)}`}
+              </span>
+              {note && <p class="note">{note}</p>}
+              <p class="cite">
+                Citée dans&nbsp;:{' '}
+                {th.map((id, i) => (
+                  <>
+                    {i > 0 && ', '}
+                    <a href={`/themes/${id}/`}>{titreTheme.get(id)}</a>
+                  </>
+                ))}
+                {th.length > 0 && ca.length > 0 && ' · '}
+                {ca.map((id, i) => (
+                  <>
+                    {i > 0 && ', '}
+                    <a href={lienCandidat(id)}>{nomCandidat(id)}</a>
+                  </>
+                ))}
+              </p>
+            </li>
+          );
+        })
+      }
+    </ol>
+    <p class="aucune muted" hidden>Aucune source ne correspond à ces critères.</p>
   </div>
 </Base>
+
+<script>
+  const norm = (s: string) =>
+    s
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase();
+  const texte = document.getElementById('f-texte') as HTMLInputElement;
+  const theme = document.getElementById('f-theme') as HTMLSelectElement;
+  const candidat = document.getElementById('f-candidat') as HTMLSelectElement;
+  const items = [...document.querySelectorAll<HTMLLIElement>('.liste > li')];
+  const compte = document.querySelector('.compte')!;
+  const aucune = document.querySelector<HTMLElement>('.aucune')!;
+
+  function filtrer() {
+    const mots = norm(texte.value).split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const li of items) {
+      const ok =
+        (!theme.value || li.dataset.themes!.split(' ').includes(theme.value)) &&
+        (!candidat.value || li.dataset.candidats!.split(' ').includes(candidat.value)) &&
+        mots.every((m) => li.dataset.texte!.includes(m));
+      li.hidden = !ok;
+      if (ok) n++;
+    }
+    const filtre = mots.length > 0 || !!theme.value || !!candidat.value;
+    compte.textContent = filtre ? `${n} source${n > 1 ? 's' : ''} sur ${items.length}.` : '';
+    aucune.hidden = n > 0;
+  }
+  [texte, theme, candidat].forEach((el) => el.addEventListener('input', filtrer));
+  filtrer();
+</script>
+
+<style>
+  .filtres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+    margin: 1.5rem 0 0.5rem;
+    font-size: 0.9rem;
+  }
+  .champ {
+    display: grid;
+    gap: 0.25rem;
+  }
+  .champ.texte {
+    flex: 1 1 14rem;
+  }
+  .champ label {
+    font-weight: 600;
+  }
+  .filtres input,
+  .filtres select {
+    font: inherit;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 0.45rem 0.6rem;
+  }
+  .compte {
+    min-height: 1.4em;
+    font-size: 0.9rem;
+  }
+  .liste {
+    padding-left: 1.25rem;
+    display: grid;
+    gap: 0.75rem;
+    font-size: 0.9rem;
+  }
+  .note {
+    margin: 0.15rem 0 0;
+    font-style: italic;
+    color: var(--muted);
+  }
+  .cite {
+    margin: 0.15rem 0 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+</style>

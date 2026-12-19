@@ -110,6 +110,8 @@ const candidats = defineCollection({
   schema: z.object({
     prenom: z.string(),
     nom: z.string(),
+    // Grammatical gender for generated sentences (« cette candidate n'est pas suivie »).
+    genre: z.enum(['f', 'm']),
     parti: z.string(),
     fiche: z.enum(['complete', 'courte']),
     // Demo entries hold placeholder text to validate the design; hidden in production.

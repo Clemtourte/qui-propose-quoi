@@ -9,7 +9,8 @@ interface Props {
 const sources = await getEntries(Astro.props.sources);
 ---
 
-<p class="refs">
+<!-- Left out of the search index: media names and dates would otherwise fill the excerpts. -->
+<p class="refs" data-pagefind-ignore>
   <span class="label">{sources.length > 1 ? 'Sources' : 'Source'}</span>
   {
     sources.map((s) => (

@@ -6,6 +6,8 @@
   "name": "qui-propose-quoi",
   "compatibility_date": "2026-11-01",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    // Unknown addresses get the site's own 404 page (dist/404.html) with a 404 status.
+    "not_found_handling": "404-page"
   }
 }

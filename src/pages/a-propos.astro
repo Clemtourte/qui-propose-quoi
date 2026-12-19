@@ -1,0 +1,93 @@
+---
+// Who makes the site and how: sources, labels, choice of candidates and themes, use of AI tools.
+// Decided with the user on 19 Dec. 2026 (audit). No personal detail about the author on this page.
+import Base from '../layouts/Base.astro';
+import Legende from '../components/Legende.astro';
+import { derniereMiseAJour, formatDate, getCandidats, getThemes } from '../lib/data';
+
+const nbCandidats = (await getCandidats()).length;
+const nbThemes = (await getThemes()).length;
+const miseAJour = await derniereMiseAJour();
+---
+
+<Base
+  title="Qui fait ce site, et comment"
+  description="D'où viennent les informations, comment lire les étiquettes, pourquoi ces candidats et ces thèmes."
+>
+  <div class="wrap prose">
+    <header>
+      <p class="eyebrow">À propos</p>
+      <h1>Qui fait ce site, et comment</h1>
+      <p class="lead">
+        Qui propose quoi compare, thème par thème, ce que proposent les candidats à l'élection présidentielle de 2027&nbsp;:
+        programmes, bilans, déclarations. Chaque information renvoie à sa source. Le site est tenu par un particulier,
+        pour un cercle de proches.
+      </p>
+    </header>
+
+    <h2>D'où viennent les informations</h2>
+    <ul>
+      <li>
+        Chaque information est datée et renvoie à une source cliquable. Les sources primaires passent en premier&nbsp;:
+        programmes et sites des candidats, scrutins, Journal officiel, décisions de justice, Insee, Cour des comptes…
+        La presse sert ensuite pour les faits, les citations et les réactions.
+      </li>
+      <li>Un chiffre clé ou une citation sensible s'appuie sur une source primaire ou sur deux sources indépendantes.</li>
+      <li>Une information ancienne, par exemple un programme de 2022, est signalée comme telle.</li>
+      <li>Toutes les sources sont rassemblées sur la page <a href="/sources/">Sources</a>.</li>
+    </ul>
+
+    <h2>Comment lire une page</h2>
+    <p>
+      Les faits, les positions des candidats et les opinions des autres ne sont jamais mélangés&nbsp;: chaque bloc porte
+      son étiquette. Les verdicts des affirmations vérifiées sont ceux de vérificateurs nommés (AFP Factuel, Les
+      Décodeurs, franceinfo…), jamais ceux du site. Les mêmes recherches sont faites pour tous les candidats, et une case
+      vide dit pourquoi elle l'est.
+    </p>
+    <Legende />
+
+    <h2>Pourquoi ces candidats et ces thèmes</h2>
+    <p>
+      Les {nbCandidats} candidats suivis thème par thème sont les candidatures les plus en vue au lancement du site, en
+      octobre 2026. La liste suit la campagne&nbsp;: David Lisnard est suivi thème par thème depuis le 11 décembre 2026,
+      et Marine Tondelier est passée en fiche courte après le retrait de sa candidature, le 13 décembre 2026. Les
+      candidats qui ne sont pas suivis thème par thème ont une fiche courte.
+    </p>
+    <p>
+      Les {nbThemes} thèmes couvrent les sujets qui reviennent dans les programmes et dans le débat de la campagne&nbsp;;
+      d'autres peuvent s'ajouter. Ces choix sont éditoriaux&nbsp;: ils ne valent ni classement ni recommandation de vote.
+      Les candidats sont toujours présentés par ordre alphabétique, et le site ne publie pas de sondages.
+    </p>
+
+    <h2 id="ia">Avec quels outils</h2>
+    <p>
+      La recherche documentaire, la rédaction des résumés et le code du site sont faits avec l'aide d'un assistant
+      d'intelligence artificielle (Claude, d'Anthropic). Chaque citation, date et chiffre est relu dans le texte de la
+      source avant publication, et des contrôles automatiques vérifient notamment que chaque information renvoie à une
+      source existante et que chaque opinion est attribuée à son auteur. Une erreur reste possible&nbsp;: en cas de
+      doute, la source fait foi.
+    </p>
+
+    <h2>Mises à jour</h2>
+    <p>
+      Chaque page indique la date de sa dernière vérification. Dernière mise à jour des données&nbsp;:
+      {formatDate(miseAJour)}.
+    </p>
+  </div>
+</Base>
+
+<style>
+  .lead {
+    font-family: var(--font-serif);
+    font-size: clamp(1.05rem, 2.6vw, 1.2rem);
+    color: var(--muted);
+  }
+  h2 {
+    margin-top: 2.25rem;
+  }
+  ul {
+    padding-left: 1.25rem;
+    display: grid;
+    gap: 0.4rem;
+  }
+</style>
