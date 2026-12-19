@@ -254,3 +254,8 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Attal, Lisnard, Retailleau, Zemmour : cases vides datées du 19 décembre 2026, avec les positions voisines relues (déclaration d'Attal sur la probité, engagement municipal de Lisnard auprès de Transparency International France et nominations soumises à l'Assemblée, compte rendu trimestriel des ministres et position de 2013 sur le cumul de Retailleau).
 - État des lieux : les 10 propositions d'Anticor du 9 décembre 2026 ; aucune réponse de candidat publiée au 19 décembre. Dernière vérification du thème : 19 décembre 2026.
 
+## 20 décembre 2026 (Proche-Orient)
+- Lisnard : carte remplie à partir de trois entretiens repris par son parti (Crif, 6 novembre 2025 ; Le Diplomate Média, 29 juin 2026 ; L'Express, 18 décembre 2026) : non à la reconnaissance de l'État de Palestine, deux États à terme sous conditions, Iran nucléaire « ligne rouge absolue », désarmement du Hezbollah.
+- Zemmour : carte remplie à partir de déclarations relues dans leur source (X, 25 juillet 2025 et 26 juin 2025 ; i24NEWS, 7 mai 2026 ; Europe 1, 29 octobre 2023 ; position de 2021 marquée comme telle). Le dossier externe le disait sans déclaration depuis 2023 : corrigé.
+- Couverture du thème : 8 candidats sur 8. 10 sources ajoutées, éléments écartés listés dans `a-verifier.md`. Dernière vérification du thème : 20 décembre 2026.
+

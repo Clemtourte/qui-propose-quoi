@@ -1,0 +1,17 @@
+candidat: lisnard
+theme: proche-orient
+phrase: 'N''aurait pas reconnu l''État de Palestine, une « faute lourde » (décembre 2026) ; deux États « à terme », sous
+  conditions ; un Iran nucléaire, « ligne rouge absolue » (juin 2026).'
+reponses:
+  reconnaissance: N'aurait pas reconnu l'État de Palestine, « faute lourde » ; deux États à terme, sous trois conditions
+    (novembre 2025, décembre 2026)
+  iran: Un Iran nucléaire, « ligne rouge absolue » ; droit d'Israël à se défendre jugé légitime ; désarmement du Hezbollah
+    au Liban (juin 2026)
+courtes:
+  reconnaissance: "N'aurait pas reconnu, « faute lourde » (déc. 2026)"
+  iran: "Iran nucléaire, « ligne rouge absolue » (juin 2026)"
+date: '2026-12-18'
+sources:
+- nouvelleenergie-2026-12-18-lexpress-politique-etrangere
+- nouvelleenergie-2026-06-29-diplomate-entretien
+- nouvelleenergie-2025-11-06-crif-gaza
