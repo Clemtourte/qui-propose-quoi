@@ -1,0 +1,16 @@
+candidat: le-pen
+theme: transparence-probite
+phrase: >-
+  Autoriser les prêts de particuliers aux candidats à la présidentielle (octobre 2026). En 2017, elle voulait un casier
+  judiciaire vierge pour les candidats ; en 2012, la publication des notes de frais des élus.
+reponses:
+  ineligibilite: "En 2017 : casier judiciaire vierge exigé des candidats à une élection ; pas de reprise trouvée en 2027"
+  controle: "En 2012 : notes de frais des élus publiées sur Internet ; en 2017 : dépenses des élus plus contrôlées"
+courtes:
+  ineligibilite: "Casier vierge exigé des candidats (2017)"
+  controle: "Notes de frais des élus publiées (2012)"
+date: '2026-10-07'
+sources:
+- boursorama-afp-2026-10-08-le-pen-prets-particuliers
+- contribuables-2017-04-17-le-pen-reponses
+- rn-2012-02-13-point-presse-cese

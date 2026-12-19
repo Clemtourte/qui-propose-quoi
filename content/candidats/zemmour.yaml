@@ -123,5 +123,9 @@ absences:
     sources: [reconquete-2026-10-site-programme]
   transparence-probite:
     statut: programme_attendu
-    note: "Programme présidentiel de Reconquête non publié. Aucune proposition sur la probité, le lobbying ou l'inéligibilité trouvée (recherche du 22 octobre 2026)."
-    sources: [reconquete-2026-10-site-programme]
+    note: >-
+      Recherché le 19 décembre 2026 : pas de proposition sur la probité des élus, la HATVP, le lobbying ou le financement
+      de la vie politique trouvée ; aucun programme 2027 complet publié (le site de Reconquête n'était pas accessible ce
+      jour-là). Son programme de 2022 n'est pas repris ici. Aucune réponse publiée aux 10 propositions d'Anticor du 9
+      décembre 2026.
+    sources: [reconquete-2026-10-site-programme, anticor-2026-12-09-10-propositions-2027]

@@ -1,7 +1,7 @@
 titre: Transparence et probité
 ordre: 14
 accroche: Règles de la vie publique, conflits d'intérêts, financement politique.
-derniere_verification: '2026-10-22'
+derniere_verification: '2026-12-19'
 questions:
 - id: ineligibilite
   libelle: Inéligibilité des élus condamnés
@@ -48,6 +48,16 @@ etat_des_lieux:
   date: '2025-03-28'
   sources:
   - cc-2025-03-28-decision-2025-1129-qpc
+- nature: fait
+  texte: >-
+    Le 9 décembre 2026, l'association Anticor transmet aux candidats déclarés à la présidentielle dix propositions et les
+    invite à se prononcer sur chacune, parmi lesquelles un casier judiciaire vierge de toute condamnation pour atteinte à
+    la probité comme condition d'éligibilité, la suppression de la Cour de justice de la République, une Autorité de la
+    probité publique et la publication des échanges avec les représentants d'intérêts. Au 19 décembre 2026, sa page ne
+    publie aucune réponse de candidat.
+  date: '2026-12-09'
+  sources:
+  - anticor-2026-12-09-10-propositions-2027
 recherches:
   avis: 'Recherché le 22 octobre 2026 : aucun avis d''institution sur la proposition d''un candidat. Les recommandations
     de la HATVP (43 propositions) figurent dans l''état des lieux ; le Conseil d''État, la Cour des comptes et l''Agence

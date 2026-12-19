@@ -122,4 +122,11 @@ derniere_verification: 2026-12-11
 absences:
   transparence-probite:
     statut: non_trouve
-    note: "Recherché le 22 octobre 2026 (presse, sites officiels) : aucune proposition ni déclaration personnelle sur l'inéligibilité, le contrôle de la vie publique ou le lobbying trouvée dans les sources lues."
+    note: >-
+      Recherché le 19 décembre 2026 (site de campagne, presse) : pas de proposition sur la probité des élus, la HATVP, le
+      lobbying ou le financement de la vie politique. Le 8 juillet 2026 sur France Inter, il déclare : « Moi, j'appartiens
+      à une nouvelle génération pour qui les questions et les valeurs de probité, d'exemplarité, ça veut dire quelque
+      chose », sans mesure associée. Sa réforme des nominations aux hautes fonctions de l'État figure dans le thème
+      « Institutions et participation citoyenne ». Aucune réponse publiée aux 10 propositions d'Anticor du 9 décembre
+      2026.
+    sources: [attalpresident-2026-07-08-france-inter-probite, anticor-2026-12-09-10-propositions-2027]

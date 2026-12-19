@@ -113,4 +113,10 @@ derniere_verification: 2026-12-11
 absences:
   transparence-probite:
     statut: non_trouve
-    note: "Recherché le 22 octobre 2026 (presse, sites officiels) : aucune proposition ni déclaration personnelle sur l'inéligibilité, le contrôle de la vie publique ou le lobbying trouvée dans les sources lues."
+    note: >-
+      Recherché le 19 décembre 2026 (site de campagne, presse, Sénat) : pas de proposition sur la probité des élus, la
+      HATVP, le lobbying ou le financement de la vie politique ; les 12 mesures du thème « Institutions » de son programme
+      n'en comportent pas. Sa FAQ prévoit que « les ministres rendent compte chaque trimestre de l'avancement, mesure par
+      mesure, publiquement ». En février 2013, sénateur, il se disait « très favorable au cumul d'un mandat exécutif local
+      et d'un mandat parlementaire ». Aucune réponse publiée aux 10 propositions d'Anticor du 9 décembre 2026.
+    sources: [avecretailleau-2026-theme-institutions, avecretailleau-2026-projet-faq, senat-2013-02-25-colter-cumul, anticor-2026-12-09-10-propositions-2027]
