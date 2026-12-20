@@ -556,3 +556,15 @@ Dossier préparé par un autre outil ; chaque ralliement et chaque fonction ont 
 - **Soutiens nommés, pas encore traités** : listés dans la note de recherche de chaque fiche. Non vérifiés : Christophe Béchu et Gilles Boyer à la direction de campagne d'Édouard Philippe, François Baroin et Gérard Larcher pour Bruno Retailleau, Antoine Armand et Julien Cornillet pour Gabriel Attal.
 - **Absences signalées par le dossier, non vérifiées** : Élisabeth Borne, Yaël Braun-Pivet et Aurore Bergé absentes du meeting d'Attal du 30 mai ; position de Laurent Wauquiez sur Philippe (1er juillet) ; Nicolas Sarkozy et Xavier Bertrand. Seuls figurent sur les fiches les ralliements relus (Bregeon et Darmanin vers Philippe, Kasbarian vers Lisnard).
 
+## Statuts de programme des 8 candidats (20 décembre 2026)
+Dossier préparé par un autre outil ; chaque libellé a été relu sur la page officielle et, pour les dates annoncées, dans la presse.
+- **Mélenchon, numéro d'édition** : la page officielle parle d'une « 6e édition », LCP (6 novembre) d'une « cinquième édition ». Numéro retiré du site, y compris des notes des chapitres.
+- **Attal, nombre de pages du livret** : 72 sur sa page, 70 selon LCP. Non repris. PDF du livret non ouvert.
+- **Philippe** : la seconde partie annoncée pour janvier (culture, sport, santé, institutions) ne repose que sur Public Sénat du 18 novembre ; le site dit seulement que le programme « s'écrit tout au long de la campagne ». Plan de redressement des finances publiques annoncé le 18 novembre : non recherché. Livre Le Pari de la vérité (signalé par le dossier comme livre de campagne) : non vérifié, non repris.
+- **Glucksmann** : programme « en début d'année » selon Public Sénat (6 décembre) ; la date de janvier 2027 du dossier, venue de comparateurs, n'est pas reprise.
+- **Retailleau** : date du dernier thème (15 décembre) et début de la publication (septembre) non vérifiés ; livrets des Républicains non vérifiés. Recompté le 20 décembre : 14 thèmes, 150 mesures, 6 thèmes « À venir ».
+- **Lisnard** : dates des carnets thématiques non vérifiées ; site lisnard2027.fr non ouvert.
+- **Le Pen** : présentation du volet outre-mer du 27 novembre sans source relue, non citée ; PDF du contre-budget 2027 non cherché (le site du RN propose celui de 2026).
+- **Zemmour** : plan « Budget 2027 » de Sarah Knafo (lien et chiffres) non repris ; dates de mise en ligne des priorités et de la consultation non établies.
+- **Suite** : re-étiqueter les positions d'Attal et de Retailleau d'avant décembre au regard du livret du 2 décembre et des mesures publiées (chantier distinct, non lancé).
+

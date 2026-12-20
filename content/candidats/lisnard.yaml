@@ -39,6 +39,10 @@ en_30_secondes:
   - nouvelleenergie-2026-12-11-heure-de-verite
   - nouvelleenergie-qr-dette
   - nouvelleenergie-2026-11-27-figaro-magazine
+programme_statut:
+  libelle: 'Programme en ligne sur le site de son parti, sans document unique daté : « Le programme de Nouvelle Énergie pour 2027 » (3 axes, 5 thématiques, 3 carnets), vérifié le 20 décembre 2026.'
+  verifie_le: 2026-12-20
+  lien: nouvelleenergie-notre-programme
 vision:
 - titre: Priorités annoncées
   nature: position
@@ -75,6 +79,22 @@ vision:
     et de 25 à 30 % de capitalisation à terme.
   date: 2026-12-10
   sources: [nouvelleenergie-programme-immigration, nouvelleenergie-2026-11-27-figaro-magazine, nouvelleenergie-2026-12-11-heure-de-verite, nouvelleenergie-2026-11-23-grand-oral, nouvelleenergie-2026-11-27-c-a-vous, nouvelleenergie-programme-ambition-francaise]
+- titre: Où en est le programme
+  nature: fait
+  texte: >-
+    Programme en ligne sur le site de son parti, sans document unique daté : la page « Le programme de Nouvelle Énergie
+    pour 2027 » réunit trois axes, cinq programmes par thématiques (éducation, sécurité, santé, agriculture,
+    immigration), trois carnets et le discours de Bayeux du 17 juin 2026 ; le parti écrit que « Le programme de David
+    Lisnard est publié sur le site de Nouvelle Énergie » (vérifié le 20 décembre 2026). Aucune date de publication,
+    aucune mention d'achèvement ni de calendrier. Les textes des trois axes, non datés, citent des données de 2018 à
+    2020 et un fait de 2021. L'Institut Montaigne annonce pour le premier trimestre 2027 « l'analyse et le chiffrage des
+    programmes des candidats ».
+  date: 2026-12-20
+  sources:
+  - nouvelleenergie-notre-programme
+  - nouvelleenergie-qr-ou-trouver-programme
+  - nouvelleenergie-programme-maitre-de-notre-destin
+  - institutmontaigne-2026-10-06-reperes
 recherches:
   entourage: >-
     Règle commune aux 8 candidats : soutien public d'une personne qui a exercé une fonction nationale depuis 2012 (ministre, chef de parti, président de groupe parlementaire) ou qui a un rôle officiel dans la campagne (porte-parole, direction de campagne). Les autres parlementaires apparaissent par les votes de leur groupe. Pour chaque personne : fonctions, textes portés et mesures appliquées (deux au plus par fonction), polémiques ayant suscité une réaction nommée, affirmations vérifiées, décisions de justice. Traité le 18 décembre 2026 : Guillaume Kasbarian. Pas encore traités : Étienne Blanc (porte-parole), Hervé Novelli (ancien ministre).
@@ -136,4 +156,4 @@ absences:
       prendraient effet « qu'approuvées par l'Assemblée à une majorité qualifiée ». Aucune réponse publiée aux 10
       propositions d'Anticor du 9 décembre 2026.
     sources: [nouvelleenergie-programme-maitre-de-notre-destin, nouvelleenergie-programme-ambition-francaise, transparency-2026-03-03-municipales-engagements, ambitionfrance-2026-06-17-lisnard-bayeux, anticor-2026-12-09-10-propositions-2027]
-derniere_verification: 2026-12-11
+derniere_verification: 2026-12-20

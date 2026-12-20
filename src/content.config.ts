@@ -134,6 +134,12 @@ const candidats = defineCollection({
         sources: sourcesList,
       })
       .optional(),
+    // State of the presidential programme, one label from the common list (« Programme publié le… », « Programme
+    // partiel : … », « Programme par livrets : … », « Programme pas encore publié, vérifié le… »), shown at the top of
+    // every candidate page, with the official programme page when there is one. Detailed in « Où en est le programme ».
+    programme_statut: z
+      .object({ libelle: z.string(), verifie_le: fuzzyDate, lien: reference('sources').optional() })
+      .optional(),
     vision: z.array(sourcedItem).default([]),
     // What was searched for each section, shown when the section is empty.
     recherches: z.record(z.string(), z.string()).default({}),

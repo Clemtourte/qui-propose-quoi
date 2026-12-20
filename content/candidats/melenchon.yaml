@@ -36,6 +36,10 @@ en_30_secondes:
   - aec-2026-11-06-6e-ch1
   - aec-2026-11-06-monde-ch1
   - aec-2026-11-06-monde-ch2
+programme_statut:
+  libelle: 'Programme publié le 6 novembre 2026 (L''Avenir en commun).'
+  verifie_le: 2026-12-20
+  lien: melenchon2027-programme-decouvrir
 vision:
 - titre: Priorités annoncées
   nature: position
@@ -117,13 +121,17 @@ vision:
   - melenchon2027-2026-11-reponse-terra-nova
 - titre: Où en est le programme
   nature: fait
-  texte: Programme publié le 6 novembre 2026 (L'Avenir en commun, cinquième édition, 212 pages), présenté au Bourget le
-    7 novembre ; il compte 1 069 mesures, dont 238 nouvelles, selon LFI (LCP). Il ne contient pas de chiffrage ; le
-    chiffrage complet était annoncé en octobre pour début 2027. Des plans thématiques et des plans d'investissement
-    doivent le compléter, dont un sur l'énergie. L'Institut Montaigne annonce pour le premier trimestre 2027 « l'analyse
-    et le chiffrage des programmes des candidats ».
-  date: 2026-11-27
+  texte: >-
+    Programme publié le 6 novembre 2026 : L'Avenir en commun, que sa page officielle présente comme « le programme de la
+    Nouvelle France », avec « 1 069 mesures concrètes » (vérifié le 20 décembre 2026). Présenté au Bourget le 7 novembre
+    ; 212 pages, dont 238 mesures nouvelles selon LFI (LCP). Il ne contient pas de chiffrage ; le chiffrage complet
+    était annoncé en octobre pour début 2027, et le document sur les comptes publics publié sur son site « ne constitue
+    pas un chiffrage complet du programme ». Des plans thématiques et des plans d'investissement productif le
+    complètent. L'Institut Montaigne annonce pour le premier trimestre 2027 « l'analyse et le chiffrage des programmes
+    des candidats ».
+  date: 2026-12-20
   sources:
+  - melenchon2027-programme-decouvrir
   - lcp-2026-11-06-programme-melenchon
   - aec-2026-11-06-introduction
   - melenchon2027-2026-11-reponse-terra-nova
@@ -164,4 +172,4 @@ recherches:
     Prolongé le 18 décembre 2026 (pages des candidats sur franceinfo, du 28 novembre au 18 décembre) : l'enquête de Mediapart sur ses comptes Facebook et les réactions sont dans « Racisme et discriminations ». Ses attaques contre David Lisnard en meeting (Le Havre, Martinique) ne sont pas reprises : aucune réaction nommée trouvée.
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ».
-derniere_verification: 2026-12-14
+derniere_verification: 2026-12-20

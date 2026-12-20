@@ -21,6 +21,10 @@ en_30_secondes:
   - conseil-constitutionnel-2022-04-13-premier-tour
   - franceinfo-2025-04-02-zemmour-petain
   - franceinfo-2025-12-02-zemmour-mineurs
+programme_statut:
+  libelle: 'Programme pas encore publié, vérifié le 20 décembre 2026 ; à la place, « Nos priorités pour les Français » (5 priorités, page non datée).'
+  verifie_le: 2026-12-20
+  lien: ericzemmour-priorites
 vision:
 - titre: Priorités annoncées
   nature: position
@@ -70,12 +74,19 @@ vision:
   - lessentieldeleco-2026-09-20-knafo
 - titre: Où en est le programme
   nature: fait
-  texte: Au 27 novembre 2026, aucun programme 2027 ni chiffrage publiés par le candidat n'ont été trouvés. Candidature
-    officialisée le 10 novembre ; le même soir, dans une émission sur YouTube, il se dit « très heureux que Sarah (...)
-    incarne de façon éclatante » à ses côtés une « ligne économique » pour faire baisser les dépenses publiques (AFP).
-    L'Institut Montaigne annonce pour le premier trimestre 2027 « l'analyse et le chiffrage des programmes des candidats ».
-  date: 2026-11-27
+  texte: >-
+    Programme pas encore publié, vérifié le 20 décembre 2026. À la place : la page « Nos priorités pour les Français »
+    de son site, non datée (cinq priorités : immigration, préférence nationale, ordre, dépenses et impôts, école), et la
+    consultation « Le programme pour la France » lancée par Sarah Knafo, qui veut construire « le programme qui manque à
+    la France » et en faire « la matière première du programme de 2027 ». Aucune date de publication annoncée trouvée,
+    ni chiffrage publié par le candidat. Candidature officialisée le 10 novembre ; le même soir, dans une émission sur
+    YouTube, il se dit « très heureux que Sarah (...) incarne de façon éclatante » à ses côtés une « ligne économique »
+    pour faire baisser les dépenses publiques (AFP). L'Institut Montaigne annonce pour le premier trimestre 2027 «
+    l'analyse et le chiffrage des programmes des candidats ».
+  date: 2026-12-20
   sources:
+  - ericzemmour-priorites
+  - leprogrammepourlafrance-accueil
   - sudradio-afp-2026-11-10-zemmour-candidature
   - institutmontaigne-2026-10-06-reperes
 recherches:
@@ -84,8 +95,7 @@ recherches:
   discriminations: >-
     Même recherche pour les 8 candidats, le 1er novembre 2026, en un passage : moteur de recherche et articles lus. Complété le 28 novembre 2026 par ce qu'a apporté la recherche des déclarations du 1er septembre au 27 novembre, menée pour les 8. Périmètre : le candidat, les dirigeants nationaux et les parlementaires de son parti, ses proches collaborateurs. Retenus : condamnations pour racisme, antisémitisme ou discrimination, avec leur stade ; sanctions parlementaires ; propos cités mot pour mot ; parcours établi par la presse, avec la réponse de la personne. Les élus locaux sont hors périmètre. Liste non exhaustive.
   en_30_secondes: >-
-    Parcours recherché le 20 octobre 2026. Propositions principales : programme complet pas encore publié ou
-    pas encore traité ; la fiche reprend ses positions sur les thèmes déjà couverts.
+    Parcours recherché le 20 octobre 2026. Propositions principales : non reprises tant que le programme n'est pas complet (état du programme au 20 décembre 2026 en tête de fiche) ; la fiche reprend ses positions sur les thèmes déjà couverts.
   vision: >-
     Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Aucun programme 2027 d'Éric Zemmour trouvé. Son programme de 2022 n'est pas repris ici ; les positions budgétaires citées sont celles de Sarah Knafo.
   avis: >-
@@ -115,7 +125,7 @@ recherches:
     documenter, quel que soit le thème (constat étendu le 18 décembre 2026 à la fiscalité et à l'immigration).
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ». Aucune réaction attribuée trouvée.
-derniere_verification: 2026-11-27
+derniere_verification: 2026-12-20
 absences:
   transparence-probite:
     statut: programme_attendu

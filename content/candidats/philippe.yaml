@@ -36,6 +36,10 @@ en_30_secondes:
   - edouardphilippe-2026-11-programme-immigration
   - edouardphilippe-2026-11-programme-justice
   - edouardphilippe-2026-11-programme-securite
+programme_statut:
+  libelle: 'Programme partiel : volume 1 présenté le 18 novembre 2026, seconde partie annoncée pour janvier 2027.'
+  verifie_le: 2026-12-20
+  lien: edouardphilippe-2026-11-18-programme-volume-1
 vision:
 - titre: Priorités annoncées
   nature: position
@@ -80,17 +84,21 @@ vision:
   - franceinfo-2026-09-30-philippe-65-ans
 - titre: Où en est le programme
   nature: fait
-  texte: Le 18 novembre 2026, il présente en conférence de presse le « volume 1 » de son programme, qui réunit « pour la
-    première fois en totalité » ses mesures ; d'autres volumes sont annoncés « au fil de la campagne ». Le livret n'a pas
-    été lu (téléchargement soumis à la saisie de coordonnées personnelles) ; ses mesures sont reprises sur dix-huit pages
-    thématiques du site, lues le 27 novembre 2026, qui remplacent les quatre pages de priorités d'octobre.
-    Au 27 novembre 2026, aucun document de chiffrage d'ensemble trouvé, ni d'analyse d'un économiste nommé sur ce plan.
-    Les articles lus n'indiquent ni le coût ni le financement de l'allocation familiale unique de 350 euros et de la réduction
-    d'impôt d'environ 3 000 euros annoncées le 8 octobre. L'Institut Montaigne annonce pour le premier trimestre 2027 «
-    l'analyse et le chiffrage des programmes des candidats ».
-  date: 2026-11-27
+  texte: >-
+    Programme partiel : volume 1, « Croire en nous », présenté le 18 novembre 2026 ; sa page programme indique « Ce
+    programme s'écrit tout au long de la campagne, avec de nouvelles propositions sur les sujets qui comptent pour vous,
+    thématique après thématique. » (vérifié le 20 décembre 2026). Selon Public Sénat (18 novembre), il donne rendez-vous
+    en janvier pour une seconde partie, consacrée à la culture, au sport, à la santé et aux institutions. Le livret, de
+    142 mesures selon Public Sénat, n'a pas été lu (téléchargement soumis à la saisie de coordonnées personnelles) ; ses
+    mesures sont reprises sur dix-huit pages thématiques du site, lues le 27 novembre 2026. Au 27 novembre 2026, aucun
+    document de chiffrage d'ensemble trouvé, ni d'analyse d'un économiste nommé sur ce plan. Les articles lus
+    n'indiquent ni le coût ni le financement de l'allocation familiale unique de 350 euros et de la réduction d'impôt
+    d'environ 3 000 euros annoncées le 8 octobre. L'Institut Montaigne annonce pour le premier trimestre 2027 « l'analyse et le chiffrage des programmes
+    des candidats ».
+  date: 2026-12-20
   sources:
   - edouardphilippe-2026-11-18-programme-volume-1
+  - publicsenat-2026-11-18-philippe-programme
   - europe1-afp-2026-11-18-philippe-programme
   - edouardphilippe-2026-france-plus-prospere
   - franceinfo-2026-10-08-philippe-allocation-familiale
@@ -129,4 +137,4 @@ recherches:
     Prolongé le 18 décembre 2026 (pages des candidats sur franceinfo, du 28 novembre au 18 décembre) : son jugement sur le second quinquennat d'Emmanuel Macron, « le plus raté de la Ve République » (Le Crayon, début décembre), n'a suscité que des réactions anonymes de macronistes ; non repris. Sa vérification sur la règle des 3 % est dans « Affirmations vérifiées ».
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ».
-derniere_verification: 2026-12-11
+derniere_verification: 2026-12-20

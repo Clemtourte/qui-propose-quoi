@@ -1,5 +1,5 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCollection, getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Item from '../../components/Item.astro';
 import AvisCard from '../../components/AvisCard.astro';
@@ -109,6 +109,9 @@ const showSyntheses = !c.en_30_secondes?.propose.length && syntheses.length > 0;
 // then the positions by theme and the full presentation, both folded.
 const essentiel = c.en_30_secondes?.essentiel ?? [];
 const programmePublie = (c.en_30_secondes?.propose.length ?? 0) > 0;
+// Programme state label, same place on every page, with the official programme page when there is one.
+const statut = c.programme_statut;
+const statutLien = statut?.lien ? await getEntry(statut.lien) : undefined;
 
 const sources = await collectSources([
   c.candidature,
@@ -155,6 +158,21 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
     <section class="trente" aria-labelledby="s1">
       <h2 id="s1"><span class="num" data-pagefind-ignore>1</span> En 30 secondes</h2>
       {
+        statut && (
+          <p class="statut-programme">
+            <strong>Où en est le programme&nbsp;:</strong> {typo(statut.libelle)}
+            {statutLien && (
+              <>
+                {' '}
+                <a href={statutLien.data.url} rel="noopener" target="_blank">Page officielle</a>
+              </>
+            )}
+            {' '}
+            <a href="#vision" class="muted">Détail</a>
+          </p>
+        )
+      }
+      {
         // Quick-read layer: up to five short lines first, the full presentation and the positions by theme folded below.
         essentiel.length > 0 ? (
           <div class="essentiel">
@@ -169,7 +187,7 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
         ) : (
           !programmePublie && (
             <p class="muted renvoi sans-programme">
-              Programme complet pas encore publié : ses positions connues, thème par thème, sont juste en dessous.
+              {statut ? 'Ses positions connues, thème par thème, sont juste en dessous.' : 'Programme complet pas encore publié : ses positions connues, thème par thème, sont juste en dessous.'}
             </p>
           )
         )
@@ -515,6 +533,15 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
   }
   .sans-programme {
     font-size: 0.95rem;
+  }
+  .statut-programme {
+    margin: 0.25rem 0 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border-left: 3px solid var(--line);
+    font-size: 0.95rem;
+  }
+  .statut-programme a {
+    white-space: nowrap;
   }
   .pliable {
     border-top: 1px solid var(--line);

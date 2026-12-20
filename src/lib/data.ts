@@ -76,7 +76,13 @@ export const SANS_REPONSE = 'Pas de position publique trouvée sur ce point';
 export function absenceSur(candidat: CollectionEntry<'candidats'>, themeId: string) {
   const a = candidat.data.absences[themeId];
   const statut = a?.statut ?? 'pas_cherche';
-  return { statut, label: ABSENCE_LABELS[statut], note: a?.note, sources: a?.sources ?? [] };
+  // « Programme pas encore publié, vérifié le … » rather than an undated mention, when the programme state is recorded.
+  const verifie = candidat.data.programme_statut?.verifie_le;
+  const label =
+    statut === 'programme_attendu' && verifie
+      ? `${ABSENCE_LABELS[statut]}, vérifié le ${formatDate(verifie)}`
+      : ABSENCE_LABELS[statut];
+  return { statut, label, note: a?.note, sources: a?.sources ?? [] };
 }
 
 const MONTHS = [

@@ -149,7 +149,7 @@ const nom = (id: string) => {
                   {synthese ? (
                     <span class="phrase">{typo(synthese.data.phrase)}</span>
                   ) : (
-                    <span class="phrase nd-inline">{abs!.label} sur ce thème.</span>
+                    <span class="phrase nd-inline">{abs!.statut === 'programme_attendu' ? `${abs!.label}.` : `${abs!.label} sur ce thème.`}</span>
                   )}
                 </span>
                 <span class="plus" aria-hidden="true" />

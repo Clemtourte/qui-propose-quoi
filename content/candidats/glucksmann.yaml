@@ -18,6 +18,10 @@ en_30_secondes:
   sources:
   - franceinfo-2026-10-08-portraits-candidats
   - touteleurope-2026-10-14-candidats
+programme_statut:
+  libelle: 'Programme par livrets : 1 livret publié au 20 décembre 2026 (écologie, première partie, 9 novembre 2026) ; programme annoncé pour le début de l''année 2027.'
+  verifie_le: 2026-12-20
+  lien: glucks2027-revolution-ecologique
 vision:
 - titre: Priorités annoncées
   nature: position
@@ -72,16 +76,20 @@ vision:
   - sudradio-2026-10-12-glucksmann-primaire
 - titre: Où en est le programme
   nature: fait
-  texte: Au 27 novembre 2026, programme publié par livrets. Premier livret, « Révolution écologique » (9 novembre), consacré
-    aux 100 premiers jours ; sa seconde partie et d'autres mesures « adossées à une trajectoire de redressement des finances
-    publiques » sont annoncées « dans les prochaines semaines ». Meeting de lancement le 6 décembre. Aucun chiffrage
-    d'ensemble ni objectif de déficit trouvés. Pour les autres thèmes, la référence écrite reste l'Acte I de Place publique
-    (2025). Son équipe dit vouloir intégrer des propositions
-    des autres candidats de la primaire (AFP). L'Institut Montaigne annonce pour le premier trimestre 2027 « l'analyse et
-    le chiffrage des programmes des candidats ».
-  date: 2026-11-27
+  texte: >-
+    Programme par livrets : 1 livret publié au 20 décembre 2026, « Révolution écologique. Les premiers 100 jours pour
+    sortir des énergies fossiles » (première partie, présentée le 9 novembre 2026 avec Yannick Jadot). Sa seconde partie
+    (biodiversité, eau, agriculture, alimentation, pollutions, santé), annoncée « dans quelques semaines », n'est pas en
+    ligne au 20 décembre. Selon Public Sénat, il a, au meeting du 6 décembre, « esquissé pendant une heure les grandes
+    lignes du programme qu'il présentera en début d'année ». Au 27 novembre 2026, aucun chiffrage d'ensemble ni objectif
+    de déficit trouvés. Pour les autres thèmes, la référence écrite reste l'Acte I de Place publique (2025), document de son parti.
+    Son équipe dit vouloir intégrer des propositions des autres candidats de la primaire (AFP). L'Institut Montaigne
+    annonce pour le premier trimestre 2027 « l'analyse et le chiffrage des programmes des candidats ».
+  date: 2026-12-20
   sources:
+  - glucks2027-revolution-ecologique
   - glucks2027-2026-11-09-livret-revolution-ecologique
+  - publicsenat-2026-12-06-glucksmann-meeting
   - glucks2027-2026-accueil
   - sudradio-2026-10-12-glucksmann-primaire
   - institutmontaigne-2026-10-06-reperes
@@ -91,10 +99,9 @@ recherches:
   discriminations: >-
     Même recherche pour les 8 candidats, le 1er novembre 2026, en un passage : moteur de recherche et articles lus. Complété le 28 novembre 2026 par ce qu'a apporté la recherche des déclarations du 1er septembre au 27 novembre, menée pour les 8. Périmètre : le candidat, les dirigeants nationaux et les parlementaires de son parti, ses proches collaborateurs. Retenus : condamnations pour racisme, antisémitisme ou discrimination, avec leur stade ; sanctions parlementaires ; propos cités mot pour mot ; parcours établi par la presse, avec la réponse de la personne. Les élus locaux sont hors périmètre : des élus socialistes de Vaulx-en-Velin et de Dordogne ont été repérés, non retenus. Pour Place publique et le PS : aucun fait de ce type trouvé dans ce périmètre. Une absence ne prouve rien.
   en_30_secondes: >-
-    Parcours recherché le 20 octobre 2026. Propositions principales : programme complet pas encore publié ou
-    pas encore traité ; la fiche reprend ses positions sur les thèmes déjà couverts.
+    Parcours recherché le 20 octobre 2026. Propositions principales : non reprises tant que le programme n'est pas complet (état du programme au 20 décembre 2026 en tête de fiche) ; la fiche reprend ses positions sur les thèmes déjà couverts.
   vision: >-
-    Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Le site de campagne ne contient pas encore de programme.
+    Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Au 30 octobre 2026, le site de campagne ne contenait pas encore de programme ; un premier livret a suivi le 9 novembre.
   avis: >-
     Recherché le 19 octobre 2026 pour les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes : aucun avis d'institution sur son projet 2027 trouvé. Pas de recherche systématique, institution par institution.
   verifications: >-
@@ -127,4 +134,4 @@ recherches:
     les autres textes et les amendements ne sont pas repris.
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ».
-derniere_verification: 2026-11-27
+derniere_verification: 2026-12-20

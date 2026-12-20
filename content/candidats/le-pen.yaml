@@ -18,6 +18,9 @@ en_30_secondes:
   sources:
   - franceinfo-2026-10-08-portraits-candidats
   - conseil-constitutionnel-2022-04-27-second-tour
+programme_statut:
+  libelle: 'Programme pas encore publié, vérifié le 20 décembre 2026 ; volets présentés séparément (logement, contre-budget, retraites).'
+  verifie_le: 2026-12-20
 vision:
 - titre: Priorités annoncées
   nature: position
@@ -78,15 +81,24 @@ vision:
   - lcp-2026-10-12-retailleau-plan-economies
 - titre: Où en est le programme
   nature: fait
-  texte: Au 27 novembre 2026, programme complet non publié. La réforme des retraites, présentée le 17 novembre, est annoncée
-    à un coût de 10,1 Md€ nets (18,6 Md€ brut) ; le 6 octobre, le RN annonçait 15 à 20 Md€ d'économies à terme sur les
-    retraites, chiffre que les articles du 17 novembre lus ne reprennent pas. Le RN retient une croissance de 1,8 % en 2028, 1,7 % en 2029 et 1,8 % en 2030 ; le
-    Haut Conseil des finances publiques prévoit 1,2 % en 2028 et 2029. L'Institut Montaigne annonce pour le premier trimestre
-    2027 « l'analyse et le chiffrage des programmes des candidats ».
-  date: 2026-11-27
+  texte: >-
+    Programme pas encore publié, vérifié le 20 décembre 2026 : son site de campagne n'a pas de page programme, et le
+    site du Rassemblement national propose les livrets de sa campagne de 2022, ses programmes de 2024 et un
+    contre-budget 2026, sans programme présidentiel 2027. Aucune date de publication annoncée trouvée. Volets présentés
+    : logement (13 septembre), contre-budget du RN (6 octobre), discours d'Orléans (25 octobre), retraites (17
+    novembre). La réforme des retraites est annoncée à un coût de 10,1 Md€ nets (18,6 Md€ brut) ; le 6 octobre, le RN
+    annonçait 15 à 20 Md€ d'économies à terme sur les retraites, chiffre que les articles du 17 novembre lus ne
+    reprennent pas. Le RN retient une croissance de 1,8 % en 2028, 1,7 % en 2029 et 1,8 % en 2030 ; le Haut Conseil des
+    finances publiques prévoit 1,2 % en 2028 et 2029. L'Institut Montaigne annonce pour le premier trimestre 2027 «
+    l'analyse et le chiffrage des programmes des candidats ».
+  date: 2026-12-20
   sources:
-  - franceinfo-2026-11-17-reforme-retraites-rn
+  - marinelepen-2026-site-campagne
+  - rn-livrets-thematiques
+  - france3-2026-09-13-le-pen-henin-beaumont
   - europe1-2026-10-06-contre-budget-rn
+  - europe1-2026-10-25-le-pen-orleans
+  - franceinfo-2026-11-17-reforme-retraites-rn
   - franceinfo-2026-10-14-le-pen-17-novembre
   - franceinfo-2026-10-08-critiques-budget-rn
   - institutmontaigne-2026-10-06-reperes
@@ -99,8 +111,7 @@ recherches:
     Recherché le 29 octobre puis le 28 novembre 2026 (moteur de recherche, pages des candidats sur franceinfo, puis lecture des articles) : déclarations du candidat du 1er septembre au 27 novembre 2026 ayant suscité au moins une réaction nommée dans la presse, avec ces réactions. Les positions déjà saisies dans les thèmes ne sont pas répétées. Les réactions anonymes (« entourage ») ne sont pas reprises. Les autres entrées de cette section viennent des passes sur les thèmes. Piste non lue : sa réaction aux propos de Roland Lescure sur les taxes sur les carburants (« dédain insupportable »), polémique visant d'abord le ministre. Piste repérée, à traiter dans la section Justice : les enquêtes sur des fuites présumées au profit du RN (perquisition, remplacement du préfet Hugues Moutouh, novembre 2026).
     Prolongé le 18 décembre 2026 (pages des candidats sur franceinfo, du 28 novembre au 18 décembre) : ajout de ses propos sur la présence du RN à l'hommage national à Ginette Kolinka et des réactions nommées.
   en_30_secondes: >-
-    Parcours recherché le 20 octobre 2026. Propositions principales : programme complet pas encore publié ou
-    pas encore traité ; la fiche reprend ses positions sur les thèmes déjà couverts.
+    Parcours recherché le 20 octobre 2026. Propositions principales : non reprises tant que le programme n'est pas complet (état du programme au 20 décembre 2026 en tête de fiche) ; la fiche reprend ses positions sur les thèmes déjà couverts.
   vision: >-
     Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Le document du contre-budget et le texte du discours d'Orléans n'ont pas été lus ; les chiffres viennent de la presse.
   avis: >-
@@ -123,4 +134,4 @@ recherches:
     sujets pas encore recherchés.
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ».
-derniere_verification: 2026-12-17
+derniere_verification: 2026-12-20

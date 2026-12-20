@@ -21,6 +21,10 @@ en_30_secondes:
     dans les gouvernements de Michel Barnier, François Bayrou et Sébastien Lecornu.
   sources:
   - franceinfo-2026-10-08-portraits-candidats
+programme_statut:
+  libelle: 'Programme par livrets : 14 thèmes sur 20 publiés au 20 décembre 2026 (150 mesures) ; 6 thèmes « à venir ».'
+  verifie_le: 2026-12-20
+  lien: avecretailleau-2026-projet
 vision:
 - titre: Priorités annoncées
   nature: position
@@ -69,11 +73,15 @@ vision:
   - publicsenat-2026-02-13-retailleau-referendum
 - titre: Où en est le programme
   nature: fait
-  texte: Au 30 octobre 2026, aucune analyse d'un économiste nommé ni réponse d'un adversaire politique au fond de ce plan
-    n'a été trouvée. L'Institut Montaigne annonce pour le premier trimestre 2027 « l'analyse et le chiffrage des programmes
-    des candidats ».
-  date: 2026-10-30
+  texte: >-
+    Programme par livrets : « Le projet », publié thème par thème sur son site, compte 150 mesures dans 14 thèmes sur 20
+    au 20 décembre 2026 ; les 6 autres (justice, sécurité, culture, santé, tourisme, écologie) sont marqués « À venir »,
+    sans calendrier. Au 30 octobre 2026, aucune analyse d'un économiste nommé ni réponse d'un adversaire politique au
+    fond de son plan d'économies n'avait été trouvée. L'Institut Montaigne annonce pour le premier trimestre 2027 «
+    l'analyse et le chiffrage des programmes des candidats ».
+  date: 2026-12-20
   sources:
+  - avecretailleau-2026-projet
   - publicsenat-2026-10-12-retailleau-economies
   - institutmontaigne-2026-10-06-reperes
 recherches:
@@ -85,8 +93,7 @@ recherches:
     Recherché le 29 octobre puis le 28 novembre 2026 (moteur de recherche, pages des candidats sur franceinfo, puis lecture des articles) : déclarations du candidat du 1er septembre au 27 novembre 2026 ayant suscité au moins une réaction nommée dans la presse, avec ces réactions. Les positions déjà saisies dans les thèmes ne sont pas répétées. Les réactions anonymes (« entourage ») ne sont pas reprises. Les autres entrées de cette section viennent des passes sur les thèmes. Piste non lue : son échange avec une lycéenne sur LCI (22 octobre), une seule source, sans réaction nommée trouvée. Du 29 octobre au 27 novembre, ses propos sur des « minorités bruyantes, agissantes, violentes » (13 novembre) et sur les « bobos » à propos du stockage de l'eau (12 novembre) n'ont pas suscité de réaction nommée trouvée ; sa réponse aux propos de Marine Le Pen sur CBS figure sur la page de celle-ci.
     Prolongé le 18 décembre 2026 (pages des candidats sur franceinfo, du 28 novembre au 18 décembre) : sa défense des banquets du Canon français (franceinfo, 5 décembre) et ses propos sur Raphaël Arnault n'ont pas suscité de réaction nommée trouvée.
   en_30_secondes: >-
-    Parcours recherché le 20 octobre 2026. Propositions principales : programme complet pas encore publié ou
-    pas encore traité ; la fiche reprend ses positions sur les thèmes déjà couverts.
+    Parcours recherché le 20 octobre 2026. Propositions principales : non reprises tant que le programme n'est pas complet (état du programme au 20 décembre 2026 en tête de fiche) ; la fiche reprend ses positions sur les thèmes déjà couverts.
   vision: >-
     Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Le document du plan n'a pas été lu ; les chiffres viennent de LCP et de Public Sénat, qui divergent sur un montant.
   avis: >-
@@ -109,7 +116,7 @@ recherches:
     sujets pas encore recherchés.
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ». Aucune réaction attribuée trouvée.
-derniere_verification: 2026-12-11
+derniere_verification: 2026-12-20
 absences:
   transparence-probite:
     statut: non_trouve

@@ -264,3 +264,10 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Pour chacun : ralliement daté et cité (avec sa condition quand il en pose une, comme Roland Lescure), fonctions nationales depuis 2012 d'après les annonces de l'Élysée et vie-publique.fr, un texte porté quand il a été relu (loi Notre-Dame 2019, loi nucléaire 2023, loi industrie verte 2023, loi immigration 2024), et la condamnation définitive de François Fillon.
 - 32 sources ajoutées. Ce qui reste à compléter (autres textes, polémiques, vérifications) et les éléments du dossier externe non repris sont listés dans `a-verifier.md`.
 
+## 20 décembre 2026 (statuts de programme, 8 candidats)
+- Nouveau champ `programme_statut` : un libellé par candidat, affiché en tête de « En 30 secondes » au même endroit sur les 8 fiches, avec la page officielle quand elle existe. Libellés communs : programme publié le… / partiel / par livrets / pas encore publié, vérifié le… ; Lisnard a un libellé descriptif (programme en ligne sur le site de son parti, sans document unique daté).
+- Corrigés : Attal (livret de 74 engagements présenté le 2 décembre, programme « en construction ») et Retailleau (14 thèmes sur 20, 150 mesures, recomptés) ne sont plus « pas encore publié » ; Glucksmann : 1 livret, programme annoncé pour le début de 2027 (Public Sénat, 6 décembre) ; Philippe : seconde partie annoncée pour janvier (Public Sénat, 18 novembre) ; Le Pen et Zemmour re-datés au 20 décembre. Le bloc « Où en est le programme » est réécrit sur les 8 fiches (ajouté pour Lisnard).
+- La phrase fixe « Programme complet pas encore publié » en tête des fiches est remplacée par le libellé de chacun. Sur les pages thème, une case vide « Programme pas encore publié » porte la date de vérification (seul cas : Zemmour, transparence et probité).
+- Numéro d'édition de L'Avenir en commun retiré (contradiction entre sources).
+- 14 sources ajoutées ou mises à jour (pages officielles des 8 candidats, LCP 2 décembre, Public Sénat 18 novembre et 6 décembre). Dernière vérification des 8 fiches : 20 décembre 2026.
+
