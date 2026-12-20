@@ -1,0 +1,40 @@
+prenom: Agnès
+nom: Pannier-Runacher
+candidat: attal
+role: coresponsable du programme, ancienne ministre
+ralliement:
+  texte: >-
+    Le 21 septembre 2026, Gabriel Attal la désigne, avec le député Paul Midy, coresponsable de son programme
+    présidentiel. Députée, elle fait partie des 24 députés de l'équipe de campagne.
+  date: 2026-09-21
+  sources: [lcp-2026-09-21-attal-deputes-campagne]
+fonctions:
+  - intitule: Ministre de la Transition écologique, de la Biodiversité, de la Forêt, de la Mer et de la Pêche
+    debut: 2024-12-23
+    fin: 2025-10-12
+    sources: [elysee-2024-12-23-gouvernement, elysee-2025-10-05-gouvernement, elysee-2025-10-12-gouvernement]
+  - intitule: Ministre de la Transition écologique, de l'Énergie, du Climat et de la Prévention des risques
+    debut: 2024-09-21
+    fin: 2024-12-23
+    sources: [elysee-2024-09-21-gouvernement, elysee-2024-12-23-gouvernement]
+  - intitule: Ministre déléguée auprès du ministre de l'Agriculture et de la Souveraineté alimentaire
+    debut: 2024-02-08
+    fin: 2024-09-21
+    sources: [elysee-2024-02-08-gouvernement, elysee-2024-09-21-gouvernement]
+  - intitule: Ministre de la Transition énergétique
+    debut: 2022-05-20
+    fin: 2024-01-11
+    sources: [elysee-2022-05-20-gouvernement, elysee-2024-01-11-gouvernement]
+  - intitule: Ministre déléguée chargée de l'Industrie
+    debut: 2020-07-06
+    fin: 2022-05-20
+    sources: [elysee-2020-07-06-gouvernement, elysee-2022-05-20-gouvernement]
+  - intitule: Secrétaire d'État auprès du ministre de l'Économie et des Finances
+    debut: 2018-10-16
+    fin: 2020-07-06
+    sources: [elysee-2018-10-16-gouvernement, elysee-2020-07-06-gouvernement]
+recherche: >-
+  Fonctions nationales exercées depuis 2012, textes portés et mesures appliquées (deux au plus par fonction), polémiques ayant suscité au moins une réaction nommée, affirmations vérifiées par AFP Factuel, Les Décodeurs et franceinfo depuis le 1er janvier 2026, décisions de justice (20 décembre 2026). Texte retenu pour la Transition énergétique seulement ; pour ses autres fonctions, aucun texte n'a encore été
+  retenu. Pas encore cherché au-delà : polémiques (dont les révélations de Disclose de novembre 2022 sur des liens
+  familiaux avec le groupe Perenco, qu'elle conteste, à vérifier dans les sources d'origine), affirmations vérifiées et
+  décisions de justice.

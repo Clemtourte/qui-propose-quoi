@@ -1,0 +1,24 @@
+prenom: Roland
+nom: Lescure
+candidat: attal
+role: ministre de l'Économie
+ralliement:
+  texte: >-
+    Soutien sous condition de rassemblement. Le 30 octobre 2026 sur franceinfo, à la question « Vous, vous soutenez
+    Gabriel Attal à la présidentielle ? » : « Moi, je suis membre de Renaissance. Je soutiens Gabriel Attal et je
+    soutiens surtout le rassemblement. Parce que si on est divisés, on perdra. » Il était au premier rang du meeting de
+    lancement de Gabriel Attal le 30 mai 2026.
+  date: 2026-10-30
+  sources: [viepublique-2026-10-30-lescure-franceinfo, lcp-2026-06-29-bregeon-soutien-philippe]
+fonctions:
+  - intitule: Ministre de l'Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique
+    debut: 2025-10-05
+    sources: [elysee-2025-10-05-gouvernement, elysee-2025-10-12-gouvernement, elysee-2026-02-26-gouvernement]
+  - intitule: Ministre délégué chargé de l'Industrie, puis de l'Industrie et de l'Énergie
+    debut: 2022-07-04
+    fin: 2024-09-21
+    sources: [elysee-2022-07-04-gouvernement, elysee-2024-02-08-gouvernement, elysee-2024-09-21-gouvernement]
+recherche: >-
+  Fonctions nationales exercées depuis 2012, textes portés et mesures appliquées (deux au plus par fonction), polémiques ayant suscité au moins une réaction nommée, affirmations vérifiées par AFP Factuel, Les Décodeurs et franceinfo depuis le 1er janvier 2026, décisions de justice (20 décembre 2026). Texte retenu pour l'Industrie seulement ; à l'Économie, aucun texte n'a encore été retenu. Ses propos du 30
+  octobre 2026 sur les taxes sur les carburants, pour lesquels il présente ses excuses dans le même entretien, ne sont
+  pas détaillés. Pas encore cherché au-delà : affirmations vérifiées et décisions de justice.

@@ -1,0 +1,23 @@
+prenom: Maud
+nom: Bregeon
+candidat: philippe
+role: porte-parole du Gouvernement
+ralliement:
+  texte: >-
+    Le 29 juin 2026 sur France Inter, la porte-parole du Gouvernement, membre de Renaissance : « J'ai fait le choix
+    d'aller au meeting d'Édouard Philippe la semaine prochaine, et plus globalement de le soutenir dans sa candidature. »
+    Elle juge Édouard Philippe « le plus à même aujourd'hui à rassembler très largement » et dit n'avoir « aucun rôle
+    opérationnel » dans sa campagne.
+  date: 2026-06-29
+  sources: [lcp-2026-06-29-bregeon-soutien-philippe]
+fonctions:
+  - intitule: Porte-parole du Gouvernement, chargée de l'Énergie depuis février 2026
+    debut: 2025-10-12
+    sources: [elysee-2025-10-12-gouvernement, elysee-2026-02-26-gouvernement]
+  - intitule: Porte-parole du Gouvernement
+    debut: 2024-09-21
+    fin: 2024-12-23
+    sources: [elysee-2024-09-21-gouvernement, elysee-2024-12-23-gouvernement]
+recherche: >-
+  Fonctions nationales exercées depuis 2012, textes portés et mesures appliquées (deux au plus par fonction), polémiques ayant suscité au moins une réaction nommée, affirmations vérifiées par AFP Factuel, Les Décodeurs et franceinfo depuis le 1er janvier 2026, décisions de justice (20 décembre 2026). Aucun texte n'a été retenu : ses fonctions de porte-parole ne la conduisent pas à porter des lois. Pas encore
+  cherché au-delà : polémiques, affirmations vérifiées et décisions de justice.

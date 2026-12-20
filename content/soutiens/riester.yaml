@@ -1,0 +1,32 @@
+prenom: Franck
+nom: Riester
+candidat: attal
+role: codirecteur de campagne, ancien ministre
+ralliement:
+  texte: >-
+    Le 3 septembre 2026, Gabriel Attal présente son équipe de campagne : un trio formé de Maxime Cordier, directeur
+    général de Renaissance, de l'ex-préfète Fanny Anor et du député Franck Riester dirige la campagne. Franck Riester
+    représente aussi Renaissance au comité de liaison des partis du bloc central. Sur un rassemblement avec Édouard
+    Philippe : « On verra bien en début d'année. (...) Il va se passer beaucoup de choses. »
+  date: 2026-09-03
+  sources: [lcp-2026-09-03-attal-equipe-campagne, lcp-2026-09-21-attal-deputes-campagne]
+fonctions:
+  - intitule: Ministre délégué chargé du Commerce extérieur, de l'Attractivité, de la Francophonie et des Français de l'étranger
+    debut: 2024-02-08
+    fin: 2024-09-21
+    sources: [elysee-2024-02-08-gouvernement, elysee-2024-09-21-gouvernement]
+  - intitule: Ministre délégué chargé des Relations avec le Parlement
+    debut: 2022-07-04
+    fin: 2024-02-08
+    sources: [elysee-2022-07-04-gouvernement, elysee-2024-02-08-gouvernement]
+  - intitule: Ministre délégué chargé du Commerce extérieur et de l'Attractivité
+    debut: 2020-07-06
+    fin: 2022-07-04
+    sources: [elysee-2020-07-06-gouvernement, elysee-2022-07-04-gouvernement]
+  - intitule: Ministre de la Culture
+    debut: 2018-10-16
+    fin: 2020-07-06
+    sources: [elysee-2018-10-16-gouvernement, elysee-2020-07-06-gouvernement]
+recherche: >-
+  Fonctions nationales exercées depuis 2012, textes portés et mesures appliquées (deux au plus par fonction), polémiques ayant suscité au moins une réaction nommée, affirmations vérifiées par AFP Factuel, Les Décodeurs et franceinfo depuis le 1er janvier 2026, décisions de justice (20 décembre 2026). Textes retenus pour la Culture seulement ; pour le Commerce extérieur et les Relations avec le Parlement, aucun
+  texte n'a encore été retenu. Pas encore cherché au-delà : polémiques, affirmations vérifiées et décisions de justice.

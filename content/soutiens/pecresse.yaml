@@ -1,0 +1,20 @@
+prenom: Valérie
+nom: Pécresse
+candidat: retailleau
+role: ancienne ministre, présidente de la région Île-de-France
+ralliement:
+  texte: >-
+    Le 3 décembre 2026, l'ancienne candidate de la droite à la présidentielle de 2022 : « Aujourd'hui, je suis fidèle à
+    ma famille politique. Je pense que le programme le plus abouti — et il reprend une partie de mes propositions de
+    2022 —, c'est celui de ma famille politique et de Bruno Retailleau. » Elle appelle les candidats de la droite et du
+    centre à n'en garder « qu'un seul ».
+  date: 2026-12-03
+  sources: [publicsenat-2026-12-03-pecresse-retailleau]
+fonctions:
+  - intitule: Ministre du Budget, des Comptes publics et de la Réforme de l'État, porte-parole du Gouvernement
+    debut: 2011
+    fin: 2012
+    sources: [viepublique-loi-2011-12-28-lfr-2011, viepublique-2012-01-26-pecresse-douane]
+recherche: >-
+  Fonctions nationales exercées depuis 2012, textes portés et mesures appliquées (deux au plus par fonction), polémiques ayant suscité au moins une réaction nommée, affirmations vérifiées par AFP Factuel, Les Décodeurs et franceinfo depuis le 1er janvier 2026, décisions de justice (20 décembre 2026). Sa fonction ministérielle a pris fin en 2012 ; aucun texte n'a été retenu pour ces mois-là. Pas encore
+  cherché au-delà : polémiques, affirmations vérifiées et décisions de justice.

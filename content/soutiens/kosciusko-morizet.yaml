@@ -1,0 +1,19 @@
+prenom: Nathalie
+nom: Kosciusko-Morizet
+candidat: philippe
+role: ancienne ministre
+ralliement:
+  texte: >-
+    Le 2 juin 2026 sur France Inter, l'ancienne ministre, qui avait quitté la politique après les législatives de 2017 :
+    « Je vais soutenir Édouard Philippe. » « Je pense qu'il a cette capacité à rassembler, à rassembler dans le calme, à
+    rassembler dans le dialogue. »
+  date: 2026-06-02
+  sources: [lagazette-afp-2026-06-02-nkm-philippe]
+fonctions:
+  - intitule: Membre des gouvernements de François Fillon, en dernier lieu ministre de l'Écologie, du Développement durable, des Transports et du Logement
+    debut: 2009
+    fin: 2012-02-22
+    sources: [lagazette-afp-2026-06-02-nkm-philippe, viepublique-2012-02-22-fin-fonctions-nkm]
+recherche: >-
+  Fonctions nationales exercées depuis 2012, textes portés et mesures appliquées (deux au plus par fonction), polémiques ayant suscité au moins une réaction nommée, affirmations vérifiées par AFP Factuel, Les Décodeurs et franceinfo depuis le 1er janvier 2026, décisions de justice (20 décembre 2026). Sa seule fonction nationale depuis 2012 a pris fin le 22 février 2012 ; aucun texte n'a été retenu pour ces
+  semaines-là. Pas encore cherché au-delà : polémiques, affirmations vérifiées et décisions de justice.

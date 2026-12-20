@@ -1,0 +1,20 @@
+prenom: François
+nom: Fillon
+candidat: retailleau
+role: ancien Premier ministre
+ralliement:
+  texte: >-
+    Le 17 octobre 2026 à Avignon, en ouverture des universités du mouvement « Oser la France » de Julien Aubert :
+    « Je ne vois qu'une candidature capable d'engager le sursaut national, c'est celle de Bruno Retailleau », « le seul
+    candidat crédible qui soit clairement à droite, qui n'ait jamais varié dans ses convictions, et qui soit capable de
+    générer un large rassemblement des droites ».
+  date: 2026-10-17
+  sources: [lagazette-afp-2026-10-17-fillon-retailleau]
+fonctions:
+  - intitule: Premier ministre
+    debut: 2007
+    fin: 2012
+    sources: [viepublique-2012-04-22-fillon-premier-tour, lagazette-afp-2026-10-17-fillon-retailleau]
+recherche: >-
+  Fonctions nationales exercées depuis 2012, textes portés et mesures appliquées (deux au plus par fonction), polémiques ayant suscité au moins une réaction nommée, affirmations vérifiées par AFP Factuel, Les Décodeurs et franceinfo depuis le 1er janvier 2026, décisions de justice (20 décembre 2026). Sa seule fonction nationale depuis 2012 a pris fin en 2012 ; aucun texte n'a été retenu pour ces mois-là.
+  Pas encore cherché au-delà : polémiques et affirmations vérifiées.

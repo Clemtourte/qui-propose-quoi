@@ -1,0 +1,22 @@
+prenom: Michel
+nom: Barnier
+candidat: retailleau
+role: ancien Premier ministre, député
+ralliement:
+  texte: >-
+    Le 4 juin 2026 sur Sud Radio : « Je suis loyal à l'égard de Bruno Retailleau, qui est notre candidat dans cette
+    première partie de l'élection présidentielle », tout en se disant « libre aussi » de défendre plus tard un seul
+    candidat de la droite et du centre. Le 22 octobre 2026 sur Public Sénat, il renouvelle son soutien : « J'ai
+    confiance en Bruno Retailleau », et souhaite que les candidats se rassemblent, « je l'espère en janvier, peut-être
+    à travers une primaire ».
+  date: 2026-10-22
+  sources: [sudradio-2026-06-04-barnier-retailleau, publicsenat-2026-10-22-barnier-primaire]
+fonctions:
+  - intitule: Premier ministre
+    debut: 2024-09-05
+    fin: 2024-12-13
+    sources: [elysee-2024-09-05-barnier-premier-ministre, elysee-2024-12-13-bayrou-premier-ministre]
+recherche: >-
+  Fonctions nationales exercées depuis 2012, textes portés et mesures appliquées (deux au plus par fonction), polémiques ayant suscité au moins une réaction nommée, affirmations vérifiées par AFP Factuel, Les Décodeurs et franceinfo depuis le 1er janvier 2026, décisions de justice (20 décembre 2026). Aucun texte n'a encore été retenu pour son passage à Matignon, qui a pris fin après la censure de son
+  gouvernement en décembre 2024. Pas encore cherché au-delà : polémiques, affirmations vérifiées et décisions de
+  justice.

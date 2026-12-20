@@ -1,0 +1,28 @@
+prenom: Gérald
+nom: Darmanin
+candidat: philippe
+role: garde des Sceaux, ministre de la Justice
+ralliement:
+  texte: >-
+    Le 17 août 2026, dans un entretien à La Voix du Nord, il renonce à se présenter et soutient Édouard Philippe :
+    « j'ai décidé de ne pas rajouter de la division et donc de ne pas me présenter à l'élection présidentielle et de
+    soutenir, et je souhaite que tout le monde fasse pareil, Édouard Philippe ». Il ajoute : « Je suis opposé à la
+    retraite à 67 ans », un point sur lequel Édouard Philippe « n'a pour l'instant pas changé d'avis ».
+  date: 2026-08-17
+  sources: [lcp-2026-08-17-darmanin-soutien-philippe]
+fonctions:
+  - intitule: Garde des Sceaux, ministre de la Justice
+    debut: 2024-12-23
+    sources: [elysee-2024-12-23-gouvernement, elysee-2025-10-12-gouvernement, elysee-2026-02-26-gouvernement]
+  - intitule: Ministre de l'Intérieur, puis de l'Intérieur et des Outre-mer
+    debut: 2020-07-06
+    fin: 2024-09-21
+    sources: [elysee-2020-07-06-gouvernement, elysee-2022-07-04-gouvernement, elysee-2024-09-21-gouvernement]
+  - intitule: Ministre de l'Action et des Comptes publics
+    debut: 2017
+    fin: 2020-07-06
+    sources: [lcp-2026-08-17-darmanin-soutien-philippe, viepublique-loi-2019-07-29-notre-dame]
+recherche: >-
+  Fonctions nationales exercées depuis 2012, textes portés et mesures appliquées (deux au plus par fonction), polémiques ayant suscité au moins une réaction nommée, affirmations vérifiées par AFP Factuel, Les Décodeurs et franceinfo depuis le 1er janvier 2026, décisions de justice (20 décembre 2026). Texte retenu pour l'Intérieur seulement ; pour la Justice et les Comptes publics (dont la loi sur Notre-Dame de
+  Paris de 2019, présentée avec Franck Riester), aucun texte n'a encore été retenu. Pas encore cherché au-delà :
+  polémiques, affirmations vérifiées et décisions de justice.

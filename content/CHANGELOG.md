@@ -259,3 +259,8 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Zemmour : carte remplie à partir de déclarations relues dans leur source (X, 25 juillet 2025 et 26 juin 2025 ; i24NEWS, 7 mai 2026 ; Europe 1, 29 octobre 2023 ; position de 2021 marquée comme telle). Le dossier externe le disait sans déclaration depuis 2023 : corrigé.
 - Couverture du thème : 8 candidats sur 8. 10 sources ajoutées, éléments écartés listés dans `a-verifier.md`. Dernière vérification du thème : 20 décembre 2026.
 
+## 20 décembre 2026 (soutiens d'Attal, Philippe, Retailleau)
+- Section « Ses soutiens de premier plan » remplie pour les trois candidats, trois personnes chacun, même règle et même grille que pour les autres fiches : Franck Riester, Agnès Pannier-Runacher, Roland Lescure (Attal) ; Gérald Darmanin, Nathalie Kosciusko-Morizet, Maud Bregeon (Philippe) ; François Fillon, Michel Barnier, Valérie Pécresse (Retailleau).
+- Pour chacun : ralliement daté et cité (avec sa condition quand il en pose une, comme Roland Lescure), fonctions nationales depuis 2012 d'après les annonces de l'Élysée et vie-publique.fr, un texte porté quand il a été relu (loi Notre-Dame 2019, loi nucléaire 2023, loi industrie verte 2023, loi immigration 2024), et la condamnation définitive de François Fillon.
+- 32 sources ajoutées. Ce qui reste à compléter (autres textes, polémiques, vérifications) et les éléments du dossier externe non repris sont listés dans `a-verifier.md`.
+
