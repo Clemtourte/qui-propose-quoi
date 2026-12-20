@@ -1,7 +1,7 @@
 ---
 // Overview table: one row per candidate, one column per key question of the theme.
 // It summarises declared positions; the detail and sources are in the cards below.
-import { typo, entryAnchor, absenceSur, SANS_REPONSE, type CandidatTheme } from '../lib/data';
+import { typo, entryAnchor, absenceSur, SANS_REPONSE, estPosition2027, SANS_POSITION_2027, type CandidatTheme } from '../lib/data';
 
 interface Props {
   questions: Array<{ id: string; libelle: string }>;
@@ -43,6 +43,7 @@ const memeTexte = (a: string, b: string) => normaliser(a) === normaliser(b);
               <a href={`#carte-${c.id}`}>
                 {c.data.prenom} {c.data.nom}
               </a>
+              {synthese && !estPosition2027(synthese) && <span class="sans-2027">{SANS_POSITION_2027}</span>}
             </th>
             {questions.map((q) => {
               const r = synthese?.data.reponses[q.id];
@@ -120,6 +121,18 @@ const memeTexte = (a: string, b: string) => normaliser(a) === normaliser(b);
 </script>
 
 <style>
+  /* No 2027 campaign position on this theme: the row documents earlier statements only. */
+  .sans-2027 {
+    display: block;
+    width: fit-content;
+    margin: 0.25rem 0 0;
+    font-size: 0.7rem;
+    font-weight: 650;
+    padding: 0.05rem 0.45rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--muted);
+  }
   .choix {
     display: none;
   }

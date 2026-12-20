@@ -13,7 +13,18 @@ import Legende from '../../components/Legende.astro';
 import Initiales from '../../components/Initiales.astro';
 import GraphiqueEtat from '../../components/GraphiqueEtat.astro';
 import { getEntry } from 'astro:content';
-import { getThemes, getThemeData, entryAnchor, absenceSur, typo, formatDate } from '../../lib/data';
+import {
+  getThemes,
+  getThemeData,
+  entryAnchor,
+  absenceSur,
+  typo,
+  formatDate,
+  getCouverture,
+  libelleCouverture,
+  estPosition2027,
+  SANS_POSITION_2027,
+} from '../../lib/data';
 
 export async function getStaticPaths() {
   const themes = await getThemes();
@@ -23,6 +34,8 @@ export async function getStaticPaths() {
 const { theme } = Astro.props;
 const t = theme.data;
 const { candidats, parCandidat, etat, avis, verifications, promesses, sources } = await getThemeData(theme);
+// Same count as the home page badge: campaign positions, plus cards documenting earlier statements only.
+const couverture = (await getCouverture([theme], candidats))[theme.id];
 // Key figures from the overview, each linked to the first source of its statement.
 const chiffres = await Promise.all(
   etat.flatMap((e) =>
@@ -129,7 +142,9 @@ const nom = (id: string) => {
 
     <section class="cartes" aria-labelledby="cartes-titre">
       <h2 id="cartes-titre">Candidat par candidat</h2>
-      <p class="muted note">Ordre alphabétique.</p>
+      <p class="muted note">
+        Ordre alphabétique.{couverture.documentees > 0 && ` ${libelleCouverture(couverture, candidats.length)}.`}
+      </p>
       {
         parCandidat.map(({ candidat: c, synthese, mesures, passe }) => {
           const bilan = passe.filter((e) => e.data.rubrique === 'bilan');
@@ -145,6 +160,7 @@ const nom = (id: string) => {
                       {c.data.prenom} {c.data.nom}
                     </span>
                     <span class="parti">{c.data.parti}</span>
+                    {synthese && !estPosition2027(synthese) && <span class="sans-2027">{SANS_POSITION_2027}</span>}
                   </span>
                   {synthese ? (
                     <span class="phrase">{typo(synthese.data.phrase)}</span>
@@ -416,6 +432,15 @@ const nom = (id: string) => {
     font-weight: 600;
     letter-spacing: 0.04em;
     text-transform: uppercase;
+    color: var(--muted);
+  }
+  /* Card documenting earlier statements only: no 2027 campaign position published on this theme. */
+  .sans-2027 {
+    font-size: 0.72rem;
+    font-weight: 650;
+    padding: 0.1rem 0.5rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
     color: var(--muted);
   }
   .phrase {

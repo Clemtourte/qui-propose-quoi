@@ -1,16 +1,18 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { libelleCouverture, type Couverture } from '../lib/data';
 
 interface Props {
   themes: CollectionEntry<'themes'>[];
   // Candidates with a summary on each theme; themes without any are shown as "coming".
-  couverture?: Record<string, number>;
+  couverture?: Record<string, Couverture>;
   total?: number;
 }
 
 const { themes, couverture = {}, total = 0 } = Astro.props;
-const prets = themes.filter((t) => (couverture[t.id] ?? 0) > 0);
-const avenir = themes.filter((t) => !(couverture[t.id] ?? 0));
+const cartes = (id: string) => (couverture[id]?.positions ?? 0) + (couverture[id]?.documentees ?? 0);
+const prets = themes.filter((t) => cartes(t.id) > 0);
+const avenir = themes.filter((t) => !cartes(t.id));
 ---
 
 <ul class="grid">
@@ -20,10 +22,7 @@ const avenir = themes.filter((t) => !(couverture[t.id] ?? 0));
         <a href={`/themes/${t.id}/`} class="pret">
           <span class="titre">{t.data.titre}</span>
           <span class="accroche">{t.data.accroche}</span>
-          <span class="badge">
-            {couverture[t.id]}
-            {total ? ` / ${total}` : ''} candidats
-          </span>
+          <span class="badge">{libelleCouverture(couverture[t.id], total)}</span>
         </a>
       </li>
     ))

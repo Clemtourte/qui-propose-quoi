@@ -2,11 +2,13 @@ candidat: zemmour
 theme: proche-orient
 rubrique: mesure
 nature: position
+etiquette: declaration_ancienne
 titre: Un État palestinien jugé irréaliste (2021, avant sa première candidature)
 texte: >-
-  Sur i24NEWS, selon le compte rendu de Méditerranée du 3 novembre 2021, il juge que la création d'un État palestinien
-  n'est qu'une utopie compte tenu de la réalité militaire et politique, et dit ne pas voir d'un mauvais œil la
-  reconnaissance de Jérusalem comme capitale d'Israël. Propos résumés par le journal, sans citation directe.
-date: '2021-11-03'
+  Sur i24NEWS le 2 novembre 2021, selon le compte rendu de Méditerranée du 3 novembre 2021, il juge que la création
+  d'un État palestinien n'est qu'une utopie compte tenu de la réalité militaire et politique, et dit ne pas voir d'un
+  mauvais œil la reconnaissance de Jérusalem comme capitale d'Israël. Propos résumés par le journal, sans citation
+  directe.
+date: '2021-11-02'
 sources:
 - mediaterranee-2021-11-03-zemmour-etat-palestinien

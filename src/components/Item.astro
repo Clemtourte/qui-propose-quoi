@@ -2,12 +2,14 @@
 // One sourced piece of information, styled by its level (fact / declared position / attributed judgement).
 import NatureTag from './NatureTag.astro';
 import SourceRefs from './SourceRefs.astro';
-import { formatDate, typo } from '../lib/data';
+import { ETIQUETTE_LABELS, formatDate, typo } from '../lib/data';
 
 type Nature = 'fait' | 'position' | 'jugement';
 
 interface Props {
   nature: Nature;
+  // Statement rather than programme measure: shown instead of « Position ».
+  etiquette?: keyof typeof ETIQUETTE_LABELS;
   auteur?: string;
   titre?: string;
   texte: string;
@@ -35,6 +37,7 @@ interface Props {
 
 const {
   nature,
+  etiquette,
   auteur,
   titre,
   texte,
@@ -55,7 +58,7 @@ const {
 <!-- The anchor sits on the title when there is one, so search results can point to this item. -->
 <article class:list={['item', nature, { compact }]} id={titre ? undefined : id}>
   <div class="meta">
-    <NatureTag nature={nature} auteur={auteur} />
+    <NatureTag nature={nature} auteur={auteur} libelle={etiquette ? ETIQUETTE_LABELS[etiquette] : undefined} />
     <time datetime={date}>{formatDate(date)}</time>
     {theme && <a class="theme" href={`/themes/${theme.id}/`}>{theme.titre}</a>}
   </div>

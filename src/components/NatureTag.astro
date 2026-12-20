@@ -4,13 +4,15 @@ import { NATURE_LABELS } from '../lib/data';
 interface Props {
   nature: keyof typeof NATURE_LABELS;
   auteur?: string;
+  // Finer wording for the same level (« Déclaration de campagne », « Soutien officiel »…); colour stays the level's.
+  libelle?: string;
 }
 
-const { nature, auteur } = Astro.props;
+const { nature, auteur, libelle } = Astro.props;
 ---
 
 <span class:list={['tag', nature]}>
-  {NATURE_LABELS[nature]}{auteur && <span class="auteur"> · {auteur}</span>}
+  {libelle ?? NATURE_LABELS[nature]}{auteur && <span class="auteur"> · {auteur}</span>}
 </span>
 
 <style>

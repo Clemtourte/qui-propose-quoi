@@ -1,4 +1,4 @@
-import { getCollection, getEntries, type CollectionEntry } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 
 // Demo content is visible in dev and on preview deployments (PUBLIC_SHOW_DEMO=true),
 // never in the production build.
@@ -55,11 +55,39 @@ export async function derniereMiseAJour(): Promise<string> {
   return dates.sort().at(-1)!;
 }
 
-/** Number of candidates with a summary on each theme: tells documented themes from coming ones. */
-export async function getCouverture(themes: CollectionEntry<'themes'>[], candidats: CollectionEntry<'candidats'>[]) {
+/** Label of a theme card that documents earlier statements only (synthesis `statut: sans_position_2027`). */
+export const SANS_POSITION_2027 = 'Pas de position 2027 publiée';
+
+/** A summary that states a 2027 campaign position (counted in the coverage), as opposed to a documented card. */
+export const estPosition2027 = (s: CollectionEntry<'syntheses'> | undefined) => !!s && s.data.statut !== 'sans_position_2027';
+
+export type Couverture = { positions: number; documentees: number };
+
+/**
+ * Per theme: candidates with a 2027 campaign position, and cards documenting earlier statements only.
+ * Home page, theme list and theme page all read this, so they tell the same story.
+ */
+export async function getCouverture(
+  themes: CollectionEntry<'themes'>[],
+  candidats: CollectionEntry<'candidats'>[],
+): Promise<Record<string, Couverture>> {
   const ids = new Set(candidats.map((c) => c.id));
   const syntheses = await getCollection('syntheses', ({ data }) => ids.has(data.candidat.id));
-  return Object.fromEntries(themes.map((t) => [t.id, syntheses.filter((x) => x.data.theme.id === t.id).length]));
+  return Object.fromEntries(
+    themes.map((t) => {
+      const surTheme = syntheses.filter((x) => x.data.theme.id === t.id);
+      const positions = surTheme.filter((s) => estPosition2027(s)).length;
+      return [t.id, { positions, documentees: surTheme.length - positions }];
+    }),
+  );
+}
+
+/** « 7 / 8 positions de campagne + 1 carte documentée », or « 8 / 8 candidats » when every card is a position. */
+export function libelleCouverture(c: Couverture, total: number): string {
+  const sur = total ? ` / ${total}` : '';
+  if (!c.documentees) return `${c.positions}${sur} candidats`;
+  const cartes = c.documentees > 1 ? `${c.documentees} cartes documentées` : '1 carte documentée';
+  return `${c.positions}${sur} positions de campagne + ${cartes}`;
 }
 
 /** Why a candidate x theme cell is empty. Three cases a reader must be able to tell apart. */
@@ -106,6 +134,20 @@ export const NATURE_LABELS = {
   // Someone else's assessment, always named. Not called "jugement" to avoid confusion with court rulings.
   jugement: 'Opinion',
 } as const;
+
+/** Finer labels for declared positions that are statements, not programme measures (entry field `etiquette`). */
+export const ETIQUETTE_LABELS = {
+  declaration: 'Déclaration',
+  declaration_ancienne: 'Déclaration ancienne',
+  declaration_campagne: 'Déclaration de campagne',
+} as const;
+
+/** Tag of a leading supporter: how the support was given (field `ralliement.type`). */
+export function libelleSoutien(r: { type?: 'officiel' | 'ralliement' | 'favorable'; conditionnel: boolean }) {
+  if (!r.type) return undefined;
+  const base = { officiel: 'Soutien officiel', ralliement: 'Ralliement', favorable: 'Déclaration favorable' }[r.type];
+  return r.conditionnel ? `${base} conditionnelle` : base;
+}
 
 export const STADE_LABELS: Record<CollectionEntry<'justice'>['data']['stade'], string> = {
   enquete: 'Enquête',
@@ -161,28 +203,113 @@ export const CATEGORIE_LABELS: Record<CollectionEntry<'institutions'>['data']['c
   think_tank: 'Think tank',
 };
 
-type SourceRef = { collection: 'sources'; id: string };
-
-/** Unique sources referenced by a set of items, most recent first. */
-export async function collectSources(
-  items: Array<
-    | {
-        sources: SourceRef[];
-        reperes?: Array<{ sources: SourceRef[] }>;
-        appui?: { sources: SourceRef[]; donnees?: Array<{ sources: SourceRef[] }> };
-      }
-    | undefined
-  >,
-) {
-  const ids = new Map<string, SourceRef>();
-  for (const item of items) {
-    item?.sources.forEach((s) => ids.set(s.id, s));
-    item?.reperes?.forEach((r) => r.sources.forEach((s) => ids.set(s.id, s)));
-    item?.appui?.sources.forEach((s) => ids.set(s.id, s));
-    item?.appui?.donnees?.forEach((d) => d.sources.forEach((s) => ids.set(s.id, s)));
+/** Every source reference found anywhere in a record. */
+function refs(v: unknown, acc = new Set<string>()): Set<string> {
+  if (Array.isArray(v)) v.forEach((x) => refs(x, acc));
+  else if (v && typeof v === 'object') {
+    const o = v as Record<string, unknown>;
+    if (o.collection === 'sources' && typeof o.id === 'string') acc.add(o.id);
+    else Object.values(o).forEach((x) => refs(x, acc));
   }
-  const entries = await getEntries([...ids.values()]);
-  return entries.sort((a, b) => b.data.date_publication.localeCompare(a.data.date_publication));
+  return acc;
+}
+
+/** Where a source is cited: candidate pages (full or short) and theme pages. */
+export type Citation = { candidats: Set<string>; themes: Set<string> };
+export type LigneRegistre = { source: CollectionEntry<'sources'>; cite: Citation };
+
+/** Theme-page rubriques: measures and participation proposals, then past record and past promises. */
+const RUBRIQUES_THEME = new Set(['mesure', 'participation', 'bilan', 'promesse']);
+/** Short profiles show statements and reactions only. */
+const RUBRIQUES_COURTES = new Set(['declaration', 'soutien_adversaire']);
+
+/**
+ * The source register: every source cited on a visible page, once per address, with the pages that cite it.
+ * Candidate pages, theme pages and /sources/ all read their lists and counts from here, so the numbers agree.
+ * Each rule below mirrors what the page displays.
+ */
+export async function getRegistre(): Promise<LigneRegistre[]> {
+  const candidats = await allCandidats();
+  const visibles = new Map(candidats.map((c) => [c.id, c]));
+  const complet = (id: string) => visibles.get(id)?.data.fiche === 'complete';
+  const courte = (id: string) => visibles.get(id)?.data.fiche === 'courte';
+  const themes = await getThemes();
+
+  const cites = new Map<string, Citation>();
+  const noter = (data: unknown, candidatIds: string[], themeId?: string) => {
+    for (const s of refs(data)) {
+      const c = cites.get(s) ?? { candidats: new Set(), themes: new Set() };
+      candidatIds.forEach((id) => c.candidats.add(id));
+      if (themeId) c.themes.add(themeId);
+      cites.set(s, c);
+    }
+  };
+
+  for (const c of candidats) {
+    const d = c.data;
+    if (complet(c.id)) {
+      // Full page: candidacy, quick read, programme state, vision. Empty-cell sources show on theme cards only.
+      noter([d.candidature, d.en_30_secondes, d.programme_statut, visible(d.vision)], [c.id]);
+      for (const [themeId, a] of Object.entries(d.absences)) noter(a.sources, [], themeId);
+    } else {
+      noter([d.candidature, d.en_30_secondes], [c.id]);
+    }
+  }
+  for (const t of themes) {
+    const d = t.data;
+    noter([visible(d.etat_des_lieux), d.raisonnements.map((r) => r.lectures), d.etat_graphique], [], t.id);
+  }
+  for (const e of await getCollection('entrees')) {
+    const id = e.data.candidat.id;
+    if (complet(id)) {
+      const surTheme = !e.data.soutien && RUBRIQUES_THEME.has(e.data.rubrique) ? e.data.theme?.id : undefined;
+      noter(e.data, [id], surTheme);
+    } else if (courte(id) && RUBRIQUES_COURTES.has(e.data.rubrique)) {
+      noter(e.data, [id]);
+    }
+  }
+  for (const s of await getCollection('syntheses')) {
+    if (complet(s.data.candidat.id)) noter(s.data, [s.data.candidat.id], s.data.theme.id);
+  }
+  for (const v of await getCollection('verifications')) {
+    if (complet(v.data.candidat.id)) noter(v.data, [v.data.candidat.id], v.data.theme?.id);
+  }
+  for (const a of await getCollection('avis')) {
+    const ids = a.data.candidats.map((c) => c.id).filter(complet);
+    if (ids.length) noter(a.data, ids, a.data.theme?.id);
+  }
+  for (const j of await getCollection('justice')) if (complet(j.data.candidat.id)) noter(j.data, [j.data.candidat.id]);
+  for (const s of await getCollection('soutiens')) if (complet(s.data.candidat.id)) noter(s.data, [s.data.candidat.id]);
+
+  // One line per address: the same article saved twice under two ids is listed once, with both sets of citations.
+  const cle = (url: string) => {
+    const u = new URL(url);
+    u.hash = '';
+    [...u.searchParams.keys()].filter((k) => k.startsWith('utm_')).forEach((k) => u.searchParams.delete(k));
+    return `${u.host.replace(/^www\./, '')}${u.pathname.replace(/\/$/, '')}${u.search}`.toLowerCase();
+  };
+  const groupes = new Map<string, LigneRegistre>();
+  for (const s of await getCollection('sources', ({ id }) => cites.has(id))) {
+    const k = cle(s.data.url);
+    const cite = cites.get(s.id)!;
+    const g = groupes.get(k);
+    if (!g) groupes.set(k, { source: s, cite: { candidats: new Set(cite.candidats), themes: new Set(cite.themes) } });
+    else {
+      cite.candidats.forEach((x) => g.cite.candidats.add(x));
+      cite.themes.forEach((x) => g.cite.themes.add(x));
+    }
+  }
+  return [...groupes.values()].sort((a, b) => b.source.data.date_publication.localeCompare(a.source.data.date_publication));
+}
+
+/** Sources listed at the foot of a candidate page: the register lines attached to this candidate. */
+export async function sourcesDuCandidat(id: string) {
+  return (await getRegistre()).filter((l) => l.cite.candidats.has(id)).map((l) => l.source);
+}
+
+/** Sources listed at the foot of a theme page: the register lines attached to this theme. */
+export async function sourcesDuTheme(id: string) {
+  return (await getRegistre()).filter((l) => l.cite.themes.has(id)).map((l) => l.source);
 }
 
 export type CandidatTheme = {
@@ -240,14 +367,7 @@ export async function getThemeData(theme: CollectionEntry<'themes'>) {
 
   const etat = visible(theme.data.etat_des_lieux);
   const promesses = entrees.filter((e) => e.data.rubrique === 'promesse').sort(byDateDesc);
-  const sources = await collectSources([
-    ...etat,
-    ...theme.data.raisonnements.flatMap((r) => r.lectures),
-    ...entrees.map((e) => e.data),
-    ...syntheses.map((s) => s.data),
-    ...avis.map((a) => a.data),
-    ...verifications.map((v) => v.data),
-  ]);
+  const sources = await sourcesDuTheme(theme.id);
 
   return { candidats, parCandidat, etat, avis, verifications, promesses, sources };
 }

@@ -10,6 +10,8 @@ ralliement:
     lancement de Gabriel Attal le 30 mai 2026.
   date: 2026-10-30
   sources: [viepublique-2026-10-30-lescure-franceinfo, lcp-2026-06-29-bregeon-soutien-philippe]
+  type: favorable
+  conditionnel: true
 fonctions:
   - intitule: Ministre de l'Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique
     debut: 2025-10-05

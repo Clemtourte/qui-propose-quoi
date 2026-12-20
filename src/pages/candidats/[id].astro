@@ -14,7 +14,10 @@ import Legende from '../../components/Legende.astro';
 import {
   getCandidats,
   getThemes,
-  collectSources,
+  sourcesDuCandidat,
+  estPosition2027,
+  libelleSoutien,
+  SANS_POSITION_2027,
   visible,
   ISSUES,
   issueJustice,
@@ -104,7 +107,8 @@ const syntheses = (await getCollection('syntheses', ({ data }) => data.candidat.
   .map((s) => ({ s, theme: themes.find((t) => t.id === s.data.theme.id) }))
   .filter((x) => x.theme)
   .sort((a, b) => a.theme!.data.ordre - b.theme!.data.ordre);
-const showSyntheses = !c.en_30_secondes?.propose.length && syntheses.length > 0;
+// Themes where a 2027 campaign position is published (a card documenting earlier statements only is not counted).
+const nbPositions = syntheses.filter((x) => estPosition2027(x.s)).length;
 // Quick-read layer, same layout for every candidate: short lines (or the mention that no programme is published yet),
 // then the positions by theme and the full presentation, both folded.
 const essentiel = c.en_30_secondes?.essentiel ?? [];
@@ -113,17 +117,8 @@ const programmePublie = (c.en_30_secondes?.propose.length ?? 0) > 0;
 const statut = c.programme_statut;
 const statutLien = statut?.lien ? await getEntry(statut.lien) : undefined;
 
-const sources = await collectSources([
-  c.candidature,
-  c.en_30_secondes,
-  ...(showSyntheses ? syntheses.map((x) => x.s.data) : []),
-  ...vision,
-  ...toutesEntrees.map((e) => e.data),
-  ...avis.map((a) => a.data),
-  ...toutesVerifications.map((v) => v.data),
-  ...soutiensPremierPlan.flatMap(({ s }) => [s.data.ralliement, ...s.data.fonctions]),
-  ...justice.map((j) => j.data),
-]);
+// Same list as the register on /sources/, filtered on this candidate.
+const sources = await sourcesDuCandidat(id);
 
 const r = c.recherches;
 const itemProps = (e: (typeof toutesEntrees)[number]) => ({
@@ -196,15 +191,17 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
         syntheses.length > 0 && (
           <details class="pliable">
             <summary>
-              {syntheses.length === themes.length
+              {nbPositions === themes.length
                 ? `Ses positions sur les ${themes.length} thèmes du site`
-                : `Ses positions dans ${syntheses.length} des ${themes.length} thèmes du site`}
+                : `Ses positions dans ${nbPositions} des ${themes.length} thèmes du site`}
             </summary>
             <ul class="par-theme">
               {syntheses.map(({ s, theme }) => (
                 <li>
                   <a href={`/themes/${theme!.id}/`}>{theme!.data.titre}</a>
-                  <span>{typo(s.data.phrase)}</span>
+                  <span>
+                    {!estPosition2027(s) && <strong class="sans-2027">{SANS_POSITION_2027}.</strong>} {typo(s.data.phrase)}
+                  </span>
                 </li>
               ))}
             </ul>
@@ -398,7 +395,7 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
                 <span class="role"> · {s.data.role}</span>
               </h3>
               <p class="ralliement">
-                <NatureTag nature="fait" /> {typo(s.data.ralliement.texte)} <SourceRefs sources={s.data.ralliement.sources} />
+                <NatureTag nature="fait" libelle={libelleSoutien(s.data.ralliement)} /> {typo(s.data.ralliement.texte)} <SourceRefs sources={s.data.ralliement.sources} />
               </p>
               {s.data.fonctions.length > 0 && (
                 <ul class="fonctions">

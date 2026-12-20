@@ -9,7 +9,7 @@ import SourceList from '../../../components/SourceList.astro';
 import NatureTag from '../../../components/NatureTag.astro';
 import Initiales from '../../../components/Initiales.astro';
 import Legende from '../../../components/Legende.astro';
-import { getCandidatsCourts, getThemes, collectSources, typo, entryAnchor } from '../../../lib/data';
+import { getCandidatsCourts, getThemes, sourcesDuCandidat, typo, entryAnchor } from '../../../lib/data';
 
 export async function getStaticPaths() {
   const candidats = await getCandidatsCourts();
@@ -30,7 +30,8 @@ const entrees = (
     ({ data }) => data.candidat.id === id && (data.rubrique === 'declaration' || data.rubrique === 'soutien_adversaire'),
   )
 ).sort((a, b) => b.data.date.localeCompare(a.data.date));
-const sources = await collectSources([c.candidature, c.en_30_secondes, ...entrees.map((e) => e.data)]);
+// Same list as the register on /sources/, filtered on this candidate.
+const sources = await sourcesDuCandidat(id);
 ---
 
 <Base

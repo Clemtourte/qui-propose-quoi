@@ -271,3 +271,9 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Numéro d'édition de L'Avenir en commun retiré (contradiction entre sources).
 - 14 sources ajoutées ou mises à jour (pages officielles des 8 candidats, LCP 2 décembre, Public Sénat 18 novembre et 6 décembre). Dernière vérification des 8 fiches : 20 décembre 2026.
 
+
+## 20 décembre 2026 (correctifs Proche-Orient, soutiens et compteurs de sources)
+- Proche-Orient : Éric Zemmour n'est plus compté dans la couverture (7 positions de campagne sur 8, plus 1 carte documentée) ; sa carte, sa ligne du tableau et sa colonne du comparateur portent « Pas de position 2027 publiée ». Élément « boycott d'Israël (i24NEWS, 7 mai 2026) » et sa source retirés, aucune page retrouvée ; la trêve d'octobre 2023 qu'il contenait est retirée jusqu'à l'adresse AFP. Iran rattaché à BFMTV (compte rendu d'i24NEWS) ; i24NEWS du 2 novembre 2021 daté ; silence sur la reconnaissance après le 22 septembre 2025 noté. Éléments étiquetés « Déclaration ancienne ».
+- Proche-Orient, David Lisnard : éléments étiquetés « Déclaration de campagne », Crif en « Déclaration » daté du 3 novembre 2025 (crif.org ajouté comme source) ; i24NEWS daté du 9 juin 2026 (compte rendu du 11 juin) ; L'Express : entretien du 7 décembre, publié le 15, repris le 18 décembre 2026.
+- Soutiens : étiquettes « Soutien officiel », « Ralliement » et « Déclaration favorable » (conditionnelle le cas échéant) pour Attal, Philippe et Retailleau ; Jean-Pierre Raffarin ajouté sur la fiche Philippe (BFMTV, 18 décembre 2026).
+- Sources : les listes des fiches et des thèmes sont désormais tirées du registre de la page Sources ; les compteurs concordent par construction.

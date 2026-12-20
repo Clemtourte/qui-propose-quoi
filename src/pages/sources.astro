@@ -1,74 +1,16 @@
 ---
 // Every source cited on a visible page, once per address, with where it is cited. Filterable by theme, candidate and
 // text (audit of 19 Dec. 2026). Sources cited nowhere visible (demo data, measures of a short profile) are left out.
-import { getCollection, type CollectionEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { formatDate, getThemes, notePublique, showDemo } from '../lib/data';
+import { formatDate, getRegistre, getThemes, notePublique, showDemo } from '../lib/data';
 
 const candidats = await getCollection('candidats', ({ data }) => showDemo || !data.demo);
 const visibles = new Map(candidats.map((c) => [c.id, c]));
 const themes = await getThemes();
 const courte = (id: string) => visibles.get(id)?.data.fiche === 'courte';
-
-/** Every source reference found anywhere in a record. */
-function refs(v: unknown, acc = new Set<string>()): Set<string> {
-  if (Array.isArray(v)) v.forEach((x) => refs(x, acc));
-  else if (v && typeof v === 'object') {
-    const o = v as Record<string, unknown>;
-    if (o.collection === 'sources' && typeof o.id === 'string') acc.add(o.id);
-    else Object.values(o).forEach((x) => refs(x, acc));
-  }
-  return acc;
-}
-
-type Cite = { candidats: Set<string>; themes: Set<string> };
-const cites = new Map<string, Cite>();
-function noter(data: unknown, candidatIds: string[], themeId?: string) {
-  const ids = candidatIds.filter((id) => visibles.has(id));
-  if (candidatIds.length > 0 && ids.length === 0) return;
-  for (const s of refs(data)) {
-    const c = cites.get(s) ?? { candidats: new Set(), themes: new Set() };
-    ids.forEach((id) => c.candidats.add(id));
-    if (themeId) c.themes.add(themeId);
-    cites.set(s, c);
-  }
-}
-
-for (const c of candidats) noter(c.data, [c.id]);
-for (const t of themes) noter(t.data, [], t.id);
-// A short profile shows its statements and reactions only, never measures or theme summaries.
-for (const e of await getCollection('entrees')) {
-  const id = e.data.candidat.id;
-  if (courte(id) && e.data.rubrique !== 'declaration' && e.data.rubrique !== 'soutien_adversaire') continue;
-  noter(e.data, [id], e.data.soutien || courte(id) ? undefined : e.data.theme?.id);
-}
-for (const s of await getCollection('syntheses')) if (!courte(s.data.candidat.id)) noter(s.data, [s.data.candidat.id], s.data.theme.id);
-for (const v of await getCollection('verifications')) noter(v.data, [v.data.candidat.id], v.data.theme?.id);
-for (const a of await getCollection('avis')) noter(a.data, a.data.candidats.map((c) => c.id), a.data.theme?.id);
-for (const j of await getCollection('justice')) noter(j.data, [j.data.candidat.id]);
-for (const s of await getCollection('soutiens')) noter(s.data, [s.data.candidat.id]);
-
-// One entry per address: the same article saved twice under two ids is shown once, with both sets of citations.
-const cle = (url: string) => {
-  const u = new URL(url);
-  u.hash = '';
-  [...u.searchParams.keys()].filter((k) => k.startsWith('utm_')).forEach((k) => u.searchParams.delete(k));
-  return `${u.host.replace(/^www\./, '')}${u.pathname.replace(/\/$/, '')}${u.search}`.toLowerCase();
-};
-const groupes = new Map<string, { source: CollectionEntry<'sources'>; cite: Cite }>();
-for (const s of await getCollection('sources', ({ id }) => cites.has(id))) {
-  const k = cle(s.data.url);
-  const g = groupes.get(k);
-  const cite = cites.get(s.id)!;
-  if (!g) groupes.set(k, { source: s, cite: { candidats: new Set(cite.candidats), themes: new Set(cite.themes) } });
-  else {
-    cite.candidats.forEach((x) => g.cite.candidats.add(x));
-    cite.themes.forEach((x) => g.cite.themes.add(x));
-  }
-}
-const liste = [...groupes.values()].sort((a, b) =>
-  b.source.data.date_publication.localeCompare(a.source.data.date_publication),
-);
+// The register (src/lib/data.ts) also feeds the source lists of candidate and theme pages: counts always agree.
+const liste = await getRegistre();
 
 const ordreCandidats = [...candidats].sort((a, b) => a.data.nom.localeCompare(b.data.nom, 'fr'));
 const nomCandidat = (id: string) => `${visibles.get(id)!.data.prenom} ${visibles.get(id)!.data.nom}`;

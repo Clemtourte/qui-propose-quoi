@@ -227,8 +227,16 @@ const soutiens = defineCollection({
     candidat: reference('candidats'),
     // Why the person falls under the rule, in a few words (« ancien Premier ministre », « porte-parole de campagne »).
     role: z.string(),
-    // When and how the support was given.
-    ralliement: z.object({ texte: z.string(), date: fuzzyDate, sources: sourcesList }),
+    // When and how the support was given. `type`: official support (campaign role or the candidate's own camp),
+    // rallying (someone coming from another party or camp), or favourable statement without commitment;
+    // `conditionnel` when the person attaches a condition (rally, primary...). Shown instead of a generic "Fait" tag.
+    ralliement: z.object({
+      texte: z.string(),
+      date: fuzzyDate,
+      sources: sourcesList,
+      type: z.enum(['officiel', 'ralliement', 'favorable']).optional(),
+      conditionnel: z.boolean().default(false),
+    }),
     // National functions since 2012, most recent first.
     fonctions: z
       .array(z.object({ intitule: z.string(), debut: fuzzyDate, fin: fuzzyDate.optional(), sources: sourcesList }))
@@ -253,6 +261,9 @@ const entrees = defineCollection({
       // Also listed (as a link) under "Racisme et discriminations" on the candidate page.
       aussi_discriminations: z.boolean().default(false),
       nature,
+      // Finer label for a declared position that is a statement rather than a programme measure: dated statement,
+      // statement made before the candidacy, or campaign statement. Shown instead of « Position »; `nature` stays.
+      etiquette: z.enum(['declaration', 'declaration_ancienne', 'declaration_campagne']).optional(),
       auteur: z.string().optional(),
       titre: z.string(),
       // For rubrique "promesse": `promesse` is what was promised, `texte` what was actually done.
@@ -287,6 +298,9 @@ const syntheses = defineCollection({
     candidat: reference('candidats'),
     theme: reference('themes'),
     phrase: z.string(),
+    // 'sans_position_2027': the card documents earlier statements only; no 2027 campaign position is published.
+    // Such a card is shown but not counted in the theme's coverage of campaign positions.
+    statut: z.enum(['sans_position_2027']).optional(),
     reponses: z.record(z.string(), z.string()).default({}),
     // Quick-read layer: a few words per key question, shown in the overview table with the full answer one click
     // away. Same compression rule for every candidate; `npm run check` ties each one to a full answer and its figures.

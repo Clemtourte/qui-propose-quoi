@@ -2,21 +2,23 @@ candidat: lisnard
 theme: proche-orient
 rubrique: mesure
 nature: position
+etiquette: declaration
 titre: 'Gaza : un plan de paix « conditionné au désarmement du Hamas » (novembre 2025)'
 citation:
   texte: >-
     Il repose sur une séquence réaliste : d'abord la libération des otages, ensuite le désarmement complet du Hamas,
     enfin la sortie politique par la mise en place d'une nouvelle gouvernance à Gaza.
-  date: '2025-11-06'
-  contexte: Entretien au Crif sur le plan de paix américain, repris par son parti
+  date: '2025-11-03'
+  contexte: Entretien au Crif sur le plan de paix américain, publié le 3 novembre 2025 et repris par son parti le 6 novembre
 texte: >-
   Il juge que le cessez-le-feu « marque une désescalade bienvenue mais ce cessez-le-feu reste fragile » et qu'il « n'y
   aura de sortie par le haut que si la sécurité d'Israël, la dignité des Palestiniens et la stabilité régionale sont
-  traitées ensemble ». Sur l'antisémitisme en France, le 11 juin 2026 sur i24NEWS : « Tout acte antisémite doit faire
+  traitées ensemble ». Sur l'antisémitisme en France, le 9 juin 2026 sur i24NEWS (compte rendu Nouvelle Énergie du 11 juin 2026) : « Tout acte antisémite doit faire
   l'objet de poursuites et être condamné », l'arsenal juridique existant devant être « appliqué avec fermeté » selon le
   compte rendu de son parti. Pas de position trouvée sur des sanctions, des ventes d'armes ou l'aide humanitaire
   (recherché le 19 décembre 2026).
-date: '2025-11-06'
+date: '2025-11-03'
 sources:
+- crif-2025-11-03-lisnard-gaza
 - nouvelleenergie-2025-11-06-crif-gaza
 - nouvelleenergie-2026-06-11-i24-grand-oral

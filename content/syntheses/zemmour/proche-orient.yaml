@@ -1,18 +1,18 @@
 candidat: zemmour
 theme: proche-orient
-phrase: 'Contre la reconnaissance de l''État de Palestine, des « chimères » (juillet 2025) ; salue les frappes américaines
-  sur le nucléaire iranien (juin 2025) ; contre le boycott d''Israël (mai 2026).'
+statut: sans_position_2027
+phrase: 'Déclarations antérieures à sa candidature : contre l''annonce de reconnaissance de l''État de Palestine, des
+  « chimères » (juillet 2025) ; approuve l''intervention américaine contre le nucléaire iranien (juin 2025).'
 reponses:
-  reconnaissance: Contre ; Emmanuel Macron « croit bâtir sur des chimères » (juillet 2025) ; en 2021, jugeait un État
-    palestinien irréaliste
-  gaza: Contre les appels au boycott d'Israël (mai 2026) ; contre une trêve humanitaire (octobre 2023)
-  iran: Salue l'« efficacité » des frappes américaines contre le nucléaire iranien (juin 2025)
+  reconnaissance: Contre l'annonce ; Emmanuel Macron « croit bâtir sur des chimères » (juillet 2025) ; en 2021, jugeait
+    un État palestinien irréaliste ; aucune déclaration trouvée après le 22 septembre 2025 sur le maintien ou le retrait
+    de la reconnaissance
+  iran: Approuve l'intervention américaine contre le nucléaire iranien, sur BFMTV (juin 2025)
 courtes:
-  reconnaissance: "Contre, des « chimères » (juillet 2025)"
-  gaza: "Contre le boycott d'Israël (mai 2026)"
-  iran: "Salue les frappes américaines (juin 2025)"
-date: '2026-05-07'
+  reconnaissance: "Contre l'annonce, des « chimères » (juillet 2025)"
+  iran: "Approuve l'intervention américaine (juin 2025)"
+date: '2025-07-25'
 sources:
 - zemmour-2025-07-25-x-palestine
-- zemmour-2025-06-26-x-iran
-- i24news-2026-05-07-zemmour-boycott-israel
+- i24news-2025-06-26-zemmour-bfmtv
+- mediaterranee-2021-11-03-zemmour-etat-palestinien

@@ -3,7 +3,7 @@
 // at build time; a small script only shows the selected ones and keeps the URL
 // (?comparer=a,b) shareable. Without JavaScript the section stays hidden.
 import Item from './Item.astro';
-import { typo, absenceSur, SANS_REPONSE, type CandidatTheme } from '../lib/data';
+import { typo, absenceSur, SANS_REPONSE, estPosition2027, SANS_POSITION_2027, type CandidatTheme } from '../lib/data';
 
 interface Props {
   questions: Array<{ id: string; libelle: string }>;
@@ -54,7 +54,10 @@ const MAX = 3;
             parCandidat.map(({ candidat: c, synthese }) => (
               <td data-col={c.id} data-name={`${c.data.prenom} ${c.data.nom}`}>
                 {synthese ? (
-                  <p class="phrase">{typo(synthese.data.phrase)}</p>
+                  <>
+                    {!estPosition2027(synthese) && <p class="sans-2027">{SANS_POSITION_2027}</p>}
+                    <p class="phrase">{typo(synthese.data.phrase)}</p>
+                  </>
                 ) : (
                   <p class="nd" title={absenceSur(c, themeId).note}>
                     {absenceSur(c, themeId).label}
@@ -190,6 +193,18 @@ const MAX = 3;
 </script>
 
 <style>
+  /* No 2027 campaign position on this theme: the row documents earlier statements only. */
+  .sans-2027 {
+    display: block;
+    width: fit-content;
+    margin: 0.25rem 0 0;
+    font-size: 0.7rem;
+    font-weight: 650;
+    padding: 0.05rem 0.45rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--muted);
+  }
   .cmp {
     margin-top: 2.5rem;
   }
