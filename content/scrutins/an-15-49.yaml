@@ -79,6 +79,7 @@ votes:
   le-pen:
     position: contre
     groupe: Députés non inscrits
+ecart_imprime: true
 note: 'Écart imprimé sur la page officielle entre les groupes et le total (contre : 49 par groupe, 50 au total).'
 sources:
 - an-scrutin-15-49-ordonnances-travail-2017

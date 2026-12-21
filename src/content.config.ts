@@ -485,6 +485,9 @@ const scrutins = defineCollection({
             }),
         )
         .default({}),
+      // The official page prints groups that do not add up to its totals; both are kept as printed and the note says
+      // where (checked by npm run check, which otherwise requires totals = sum of the groups).
+      ecart_imprime: z.boolean().optional(),
       // Factual context (content of the text, split of a group...), never a judgement.
       note: z.string().optional(),
       sources: sourcesList,

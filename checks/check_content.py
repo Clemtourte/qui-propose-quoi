@@ -151,10 +151,17 @@ def run_checks(data: dict) -> Report:
     used: set[str] = set()
     demos = demo_candidates(data)
 
+    par_url: dict[str, list[str]] = {}
     for sid, src in data["sources"].items():
         url = str(src.get("url", ""))
         if any(d in url for d in EXCLUDED_DOMAINS):
             report.error(f"sources/{sid}", f"domaine exclu ({url})")
+        par_url.setdefault(url_normalisee(url), []).append(sid)
+    # One page, one source file: a second file for the same page splits its citations and its reading notes.
+    for ids in par_url.values():
+        premier, *autres = sorted(ids)
+        for sid in autres:
+            report.error(f"sources/{sid}", f"même URL que sources/{premier}")
 
     for cid, c in data["candidats"].items():
         where, demo = f"candidats/{cid}", cid in demos
@@ -212,9 +219,21 @@ def run_checks(data: dict) -> Report:
     for sid, s in data["soutiens"].items():
         where, demo = f"soutiens/{sid}", s.get("candidat") in demos
         check_ref("candidats", s.get("candidat"), where, data, report)
+        # The tag says how the support was given (official, rallying, favourable); without it the reader cannot tell.
+        if not (s.get("ralliement") or {}).get("type"):
+            report.error(f"{where} (ralliement)", "type de ralliement manquant (officiel, ralliement ou favorable)")
         check_sourced(s.get("ralliement") or {}, f"{where} (ralliement)", data, report, used, demo)
         for i, fonction in enumerate(s.get("fonctions") or []):
             check_sourced(fonction, f"{where} (fonctions[{i}])", data, report, used, demo)
+
+    # One synthesis per candidate and theme: a second one would be shown twice and counted twice in the coverage.
+    vues: dict[tuple, str] = {}
+    for eid, s in sorted(data["syntheses"].items()):
+        cle = (s.get("candidat"), s.get("theme"))
+        if cle in vues:
+            report.error(f"syntheses/{eid}", f"deuxième synthèse pour {cle[0]} × {cle[1]} (déjà syntheses/{vues[cle]})")
+        else:
+            vues[cle] = eid
 
     for eid, s in data["syntheses"].items():
         theme = data["themes"].get(s.get("theme"), {})
@@ -281,6 +300,7 @@ def check_votes(data: dict, report: Report, used: set[str]) -> None:
         for cid in s.get("candidats") or []:
             check_ref("candidats", cid, f"{where} (candidats)", data, report)
         check_sourced(s, where, data, report, used, False)
+        check_arithmetique(s, where, report)
         for cid, v in (s.get("votes") or {}).items():
             check_ref("candidats", cid, f"{where} (votes.{cid})", data, report)
             if v.get("sources"):
@@ -300,6 +320,39 @@ def check_votes(data: dict, report: Report, used: set[str]) -> None:
         for src in f.get("sources") or []:
             used.add(src)
             check_ref("sources", src, where, data, report)
+
+
+def url_normalisee(url: str) -> str:
+    """Same page whatever the scheme, the www prefix, a trailing slash or an anchor."""
+    u = re.sub(r"^https?://(www\.)?", "", url.strip())
+    return u.split("#")[0].rstrip("/")
+
+
+def check_arithmetique(s: dict, where: str, report: Report) -> None:
+    """Totals of a scrutin: the groups add up to them, and votants = exprimés + abstentions, exprimés = pour + contre.
+
+    An official page sometimes prints groups that do not add up: the scrutin then says so (`ecart_imprime: true`)
+    and explains it in its note. A declared gap that does not exist is an error too.
+    """
+    t = s.get("totaux") or {}
+    groupes = s.get("groupes") or []
+    ecarts = [
+        f"{k} : {sum(g.get(k, 0) for g in groupes)} par groupe, {t[k]} au total"
+        for k in ("pour", "contre", "abstention")
+        if k in t and sum(g.get(k, 0) for g in groupes) != t[k]
+    ]
+    if s.get("ecart_imprime"):
+        if not ecarts:
+            report.error(where, "ecart_imprime déclaré, mais les groupes donnent les totaux")
+        if not s.get("note"):
+            report.error(where, "ecart_imprime sans note qui l'explique")
+    else:
+        for e in ecarts:
+            report.error(where, f"totaux ≠ somme des groupes ({e})")
+    if {"exprimes", "pour", "contre"} <= t.keys() and t["exprimes"] != t["pour"] + t["contre"]:
+        report.error(where, f"exprimés {t['exprimes']} ≠ pour {t['pour']} + contre {t['contre']}")
+    if {"votants", "exprimes", "abstention"} <= t.keys() and t["votants"] != t["exprimes"] + t["abstention"]:
+        report.error(where, f"votants {t['votants']} ≠ exprimés {t['exprimes']} + abstentions {t['abstention']}")
 
 
 def coverage(data: dict) -> list[str]:

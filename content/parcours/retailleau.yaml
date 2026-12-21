@@ -3,9 +3,9 @@ mandats:
   - { assemblee: senat, intitule: Sénateur de la Vendée, debut: '2004-09-26', fin: '2024-10-21', sources: [senat-senateur-retailleau] }
   - { assemblee: senat, intitule: Sénateur de la Vendée, debut: '2025-11-13', sources: [senat-senateur-retailleau] }
 gouvernement:
-  - { gouvernement: Barnier, intitule: Ministre de l'Intérieur, debut: '2024-09-21', fin: '2024-12-23', sources: [elysee-2024-09-21-gouvernement-barnier, elysee-2024-12-23-gouvernement-bayrou] }
-  - { gouvernement: Bayrou, intitule: "Ministre d'État, ministre de l'Intérieur", debut: '2024-12-23', fin: '2025-10-05', sources: [elysee-2024-12-23-gouvernement-bayrou, elysee-2025-10-05-gouvernement-lecornu] }
-  - { gouvernement: Lecornu, intitule: "Ministre d'État, ministre de l'Intérieur", debut: '2025-10-05', fin: '2025-10-12', sources: [elysee-2025-10-05-gouvernement-lecornu, elysee-2025-10-12-gouvernement-lecornu-2] }
+  - { gouvernement: Barnier, intitule: Ministre de l'Intérieur, debut: '2024-09-21', fin: '2024-12-23', sources: [elysee-2024-09-21-gouvernement, elysee-2024-12-23-gouvernement] }
+  - { gouvernement: Bayrou, intitule: "Ministre d'État, ministre de l'Intérieur", debut: '2024-12-23', fin: '2025-10-05', sources: [elysee-2024-12-23-gouvernement, elysee-2025-10-05-gouvernement] }
+  - { gouvernement: Lecornu, intitule: "Ministre d'État, ministre de l'Intérieur", debut: '2025-10-05', fin: '2025-10-12', sources: [elysee-2025-10-05-gouvernement, elysee-2025-10-12-gouvernement] }
 direction:
   - { type: president_groupe, formation: lr, intitule: Président du groupe Les Républicains du Sénat, debut: '2014-10-07', fin: '2024-09-30', sources: [senat-open-data-historique-groupes, senat-senateur-retailleau] }
   - { type: chef_de_parti, formation: lr, intitule: Président des Républicains, debut: '2025-05-18', sources: [publicsenat-2025-05-18-retailleau-president-lr, franceinfo-2026-10-08-portraits-candidats] }

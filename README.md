@@ -1,11 +1,66 @@
 # Qui propose quoi · 2027
 
-Site d'information sur les candidats à la présidentielle 2027, par thème et par candidat, avec sources. Accès restreint.
+Site d'information sur les candidats à la présidentielle 2027, par thème et par candidat, chaque affirmation
+renvoyant à une source. Site statique (Astro), destiné à un cercle restreint : non indexé (`noindex`), accès
+protégé à l'hébergement.
+
+## Prérequis
+
+- **Node.js 24** (voir `.node-version` ; minimum déclaré dans `package.json` : 22.22). Les tests des votes
+  (`node --test` sur des fichiers `.ts`) s'appuient sur la lecture native du TypeScript par Node.
+- **uv** (https://docs.astral.sh/uv/) pour les contrôles Python ; uv installe lui-même Python 3.14
+  (`.python-version`) et les dépendances de `pyproject.toml` au premier lancement.
+- Pour déployer seulement : un compte Cloudflare.
+
+## Installation
 
 ```bash
-npm install
-npm run dev     # http://localhost:4321
-npm run build   # validates content/ and builds dist/
+npm ci          # dépendances Node, y compris wrangler et yaml (devDependencies)
+uv sync         # facultatif : uv le fait à la première commande `uv run`
 ```
 
-Content lives in `content/` (YAML), schemas in `src/content.config.ts`. Editorial rules: see `CLAUDE.md`.
+## Commandes
+
+| Commande | Ce qu'elle fait |
+|---|---|
+| `npm run dev` | Site local sur http://localhost:4321, contenu de démonstration visible |
+| `npm run build` | Construit `dist/` (Astro, puis index de recherche Pagefind). Les schémas Zod de `src/content.config.ts` sont vérifiés à cette étape : une entrée invalide fait échouer le build. **Le build ne lance pas les contrôles éditoriaux.** |
+| `npm run check` | Contrôles éditoriaux Python (`checks/check_content.py`) : références vers des sources, thèmes ou candidats inexistants, source fictive dans du contenu réel, domaine exclu, jugement sans auteur, doublons d'URL de source, une seule synthèse par candidat et par thème, type de ralliement des soutiens, arithmétique des scrutins ; affiche le tableau de couverture candidat × thème |
+| `npm run test:py` | Tests des contrôles (`uv run pytest`) |
+| `npm run test:votes` | Tests des règles d'étiquetage des votes passés, y compris sur les données réelles |
+| `npm run lint` | `ruff` sur `checks/` et `donnees/` |
+| `npm run verify` | **Tout ce qui précède, puis le build** ; s'arrête et échoue au premier contrôle cassé. À lancer avant chaque commit. |
+| `npm run deploy` | `verify`, puis `wrangler deploy` |
+
+## Déploiement (Cloudflare Workers)
+
+Le site est 100 % statique : `wrangler.jsonc` sert le dossier `dist/` comme assets d'un Worker, avec la page
+`404.html` du site pour les adresses inconnues.
+
+```bash
+npx wrangler login    # une fois, ouvre le navigateur
+npm run deploy
+```
+
+À régler côté Cloudflare, hors dépôt :
+
+- **Accès restreint** : Cloudflare Access (Zero Trust), application sur le domaine du Worker, code à usage unique
+  par e-mail et liste d'adresses autorisées.
+- **Aperçus par branche** : la variable `PUBLIC_SHOW_DEMO=true` affiche le candidat fictif de démonstration
+  (masqué en production).
+- Le nom du Worker (`qui-propose-quoi`) et l'URL du site (`site` dans `astro.config.mjs`) sont à adapter pour un
+  autre compte.
+
+`public/_headers` et `public/robots.txt` empêchent l'indexation.
+
+## Organisation
+
+- `content/` : le contenu, en YAML, une entrée par fichier (candidats, thèmes, entrées, synthèses, sources,
+  scrutins, parcours, formations…). Les schémas sont dans `src/content.config.ts`. Journal des vérifications
+  dans `content/CHANGELOG.md`, points incertains dans `content/a-verifier.md`.
+- `src/` : pages, composants et fonctions de lecture des données (`src/lib/`).
+- `checks/` : contrôles éditoriaux Python et leurs tests.
+- `tests/` : tests Node des votes passés.
+- `donnees/votes/` : collecte des scrutins (manifestes, scripts, pages officielles en cache, index tiré des
+  données ouvertes). Les archives open data de l'Assemblée (51 Mo) ne sont pas versionnées : leur provenance et
+  la façon de reconstruire l'index sont dans `donnees/votes/dumps.md`. Le site n'en a pas besoin pour se construire.

@@ -87,6 +87,7 @@ votes:
   le-pen:
     position: contre
     groupe: Députés non inscrits
+ecart_imprime: true
 note: 'Écart imprimé sur la page officielle entre les groupes et le total (pour : 341 par groupe, 342 au total).'
 sources:
 - an-scrutin-15-3778-confiance-justice

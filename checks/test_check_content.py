@@ -279,3 +279,73 @@ def test_scrutin_kept_for_unknown_candidate_is_an_error(tmp_path):
     base = minimal_content(tmp_path)
     write(base, "scrutins/an-17-2.yaml", {"assemblee": "an", "titre": "t", "candidats": ["personne"], "sources": []})
     assert any("an-17-2 (candidats)" in e and "« personne »" in e for e in errors_for(base))
+
+
+def test_two_sources_with_the_same_url_are_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    # Same page: other scheme, www prefix, trailing slash and anchor.
+    write(base, "sources/presse-2.yaml", {"url": "http://www.example.com/a/#titre", "type": "presse"})
+    errors = errors_for(base)
+    assert any("sources/presse-2" in e and "même URL que sources/presse-1" in e for e in errors)
+    assert not any(e.startswith("sources/presse-1") for e in errors)
+
+
+def test_supporter_without_rally_type_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    ralliement = {"texte": "t", "date": "2026-12-01", "sources": ["presse-1"]}
+    write(base, "soutiens/durand.yaml", {"nom": "Durand", "candidat": "dupont", "ralliement": ralliement})
+    assert any("soutiens/durand (ralliement): type de ralliement manquant" in e for e in errors_for(base))
+    write(
+        base,
+        "soutiens/durand.yaml",
+        {"nom": "Durand", "candidat": "dupont", "ralliement": {**ralliement, "type": "officiel"}},
+    )
+    assert not any("type de ralliement" in e for e in errors_for(base))
+
+
+def test_second_synthesis_for_the_same_candidate_and_theme_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    synthese = {"candidat": "dupont", "theme": "retraites", "phrase": "p", "sources": ["presse-1"]}
+    write(base, "syntheses/dupont/retraites.yaml", synthese)
+    write(base, "syntheses/dupont/retraites-bis.yaml", synthese)
+    errors = errors_for(base)
+    assert any("syntheses/dupont/retraites-bis" in e and "deuxième synthèse pour dupont × retraites" in e for e in errors)
+
+
+def scrutin(**champs) -> dict:
+    base = {
+        "assemblee": "an",
+        "titre": "t",
+        "sources": ["presse-1"],
+        "totaux": {"votants": 10, "exprimes": 9, "pour": 6, "contre": 3, "abstention": 1},
+        "groupes": [{"nom": "A", "pour": 6, "contre": 1, "abstention": 1}, {"nom": "B", "contre": 2}],
+    }
+    return {**base, **champs}
+
+
+def test_scrutin_totals_must_match_the_groups(tmp_path):
+    base = minimal_content(tmp_path)
+    write(base, "scrutins/an-17-1.yaml", scrutin())
+    assert errors_for(base) == []
+    write(base, "scrutins/an-17-1.yaml", scrutin(groupes=[{"nom": "A", "pour": 5, "contre": 3, "abstention": 1}]))
+    assert any("totaux ≠ somme des groupes (pour : 5 par groupe, 6 au total)" in e for e in errors_for(base))
+
+
+def test_scrutin_vote_counts_must_add_up(tmp_path):
+    base = minimal_content(tmp_path)
+    totaux = {"votants": 11, "exprimes": 8, "pour": 6, "contre": 3, "abstention": 1}
+    write(base, "scrutins/an-17-1.yaml", scrutin(totaux=totaux))
+    errors = errors_for(base)
+    assert any("exprimés 8 ≠ pour 6 + contre 3" in e for e in errors)
+    assert any("votants 11 ≠ exprimés 8 + abstentions 1" in e for e in errors)
+
+
+def test_printed_gap_must_be_declared_explained_and_real(tmp_path):
+    base = minimal_content(tmp_path)
+    faux = [{"nom": "A", "pour": 5, "contre": 3, "abstention": 1}]
+    write(base, "scrutins/an-17-1.yaml", scrutin(groupes=faux, ecart_imprime=True, note="Écart imprimé."))
+    assert errors_for(base) == []
+    write(base, "scrutins/an-17-1.yaml", scrutin(groupes=faux, ecart_imprime=True))
+    assert any("ecart_imprime sans note" in e for e in errors_for(base))
+    write(base, "scrutins/an-17-1.yaml", scrutin(ecart_imprime=True, note="n"))
+    assert any("ecart_imprime déclaré, mais les groupes donnent les totaux" in e for e in errors_for(base))

@@ -287,6 +287,7 @@ def main() -> None:
                 "gouvernement": man["gouvernement"],
                 "deposants": None if confiance else re.sub(r" de l'Assemblée$", "", deposants.group(1)).replace("CIotti", "Ciotti"),
                 "equivalent_senat": None,
+                "ecart_imprime": True if ecart(tot, groupes) else None,
                 "majorite_requise": maj,
                 "resultat": "adopte" if re.search(r"a adopté", r["resultat"]) else "rejete",
                 "totaux": tot,

@@ -593,3 +593,8 @@ Dossier préparé par un autre outil ; chaque libellé a été relu sur la page 
 - Nombre de lignes : la règle validée donne 17 lignes de censure pour Marine Le Pen et Jean-Luc Mélenchon (10 communes et 7 propres), au-delà des « environ 8 » annoncés ; la règle a été appliquée telle quelle.
 - Bruno Retailleau : la présidence du groupe LR du Sénat est datée par les données ouvertes du Sénat seules (la fiche du sénateur la cite sans dates) ; le fichier donne le nom actuel du groupe, pas celui de 2014.
 - Vote de Bruno Retailleau au Sénat sur la réforme des retraites (16 mars 2023) : reste une entrée de bilan, à reprendre avec les votes spécifiques.
+
+## Garde-fous de l'audit (21 décembre 2026), notés en passant
+- `npm audit` signale 6 vulnérabilités des dépendances (5 modérées, 1 critique : Vite 8.3.0 à 8.3.6, serveur de développement exposé au réseau). Non traité dans ce ticket ; `npm audit fix` à évaluer.
+- Types de ralliement des 6 soutiens ajoutés d'après le texte déjà saisi et la définition du schéma, sans nouvelle recherche : à relire, notamment Sarah Knafo (« officiel » au titre du camp du candidat, sans rôle de campagne connu).
+
