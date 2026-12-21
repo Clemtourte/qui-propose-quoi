@@ -152,7 +152,7 @@ const nom = (id: string) => {
         parCandidat.map(({ candidat: c, synthese, mesures, passe }) => {
           const bilan = passe.filter((e) => e.data.rubrique === 'bilan');
           const vc = votes.get(c.id);
-          const nVotes = vc ? vc.lignes.filter((l) => l.scrutin.data.theme?.id === theme.id).length : 0;
+          const nVotes = vc ? [...vc.lignes, ...vc.censures].filter((l) => l.scrutin.data.theme?.id === theme.id).length : 0;
           // Why the card is empty when the candidate has no summary on this theme.
           const abs = synthese ? null : absenceSur(c, theme.id);
           return (
@@ -196,7 +196,7 @@ const nom = (id: string) => {
                 {nVotes > 0 && (
                   <>
                     <p class="votes-intro">
-                      Votes sur les grands textes (méthode et parcours sur <a href={`/candidats/${c.id}/#bilan`}>sa fiche</a>)&nbsp;:
+                      Votes sur les grands textes et motions de censure (méthode et parcours sur <a href={`/candidats/${c.id}/#bilan`}>sa fiche</a>)&nbsp;:
                     </p>
                     <VotesPasses votes={vc!} theme={theme.id} />
                   </>

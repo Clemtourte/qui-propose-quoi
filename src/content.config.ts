@@ -414,6 +414,9 @@ const scrutins = defineCollection({
       // noyau: common list of major texts; censure: censure and confidence votes kept by the common rule;
       // specifique: other votes kept for one candidate under a written rule (European Parliament, Senate...).
       rang: z.enum(['noyau', 'censure', 'specifique']),
+      // Candidates for whom this scrutin is kept, when the rule keeps it for some of them only (a motion they tabled,
+      // their party's budget motion). Absent: shown for every candidate.
+      candidats: z.array(reference('candidats')).optional(),
       // Common key for the votes of the same text in several assemblies or stages (AN, Sénat, censures).
       texte: z.string(),
       theme: reference('themes').optional(),
@@ -430,6 +433,8 @@ const scrutins = defineCollection({
         votants: z.number().int().optional(),
         exprimes: z.number().int().optional(),
         pour: z.number().int(),
+        // Votes needed for a censure motion to pass (majority of the members of the Assemblée), from its official list.
+        requis: z.number().int().optional(),
         contre: z.number().int().optional(),
         abstention: z.number().int().optional(),
       }),

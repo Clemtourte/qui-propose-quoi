@@ -1,0 +1,104 @@
+assemblee: an
+legislature: 17
+numero: 10419
+date: '2026-12-11'
+titre: Censure après le 49.3 sur le budget de la Sécurité sociale pour 2027 (première partie, nouvelle lecture)
+intitule: sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot,
+  Mme Cyrielle Chatelain, M. Stéphane Peu et 115 députés
+objet: motion_censure
+rang: censure
+candidats:
+- melenchon
+texte: plfss-2027
+theme: fiscalite-budget
+initiative: parlementaire
+gouvernement: Lecornu
+deposants: Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 115 députés
+equivalent_senat: null
+majorite_requise: non indiquée sur la page du scrutin ni encore dans la liste officielle des motions de censure
+resultat: rejete
+totaux:
+  pour: 125
+groupes:
+- nom: Rassemblement National
+  membres: 120
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Ensemble pour la République
+  membres: 89
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise - Nouveau Front Populaire
+  membres: 70
+  pour: 68
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 67
+  pour: 5
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Droite Républicaine
+  membres: 47
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste et Social
+  membres: 39
+  pour: 38
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Les Démocrates
+  membres: 37
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Horizons & Indépendants
+  membres: 35
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 24
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Gauche Démocrate et Républicaine
+  membres: 17
+  pour: 14
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Union des droites pour la République
+  membres: 17
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 12
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+votes:
+  le-pen:
+    position: absent
+  attal:
+    position: absent
+note: 'Sur une motion de censure, seuls les votes pour sont recensés : ni vote contre, ni abstention. Le Sénat ne vote pas
+  les motions de censure.'
+sources:
+- an-scrutin-17-10419-censure
+- an-recapitulatif-motions-censure-49-3

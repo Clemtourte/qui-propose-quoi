@@ -61,6 +61,8 @@ export type Ligne = {
   // Group of the candidate's formation in this scrutin, with its counts.
   groupe?: Groupe;
   porteur?: VoteRecord['porteur'];
+  // Seat held in another assembly, which did not vote on this (a senator on a censure motion, with no other role).
+  mandat?: Mandat;
   sources: string[];
 };
 
@@ -177,5 +179,6 @@ export function ligneVote(
   if (poste) return { ...base, etiquette: 'gouvernement', poste, sources: [...base.sources, ...poste.sources] };
 
   // 5. Lead role in a party or group: that group's vote, or no group of the party in this assembly.
-  return ligneFormation() ?? { ...base, etiquette: 'sans_role' };
+  const autre = siege('senat');
+  return ligneFormation() ?? { ...base, etiquette: 'sans_role', mandat: autre, sources: [...base.sources, ...(autre?.sources ?? [])] };
 }

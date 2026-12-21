@@ -1,0 +1,93 @@
+assemblee: an
+legislature: 15
+numero: 2707
+date: '2020-03-03'
+titre: Censure après le 49.3 sur le système universel de retraite
+intitule: sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. André Chassaigne,
+  M. Jean-Luc Mélenchon, Mme Valérie Rabault et 60 membres de l'Assemblée
+objet: motion_censure
+rang: censure
+candidats:
+- melenchon
+texte: retraites-2020
+theme: retraites
+initiative: parlementaire
+gouvernement: Philippe
+deposants: M. André Chassaigne, M. Jean-Luc Mélenchon, Mme Valérie Rabault et 60 membres
+equivalent_senat: null
+majorite_requise: majorité des membres composant l'Assemblée (289), d'après la liste officielle des motions de censure
+resultat: rejete
+totaux:
+  pour: 91
+  requis: 289
+groupes:
+- nom: La République en Marche
+  membres: 299
+  pour: 1
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Les Républicains
+  membres: 104
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Mouvement Démocrate et apparentés
+  membres: 46
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 30
+  pour: 30
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: UDI, Agir et Indépendants
+  membres: 27
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés et Territoires
+  membres: 20
+  pour: 14
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise
+  membres: 17
+  pour: 17
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine
+  membres: 16
+  pour: 16
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 18
+  pour: 13
+  contre: 0
+  abstention: 0
+  non_votant: 0
+votes:
+  melenchon:
+    position: pour
+    groupe: La France insoumise
+    porteur: auteur
+    sources:
+    - an-scrutin-15-2707-censure-2020-03-03
+  le-pen:
+    position: pour
+    groupe: Députés non inscrits
+note: 'Sur une motion de censure, seuls les votes pour sont recensés : ni vote contre, ni abstention. Le Sénat ne vote pas
+  les motions de censure.'
+sources:
+- an-scrutin-15-2707-censure-2020-03-03
+- an-recapitulatif-motions-censure-49-3
+- franceinfo-2020-02-29-philippe-49-3

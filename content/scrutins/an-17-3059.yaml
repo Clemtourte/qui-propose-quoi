@@ -1,0 +1,108 @@
+assemblee: an
+legislature: 17
+numero: 3059
+date: '2025-10-16'
+titre: Censure du gouvernement Lecornu (politique générale)
+intitule: sur la motion de censure déposée en application de l'article 49, alinéa 2, de la Constitution par Mme Marine Le
+  Pen, M. Éric Ciotti et 56 députés
+objet: motion_censure
+rang: censure
+candidats:
+- le-pen
+texte: censure-2025-10
+initiative: parlementaire
+gouvernement: Lecornu
+deposants: Mme Marine Le Pen, M. Éric Ciotti et 56 députés
+equivalent_senat: null
+majorite_requise: majorité des membres composant l'Assemblée (289), d'après la liste officielle des motions de censure
+resultat: rejete
+totaux:
+  pour: 144
+  requis: 289
+groupes:
+- nom: Rassemblement National
+  membres: 123
+  pour: 123
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Ensemble pour la République
+  membres: 92
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise - Nouveau Front Populaire
+  membres: 71
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 69
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Droite Républicaine
+  membres: 50
+  pour: 3
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste et Social
+  membres: 38
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Les Démocrates
+  membres: 36
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Horizons & Indépendants
+  membres: 34
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 22
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Gauche Démocrate et Républicaine
+  membres: 17
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Union des droites pour la République
+  membres: 16
+  pour: 16
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 9
+  pour: 2
+  contre: 0
+  abstention: 0
+  non_votant: 0
+votes:
+  le-pen:
+    position: pour
+    groupe: Rassemblement National
+    porteur: auteur
+    sources:
+    - an-scrutin-17-3059-censure
+  attal:
+    position: absent
+note: 'Sur une motion de censure, seuls les votes pour sont recensés : ni vote contre, ni abstention. Le Sénat ne vote pas
+  les motions de censure.'
+sources:
+- an-scrutin-17-3059-censure
+- an-recapitulatif-motions-censure-49-2

@@ -7,8 +7,11 @@ gouvernement:
   - { gouvernement: Bayrou, intitule: "Ministre d'État, ministre de l'Intérieur", debut: '2024-12-23', fin: '2025-10-05', sources: [elysee-2024-12-23-gouvernement-bayrou, elysee-2025-10-05-gouvernement-lecornu] }
   - { gouvernement: Lecornu, intitule: "Ministre d'État, ministre de l'Intérieur", debut: '2025-10-05', fin: '2025-10-12', sources: [elysee-2025-10-05-gouvernement-lecornu, elysee-2025-10-12-gouvernement-lecornu-2] }
 direction:
+  - { type: president_groupe, formation: lr, intitule: Président du groupe Les Républicains du Sénat, debut: '2014-10-07', fin: '2024-09-30', sources: [senat-open-data-historique-groupes, senat-senateur-retailleau] }
   - { type: chef_de_parti, formation: lr, intitule: Président des Républicains, debut: '2025-05-18', sources: [publicsenat-2025-05-18-retailleau-president-lr, franceinfo-2026-10-08-portraits-candidats] }
 resume: >-
   Sénateur jusqu'en octobre 2024, puis ministre de l'Intérieur jusqu'en octobre 2025, sénateur à nouveau depuis
-  le 13 novembre 2025. Sur un texte de l'Assemblée, on montre son vote au Sénat sur le même texte. Entre deux
-  mandats, on montre le vote du groupe de son parti à l'Assemblée.
+  le 13 novembre 2025. Président du groupe Les Républicains du Sénat d'octobre 2014 à septembre 2024, président des
+  Républicains depuis mai 2025. Sur un texte de l'Assemblée, on montre son vote au Sénat sur le même texte. Quand le
+  Sénat ne vote pas (motions de censure) ou entre deux mandats, on montre le vote du groupe de son parti à
+  l'Assemblée.

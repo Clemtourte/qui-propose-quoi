@@ -584,4 +584,12 @@ Dossier préparé par un autre outil ; chaque libellé a été relu sur la page 
 - Sénat, appariements à motion de rejet : bioéthique (question préalable du 24 juin 2021, nouvelle lecture) et aide à mourir (question préalable du 7 juillet 2026) ; un vote « pour » y est un vote pour le rejet du texte. Le vote du Sénat sur l'ensemble de la bioéthique en première lecture (4 février 2020) n'est pas retenu.
 - Marine Le Pen : la fiche de l'Assemblée indique la fin de sa présidence du groupe RN le 27 octobre 2026 ; le parcours de « En 30 secondes » la présente encore comme présidente du groupe. À vérifier et corriger.
 - Gabriel Attal : date exacte de la nomination à l'Éducation nationale en juillet 2023 non saisie (communiqué de l'Élysée publié le 21 juillet ; mois retenu).
-- Censures (second lot) : relevé fait, à saisir ; 15/1115 compte 74 voix sur la page du scrutin contre 59 dans le tableau récapitulatif de l'Assemblée, à trancher.
+
+## Votes passés, censures et confiance (21 décembre 2026)
+- 15/1115 : 74 voix retenues (page du scrutin, somme de ses groupes et données ouvertes concordent) ; la liste officielle des motions (49.2) en imprime 59, sans doute le nombre de cosignataires. Écart noté sur la fiche.
+- 16/1 (11 juillet 2022) : les données ouvertes classent Gabriel Attal « non-votant » ; la page du scrutin ne publie pas de liste de non-votants. Il était ministre à cette date (étiquette « Au gouvernement », inchangée).
+- 17/10419 (11 décembre 2026) : la liste officielle des motions (49.3) ne donne pas encore les voix requises et obtenues ; seuil non affiché, voix pour tirées de la page du scrutin.
+- Signataires des motions : seuls les noms cités dans l'intitulé du scrutin sont connus ; la liste complète des signataires (Journal officiel) n'a pas été cherchée. « Signée » reste non documenté.
+- Nombre de lignes : la règle validée donne 17 lignes de censure pour Marine Le Pen et Jean-Luc Mélenchon (10 communes et 7 propres), au-delà des « environ 8 » annoncés ; la règle a été appliquée telle quelle.
+- Bruno Retailleau : la présidence du groupe LR du Sénat est datée par les données ouvertes du Sénat seules (la fiche du sénateur la cite sans dates) ; le fichier donne le nom actuel du groupe, pas celui de 2014.
+- Vote de Bruno Retailleau au Sénat sur la réforme des retraites (16 mars 2023) : reste une entrée de bilan, à reprendre avec les votes spécifiques.

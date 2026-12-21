@@ -273,3 +273,9 @@ def test_scrutin_with_unknown_source_or_candidate_is_an_error(tmp_path):
     errors = errors_for(base)
     assert any("source inexistante « absente »" in e for e in errors)
     assert any("candidats inexistant « inconnu »" in e for e in errors)
+
+
+def test_scrutin_kept_for_unknown_candidate_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    write(base, "scrutins/an-17-2.yaml", {"assemblee": "an", "titre": "t", "candidats": ["personne"], "sources": []})
+    assert any("an-17-2 (candidats)" in e and "« personne »" in e for e in errors_for(base))

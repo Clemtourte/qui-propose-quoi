@@ -1,0 +1,102 @@
+assemblee: an
+legislature: 17
+numero: 526
+date: '2025-01-16'
+titre: Censure du gouvernement Bayrou (politique générale)
+intitule: sur la motion de censure, déposée en application de l'article 49, alinéa 2, de la Constitution, par Mme Mathilde
+  Panot et 57 députés
+objet: motion_censure
+rang: censure
+texte: censure-2025-01
+initiative: parlementaire
+gouvernement: Bayrou
+deposants: Mme Mathilde Panot et 57 députés
+equivalent_senat: null
+majorite_requise: majorité des membres composant l'Assemblée (288), d'après la liste officielle des motions de censure
+resultat: rejete
+totaux:
+  pour: 131
+  requis: 288
+groupes:
+- nom: Rassemblement National
+  membres: 124
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Ensemble pour la République
+  membres: 93
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise - Nouveau Front Populaire
+  membres: 71
+  pour: 71
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 66
+  pour: 8
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Droite Républicaine
+  membres: 47
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste et Social
+  membres: 38
+  pour: 36
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Les Démocrates
+  membres: 36
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Horizons & Indépendants
+  membres: 34
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 23
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Gauche Démocrate et Républicaine
+  membres: 17
+  pour: 16
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: UDR
+  membres: 16
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 10
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+votes:
+  le-pen:
+    position: absent
+  attal:
+    position: absent
+note: 'Sur une motion de censure, seuls les votes pour sont recensés : ni vote contre, ni abstention. Le Sénat ne vote pas
+  les motions de censure.'
+sources:
+- an-scrutin-17-526-censure
+- an-recapitulatif-motions-censure-49-2

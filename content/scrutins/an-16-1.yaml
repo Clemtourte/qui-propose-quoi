@@ -1,0 +1,95 @@
+assemblee: an
+legislature: 16
+numero: 1
+date: '2022-07-11'
+titre: Censure du gouvernement Borne (politique générale)
+intitule: sur la motion de censure déposée en application de l'article 49, alinéa 2, de la Constitution par Mme Mathilde Panot,
+  MM. Boris Vallaud et Julien Bayou, Mme Cyrielle Chatelain, M. André Chassaigne et 145 de leurs collègues
+objet: motion_censure
+rang: censure
+texte: censure-2022-07
+initiative: parlementaire
+gouvernement: Borne
+deposants: Mme Mathilde Panot, MM. Boris Vallaud et Julien Bayou, Mme Cyrielle Chatelain, M. André Chassaigne et 145 de leurs
+  collègues
+equivalent_senat: null
+majorite_requise: majorité des membres composant l'Assemblée (289), d'après la liste officielle des motions de censure
+resultat: rejete
+totaux:
+  pour: 146
+  requis: 289
+groupes:
+- nom: Renaissance
+  membres: 172
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Rassemblement National
+  membres: 89
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise - Nouvelle Union Populaire écologique et sociale
+  membres: 75
+  pour: 75
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Les Républicains
+  membres: 62
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Démocrate (MoDem et Indépendants)
+  membres: 48
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés (membre de l’intergroupe NUPES)
+  membres: 31
+  pour: 25
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Horizons et apparentés
+  membres: 30
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste - NUPES
+  membres: 23
+  pour: 23
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine - NUPES
+  membres: 22
+  pour: 22
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 16
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 9
+  pour: 1
+  contre: 0
+  abstention: 0
+  non_votant: 0
+votes:
+  le-pen:
+    position: absent
+note: 'Sur une motion de censure, seuls les votes pour sont recensés : ni vote contre, ni abstention. Le Sénat ne vote pas
+  les motions de censure.'
+sources:
+- an-scrutin-16-1-censure
+- an-recapitulatif-motions-censure-49-2

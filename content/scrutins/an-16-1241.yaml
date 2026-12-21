@@ -1,0 +1,100 @@
+assemblee: an
+legislature: 16
+numero: 1241
+date: '2023-03-20'
+titre: Censure après le 49.3 sur la réforme des retraites
+intitule: sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Marine Le
+  Pen et 87 membres de l'Assemblée
+objet: motion_censure
+rang: censure
+texte: retraites-2023
+theme: retraites
+initiative: parlementaire
+gouvernement: Borne
+deposants: Mme Marine Le Pen et 87 membres
+equivalent_senat: null
+majorite_requise: majorité des membres composant l'Assemblée (287), d'après la liste officielle des motions de censure
+resultat: rejete
+totaux:
+  pour: 94
+  requis: 287
+groupes:
+- nom: Renaissance
+  membres: 170
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Rassemblement National
+  membres: 88
+  pour: 88
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise - Nouvelle Union Populaire écologique et sociale
+  membres: 74
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Les Républicains
+  membres: 61
+  pour: 3
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Démocrate (MoDem et Indépendants)
+  membres: 51
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés (membre de l’intergroupe NUPES)
+  membres: 31
+  pour: 1
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Horizons et apparentés
+  membres: 29
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste - NUPES
+  membres: 22
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine - NUPES
+  membres: 22
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 20
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 5
+  pour: 2
+  contre: 0
+  abstention: 0
+  non_votant: 0
+votes:
+  le-pen:
+    position: pour
+    groupe: Rassemblement National
+    porteur: auteur
+    sources:
+    - an-scrutin-16-1241-censure-2023-03-20-rn
+note: 'Sur une motion de censure, seuls les votes pour sont recensés : ni vote contre, ni abstention. Le Sénat ne vote pas
+  les motions de censure.'
+sources:
+- an-scrutin-16-1241-censure-2023-03-20-rn
+- an-recapitulatif-motions-censure-49-3
+- europe1-2023-03-20-motions-censure-retraites

@@ -1,0 +1,61 @@
+# Manifeste fermé des motions de censure et votes de confiance (ticket 4, second lot), écrit le 21 décembre 2026
+# avant toute collecte. Rien n'est ajouté ni retiré après collecte ; un écart se note dans content/a-verifier.md.
+#
+# Index : dumps open data de l'Assemblée (index/an-15.csv, an-16.csv, an-17.csv, type MOC et SPS) et les trois
+# récapitulatifs officiels (49.1, 49.2, 49.3) mis en cache dans pages/. 76 motions de censure votées depuis 2017
+# (5 + 34 + 37), une adoptée (17/519). L'index n'est jamais cité : chaque scrutin retenu est cité par sa page.
+#
+# Règle validée (ticket 4, § 4), appliquée telle quelle :
+#   a. la motion adoptée (4 décembre 2024) ;
+#   b. la motion retraites du 20 mars 2023 et la motion Le Pen du même jour ;
+#   c. le vote de confiance refusé au gouvernement Bayrou (8 septembre 2025), étiqueté confiance ;
+#   d. la première motion spontanée (49.2) contre chaque gouvernement du périmètre : Philippe 2018, Borne 2022,
+#      Attal 2024, Barnier 2024, Bayrou 2025, Lecornu 2025 (aucune motion contre le gouvernement Castex) ;
+#   e. les motions déposées par le candidat : seuls les noms cités dans l'intitulé du scrutin sont connus, les autres
+#      signataires ne sont pas recherchés (« signée » non documenté) ;
+#   f. une seule motion budgétaire (49.3 sur un PLF ou un PLFSS) par exercice quand le candidat ou sa formation l'a
+#      déposée : la première votée de l'exercice. Ce plafond s'applique aussi aux motions budgétaires déposées par le
+#      candidat lui-même (e). Si une motion de a à d couvre déjà l'exercice, rien n'est ajouté.
+#
+# commun : affiché pour les 8 candidats. candidats : affiché seulement pour eux.
+# Le Sénat ne vote pas les motions de censure : equivalent_senat null pour toutes.
+
+commun:
+  - {id: an-15-1114, date: 2018-07-31, regle: d, gouvernement: Philippe, deposants: Christian Jacob et 90 membres}
+  - {id: an-16-1, date: 2022-07-11, regle: d, gouvernement: Borne, deposants: Panot, Vallaud, Bayou, Chatelain, Chassaigne et 145 membres}
+  - {id: an-16-1240, date: 2023-03-20, regle: b, gouvernement: Borne, texte: PLFRSS 2023 (retraites), deposants: Bertrand Pancher et 90 membres}
+  - {id: an-16-1241, date: 2023-03-20, regle: b, gouvernement: Borne, texte: PLFRSS 2023 (retraites), deposants: Marine Le Pen et 87 membres}
+  - {id: an-16-3335, date: 2024-02-05, regle: d, gouvernement: Attal}
+  - {id: an-17-1, date: 2024-10-08, regle: d, gouvernement: Barnier}
+  - {id: an-17-519, date: 2024-12-04, regle: a, gouvernement: Barnier, texte: PLFSS 2025 (CMP)}
+  - {id: an-17-526, date: 2025-01-16, regle: d, gouvernement: Bayrou}
+  - {id: an-17-3054, date: 2025-09-08, regle: c, gouvernement: Bayrou, objet: confiance}
+  - {id: an-17-3058, date: 2025-10-16, regle: d, gouvernement: Lecornu}
+
+candidats:
+  le-pen:
+    # e, hors budget : motions où elle est nommée dans l'intitulé
+    - {id: an-16-1097, date: 2023-02-17, regle: e, gouvernement: Borne}
+    - {id: an-16-4021, date: 2024-06-03, regle: e, gouvernement: Attal}
+    - {id: an-17-3059, date: 2025-10-16, regle: e, gouvernement: Lecornu}
+    - {id: an-17-4987, date: 2026-01-14, regle: e, gouvernement: Lecornu, objet_recap: Mercosur et budget}
+    # f : exercices 2023, 2024, 2026 (2025 couvert par 17/519 ; 2027 : aucune motion RN)
+    - {id: an-16-359, date: 2022-10-24, regle: f, gouvernement: Borne, texte: PLF 2023 1re partie}
+    - {id: an-16-2798, date: 2023-10-20, regle: f, gouvernement: Borne, texte: PLF 2024 1re partie}
+    - {id: an-17-5155, date: 2026-01-23, regle: f, gouvernement: Lecornu, texte: PLF 2026 1re partie, nouvelle lecture}
+    # écartées par le plafond f : 16/485, 16/2810, 17/5194, 17/5285
+  melenchon:
+    # e : député de la 15e législature, nommé dans l'intitulé
+    - {id: an-15-1115, date: 2018-07-31, regle: e, gouvernement: Philippe}
+    - {id: an-15-1573, date: 2018-12-13, regle: e, gouvernement: Philippe}
+    - {id: an-15-2707, date: 2020-03-03, regle: e, gouvernement: Philippe, texte: système universel de retraite}
+    # f : motions déposées par le groupe LFI (Mathilde Panot nommée) ; exercices 2023, 2024, 2026, 2027 (2025 : 17/519)
+    - {id: an-16-358, date: 2022-10-24, regle: f, gouvernement: Borne, texte: PLF 2023 1re partie}
+    - {id: an-16-2799, date: 2023-10-20, regle: f, gouvernement: Borne, texte: PLF 2024 1re partie}
+    - {id: an-17-5154, date: 2026-01-23, regle: f, gouvernement: Lecornu, texte: PLF 2026 1re partie, nouvelle lecture}
+    - {id: an-17-10419, date: 2026-12-11, regle: f, gouvernement: Lecornu, texte: PLFSS 2027 1re partie, nouvelle lecture}
+    # 16/2610 (29 septembre 2023) porte sur la programmation des finances publiques, pas sur un exercice : écartée.
+
+# Migration : entrees/le-pen/retraites-censure-2023 (16/1240 et 16/1241) et entrees/melenchon/retraites-censure-2020
+# (15/2707) sont remplacées par ces lignes. entrees/retailleau/retraites-vote-2023 (Sénat 2022-251) n'est pas une
+# censure : elle reste une entrée de bilan jusqu'au lot des votes spécifiques.

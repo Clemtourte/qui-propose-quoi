@@ -46,3 +46,6 @@ CLAUDE.local.md
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# --- Dumps open data volumineux (URL, date et empreinte dans donnees/votes/dumps.md) ---
+donnees/votes/dumps/*.zip

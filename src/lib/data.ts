@@ -286,7 +286,7 @@ export async function getRegistre(): Promise<LigneRegistre[]> {
   for (const [cid, v] of await getVotes()) {
     if (!complet(cid)) continue;
     if (v.parcours) noter(sourcesParcours(v.parcours).map(ref), [cid]);
-    for (const l of v.lignes) noter(l.sources.map(ref), [cid], l.scrutin.data.theme?.id);
+    for (const l of [...v.lignes, ...v.censures]) noter(l.sources.map(ref), [cid], l.scrutin.data.theme?.id);
   }
 
   // One line per address: the same article saved twice under two ids is listed once, with both sets of citations.

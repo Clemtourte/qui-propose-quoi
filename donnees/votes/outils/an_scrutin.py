@@ -13,14 +13,28 @@ import sys
 from datetime import date
 from pathlib import Path
 
-POSITIONS = {"Pour": "pour", "Contre": "contre", "Abstention": "abstention", "Non-votant": "non_votant", "Non-votants": "non_votant", "Non votant": "non_votant", "Non votants": "non_votant"}
+POSITIONS = {
+    "Pour": "pour",
+    "Contre": "contre",
+    "Abstention": "abstention",
+    "Non-votant": "non_votant",
+    "Non-votants": "non_votant",
+    "Non votant": "non_votant",
+    "Non votants": "non_votant",
+}
 
 
 def lire(url: str) -> str:
     import time
+
     for essai in range(4):
         out = subprocess.run(
-            ["curl", "-s", "-L", "-m", "60", "-A", "Mozilla/5.0", url], check=False, capture_output=True, text=True, encoding="utf-8", errors="replace"
+            ["curl", "-s", "-L", "-m", "60", "-A", "Mozilla/5.0", url],
+            check=False,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
         ).stdout
         if len(out) > 5000:
             return out
@@ -34,7 +48,12 @@ CACHE = Path(__file__).resolve().parent.parent / "pages"
 def cle(url: str) -> str:
     """File name of a cached page: host and path, without punctuation."""
     u = re.sub(r"^https?://(www\.)?", "", url)
-    return re.sub(r"[^A-Za-z0-9]+", "_", u).strip("_") + ".txt"
+    k = re.sub(r"[^A-Za-z0-9]+", "_", u).strip("_")
+    if len(k) > 120:  # Windows path limit: keep the start, add a short hash of the full URL
+        import hashlib
+
+        k = k[:100] + "_" + hashlib.sha1(url.encode()).hexdigest()[:10]
+    return k + ".txt"
 
 
 def page(url: str) -> list[str]:

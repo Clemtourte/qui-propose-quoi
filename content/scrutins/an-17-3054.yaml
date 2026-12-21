@@ -1,0 +1,104 @@
+assemblee: an
+legislature: 17
+numero: 3054
+date: '2025-09-08'
+titre: Confiance refusée au gouvernement Bayrou
+intitule: sur la déclaration de politique générale du Gouvernement de M. François Bayrou (application de l'article 49, alinéa
+  premier, de la Constitution)
+objet: confiance
+rang: censure
+texte: confiance-2025-09
+initiative: gouvernement
+gouvernement: Bayrou
+equivalent_senat: null
+majorite_requise: majorité absolue des suffrages exprimés (280)
+resultat: rejete
+totaux:
+  votants: 573
+  exprimes: 558
+  pour: 194
+  contre: 364
+  abstention: 15
+groupes:
+- nom: Rassemblement National
+  membres: 123
+  pour: 0
+  contre: 123
+  abstention: 0
+  non_votant: 0
+- nom: Ensemble pour la République
+  membres: 91
+  pour: 90
+  contre: 0
+  abstention: 1
+  non_votant: 0
+- nom: La France insoumise - Nouveau Front Populaire
+  membres: 71
+  pour: 0
+  contre: 71
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 66
+  pour: 0
+  contre: 66
+  abstention: 0
+  non_votant: 0
+- nom: Droite Républicaine
+  membres: 49
+  pour: 27
+  contre: 13
+  abstention: 9
+  non_votant: 0
+- nom: Écologiste et Social
+  membres: 38
+  pour: 0
+  contre: 38
+  abstention: 0
+  non_votant: 0
+- nom: Les Démocrates
+  membres: 36
+  pour: 36
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Horizons & Indépendants
+  membres: 34
+  pour: 34
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 23
+  pour: 4
+  contre: 15
+  abstention: 4
+  non_votant: 0
+- nom: Gauche Démocrate et Républicaine
+  membres: 17
+  pour: 0
+  contre: 17
+  abstention: 0
+  non_votant: 0
+- nom: Union des droites pour la République
+  membres: 15
+  pour: 0
+  contre: 15
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 11
+  pour: 3
+  contre: 6
+  abstention: 1
+  non_votant: 0
+votes:
+  le-pen:
+    position: contre
+    groupe: Rassemblement National
+  attal:
+    position: pour
+    groupe: Ensemble pour la République
+note: Le Sénat ne vote pas la confiance au gouvernement.
+sources:
+- an-scrutin-17-3054-confiance

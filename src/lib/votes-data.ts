@@ -40,13 +40,15 @@ function versFormation(e: CollectionEntry<'formations'>): Formation {
 }
 
 export type LigneAffichee = Ligne & { scrutin: CollectionEntry<'scrutins'>; voteScrutin?: CollectionEntry<'scrutins'> };
-export type VotesCandidat = { parcours?: CollectionEntry<'parcours'>; lignes: LigneAffichee[] };
+// lignes: the common list of major texts; censures: censure and confidence votes kept for this candidate.
+export type VotesCandidat = { parcours?: CollectionEntry<'parcours'>; lignes: LigneAffichee[]; censures: LigneAffichee[] };
 
 let cache: Promise<Map<string, VotesCandidat>> | undefined;
 
 /**
  * Every candidate with a career file, and their line on each core scrutin outside the Senate (Assemblée and Congrès),
- * most recent first. Senate scrutins appear only as the vote shown for a senator.
+ * most recent first; then the censure and confidence votes kept for them (all candidates, or the ones a scrutin names).
+ * Senate scrutins appear only as the vote shown for a senator.
  */
 export function getVotes(): Promise<Map<string, VotesCandidat>> {
   cache ??= (async () => {
@@ -54,19 +56,23 @@ export function getVotes(): Promise<Map<string, VotesCandidat>> {
     const parId = new Map(entrees.map((e) => [e.id, e]));
     const scrutins = new Map(entrees.map((e) => [e.id, versScrutin(e)]));
     const formations = new Map((await getCollection('formations')).map((f) => [f.id, versFormation(f)]));
-    const noyau = entrees
-      .filter((e) => e.data.rang === 'noyau' && e.data.assemblee !== 'senat')
-      .sort((a, b) => b.data.date.localeCompare(a.data.date));
+    const recents = (rang: 'noyau' | 'censure') =>
+      entrees
+        .filter((e) => e.data.rang === rang && e.data.assemblee !== 'senat')
+        .sort((a, b) => b.data.date.localeCompare(a.data.date) || (b.data.numero ?? 0) - (a.data.numero ?? 0));
+    const noyau = recents('noyau');
+    const censures = recents('censure');
     const out = new Map<string, VotesCandidat>();
     for (const p of await getCollection('parcours')) {
       const cid = p.data.candidat.id;
       const parcours = versParcours(p);
-      const lignes = noyau.map((e) => {
+      const ligne = (e: CollectionEntry<'scrutins'>): LigneAffichee => {
         const l = ligneVote(scrutins.get(e.id)!, cid, parcours, formations, scrutins);
         // The scrutin's own page is always cited: its result is shown on every line.
         return { ...l, sources: [...new Set([...ids(e.data.sources), ...l.sources])], scrutin: e, voteScrutin: l.vote ? parId.get(l.vote.scrutin.id) : undefined };
-      });
-      out.set(cid, { parcours: p, lignes });
+      };
+      const pourLui = (e: CollectionEntry<'scrutins'>) => !e.data.candidats || e.data.candidats.some((c) => c.id === cid);
+      out.set(cid, { parcours: p, lignes: noyau.map(ligne), censures: censures.filter(pourLui).map(ligne) });
     }
     return out;
   })();

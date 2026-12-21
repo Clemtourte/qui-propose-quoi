@@ -1,0 +1,1870 @@
+{
+ "an-15-1114": {
+  "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/1114",
+  "titre": "Scrutin public n°1114 sur la motion de censure déposée en application de l'article 49, alinéa 2, de la Constitution par M. Christian Jacob et 90 membres de l'Assemblée.",
+  "seance": "Première séance du mardi 31 juillet 2018",
+  "totaux": {
+   "Pour l’adoption": 143
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "La République en Marche",
+    "membres": 312
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 103,
+    "pour": 101
+   },
+   {
+    "nom": "Mouvement Démocrate et apparentés",
+    "membres": 46
+   },
+   {
+    "nom": "UDI, Agir et Indépendants",
+    "membres": 31
+   },
+   {
+    "nom": "Nouvelle Gauche",
+    "membres": 30
+   },
+   {
+    "nom": "La France insoumise",
+    "membres": 17,
+    "pour": 17
+   },
+   {
+    "nom": "Gauche démocrate et républicaine",
+    "membres": 16,
+    "pour": 14
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 21,
+    "pour": 11
+   }
+  ],
+  "candidats": {
+   "Jean-Luc Mélenchon": {
+    "position": "pour",
+    "groupe": "La France insoumise",
+    "ligne": "M. Jean-Luc Mélenchon"
+   },
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Députés non inscrits",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-15-1114",
+   "date": "2018-07-31",
+   "regle": "d",
+   "gouvernement": "Philippe",
+   "deposants": "Christian Jacob et 90 membres",
+   "pour_candidats": null
+  },
+  "ecarts": []
+ },
+ "an-16-1": {
+  "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1",
+  "titre": "Scrutin public n°1 sur la motion de censure déposée en application de l'article 49, alinéa 2, de la Constitution par Mme Mathilde Panot, MM. Boris Vallaud et Julien Bayou, Mme Cyrielle Chatelain, M. André Chassaigne et 145 de leurs collègues.",
+  "seance": "Première séance du lundi 11 juillet 2022",
+  "totaux": {
+   "Pour l’adoption": 146
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Renaissance",
+    "membres": 172
+   },
+   {
+    "nom": "Rassemblement National",
+    "membres": 89
+   },
+   {
+    "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+    "membres": 75,
+    "pour": 75
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 62
+   },
+   {
+    "nom": "Démocrate (MoDem et Indépendants)",
+    "membres": 48
+   },
+   {
+    "nom": "Socialistes et apparentés (membre de l’intergroupe NUPES)",
+    "membres": 31,
+    "pour": 25
+   },
+   {
+    "nom": "Horizons et apparentés",
+    "membres": 30
+   },
+   {
+    "nom": "Écologiste - NUPES",
+    "membres": 23,
+    "pour": 23
+   },
+   {
+    "nom": "Gauche démocrate et républicaine - NUPES",
+    "membres": 22,
+    "pour": 22
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 16
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 9,
+    "pour": 1
+   }
+  ],
+  "candidats": {},
+  "manifeste": {
+   "id": "an-16-1",
+   "date": "2022-07-11",
+   "regle": "d",
+   "gouvernement": "Borne",
+   "deposants": "Panot",
+   "Vallaud": null,
+   "Bayou": null,
+   "Chatelain": null,
+   "Chassaigne et 145 membres": null,
+   "pour_candidats": null
+  },
+  "ecarts": [
+   "candidats page {} ≠ dump {'Gabriel Attal': 'non_votant'}"
+  ]
+ },
+ "an-16-1240": {
+  "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1240",
+  "titre": "Scrutin public n°1240 sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Bertrand Pancher et 90 membres de l'Assemblée.",
+  "seance": "Première séance du lundi 20 mars 2023",
+  "totaux": {
+   "Pour l’adoption": 278
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Renaissance",
+    "membres": 170
+   },
+   {
+    "nom": "Rassemblement National",
+    "membres": 88,
+    "pour": 88
+   },
+   {
+    "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+    "membres": 74,
+    "pour": 74
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 61,
+    "pour": 19
+   },
+   {
+    "nom": "Démocrate (MoDem et Indépendants)",
+    "membres": 51
+   },
+   {
+    "nom": "Socialistes et apparentés (membre de l’intergroupe NUPES)",
+    "membres": 31,
+    "pour": 31
+   },
+   {
+    "nom": "Horizons et apparentés",
+    "membres": 29
+   },
+   {
+    "nom": "Écologiste - NUPES",
+    "membres": 22,
+    "pour": 22
+   },
+   {
+    "nom": "Gauche démocrate et républicaine - NUPES",
+    "membres": 22,
+    "pour": 22
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 20,
+    "pour": 18
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 5,
+    "pour": 4
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-16-1240",
+   "date": "2023-03-20",
+   "regle": "b",
+   "gouvernement": "Borne",
+   "texte": "PLFRSS 2023 (retraites)",
+   "deposants": "Bertrand Pancher et 90 membres",
+   "pour_candidats": null
+  },
+  "ecarts": []
+ },
+ "an-16-1241": {
+  "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1241",
+  "titre": "Scrutin public n°1241 sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Marine Le Pen et 87 membres de l'Assemblée.",
+  "seance": "Première séance du lundi 20 mars 2023",
+  "totaux": {
+   "Pour l’adoption": 94
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Renaissance",
+    "membres": 170
+   },
+   {
+    "nom": "Rassemblement National",
+    "membres": 88,
+    "pour": 88
+   },
+   {
+    "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+    "membres": 74
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 61,
+    "pour": 3
+   },
+   {
+    "nom": "Démocrate (MoDem et Indépendants)",
+    "membres": 51
+   },
+   {
+    "nom": "Socialistes et apparentés (membre de l’intergroupe NUPES)",
+    "membres": 31,
+    "pour": 1
+   },
+   {
+    "nom": "Horizons et apparentés",
+    "membres": 29
+   },
+   {
+    "nom": "Écologiste - NUPES",
+    "membres": 22
+   },
+   {
+    "nom": "Gauche démocrate et républicaine - NUPES",
+    "membres": 22
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 20
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 5,
+    "pour": 2
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-16-1241",
+   "date": "2023-03-20",
+   "regle": "b",
+   "gouvernement": "Borne",
+   "texte": "PLFRSS 2023 (retraites)",
+   "deposants": "Marine Le Pen et 87 membres",
+   "pour_candidats": null
+  },
+  "ecarts": []
+ },
+ "an-16-3335": {
+  "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3335",
+  "titre": "Scrutin public n°3335 sur la motion de censure déposée en application de l'article 49, alinéa 2, de la Constitution par Mme Mathilde Panot, M. Boris Vallaud, Mme Cyrielle Chatelain, M. André Chassaigne et 146 membres de l'Assemblée.",
+  "seance": "Unique séance du lundi 5 février 2024",
+  "totaux": {
+   "Pour l’adoption": 124
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Renaissance",
+    "membres": 170
+   },
+   {
+    "nom": "Rassemblement National",
+    "membres": 88
+   },
+   {
+    "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+    "membres": 75,
+    "pour": 69
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 62
+   },
+   {
+    "nom": "Démocrate (MoDem et Indépendants)",
+    "membres": 51
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 31,
+    "pour": 18
+   },
+   {
+    "nom": "Horizons et apparentés",
+    "membres": 28
+   },
+   {
+    "nom": "Écologiste - NUPES",
+    "membres": 23,
+    "pour": 18
+   },
+   {
+    "nom": "Gauche démocrate et républicaine - NUPES",
+    "membres": 22,
+    "pour": 18
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 22
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 5,
+    "pour": 1
+   }
+  ],
+  "candidats": {},
+  "manifeste": {
+   "id": "an-16-3335",
+   "date": "2024-02-05",
+   "regle": "d",
+   "gouvernement": "Attal",
+   "pour_candidats": null
+  },
+  "ecarts": []
+ },
+ "an-17-1": {
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1",
+  "titre": "Scrutin public n°1 sur la motion de censure déposée en application de l'article 49, alinéa 2, de la Constitution par M. Boris Vallaud, Mme Mathilde Panot, Mme Cyrielle Chatelain, M. André Chassaigne et 188 de leurs collègues.",
+  "seance": "Unique séance du mardi 8 octobre 2024",
+  "totaux": {
+   "Pour l’adoption": 197
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Rassemblement National",
+    "membres": 125
+   },
+   {
+    "nom": "Ensemble pour la République",
+    "membres": 95
+   },
+   {
+    "nom": "La France insoumise - Nouveau Front Populaire",
+    "membres": 72,
+    "pour": 72
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 66,
+    "pour": 66
+   },
+   {
+    "nom": "Droite Républicaine",
+    "membres": 47
+   },
+   {
+    "nom": "Écologiste et Social",
+    "membres": 38,
+    "pour": 38
+   },
+   {
+    "nom": "Les Démocrates",
+    "membres": 36
+   },
+   {
+    "nom": "Horizons & Indépendants",
+    "membres": 33
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 22,
+    "pour": 4
+   },
+   {
+    "nom": "Gauche Démocrate et Républicaine",
+    "membres": 17,
+    "pour": 16
+   },
+   {
+    "nom": "UDR",
+    "membres": 16
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 9,
+    "pour": 1
+   }
+  ],
+  "candidats": {},
+  "manifeste": {
+   "id": "an-17-1",
+   "date": "2024-10-08",
+   "regle": "d",
+   "gouvernement": "Barnier",
+   "pour_candidats": null
+  },
+  "ecarts": []
+ },
+ "an-17-519": {
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/519",
+  "titre": "Scrutin public n°519 sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, M. Boris Vallaud, Mme Cyrielle Chatelain, M. André Chassaigne et 181 membres de l'Assemblée.",
+  "seance": "Unique séance du mercredi 4 décembre 2024",
+  "totaux": {
+   "Pour l’adoption": 331
+  },
+  "resultat": "L'Assemblée nationale a adopté",
+  "groupes": [
+   {
+    "nom": "Rassemblement National",
+    "membres": 124,
+    "pour": 123
+   },
+   {
+    "nom": "Ensemble pour la République",
+    "membres": 93
+   },
+   {
+    "nom": "La France insoumise - Nouveau Front Populaire",
+    "membres": 71,
+    "pour": 71
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 66,
+    "pour": 65
+   },
+   {
+    "nom": "Droite Républicaine",
+    "membres": 47
+   },
+   {
+    "nom": "Écologiste et Social",
+    "membres": 38,
+    "pour": 38
+   },
+   {
+    "nom": "Les Démocrates",
+    "membres": 36
+   },
+   {
+    "nom": "Horizons & Indépendants",
+    "membres": 34
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 23,
+    "pour": 1
+   },
+   {
+    "nom": "Gauche Démocrate et Républicaine",
+    "membres": 17,
+    "pour": 16
+   },
+   {
+    "nom": "UDR",
+    "membres": 16,
+    "pour": 16
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 9,
+    "pour": 1
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-17-519",
+   "date": "2024-12-04",
+   "regle": "a",
+   "gouvernement": "Barnier",
+   "texte": "PLFSS 2025 (CMP)",
+   "pour_candidats": null
+  },
+  "ecarts": []
+ },
+ "an-17-526": {
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/526",
+  "titre": "Scrutin public n°526 sur la motion de censure, déposée en application de l'article 49, alinéa 2, de la Constitution, par Mme Mathilde Panot et 57 députés.",
+  "seance": "Deuxième séance du jeudi 16 janvier 2025",
+  "totaux": {
+   "Pour l’adoption": 131
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Rassemblement National",
+    "membres": 124
+   },
+   {
+    "nom": "Ensemble pour la République",
+    "membres": 93
+   },
+   {
+    "nom": "La France insoumise - Nouveau Front Populaire",
+    "membres": 71,
+    "pour": 71
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 66,
+    "pour": 8
+   },
+   {
+    "nom": "Droite Républicaine",
+    "membres": 47
+   },
+   {
+    "nom": "Écologiste et Social",
+    "membres": 38,
+    "pour": 36
+   },
+   {
+    "nom": "Les Démocrates",
+    "membres": 36
+   },
+   {
+    "nom": "Horizons & Indépendants",
+    "membres": 34
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 23
+   },
+   {
+    "nom": "Gauche Démocrate et Républicaine",
+    "membres": 17,
+    "pour": 16
+   },
+   {
+    "nom": "UDR",
+    "membres": 16
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 10
+   }
+  ],
+  "candidats": {},
+  "manifeste": {
+   "id": "an-17-526",
+   "date": "2025-01-16",
+   "regle": "d",
+   "gouvernement": "Bayrou",
+   "pour_candidats": null
+  },
+  "ecarts": []
+ },
+ "an-17-3054": {
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3054",
+  "titre": "Scrutin public n°3054 sur la déclaration de politique générale du Gouvernement de M. François Bayrou (application de l'article 49, alinéa premier, de la Constitution).",
+  "seance": "Unique séance du lundi 8 septembre 2025",
+  "totaux": {
+   "Nombre de votants": 573,
+   "Nombre de suffrages exprimés": 558,
+   "Majorité absolue des suffrages exprimés": 280,
+   "Pour l'adoption": 194,
+   "Contre": 364,
+   "Abstention": 15
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Rassemblement National",
+    "membres": 123,
+    "contre": 123
+   },
+   {
+    "nom": "Ensemble pour la République",
+    "membres": 91,
+    "pour": 90,
+    "abstention": 1
+   },
+   {
+    "nom": "La France insoumise - Nouveau Front Populaire",
+    "membres": 71,
+    "contre": 71
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 66,
+    "contre": 66
+   },
+   {
+    "nom": "Droite Républicaine",
+    "membres": 49,
+    "pour": 27,
+    "contre": 13,
+    "abstention": 9
+   },
+   {
+    "nom": "Écologiste et Social",
+    "membres": 38,
+    "contre": 38
+   },
+   {
+    "nom": "Les Démocrates",
+    "membres": 36,
+    "pour": 36
+   },
+   {
+    "nom": "Horizons & Indépendants",
+    "membres": 34,
+    "pour": 34
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 23,
+    "pour": 4,
+    "contre": 15,
+    "abstention": 4
+   },
+   {
+    "nom": "Gauche Démocrate et Républicaine",
+    "membres": 17,
+    "contre": 17
+   },
+   {
+    "nom": "Union des droites pour la République",
+    "membres": 15,
+    "contre": 15
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 11,
+    "pour": 3,
+    "contre": 6,
+    "abstention": 1
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "contre",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   },
+   "Gabriel Attal": {
+    "position": "pour",
+    "groupe": "Ensemble pour la République",
+    "ligne": "M. Gabriel Attal"
+   }
+  },
+  "manifeste": {
+   "id": "an-17-3054",
+   "date": "2025-09-08",
+   "regle": "c",
+   "gouvernement": "Bayrou",
+   "objet": "confiance",
+   "pour_candidats": null
+  },
+  "ecarts": []
+ },
+ "an-17-3058": {
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3058",
+  "titre": "Scrutin public n°3058 sur la motion de censure déposée en application de l'article 49, alinéa 2, de la Constitution par Mme Mathilde Panot et 86 députés.",
+  "seance": "Unique séance du jeudi 16 octobre 2025",
+  "totaux": {
+   "Pour l’adoption": 271
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Rassemblement National",
+    "membres": 123,
+    "pour": 123
+   },
+   {
+    "nom": "Ensemble pour la République",
+    "membres": 92
+   },
+   {
+    "nom": "La France insoumise - Nouveau Front Populaire",
+    "membres": 71,
+    "pour": 71
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 69,
+    "pour": 7
+   },
+   {
+    "nom": "Droite Républicaine",
+    "membres": 50,
+    "pour": 1
+   },
+   {
+    "nom": "Écologiste et Social",
+    "membres": 38,
+    "pour": 35
+   },
+   {
+    "nom": "Les Démocrates",
+    "membres": 36
+   },
+   {
+    "nom": "Horizons & Indépendants",
+    "membres": 34
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 22,
+    "pour": 1
+   },
+   {
+    "nom": "Gauche Démocrate et Républicaine",
+    "membres": 17,
+    "pour": 15
+   },
+   {
+    "nom": "Union des droites pour la République",
+    "membres": 16,
+    "pour": 16
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 9,
+    "pour": 2
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-17-3058",
+   "date": "2025-10-16",
+   "regle": "d",
+   "gouvernement": "Lecornu",
+   "pour_candidats": null
+  },
+  "ecarts": []
+ },
+ "an-16-1097": {
+  "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1097",
+  "titre": "Scrutin public n°1097 sur la motion de censure déposée en application de l'article 49, alinéa 2, de la Constitution par Mme Marine Le Pen et 87 de ses collègues.",
+  "seance": "Troisième séance du vendredi 17 février 2023",
+  "totaux": {
+   "Pour l’adoption": 89
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Renaissance",
+    "membres": 170
+   },
+   {
+    "nom": "Rassemblement National",
+    "membres": 88,
+    "pour": 88
+   },
+   {
+    "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+    "membres": 74
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 61
+   },
+   {
+    "nom": "Démocrate (MoDem et Indépendants)",
+    "membres": 51
+   },
+   {
+    "nom": "Socialistes et apparentés (membre de l’intergroupe NUPES)",
+    "membres": 31
+   },
+   {
+    "nom": "Horizons et apparentés",
+    "membres": 29
+   },
+   {
+    "nom": "Écologiste - NUPES",
+    "membres": 22
+   },
+   {
+    "nom": "Gauche démocrate et républicaine - NUPES",
+    "membres": 22
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 20
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 5,
+    "pour": 1
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-16-1097",
+   "date": "2023-02-17",
+   "regle": "e",
+   "gouvernement": "Borne",
+   "pour_candidats": [
+    "le-pen"
+   ]
+  },
+  "ecarts": []
+ },
+ "an-16-4021": {
+  "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/4021",
+  "titre": "Scrutin public n°4021 sur la motion de censure déposée en application de l'article 49, alinéa 2, de la Constitution par Mme Marine Le Pen et 87 députés.",
+  "seance": "Première séance du lundi 3 juin 2024",
+  "totaux": {
+   "Pour l’adoption": 89
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Renaissance",
+    "membres": 169
+   },
+   {
+    "nom": "Rassemblement National",
+    "membres": 88,
+    "pour": 87
+   },
+   {
+    "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+    "membres": 75
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 61
+   },
+   {
+    "nom": "Démocrate (MoDem et Indépendants)",
+    "membres": 50
+   },
+   {
+    "nom": "Horizons et apparentés",
+    "membres": 31
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 31
+   },
+   {
+    "nom": "Gauche démocrate et républicaine - NUPES",
+    "membres": 22
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 22
+   },
+   {
+    "nom": "Écologiste - NUPES",
+    "membres": 21
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 7,
+    "pour": 2
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-16-4021",
+   "date": "2024-06-03",
+   "regle": "e",
+   "gouvernement": "Attal",
+   "pour_candidats": [
+    "le-pen"
+   ]
+  },
+  "ecarts": []
+ },
+ "an-17-3059": {
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3059",
+  "titre": "Scrutin public n°3059 sur la motion de censure déposée en application de l'article 49, alinéa 2, de la Constitution par Mme Marine Le Pen, M. Éric Ciotti et 56 députés.",
+  "seance": "Unique séance du jeudi 16 octobre 2025",
+  "totaux": {
+   "Pour l’adoption": 144
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Rassemblement National",
+    "membres": 123,
+    "pour": 123
+   },
+   {
+    "nom": "Ensemble pour la République",
+    "membres": 92
+   },
+   {
+    "nom": "La France insoumise - Nouveau Front Populaire",
+    "membres": 71
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 69
+   },
+   {
+    "nom": "Droite Républicaine",
+    "membres": 50,
+    "pour": 3
+   },
+   {
+    "nom": "Écologiste et Social",
+    "membres": 38
+   },
+   {
+    "nom": "Les Démocrates",
+    "membres": 36
+   },
+   {
+    "nom": "Horizons & Indépendants",
+    "membres": 34
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 22
+   },
+   {
+    "nom": "Gauche Démocrate et Républicaine",
+    "membres": 17
+   },
+   {
+    "nom": "Union des droites pour la République",
+    "membres": 16,
+    "pour": 16
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 9,
+    "pour": 2
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-17-3059",
+   "date": "2025-10-16",
+   "regle": "e",
+   "gouvernement": "Lecornu",
+   "pour_candidats": [
+    "le-pen"
+   ]
+  },
+  "ecarts": []
+ },
+ "an-17-4987": {
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4987",
+  "titre": "Scrutin public n°4987 sur la motion de censure déposée en application de l'article 49, alinéa 2, de la Constitution par Mme Marine Le Pen et 57 députés.",
+  "seance": "Première séance du mercredi 14 janvier 2026",
+  "totaux": {
+   "Pour l’adoption": 142
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Rassemblement National",
+    "membres": 122,
+    "pour": 122
+   },
+   {
+    "nom": "Ensemble pour la République",
+    "membres": 91
+   },
+   {
+    "nom": "La France insoumise - Nouveau Front Populaire",
+    "membres": 71
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 69
+   },
+   {
+    "nom": "Droite Républicaine",
+    "membres": 49,
+    "pour": 1
+   },
+   {
+    "nom": "Écologiste et Social",
+    "membres": 38
+   },
+   {
+    "nom": "Les Démocrates",
+    "membres": 36
+   },
+   {
+    "nom": "Horizons & Indépendants",
+    "membres": 34
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 22
+   },
+   {
+    "nom": "Gauche Démocrate et Républicaine",
+    "membres": 17
+   },
+   {
+    "nom": "Union des droites pour la République",
+    "membres": 16,
+    "pour": 16
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 10,
+    "pour": 3
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-17-4987",
+   "date": "2026-01-14",
+   "regle": "e",
+   "gouvernement": "Lecornu",
+   "objet_recap": "Mercosur et budget",
+   "pour_candidats": [
+    "le-pen"
+   ]
+  },
+  "ecarts": []
+ },
+ "an-16-359": {
+  "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/359",
+  "titre": "Scrutin public n°359 sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Marine Le Pen et 89 membres de l'Assemblée.",
+  "seance": "Première séance du lundi 24 octobre 2022",
+  "totaux": {
+   "Pour l’adoption": 90
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Renaissance",
+    "membres": 170
+   },
+   {
+    "nom": "Rassemblement National",
+    "membres": 89,
+    "pour": 88
+   },
+   {
+    "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+    "membres": 75,
+    "pour": 1
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 62
+   },
+   {
+    "nom": "Démocrate (MoDem et Indépendants)",
+    "membres": 51
+   },
+   {
+    "nom": "Socialistes et apparentés (membre de l’intergroupe NUPES)",
+    "membres": 31
+   },
+   {
+    "nom": "Horizons et apparentés",
+    "membres": 30
+   },
+   {
+    "nom": "Écologiste - NUPES",
+    "membres": 23
+   },
+   {
+    "nom": "Gauche démocrate et républicaine - NUPES",
+    "membres": 22
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 20
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 4,
+    "pour": 1
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-16-359",
+   "date": "2022-10-24",
+   "regle": "f",
+   "gouvernement": "Borne",
+   "texte": "PLF 2023 1re partie",
+   "pour_candidats": [
+    "le-pen"
+   ]
+  },
+  "ecarts": []
+ },
+ "an-16-2798": {
+  "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/2798",
+  "titre": "Scrutin public n°2798 sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Marine Le Pen et 87 membres de l'Assemblée.",
+  "seance": "Deuxième séance du vendredi 20 octobre 2023",
+  "totaux": {
+   "Pour l’adoption": 89
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Renaissance",
+    "membres": 170
+   },
+   {
+    "nom": "Rassemblement National",
+    "membres": 88,
+    "pour": 88
+   },
+   {
+    "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+    "membres": 75
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 62
+   },
+   {
+    "nom": "Démocrate (MoDem et Indépendants)",
+    "membres": 51
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 31
+   },
+   {
+    "nom": "Horizons et apparentés",
+    "membres": 30
+   },
+   {
+    "nom": "Écologiste - NUPES",
+    "membres": 23
+   },
+   {
+    "nom": "Gauche démocrate et républicaine - NUPES",
+    "membres": 22
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 21
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 4,
+    "pour": 1
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-16-2798",
+   "date": "2023-10-20",
+   "regle": "f",
+   "gouvernement": "Borne",
+   "texte": "PLF 2024 1re partie",
+   "pour_candidats": [
+    "le-pen"
+   ]
+  },
+  "ecarts": []
+ },
+ "an-17-5155": {
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5155",
+  "titre": "Scrutin public n°5155 sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Marine Le Pen, M. Éric CIotti et 102 députés.",
+  "seance": "Unique séance du vendredi 23 janvier 2026",
+  "totaux": {
+   "Pour l’adoption": 142
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Rassemblement National",
+    "membres": 122,
+    "pour": 122
+   },
+   {
+    "nom": "Ensemble pour la République",
+    "membres": 91
+   },
+   {
+    "nom": "La France insoumise - Nouveau Front Populaire",
+    "membres": 71
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 69
+   },
+   {
+    "nom": "Droite Républicaine",
+    "membres": 49,
+    "pour": 2
+   },
+   {
+    "nom": "Écologiste et Social",
+    "membres": 38
+   },
+   {
+    "nom": "Les Démocrates",
+    "membres": 36
+   },
+   {
+    "nom": "Horizons & Indépendants",
+    "membres": 34
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 22
+   },
+   {
+    "nom": "Gauche Démocrate et Républicaine",
+    "membres": 17
+   },
+   {
+    "nom": "Union des droites pour la République",
+    "membres": 16,
+    "pour": 16
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 10,
+    "pour": 2
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-17-5155",
+   "date": "2026-01-23",
+   "regle": "f",
+   "gouvernement": "Lecornu",
+   "texte": "PLF 2026 1re partie",
+   "nouvelle lecture": null,
+   "pour_candidats": [
+    "le-pen"
+   ]
+  },
+  "ecarts": []
+ },
+ "an-15-1115": {
+  "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/1115",
+  "titre": "Scrutin public n°1115 sur la motion de censure déposée en application de l'article 49, alinéa 2, de la Constitution par MM. André Chassaigne, Jean-Luc Mélenchon, Mme Valérie Rabault et 59 membres de l'Assemblée.",
+  "seance": "Première séance du mardi 31 juillet 2018",
+  "totaux": {
+   "Pour l’adoption": 74
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "La République en Marche",
+    "membres": 312
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 103,
+    "pour": 2
+   },
+   {
+    "nom": "Mouvement Démocrate et apparentés",
+    "membres": 46
+   },
+   {
+    "nom": "UDI, Agir et Indépendants",
+    "membres": 31
+   },
+   {
+    "nom": "Nouvelle Gauche",
+    "membres": 30,
+    "pour": 30
+   },
+   {
+    "nom": "La France insoumise",
+    "membres": 17,
+    "pour": 17
+   },
+   {
+    "nom": "Gauche démocrate et républicaine",
+    "membres": 16,
+    "pour": 15
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 21,
+    "pour": 10
+   }
+  ],
+  "candidats": {
+   "Jean-Luc Mélenchon": {
+    "position": "pour",
+    "groupe": "La France insoumise",
+    "ligne": "M. Jean-Luc Mélenchon"
+   },
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Députés non inscrits",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-15-1115",
+   "date": "2018-07-31",
+   "regle": "e",
+   "gouvernement": "Philippe",
+   "pour_candidats": [
+    "melenchon"
+   ]
+  },
+  "ecarts": []
+ },
+ "an-15-1573": {
+  "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/1573",
+  "titre": "Scrutin public n°1573 sur la motion de censure déposée en application de l'article 49, alinéa 2 de la Constitution par MM. André Chassaigne, Olivier Faure, Jean-Luc Mélenchon et 59 membres de l'Assemblée.",
+  "seance": "Unique séance du jeudi 13 décembre 2018",
+  "totaux": {
+   "Pour l’adoption": 70
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "La République en Marche",
+    "membres": 309
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 104,
+    "pour": 1
+   },
+   {
+    "nom": "Mouvement Démocrate et apparentés",
+    "membres": 46
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 29,
+    "pour": 29
+   },
+   {
+    "nom": "UDI, Agir et Indépendants",
+    "membres": 28
+   },
+   {
+    "nom": "La France insoumise",
+    "membres": 17,
+    "pour": 16
+   },
+   {
+    "nom": "Gauche démocrate et républicaine",
+    "membres": 16,
+    "pour": 15
+   },
+   {
+    "nom": "Libertés et Territoires",
+    "membres": 16
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 12,
+    "pour": 9
+   }
+  ],
+  "candidats": {
+   "Jean-Luc Mélenchon": {
+    "position": "pour",
+    "groupe": "La France insoumise",
+    "ligne": "M. Jean-Luc Mélenchon"
+   },
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Députés non inscrits",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-15-1573",
+   "date": "2018-12-13",
+   "regle": "e",
+   "gouvernement": "Philippe",
+   "pour_candidats": [
+    "melenchon"
+   ]
+  },
+  "ecarts": []
+ },
+ "an-15-2707": {
+  "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/2707",
+  "titre": "Scrutin public n°2707 sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. André Chassaigne, M. Jean-Luc Mélenchon, Mme Valérie Rabault et 60 membres de l'Assemblée.",
+  "seance": "Deuxième séance du mardi 3 mars 2020",
+  "totaux": {
+   "Pour l’adoption": 91
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "La République en Marche",
+    "membres": 299,
+    "pour": 1
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 104
+   },
+   {
+    "nom": "Mouvement Démocrate et apparentés",
+    "membres": 46
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 30,
+    "pour": 30
+   },
+   {
+    "nom": "UDI, Agir et Indépendants",
+    "membres": 27
+   },
+   {
+    "nom": "Libertés et Territoires",
+    "membres": 20,
+    "pour": 14
+   },
+   {
+    "nom": "La France insoumise",
+    "membres": 17,
+    "pour": 17
+   },
+   {
+    "nom": "Gauche démocrate et républicaine",
+    "membres": 16,
+    "pour": 16
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 18,
+    "pour": 13
+   }
+  ],
+  "candidats": {
+   "Jean-Luc Mélenchon": {
+    "position": "pour",
+    "groupe": "La France insoumise",
+    "ligne": "M. Jean-Luc Mélenchon"
+   },
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Députés non inscrits",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-15-2707",
+   "date": "2020-03-03",
+   "regle": "e",
+   "gouvernement": "Philippe",
+   "texte": "système universel de retraite",
+   "pour_candidats": [
+    "melenchon"
+   ]
+  },
+  "ecarts": []
+ },
+ "an-16-358": {
+  "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/358",
+  "titre": "Scrutin public n°358 sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mmes Cyrielle Chatelain et Mathilde Panot, MM. Boris Vallaud et André Chassaigne et 147 membres de l'Assemblée.",
+  "seance": "Première séance du lundi 24 octobre 2022",
+  "totaux": {
+   "Pour l’adoption": 239
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Renaissance",
+    "membres": 170
+   },
+   {
+    "nom": "Rassemblement National",
+    "membres": 89,
+    "pour": 89
+   },
+   {
+    "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+    "membres": 75,
+    "pour": 75
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 62
+   },
+   {
+    "nom": "Démocrate (MoDem et Indépendants)",
+    "membres": 51
+   },
+   {
+    "nom": "Socialistes et apparentés (membre de l’intergroupe NUPES)",
+    "membres": 31,
+    "pour": 31
+   },
+   {
+    "nom": "Horizons et apparentés",
+    "membres": 30
+   },
+   {
+    "nom": "Écologiste - NUPES",
+    "membres": 23,
+    "pour": 20
+   },
+   {
+    "nom": "Gauche démocrate et républicaine - NUPES",
+    "membres": 22,
+    "pour": 22
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 20,
+    "pour": 1
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 4,
+    "pour": 1
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-16-358",
+   "date": "2022-10-24",
+   "regle": "f",
+   "gouvernement": "Borne",
+   "texte": "PLF 2023 1re partie",
+   "pour_candidats": [
+    "melenchon"
+   ]
+  },
+  "ecarts": []
+ },
+ "an-16-2799": {
+  "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/2799",
+  "titre": "Scrutin public n°2799 sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot et 102 membres de l'Assemblée.",
+  "seance": "Deuxième séance du vendredi 20 octobre 2023",
+  "totaux": {
+   "Pour l’adoption": 219
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Renaissance",
+    "membres": 170
+   },
+   {
+    "nom": "Rassemblement National",
+    "membres": 88,
+    "pour": 88
+   },
+   {
+    "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+    "membres": 75,
+    "pour": 75
+   },
+   {
+    "nom": "Les Républicains",
+    "membres": 62
+   },
+   {
+    "nom": "Démocrate (MoDem et Indépendants)",
+    "membres": 51
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 31,
+    "pour": 26
+   },
+   {
+    "nom": "Horizons et apparentés",
+    "membres": 30
+   },
+   {
+    "nom": "Écologiste - NUPES",
+    "membres": 23,
+    "pour": 9
+   },
+   {
+    "nom": "Gauche démocrate et républicaine - NUPES",
+    "membres": 22,
+    "pour": 21
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 21
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 4
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-16-2799",
+   "date": "2023-10-20",
+   "regle": "f",
+   "gouvernement": "Borne",
+   "texte": "PLF 2024 1re partie",
+   "pour_candidats": [
+    "melenchon"
+   ]
+  },
+  "ecarts": []
+ },
+ "an-17-5154": {
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5154",
+  "titre": "Scrutin public n°5154 sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 108 députés.",
+  "seance": "Unique séance du vendredi 23 janvier 2026",
+  "totaux": {
+   "Pour l’adoption": 269
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Rassemblement National",
+    "membres": 122,
+    "pour": 122
+   },
+   {
+    "nom": "Ensemble pour la République",
+    "membres": 91
+   },
+   {
+    "nom": "La France insoumise - Nouveau Front Populaire",
+    "membres": 71,
+    "pour": 71
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 69,
+    "pour": 5
+   },
+   {
+    "nom": "Droite Républicaine",
+    "membres": 49,
+    "pour": 1
+   },
+   {
+    "nom": "Écologiste et Social",
+    "membres": 38,
+    "pour": 36
+   },
+   {
+    "nom": "Les Démocrates",
+    "membres": 36
+   },
+   {
+    "nom": "Horizons & Indépendants",
+    "membres": 34
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 22,
+    "pour": 2
+   },
+   {
+    "nom": "Gauche Démocrate et Républicaine",
+    "membres": 17,
+    "pour": 14
+   },
+   {
+    "nom": "Union des droites pour la République",
+    "membres": 16,
+    "pour": 16
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 10,
+    "pour": 2
+   }
+  ],
+  "candidats": {
+   "Marine Le Pen": {
+    "position": "pour",
+    "groupe": "Rassemblement National",
+    "ligne": "Mme Marine Le Pen"
+   }
+  },
+  "manifeste": {
+   "id": "an-17-5154",
+   "date": "2026-01-23",
+   "regle": "f",
+   "gouvernement": "Lecornu",
+   "texte": "PLF 2026 1re partie",
+   "nouvelle lecture": null,
+   "pour_candidats": [
+    "melenchon"
+   ]
+  },
+  "ecarts": []
+ },
+ "an-17-10419": {
+  "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10419",
+  "titre": "Scrutin public n°10419 sur la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 115 députés.",
+  "seance": "Première séance du vendredi 11 décembre 2026",
+  "totaux": {
+   "Pour l’adoption": 125
+  },
+  "resultat": "L'Assemblée nationale n'a pas adopté",
+  "groupes": [
+   {
+    "nom": "Rassemblement National",
+    "membres": 120
+   },
+   {
+    "nom": "Ensemble pour la République",
+    "membres": 89
+   },
+   {
+    "nom": "La France insoumise - Nouveau Front Populaire",
+    "membres": 70,
+    "pour": 68
+   },
+   {
+    "nom": "Socialistes et apparentés",
+    "membres": 67,
+    "pour": 5
+   },
+   {
+    "nom": "Droite Républicaine",
+    "membres": 47
+   },
+   {
+    "nom": "Écologiste et Social",
+    "membres": 39,
+    "pour": 38
+   },
+   {
+    "nom": "Les Démocrates",
+    "membres": 37
+   },
+   {
+    "nom": "Horizons & Indépendants",
+    "membres": 35
+   },
+   {
+    "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+    "membres": 24
+   },
+   {
+    "nom": "Gauche Démocrate et Républicaine",
+    "membres": 17,
+    "pour": 14
+   },
+   {
+    "nom": "Union des droites pour la République",
+    "membres": 17
+   },
+   {
+    "nom": "Députés non inscrits",
+    "membres": 12
+   }
+  ],
+  "candidats": {},
+  "manifeste": {
+   "id": "an-17-10419",
+   "date": "2026-12-11",
+   "regle": "f",
+   "gouvernement": "Lecornu",
+   "texte": "PLFSS 2027 1re partie",
+   "nouvelle lecture": null,
+   "pour_candidats": [
+    "melenchon"
+   ]
+  },
+  "ecarts": []
+ }
+}

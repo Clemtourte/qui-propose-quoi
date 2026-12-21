@@ -1,6 +1,7 @@
 ---
-// Past votes of one candidate on the common list of major texts: one line per scrutin, labelled by what the
-// candidate was at the date (own vote, minister, head of a party whose group voted, no role).
+// Past votes of one candidate: the common list of major texts, then the censure and confidence votes kept for them.
+// One line per scrutin, labelled by what the candidate was at the date (own vote, minister, head of a party whose
+// group voted, no role).
 import SourceRefs from './SourceRefs.astro';
 import { formatDate, typo } from '../lib/data';
 import { sourcesParcours, versRefs, type LigneAffichee, type VotesCandidat } from '../lib/votes-data';
@@ -14,7 +15,12 @@ interface Props {
 }
 
 const { votes, theme } = Astro.props;
-const lignes = theme ? votes.lignes.filter((l) => l.scrutin.data.theme?.id === theme) : votes.lignes;
+const recent = (a: LigneAffichee, b: LigneAffichee) => b.scrutin.data.date.localeCompare(a.scrutin.data.date);
+// A theme card shows one list, both kinds mixed by date; the candidate page shows two blocks.
+const blocs: { titre?: string; lignes: LigneAffichee[] }[] = theme
+  ? [{ lignes: [...votes.lignes, ...votes.censures].filter((l) => l.scrutin.data.theme?.id === theme).sort(recent) }]
+  : [{ lignes: votes.lignes }, { titre: 'Motions de censure et vote de confiance', lignes: votes.censures }];
+const nCommunes = votes.censures.filter((l) => !l.scrutin.data.candidats).length;
 
 const ETIQUETTES: Record<LigneAffichee['etiquette'], string> = {
   personnel: 'Son vote',
@@ -41,6 +47,13 @@ const decompte = (g: Groupe) =>
 function resultat(s: CollectionEntry<'scrutins'>) {
   const d = s.data;
   const t = d.totaux;
+  if (d.objet === 'motion_censure') {
+    const seuil = t.requis ? `, ${nombre(t.requis, 'voix requise', 'voix requises')}` : '';
+    return `${ASSEMBLEES[d.assemblee]}, ${formatDate(d.date)} : motion${d.deposants ? ` de ${d.deposants}` : ''} ${d.resultat === 'adopte' ? 'adoptée' : 'rejetée'}, ${nombre(t.pour, 'voix pour', 'voix pour')}${seuil}. Gouvernement ${d.gouvernement} renversé : ${d.resultat === 'adopte' ? 'oui' : 'non'}.`;
+  }
+  if (d.objet === 'confiance') {
+    return `${ASSEMBLEES[d.assemblee]}, ${formatDate(d.date)} : confiance ${d.resultat === 'adopte' ? 'accordée' : 'refusée'}, ${nombre(t.pour, 'pour', 'pour')}, ${nombre(t.contre ?? 0, 'contre', 'contre')}${t.abstention ? ', ' + nombre(t.abstention, 'abstention', 'abstentions') : ''}.`;
+  }
   const parts = [nombre(t.pour, 'pour', 'pour')];
   if (t.contre !== undefined) parts.push(nombre(t.contre, 'contre', 'contre'));
   if (t.abstention) parts.push(nombre(t.abstention, 'abstention', 'abstentions'));
@@ -50,10 +63,15 @@ function resultat(s: CollectionEntry<'scrutins'>) {
 }
 
 function phrase(l: LigneAffichee): string {
+  const d = l.scrutin.data;
+  const censure = d.objet === 'motion_censure';
   switch (l.etiquette) {
     case 'personnel': {
       const v = l.vote!;
       const s = l.voteScrutin!;
+      if (censure) return `Vote la motion.${l.porteur === 'auteur' ? ' Figure parmi les auteurs nommés dans l’intitulé.' : ''}`;
+      if (d.objet === 'confiance')
+        return v.position === 'abstention' ? 'S’abstient.' : `Vote ${v.position === 'pour' ? 'pour' : 'contre'} la confiance.`;
       const quoi = s.data.objet === 'motion_rejet' ? ' la motion qui rejette le texte' : '';
       const verbe = v.position === 'abstention' ? `s’abstient${quoi ? ' sur' + quoi : ''}` : `vote ${POSITIONS[v.position]}${quoi}`;
       const ou = s.id !== l.scrutin.id ? `Au Sénat, le ${formatDate(s.data.date)}, sur le même texte : ${verbe}` : verbe[0].toUpperCase() + verbe.slice(1);
@@ -61,6 +79,7 @@ function phrase(l: LigneAffichee): string {
       return `${ou}.${auteur}`;
     }
     case 'absent':
+      if (censure) return 'Siégeait à cette date ; ne vote pas la motion (seuls les votes pour sont recensés).';
       return l.vote?.position === 'non_votant'
         ? 'Noté « non-votant » dans l’analyse officielle.'
         : 'Siégeait à cette date, mais ne figure pas parmi les votants de l’analyse officielle.';
@@ -69,16 +88,26 @@ function phrase(l: LigneAffichee): string {
       const role = p ? `${p.intitule} (gouvernement ${p.gouvernement})` : 'Membre du gouvernement';
       const porteur =
         l.porteur === 'premier_ministre' ? ' Présente ce texte comme Premier ministre.' : l.porteur === 'ministre' ? ' Porte ce texte au nom du gouvernement.' : '';
-      return `${role} : un membre du gouvernement ne vote pas au Parlement.${porteur}`;
+      const vise =
+        (censure || d.objet === 'confiance') && p?.gouvernement === d.gouvernement
+          ? censure
+            ? ' La motion vise ce gouvernement.'
+            : ' Le vote porte sur la confiance à ce gouvernement.'
+          : '';
+      return `${role} : un membre du gouvernement ne vote pas au Parlement.${vise}${porteur}`;
     }
     case 'formation':
       return `Sans mandat dans cette assemblée à cette date. ${l.direction!.intitule}. Vote du groupe ${l.groupe!.nom}${
-        l.scrutin.data.assemblee === 'congres' ? ' (députés)' : ''
-      } : ${decompte(l.groupe!)}. Ce n’est pas son vote personnel.`;
+        d.assemblee === 'congres' ? ' (députés)' : ''
+      } : ${
+        censure ? `${nombre(l.groupe!.pour, 'voix pour la motion', 'voix pour la motion')} (${nombre(l.groupe!.membres, 'membre', 'membres')})` : decompte(l.groupe!)
+      }. Ce n’est pas son vote personnel.`;
     case 'sans_groupe':
-      return `Sans mandat parlementaire à cette date. ${l.direction!.intitule} ; ce parti n’a pas de groupe dans cette assemblée.`;
+      return `Sans mandat à l’Assemblée ni au Sénat à cette date. ${l.direction!.intitule} ; ce parti n’a pas de groupe dans cette assemblée.`;
     default:
-      return 'Ni parlementaire, ni membre du gouvernement, ni à la tête d’un parti ou d’un groupe à cette date.';
+      return l.mandat
+        ? `${l.mandat.intitule} : le Sénat ne vote pas sur ce scrutin. Ni membre du gouvernement, ni à la tête d’un parti ou d’un groupe à cette date.`
+        : 'Ni parlementaire, ni membre du gouvernement, ni à la tête d’un parti ou d’un groupe à cette date.';
   }
 }
 
@@ -109,9 +138,24 @@ const parcours = votes.parcours;
   )
 }
 
+{
+  blocs.map((b) => (
+    <>
+      {b.titre && b.lignes.length > 0 && (
+        <>
+          <h3 class="bloc">{b.titre}</h3>
+          <p class="methode">
+            Une règle commune : la motion adoptée le 4 décembre 2024, les deux motions sur les retraites du 20 mars 2023,
+            la confiance refusée au gouvernement Bayrou et la première motion contre chaque gouvernement depuis 2017
+            ({nCommunes} votes, les mêmes pour les huit candidats). S’y ajoutent les motions qu’il a déposées (nom cité
+            dans l’intitulé) et, quand son parti en a déposé, une motion budgétaire par exercice. Sur une motion de
+            censure, seuls les votes pour sont recensés : ni vote contre, ni abstention.
+          </p>
+        </>
+      )}
 <ol class="votes">
   {
-    lignes.map((l) => (
+    b.lignes.map((l) => (
       <li class:list={['vote', l.etiquette]}>
         <p class="tete">
           <time datetime={l.scrutin.data.date}>{formatDate(l.scrutin.data.date)}</time>
@@ -129,6 +173,11 @@ const parcours = votes.parcours;
             {typo(l.scrutin.data.intitule)}
             {l.scrutin.data.lecture && !l.scrutin.data.intitule.includes(l.scrutin.data.lecture) && ` (${l.scrutin.data.lecture})`}.
           </p>
+          {l.scrutin.data.objet === 'motion_censure' && (
+            <p>
+              Gouvernement visé : {l.scrutin.data.gouvernement}. Majorité requise : {typo(l.scrutin.data.majorite_requise)}.
+            </p>
+          )}
           {l.voteScrutin && l.voteScrutin.id !== l.scrutin.id && <p>Sénat : {typo(l.voteScrutin.data.intitule)}.</p>}
           {l.scrutin.data.note && <p>{typo(l.scrutin.data.note)}</p>}
           <SourceRefs sources={versRefs(l.sources)} />
@@ -137,6 +186,9 @@ const parcours = votes.parcours;
     ))
   }
 </ol>
+    </>
+  ))
+}
 
 <style>
   .methode {
@@ -149,6 +201,10 @@ const parcours = votes.parcours;
   }
   .methode p {
     margin: 0 0 0.5rem;
+  }
+  .bloc {
+    margin: 1.5rem 0 0.5rem;
+    font-size: 1.05rem;
   }
   .votes {
     list-style: none;

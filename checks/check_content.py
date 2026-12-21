@@ -278,6 +278,8 @@ def check_votes(data: dict, report: Report, used: set[str]) -> None:
         where = f"scrutins/{sid}"
         check_ref("themes", s.get("theme"), where, data, report)
         check_ref("scrutins", s.get("equivalent_senat"), where, data, report)
+        for cid in s.get("candidats") or []:
+            check_ref("candidats", cid, f"{where} (candidats)", data, report)
         check_sourced(s, where, data, report, used, False)
         for cid, v in (s.get("votes") or {}).items():
             check_ref("candidats", cid, f"{where} (votes.{cid})", data, report)

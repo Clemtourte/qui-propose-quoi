@@ -1,0 +1,88 @@
+assemblee: an
+legislature: 15
+numero: 1115
+date: '2018-07-31'
+titre: Censure du gouvernement Philippe (« dysfonctionnements graves au sommet de l'État »)
+intitule: sur la motion de censure déposée en application de l'article 49, alinéa 2, de la Constitution par MM. André Chassaigne,
+  Jean-Luc Mélenchon, Mme Valérie Rabault et 59 membres de l'Assemblée
+objet: motion_censure
+rang: censure
+candidats:
+- melenchon
+texte: censure-2018-07
+initiative: parlementaire
+gouvernement: Philippe
+deposants: MM. André Chassaigne, Jean-Luc Mélenchon, Mme Valérie Rabault et 59 membres
+equivalent_senat: null
+majorite_requise: majorité des membres composant l'Assemblée (289), d'après la liste officielle des motions de censure
+resultat: rejete
+totaux:
+  pour: 74
+  requis: 289
+groupes:
+- nom: La République en Marche
+  membres: 312
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Les Républicains
+  membres: 103
+  pour: 2
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Mouvement Démocrate et apparentés
+  membres: 46
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: UDI, Agir et Indépendants
+  membres: 31
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Nouvelle Gauche
+  membres: 30
+  pour: 30
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise
+  membres: 17
+  pour: 17
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine
+  membres: 16
+  pour: 15
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 21
+  pour: 10
+  contre: 0
+  abstention: 0
+  non_votant: 0
+votes:
+  melenchon:
+    position: pour
+    groupe: La France insoumise
+    porteur: auteur
+    sources:
+    - an-scrutin-15-1115-censure
+  le-pen:
+    position: pour
+    groupe: Députés non inscrits
+  attal:
+    position: absent
+note: 'Sur une motion de censure, seuls les votes pour sont recensés : ni vote contre, ni abstention. Le Sénat ne vote pas
+  les motions de censure. La liste officielle des motions de censure indique 59 voix ; la page du scrutin en donne 74, comme
+  la somme de ses groupes : ce chiffre est retenu.'
+sources:
+- an-scrutin-15-1115-censure
+- an-recapitulatif-motions-censure-49-2

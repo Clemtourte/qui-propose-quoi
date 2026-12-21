@@ -277,7 +277,7 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
         )
       }
 
-      <Section id="bilan" numero={numero('bilan')} titre="Bilan et promesses passées" count={bilan.length + (votes?.lignes.length ?? 0)} recherche={r.bilan}>
+      <Section id="bilan" numero={numero('bilan')} titre="Bilan et promesses passées" count={bilan.length + (votes ? votes.lignes.length + votes.censures.length : 0)} recherche={r.bilan}>
         {votes && <VotesPasses votes={votes} />}
         {votes && bilan.length > 0 && <h3 class="sous-titre">Autres éléments de bilan</h3>}
         {bilan.map((e) => <Item {...itemProps(e)} />)}

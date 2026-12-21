@@ -1,4 +1,5 @@
-// Checks the real data: every candidate gets a line on every core scrutin, and the labels match the careers.
+// Checks the real data: every candidate gets a line on every core scrutin and on the censure votes kept for them,
+// and the labels match the careers.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
@@ -33,8 +34,15 @@ const parcours = new Map(
   }),
 );
 
-const noyau = [...scrutins.values()].filter((s) => s.assemblee !== 'senat').sort((a, b) => a.date.localeCompare(b.date));
+const chrono = (a: any, b: any) => a.date.localeCompare(b.date) || (a.numero ?? 0) - (b.numero ?? 0);
+const rang = (r: string) => [...scrutins.values()].filter((s: any) => s.rang === r && s.assemblee !== 'senat').sort(chrono);
+const noyau = rang('noyau');
 const etiquettes = (c: string) => noyau.map((s) => ligneVote(s, c, parcours.get(c)!, formations, scrutins).etiquette);
+// Censure and confidence votes kept for a candidate: the common ones, plus those naming them.
+const censures = (c: string) =>
+  rang('censure')
+    .filter((s: any) => !s.candidats || s.candidats.includes(c))
+    .map((s) => ligneVote(s, c, parcours.get(c)!, formations, scrutins).etiquette);
 
 test('22 core scrutins outside the Senate', () => assert.equal(noyau.length, 22));
 
@@ -81,4 +89,26 @@ test('Zemmour, Glucksmann, Lisnard: party without a group', () => {
   assert.deepEqual(etiquettes('glucksmann').slice(0, 4), Array(4).fill('sans_role'));
   assert.deepEqual(etiquettes('glucksmann').slice(4), Array(18).fill('sans_groupe'));
   assert.deepEqual(etiquettes('lisnard'), Array(22).fill('sans_groupe'));
+});
+
+test('censures: 10 common votes, 7 more for Le Pen and for Mélenchon', () => {
+  const communes = rang('censure').filter((s: any) => !s.candidats);
+  assert.equal(communes.length, 10);
+  for (const c of parcours.keys()) assert.equal(censures(c).length, c === 'le-pen' || c === 'melenchon' ? 17 : 10, c);
+});
+
+test('censures: labels by career', () => {
+  const P = 'personnel', A = 'absent', G = 'gouvernement', F = 'formation', S = 'sans_groupe';
+  // 2018-07-31, 2022-07-11, 2023-03-20 (x2), 2024-02-05, 2024-10-08, 2024-12-04, 2025-01-16, 2025-09-08, 2025-10-16
+  assert.deepEqual(censures('attal'), [A, G, G, G, G, A, A, A, P, A]);
+  assert.deepEqual(censures('philippe'), [G, ...Array(9).fill(F)]);
+  // Senate group president until September 2024 (the Senate does not vote censures), minister, then party head.
+  assert.deepEqual(censures('retailleau'), [F, F, F, F, F, G, G, G, G, F]);
+  assert.deepEqual(censures('zemmour'), ['sans_role', ...Array(9).fill(S)]);
+  assert.deepEqual(censures('glucksmann'), ['sans_role', ...Array(9).fill(S)]);
+  assert.deepEqual(censures('lisnard'), Array(10).fill(S));
+  assert.deepEqual(censures('melenchon'), [P, P, P, P, ...Array(13).fill(F)]);
+  const lp = censures('le-pen');
+  assert.equal(lp.filter((x) => x === A).length, 4);
+  assert.equal(lp.filter((x) => x === P).length, 13);
 });

@@ -133,7 +133,8 @@ def source(ident: str, url: str, titre: str, publie: str, note: str | None = Non
 
 
 def ecrire(ident: str, d: dict) -> None:
-    d = {k: v for k, v in d.items() if v is not None}
+    # None means "no value", except for equivalent_senat, where null says the Senate held no vote on it.
+    d = {k: v for k, v in d.items() if v is not None or (k == "equivalent_senat" and d.get("rang") == "censure")}
     (SCRUTINS / f"{ident}.yaml").write_text(
         yaml.safe_dump(d, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8"
     )
