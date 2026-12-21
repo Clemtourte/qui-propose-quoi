@@ -1,0 +1,83 @@
+assemblee: senat
+legislature: 2020
+numero: 136
+date: '2021-06-24'
+titre: Loi de bioéthique
+intitule: sur la motion n° 1, présentée par Mmes Muriel Jourda et Corinne Imbert et M. Olivier Henno au nom de la commission
+  spéciale sur la bioéthique, tendant à opposer la question préalable au projet de loi, adopté par l'Assemblée nationale en
+  nouvelle lecture, relatif à la bioéthique
+objet: motion_rejet
+lecture: nouvelle lecture
+rang: noyau
+texte: bioethique
+theme: sante
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 343
+  exprimes: 252
+  pour: 191
+  contre: 61
+  abstention: 91
+groupes:
+- nom: Les Républicains
+  membres: 148
+  pour: 136
+  contre: 3
+  abstention: 6
+  non_votant: 3
+- nom: Socialiste, Écologiste et Républicain
+  membres: 65
+  pour: 1
+  contre: 0
+  abstention: 64
+  non_votant: 0
+- nom: Union Centriste
+  membres: 55
+  pour: 51
+  contre: 2
+  abstention: 2
+  non_votant: 0
+- nom: Rassemblement des démocrates, progressistes et indépendants
+  membres: 23
+  pour: 0
+  contre: 23
+  abstention: 0
+  non_votant: 0
+- nom: communiste républicain citoyen et écologiste
+  membres: 15
+  pour: 0
+  contre: 15
+  abstention: 0
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 15
+  pour: 0
+  contre: 15
+  abstention: 0
+  non_votant: 0
+- nom: Les Indépendants - République et Territoires
+  membres: 13
+  pour: 3
+  contre: 3
+  abstention: 7
+  non_votant: 0
+- nom: Écologiste - Solidarité et Territoires
+  membres: 12
+  pour: 0
+  contre: 0
+  abstention: 12
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 2
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 2
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2020-136-bioethique

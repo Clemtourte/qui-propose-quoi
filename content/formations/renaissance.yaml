@@ -1,0 +1,5 @@
+nom: Renaissance
+groupes:
+  - { assemblee: an, legislature: 15, nom: La République en Marche, sources: [an-scrutin-15-119-confiance-vie-politique] }
+  - { assemblee: an, legislature: 16, nom: Renaissance, sources: [an-scrutin-16-1243-nucleaire] }
+  - { assemblee: an, legislature: 17, nom: Ensemble pour la République, sources: [an-scrutin-17-1473-narcotrafic-2025-04-29, an-depute-pa722190-fonctions] }

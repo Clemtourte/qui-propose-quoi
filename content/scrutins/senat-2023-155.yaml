@@ -1,0 +1,81 @@
+assemblee: senat
+legislature: 2023
+numero: 155
+date: '2024-03-13'
+titre: Accord de sécurité franco-ukrainien (déclaration du Gouvernement)
+intitule: sur la déclaration du Gouvernement, en application de l'article 50-1 de la Constitution, relative au débat sur l'accord
+  de sécurité franco-ukrainien et la situation en Ukraine
+objet: declaration
+rang: noyau
+texte: ukraine-accord-securite
+theme: ukraine-russie
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 326
+  exprimes: 315
+  pour: 293
+  contre: 22
+  abstention: 11
+groupes:
+- nom: Les Républicains
+  membres: 132
+  pour: 105
+  contre: 6
+  abstention: 4
+  non_votant: 17
+- nom: Socialiste, Écologiste et Républicain
+  membres: 64
+  pour: 64
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Union Centriste
+  membres: 57
+  pour: 53
+  contre: 0
+  abstention: 4
+  non_votant: 0
+- nom: Rassemblement des démocrates, progressistes et indépendants
+  membres: 22
+  pour: 22
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Communiste Républicain Citoyen et Écologiste - Kanaky
+  membres: 18
+  pour: 0
+  contre: 16
+  abstention: 0
+  non_votant: 2
+- nom: Les Indépendants - République et Territoires
+  membres: 18
+  pour: 17
+  contre: 0
+  abstention: 0
+  non_votant: 1
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 16
+  pour: 16
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste - Solidarité et Territoires
+  membres: 16
+  pour: 16
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 4
+  pour: 0
+  contre: 0
+  abstention: 3
+  non_votant: 1
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2023-155-ukraine-accord-securite

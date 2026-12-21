@@ -1,0 +1,86 @@
+assemblee: an
+legislature: 15
+numero: 2736
+date: '2020-03-22'
+titre: Loi d'urgence pour faire face à l'épidémie de covid-19
+intitule: sur l'ensemble du projet de loi d'urgence pour faire face à l'épidémie de covid-19 (texte de la commission mixte
+  paritaire)
+objet: ensemble
+lecture: texte de la commission mixte paritaire
+rang: noyau
+texte: urgence-covid
+theme: sante
+initiative: gouvernement
+equivalent_senat: senat-2019-95
+majorite_requise: majorité absolue des suffrages exprimés (273)
+resultat: adopte
+totaux:
+  votants: 572
+  exprimes: 544
+  pour: 506
+  contre: 38
+  abstention: 28
+groupes:
+- nom: La République en Marche
+  membres: 297
+  pour: 296
+  contre: 0
+  abstention: 0
+  non_votant: 1
+- nom: Les Républicains
+  membres: 104
+  pour: 104
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Mouvement Démocrate et apparentés
+  membres: 46
+  pour: 46
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 30
+  pour: 0
+  contre: 3
+  abstention: 27
+  non_votant: 0
+- nom: UDI, Agir et Indépendants
+  membres: 27
+  pour: 27
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés et Territoires
+  membres: 20
+  pour: 19
+  contre: 1
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise
+  membres: 17
+  pour: 0
+  contre: 17
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine
+  membres: 16
+  pour: 0
+  contre: 16
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 20
+  pour: 14
+  contre: 1
+  abstention: 1
+  non_votant: 0
+votes:
+  melenchon:
+    position: contre
+    groupe: La France insoumise
+  le-pen:
+    position: pour
+    groupe: Députés non inscrits
+sources:
+- an-scrutin-15-2736-urgence-covid

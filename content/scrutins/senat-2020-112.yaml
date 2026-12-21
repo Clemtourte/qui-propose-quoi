@@ -1,0 +1,81 @@
+assemblee: senat
+legislature: 2020
+numero: 112
+date: '2021-04-12'
+titre: Loi confortant le respect des principes de la République
+intitule: sur l'ensemble du projet de loi, adopté par l'Assemblée nationale après engagement de la procédure accélérée, confortant
+  le respect des principes de la République et de lutte contre le séparatisme
+objet: ensemble
+rang: noyau
+texte: principes-republique
+theme: securite-justice
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 344
+  exprimes: 317
+  pour: 208
+  contre: 109
+  abstention: 27
+groupes:
+- nom: Les Républicains
+  membres: 148
+  pour: 145
+  contre: 0
+  abstention: 1
+  non_votant: 2
+- nom: Socialiste, Écologiste et Républicain
+  membres: 65
+  pour: 0
+  contre: 65
+  abstention: 0
+  non_votant: 0
+- nom: Union Centriste
+  membres: 55
+  pour: 46
+  contre: 8
+  abstention: 1
+  non_votant: 0
+- nom: Rassemblement des démocrates, progressistes et indépendants
+  membres: 23
+  pour: 0
+  contre: 0
+  abstention: 23
+  non_votant: 0
+- nom: communiste républicain citoyen et écologiste
+  membres: 15
+  pour: 0
+  contre: 15
+  abstention: 0
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 15
+  pour: 3
+  contre: 9
+  abstention: 2
+  non_votant: 1
+- nom: Les Indépendants - République et Territoires
+  membres: 13
+  pour: 13
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste - Solidarité et Territoires
+  membres: 12
+  pour: 0
+  contre: 12
+  abstention: 0
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 2
+  pour: 1
+  contre: 0
+  abstention: 0
+  non_votant: 1
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2020-112-principes-republique

@@ -576,3 +576,12 @@ Dossier préparé par un autre outil ; chaque libellé a été relu sur la page 
 - **Zemmour, reconnaissance (25 juillet 2025)** : le titre du dossier, Macron « bâtit sur des chimères », n'est pas mot pour mot ; le message dit « croit bâtir sur des chimères », gardé tel quel.
 - **Lisnard** : date du Crif (3 novembre 2025) confirmée sur crif.org. Le passage sur i24NEWS le 9 juin 2026 et la publication de L'Express le 15 décembre 2026 viennent du dossier ; les comptes rendus du parti (11 juin, 18 décembre) ne donnent pas ces dates, pages originales d'i24NEWS et de L'Express non lues.
 - **Soutiens sans étiquette** (le dossier n'en donne pas) : Bardella, Bregeon, Cazeneuve, Kasbarian, Knafo, Panot gardent l'étiquette « Fait ».
+
+## Votes passés, noyau commun (20 décembre 2026)
+- Délégations de vote : aucune page d'analyse (Assemblée, Sénat, Congrès) ne dit si un vote a été émis par délégation ; champ `delegation` laissé à « non documenté » partout.
+- Dates d'une seule source de presse : élection de Bruno Retailleau à la présidence des Républicains (18 mai 2025, Public Sénat ; pas de communiqué du parti lu) ; lancement de Place publique (novembre 2018, Public Sénat, au mois près) ; fondation d'Horizons (9 octobre 2021, franceinfo). Début de la présidence de Nouvelle Énergie par David Lisnard non retrouvé (parti créé en 2013, présenté comme le sien par son site).
+- Écarts imprimés sur les pages officielles de l'Assemblée : scrutin 15/49 (contre : 49 par groupe, 50 au total) et 15/3778 (pour : 341 par groupe, 342 au total). Totaux officiels et groupes repris tels quels.
+- Sénat, appariements à motion de rejet : bioéthique (question préalable du 24 juin 2021, nouvelle lecture) et aide à mourir (question préalable du 7 juillet 2026) ; un vote « pour » y est un vote pour le rejet du texte. Le vote du Sénat sur l'ensemble de la bioéthique en première lecture (4 février 2020) n'est pas retenu.
+- Marine Le Pen : la fiche de l'Assemblée indique la fin de sa présidence du groupe RN le 27 octobre 2026 ; le parcours de « En 30 secondes » la présente encore comme présidente du groupe. À vérifier et corriger.
+- Gabriel Attal : date exacte de la nomination à l'Éducation nationale en juillet 2023 non saisie (communiqué de l'Élysée publié le 21 juillet ; mois retenu).
+- Censures (second lot) : relevé fait, à saisir ; 15/1115 compte 74 voix sur la page du scrutin contre 59 dans le tableau récapitulatif de l'Assemblée, à trancher.

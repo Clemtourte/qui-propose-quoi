@@ -1,0 +1,98 @@
+assemblee: an
+legislature: 16
+numero: 3461
+date: '2024-03-12'
+titre: Accord de sécurité franco-ukrainien (déclaration du Gouvernement)
+intitule: sur la déclaration du Gouvernement relative au débat sur l'accord de sécurité franco-ukrainien et la situation en
+  Ukraine (application de l'article 50-1 de la Constitution)
+objet: declaration
+rang: noyau
+texte: ukraine-accord-securite
+theme: ukraine-russie
+initiative: gouvernement
+equivalent_senat: senat-2023-155
+majorite_requise: majorité absolue des suffrages exprimés (236)
+resultat: adopte
+totaux:
+  votants: 572
+  exprimes: 471
+  pour: 372
+  contre: 99
+  abstention: 101
+groupes:
+- nom: Renaissance
+  membres: 169
+  pour: 169
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Rassemblement National
+  membres: 88
+  pour: 0
+  contre: 0
+  abstention: 88
+  non_votant: 0
+- nom: La France insoumise - Nouvelle Union Populaire écologique et sociale
+  membres: 75
+  pour: 0
+  contre: 75
+  abstention: 0
+  non_votant: 0
+- nom: Les Républicains
+  membres: 62
+  pour: 49
+  contre: 0
+  abstention: 11
+  non_votant: 0
+- nom: Démocrate (MoDem et Indépendants)
+  membres: 50
+  pour: 49
+  contre: 0
+  abstention: 1
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 31
+  pour: 31
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Horizons et apparentés
+  membres: 30
+  pour: 30
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste - NUPES
+  membres: 22
+  pour: 20
+  contre: 1
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine - NUPES
+  membres: 22
+  pour: 0
+  contre: 22
+  abstention: 0
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 22
+  pour: 20
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 6
+  pour: 4
+  contre: 1
+  abstention: 1
+  non_votant: 0
+votes:
+  le-pen:
+    position: abstention
+    groupe: Rassemblement National
+  attal:
+    porteur: premier_ministre
+    sources:
+    - an-compte-rendu-2024-03-12-declaration-ukraine
+sources:
+- an-scrutin-16-3461-ukraine-accord-securite

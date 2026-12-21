@@ -1,0 +1,95 @@
+assemblee: an
+legislature: 16
+numero: 1778
+date: '2023-06-07'
+titre: Loi de programmation militaire 2024-2030
+intitule: sur l’ensemble du projet de loi relatif à la programmation militaire pour les années 2024 à 2030 et portant diverses
+  dispositions intéressant la défense (première lecture)
+objet: ensemble
+lecture: première lecture
+rang: noyau
+texte: lpm-2024-2030
+theme: europe-defense
+initiative: gouvernement
+equivalent_senat: senat-2022-321
+majorite_requise: majorité absolue des suffrages exprimés (248)
+resultat: adopte
+totaux:
+  votants: 548
+  exprimes: 495
+  pour: 408
+  contre: 87
+  abstention: 53
+groupes:
+- nom: Renaissance
+  membres: 171
+  pour: 162
+  contre: 0
+  abstention: 0
+  non_votant: 1
+- nom: Rassemblement National
+  membres: 88
+  pour: 87
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise - Nouvelle Union Populaire écologique et sociale
+  membres: 75
+  pour: 0
+  contre: 70
+  abstention: 0
+  non_votant: 0
+- nom: Les Républicains
+  membres: 62
+  pour: 61
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Démocrate (MoDem et Indépendants)
+  membres: 51
+  pour: 49
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés (membre de l’intergroupe NUPES)
+  membres: 31
+  pour: 0
+  contre: 0
+  abstention: 31
+  non_votant: 0
+- nom: Horizons et apparentés
+  membres: 29
+  pour: 29
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste - NUPES
+  membres: 23
+  pour: 0
+  contre: 1
+  abstention: 20
+  non_votant: 0
+- nom: Gauche démocrate et républicaine - NUPES
+  membres: 22
+  pour: 0
+  contre: 16
+  abstention: 1
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 21
+  pour: 16
+  contre: 0
+  abstention: 1
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 4
+  pour: 4
+  contre: 0
+  abstention: 0
+  non_votant: 0
+votes:
+  le-pen:
+    position: pour
+    groupe: Rassemblement National
+sources:
+- an-scrutin-16-1778-lpm-2024-2030

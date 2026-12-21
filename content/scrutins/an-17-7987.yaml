@@ -1,0 +1,106 @@
+assemblee: an
+legislature: 17
+numero: 7987
+date: '2026-07-07'
+titre: Présomption de légitime défense des forces de l'ordre
+intitule: sur l'ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces
+  de l'ordre, dans l'exercice de leurs fonctions (première lecture)
+objet: ensemble
+lecture: première lecture
+rang: noyau
+texte: presomption-legitime-defense
+theme: securite-justice
+initiative: parlementaire
+equivalent_senat: senat-2026-145
+majorite_requise: majorité absolue des suffrages exprimés (257)
+resultat: adopte
+totaux:
+  votants: 517
+  exprimes: 512
+  pour: 313
+  contre: 199
+  abstention: 5
+groupes:
+- nom: Rassemblement National
+  membres: 122
+  pour: 122
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Ensemble pour la République
+  membres: 91
+  pour: 55
+  contre: 12
+  abstention: 0
+  non_votant: 1
+- nom: La France insoumise - Nouveau Front Populaire
+  membres: 71
+  pour: 0
+  contre: 69
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 68
+  pour: 0
+  contre: 62
+  abstention: 0
+  non_votant: 0
+- nom: Droite Républicaine
+  membres: 48
+  pour: 48
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste et Social
+  membres: 38
+  pour: 0
+  contre: 29
+  abstention: 0
+  non_votant: 0
+- nom: Les Démocrates
+  membres: 37
+  pour: 28
+  contre: 1
+  abstention: 5
+  non_votant: 0
+- nom: Horizons & Indépendants
+  membres: 35
+  pour: 31
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 23
+  pour: 9
+  contre: 8
+  abstention: 0
+  non_votant: 0
+- nom: Gauche Démocrate et Républicaine
+  membres: 17
+  pour: 0
+  contre: 17
+  abstention: 0
+  non_votant: 0
+- nom: Union des droites pour la République
+  membres: 17
+  pour: 14
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 10
+  pour: 6
+  contre: 1
+  abstention: 0
+  non_votant: 0
+votes:
+  le-pen:
+    position: pour
+    groupe: Rassemblement National
+  attal:
+    position: pour
+    groupe: Ensemble pour la République
+note: La version adoptée en première lecture prévoit une « présomption d'usage légitime de l'arme ».
+sources:
+- an-scrutin-17-7987-presomption-2026-07-07
+- lcp-2026-07-07-presomption-usage-arme

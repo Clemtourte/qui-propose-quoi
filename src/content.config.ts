@@ -377,7 +377,179 @@ const justice = defineCollection({
   }),
 });
 
+// ---------------------------------------------------------------------------------------------------------------
+// Past votes (« votes passés »). A scrutin is entered once; each candidate's line is derived from the scrutin and
+// from the candidate's dated career (`parcours`), unless the scrutin's `votes` record says otherwise with a reason.
+
+// How the candidate is recorded in the analysis of the scrutin. `absent`: was a member of that assembly at the
+// date but is not listed (the Assemblée's analyses list neither absentees nor, for a censure motion, those who did
+// not vote for it). `non_votant`: listed as « non-votant » (president of the sitting, member of the government...).
+const positionVote = z.enum(['pour', 'contre', 'abstention', 'non_votant', 'absent']);
+
+// The label shown for a candidate on a scrutin. Derived from the dates unless overridden (`etiquette` + `justification`).
+// personnel: own recorded vote; absent: sat but did not vote; gouvernement: member of the government at the date;
+// formation: led a party or group whose group voted (its counts are shown, never presented as the candidate's vote);
+// sans_groupe: led a party that had no group in that assembly; sans_role: no seat, no government post, no lead role.
+export const ETIQUETTES_VOTE = ['personnel', 'absent', 'gouvernement', 'formation', 'sans_groupe', 'sans_role'] as const;
+const etiquetteVote = z.enum(ETIQUETTES_VOTE);
+
+const scrutins = defineCollection({
+  loader: yaml('./content/scrutins'),
+  schema: z
+    .object({
+      assemblee: z.enum(['an', 'senat', 'congres']),
+      // Assemblée and Congrès: legislature number of the Assemblée (15, 16, 17). Sénat: first year of the session (2022 for 2022-2023).
+      legislature: z.number().int(),
+      // Number of the scrutin in its assembly; absent for the Congrès, whose votes are not numbered.
+      numero: z.number().int().optional(),
+      date: fuzzyDate,
+      // Short name of the text, as a reader knows it (« Loi immigration »).
+      titre: z.string(),
+      // Official wording of the scrutin, copied from the analysis page.
+      intitule: z.string(),
+      // What was voted: whole text, one article, a censure motion, a confidence vote (49.1), a government
+      // declaration (50-1), or a motion rejecting the whole text (question préalable, motion de rejet).
+      objet: z.enum(['ensemble', 'article', 'motion_censure', 'confiance', 'declaration', 'motion_rejet']),
+      lecture: z.string().optional(),
+      // noyau: common list of major texts; censure: censure and confidence votes kept by the common rule;
+      // specifique: other votes kept for one candidate under a written rule (European Parliament, Senate...).
+      rang: z.enum(['noyau', 'censure', 'specifique']),
+      // Common key for the votes of the same text in several assemblies or stages (AN, Sénat, censures).
+      texte: z.string(),
+      theme: reference('themes').optional(),
+      initiative: z.enum(['gouvernement', 'parlementaire']).optional(),
+      // Government in office (targeted by a censure motion), by its Prime minister's name.
+      gouvernement: z.string().optional(),
+      deposants: z.string().optional(),
+      // Senate vote paired with an Assemblée vote of the same text (same stage, else the Senate's last public vote on
+      // the whole text or on a motion rejecting it). `null`: the Senate held no public vote on it (say why in `note`).
+      equivalent_senat: z.union([reference('scrutins'), z.null()]).optional(),
+      majorite_requise: z.string(),
+      resultat: z.enum(['adopte', 'rejete']),
+      totaux: z.object({
+        votants: z.number().int().optional(),
+        exprimes: z.number().int().optional(),
+        pour: z.number().int(),
+        contre: z.number().int().optional(),
+        abstention: z.number().int().optional(),
+      }),
+      // Every group as printed in the analysis, with its exact name at the date. `chambre` for the Congrès.
+      groupes: z
+        .array(
+          z.object({
+            nom: z.string(),
+            chambre: z.enum(['an', 'senat']).optional(),
+            membres: z.number().int(),
+            pour: z.number().int().default(0),
+            contre: z.number().int().default(0),
+            abstention: z.number().int().default(0),
+            non_votant: z.number().int().default(0),
+          }),
+        )
+        .min(1),
+      // One record per candidate concerned by this scrutin. Every field is explicit; any of them overrides the
+      // label derived from the dates, and an override (`etiquette`) needs a written `justification`.
+      votes: z
+        .record(
+          z.string(),
+          z
+            .object({
+              position: positionVote.optional(),
+              // Group under which the candidate is listed in the analysis.
+              groupe: z.string().optional(),
+              // Whether the vote was cast by delegation. The analysis pages of both assemblies do not say it.
+              delegation: z.enum(['oui', 'non', 'non_documente']).default('non_documente'),
+              // Role on the text: minister in charge or Prime minister presenting it (government side), or author of
+              // the bill (parliament side). Needs a source in `sources`.
+              porteur: z.enum(['ministre', 'premier_ministre', 'auteur']).optional(),
+              // Override of what the dates say: the lead role held at the date (false: none) and the group of
+              // the candidate's party in this vote (false: the party had none).
+              direction: z.union([z.string(), z.literal(false)]).optional(),
+              groupe_formation: z.union([z.string(), z.literal(false)]).optional(),
+              etiquette: etiquetteVote.optional(),
+              justification: z.string().optional(),
+              sources: z.array(reference('sources')).default([]),
+            })
+            .refine((v) => !v.etiquette || !!v.justification, {
+              message: 'Une étiquette surchargée doit être justifiée (champ justification)',
+              path: ['justification'],
+            })
+            .refine((v) => !v.porteur || v.sources.length > 0, {
+              message: 'Le rôle de porteur du texte doit être sourcé',
+              path: ['sources'],
+            }),
+        )
+        .default({}),
+      // Factual context (content of the text, split of a group...), never a judgement.
+      note: z.string().optional(),
+      sources: sourcesList,
+    })
+    .refine((d) => d.assemblee !== 'an' || d.objet !== 'motion_censure' || !!d.gouvernement, {
+      message: 'Une motion de censure indique le gouvernement visé',
+      path: ['gouvernement'],
+    }),
+});
+
+// Dated career of a candidate since 2017: seats, government posts and lead roles. « Dirigeait » means one of the
+// three `direction` types, each with the exact title held and its dates.
+const periode = {
+  intitule: z.string(),
+  debut: fuzzyDate,
+  // Absent while the role is held.
+  fin: fuzzyDate.optional(),
+  sources: sourcesList,
+};
+
+const parcours = defineCollection({
+  loader: yaml('./content/parcours'),
+  schema: z.object({
+    candidat: reference('candidats'),
+    mandats: z.array(z.object({ assemblee: z.enum(['an', 'senat', 'pe']), ...periode })).default([]),
+    gouvernement: z
+      .array(z.object({ gouvernement: z.string(), premier_ministre: z.boolean().default(false), ...periode }))
+      .default([]),
+    // chef_de_parti: elected head of a party, under its statutory title (président, secrétaire général...);
+    // president_groupe: president of a parliamentary group; fondateur: recognised founder (named as such by the party
+    // or by the press), with the exact wording of the role in `intitule`.
+    direction: z
+      .array(
+        z.object({
+          type: z.enum(['chef_de_parti', 'president_groupe', 'fondateur']),
+          formation: reference('formations'),
+          ...periode,
+        }),
+      )
+      .default([]),
+    // Period covered, written for the top of the « Bilan » section.
+    resume: z.string(),
+  }),
+});
+
+// A party and the parliamentary groups that are its own, by legislature and exact name at the time.
+const formations = defineCollection({
+  loader: yaml('./content/formations'),
+  schema: z.object({
+    nom: z.string(),
+    groupes: z
+      .array(
+        z.object({
+          assemblee: z.enum(['an', 'senat']),
+          legislature: z.number().int(),
+          nom: z.string(),
+          sources: sourcesList,
+        }),
+      )
+      .default([]),
+    // Why the party has no group of its own, when it has none (its members sit elsewhere...).
+    note: z.string().optional(),
+    sources: z.array(reference('sources')).default([]),
+  }),
+});
+
 export const collections = {
+  scrutins,
+  parcours,
+  formations,
   sources,
   candidats,
   themes,

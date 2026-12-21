@@ -1,0 +1,5 @@
+nom: Horizons
+groupes:
+  - { assemblee: an, legislature: 16, nom: Horizons et apparentés, sources: [an-scrutin-16-1243-nucleaire] }
+  - { assemblee: an, legislature: 17, nom: Horizons & Indépendants, sources: [an-scrutin-17-1473-narcotrafic-2025-04-29] }
+sources: [franceinfo-2021-10-09-horizons]

@@ -1,0 +1,82 @@
+assemblee: senat
+legislature: 2025
+numero: 328
+date: '2026-07-07'
+titre: Aide à mourir
+intitule: sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, tendant
+  à opposer la question préalable à la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture)
+objet: motion_rejet
+lecture: nouvelle lecture
+rang: noyau
+texte: aide-a-mourir
+theme: sante
+initiative: parlementaire
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 344
+  exprimes: 333
+  pour: 169
+  contre: 164
+  abstention: 11
+groupes:
+- nom: Les Républicains
+  membres: 131
+  pour: 126
+  contre: 3
+  abstention: 1
+  non_votant: 1
+- nom: Socialiste, Écologiste et Républicain
+  membres: 65
+  pour: 0
+  contre: 63
+  abstention: 1
+  non_votant: 1
+- nom: Union Centriste
+  membres: 59
+  pour: 38
+  contre: 15
+  abstention: 4
+  non_votant: 2
+- nom: Les Indépendants - République et Territoires
+  membres: 20
+  pour: 2
+  contre: 18
+  abstention: 0
+  non_votant: 0
+- nom: Rassemblement des démocrates, progressistes et indépendants
+  membres: 19
+  pour: 3
+  contre: 11
+  abstention: 5
+  non_votant: 0
+- nom: Communiste Républicain Citoyen et Écologiste - Kanaky
+  membres: 18
+  pour: 0
+  contre: 18
+  abstention: 0
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 16
+  pour: 0
+  contre: 16
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste - Solidarité et Territoires
+  membres: 16
+  pour: 0
+  contre: 16
+  abstention: 0
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 4
+  pour: 0
+  contre: 4
+  abstention: 0
+  non_votant: 0
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2025-328-aide-a-mourir

@@ -1,0 +1,81 @@
+assemblee: senat
+legislature: 2022
+numero: 110
+date: '2023-01-24'
+titre: Accélération des procédures pour les nouvelles centrales nucléaires
+intitule: sur l'ensemble du projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations
+  nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes (procédure accélérée)
+objet: ensemble
+rang: noyau
+texte: nucleaire
+theme: ecologie-energie
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 333
+  exprimes: 255
+  pour: 239
+  contre: 16
+  abstention: 78
+groupes:
+- nom: Les Républicains
+  membres: 145
+  pour: 134
+  contre: 0
+  abstention: 1
+  non_votant: 10
+- nom: Socialiste, Écologiste et Républicain
+  membres: 64
+  pour: 0
+  contre: 4
+  abstention: 56
+  non_votant: 4
+- nom: Union Centriste
+  membres: 57
+  pour: 57
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Rassemblement des démocrates, progressistes et indépendants
+  membres: 24
+  pour: 23
+  contre: 0
+  abstention: 1
+  non_votant: 0
+- nom: communiste républicain citoyen et écologiste
+  membres: 15
+  pour: 0
+  contre: 0
+  abstention: 15
+  non_votant: 0
+- nom: Les Indépendants - République et Territoires
+  membres: 14
+  pour: 14
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 14
+  pour: 9
+  contre: 0
+  abstention: 5
+  non_votant: 0
+- nom: Écologiste - Solidarité et Territoires
+  membres: 12
+  pour: 0
+  contre: 11
+  abstention: 0
+  non_votant: 1
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 3
+  pour: 2
+  contre: 1
+  abstention: 0
+  non_votant: 0
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2022-110-nucleaire

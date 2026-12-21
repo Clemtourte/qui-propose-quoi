@@ -1,0 +1,91 @@
+assemblee: an
+legislature: 15
+numero: 3855
+date: '2021-06-29'
+titre: Loi de bioéthique
+intitule: sur l'ensemble du projet de loi relatif à la bioéthique (lecture définitive)
+objet: ensemble
+lecture: lecture définitive
+rang: noyau
+texte: bioethique
+theme: sante
+initiative: gouvernement
+equivalent_senat: senat-2020-136
+majorite_requise: majorité absolue des suffrages exprimés (221)
+resultat: adopte
+totaux:
+  votants: 483
+  exprimes: 441
+  pour: 326
+  contre: 115
+  abstention: 42
+groupes:
+- nom: La République en Marche
+  membres: 271
+  pour: 209
+  contre: 6
+  abstention: 20
+  non_votant: 1
+- nom: Les Républicains
+  membres: 105
+  pour: 5
+  contre: 77
+  abstention: 7
+  non_votant: 0
+- nom: Mouvement Démocrate (MoDem) et Démocrates apparentés
+  membres: 58
+  pour: 32
+  contre: 8
+  abstention: 4
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 30
+  pour: 24
+  contre: 2
+  abstention: 0
+  non_votant: 0
+- nom: Agir ensemble
+  membres: 21
+  pour: 12
+  contre: 2
+  abstention: 2
+  non_votant: 0
+- nom: UDI et Indépendants
+  membres: 19
+  pour: 3
+  contre: 10
+  abstention: 2
+  non_votant: 0
+- nom: Libertés et Territoires
+  membres: 18
+  pour: 7
+  contre: 1
+  abstention: 3
+  non_votant: 0
+- nom: La France insoumise
+  membres: 17
+  pour: 16
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine
+  membres: 16
+  pour: 10
+  contre: 0
+  abstention: 4
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 21
+  pour: 8
+  contre: 9
+  abstention: 0
+  non_votant: 0
+votes:
+  melenchon:
+    position: pour
+    groupe: La France insoumise
+  le-pen:
+    position: contre
+    groupe: Députés non inscrits
+sources:
+- an-scrutin-15-3855-bioethique

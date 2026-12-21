@@ -1,0 +1,70 @@
+assemblee: senat
+legislature: 2016
+numero: 144
+date: '2017-08-04'
+titre: Loi organique pour la confiance dans la vie politique
+intitule: sur l'ensemble du projet de loi organique, adopté par l'Assemblée nationale en nouvelle lecture, pour la confiance
+  dans la vie politique
+objet: ensemble
+lecture: nouvelle lecture
+rang: noyau
+texte: confiance-vie-politique
+theme: transparence-probite
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 333
+  exprimes: 310
+  pour: 306
+  contre: 4
+  abstention: 23
+groupes:
+- nom: Les Républicains
+  membres: 142
+  pour: 140
+  contre: 0
+  abstention: 0
+  non_votant: 2
+- nom: socialiste et républicain
+  membres: 86
+  pour: 86
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Union Centriste
+  membres: 42
+  pour: 39
+  contre: 1
+  abstention: 1
+  non_votant: 1
+- nom: La République En Marche
+  membres: 30
+  pour: 30
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: communiste républicain et citoyen
+  membres: 18
+  pour: 0
+  contre: 0
+  abstention: 18
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 16
+  pour: 9
+  contre: 2
+  abstention: 4
+  non_votant: 1
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 12
+  pour: 2
+  contre: 1
+  abstention: 0
+  non_votant: 9
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2016-144-confiance-vie-politique

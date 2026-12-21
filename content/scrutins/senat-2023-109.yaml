@@ -1,0 +1,82 @@
+assemblee: senat
+legislature: 2023
+numero: 109
+date: '2023-12-19'
+titre: Loi immigration de 2023
+intitule: sur l'ensemble du texte élaboré par la commission mixte paritaire sur le projet de loi pour contrôler l'immigration,
+  améliorer l'intégration
+objet: ensemble
+lecture: texte de la commission mixte paritaire
+rang: noyau
+texte: immigration-2023
+theme: immigration
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 340
+  exprimes: 328
+  pour: 214
+  contre: 114
+  abstention: 12
+groupes:
+- nom: Les Républicains
+  membres: 133
+  pour: 128
+  contre: 0
+  abstention: 1
+  non_votant: 4
+- nom: Socialiste, Écologiste et Républicain
+  membres: 64
+  pour: 0
+  contre: 64
+  abstention: 0
+  non_votant: 0
+- nom: Union Centriste
+  membres: 56
+  pour: 50
+  contre: 0
+  abstention: 5
+  non_votant: 1
+- nom: Rassemblement des démocrates, progressistes et indépendants
+  membres: 22
+  pour: 15
+  contre: 4
+  abstention: 2
+  non_votant: 1
+- nom: Communiste Républicain Citoyen et Écologiste - Kanaky
+  membres: 18
+  pour: 0
+  contre: 18
+  abstention: 0
+  non_votant: 0
+- nom: Les Indépendants - République et Territoires
+  membres: 18
+  pour: 17
+  contre: 0
+  abstention: 0
+  non_votant: 1
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 16
+  pour: 1
+  contre: 11
+  abstention: 4
+  non_votant: 0
+- nom: Écologiste - Solidarité et Territoires
+  membres: 16
+  pour: 0
+  contre: 16
+  abstention: 0
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 5
+  pour: 3
+  contre: 1
+  abstention: 0
+  non_votant: 1
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2023-109-immigration-2023

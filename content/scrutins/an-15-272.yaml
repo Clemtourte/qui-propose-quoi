@@ -1,0 +1,82 @@
+assemblee: an
+legislature: 15
+numero: 272
+date: '2017-11-21'
+titre: Budget de l'État pour 2018
+intitule: sur l'ensemble du projet de loi de finances pour 2018 (première lecture)
+objet: ensemble
+lecture: première lecture
+rang: noyau
+texte: plf-2018
+theme: fiscalite-budget
+initiative: gouvernement
+equivalent_senat: senat-2017-43
+majorite_requise: majorité absolue des suffrages exprimés (266)
+resultat: adopte
+totaux:
+  votants: 558
+  exprimes: 531
+  pour: 356
+  contre: 175
+  abstention: 27
+groupes:
+- nom: La République en Marche
+  membres: 312
+  pour: 298
+  contre: 0
+  abstention: 0
+  non_votant: 1
+- nom: Les Républicains
+  membres: 100
+  pour: 0
+  contre: 98
+  abstention: 1
+  non_votant: 0
+- nom: Mouvement Démocrate et apparentés
+  membres: 47
+  pour: 46
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: 'Les Constructifs : républicains, UDI, indépendants'
+  membres: 35
+  pour: 11
+  contre: 0
+  abstention: 23
+  non_votant: 0
+- nom: Nouvelle Gauche
+  membres: 31
+  pour: 0
+  contre: 31
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise
+  membres: 17
+  pour: 0
+  contre: 17
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine
+  membres: 16
+  pour: 0
+  contre: 15
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 18
+  pour: 1
+  contre: 14
+  abstention: 3
+  non_votant: 0
+votes:
+  attal:
+    position: pour
+    groupe: La République en Marche
+  melenchon:
+    position: contre
+    groupe: La France insoumise
+  le-pen:
+    position: contre
+    groupe: Députés non inscrits
+sources:
+- an-scrutin-15-272-plf-2018

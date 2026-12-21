@@ -1,0 +1,94 @@
+assemblee: an
+legislature: 16
+numero: 1243
+date: '2023-03-21'
+titre: Accélération des procédures pour les nouvelles centrales nucléaires
+intitule: sur l'ensemble du projet de loi relatif à l’accélération des procédures liées à la construction de nouvelles installations
+  nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes (première lecture)
+objet: ensemble
+lecture: première lecture
+rang: noyau
+texte: nucleaire
+theme: ecologie-energie
+initiative: gouvernement
+equivalent_senat: senat-2022-110
+majorite_requise: majorité absolue des suffrages exprimés (267)
+resultat: adopte
+totaux:
+  votants: 540
+  exprimes: 532
+  pour: 402
+  contre: 130
+  abstention: 8
+groupes:
+- nom: Renaissance
+  membres: 170
+  pour: 161
+  contre: 0
+  abstention: 1
+  non_votant: 1
+- nom: Rassemblement National
+  membres: 88
+  pour: 81
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise - Nouvelle Union Populaire écologique et sociale
+  membres: 74
+  pour: 0
+  contre: 70
+  abstention: 0
+  non_votant: 0
+- nom: Les Républicains
+  membres: 61
+  pour: 59
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Démocrate (MoDem et Indépendants)
+  membres: 51
+  pour: 45
+  contre: 1
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés (membre de l’intergroupe NUPES)
+  membres: 31
+  pour: 0
+  contre: 31
+  abstention: 0
+  non_votant: 0
+- nom: Horizons et apparentés
+  membres: 29
+  pour: 29
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste - NUPES
+  membres: 22
+  pour: 0
+  contre: 22
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine - NUPES
+  membres: 22
+  pour: 10
+  contre: 4
+  abstention: 4
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 20
+  pour: 14
+  contre: 1
+  abstention: 3
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 5
+  pour: 3
+  contre: 1
+  abstention: 0
+  non_votant: 0
+votes:
+  le-pen:
+    position: absent
+sources:
+- an-scrutin-16-1243-nucleaire

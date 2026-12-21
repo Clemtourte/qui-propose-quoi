@@ -12,6 +12,8 @@ import NatureTag from '../../components/NatureTag.astro';
 import Legende from '../../components/Legende.astro';
 import Initiales from '../../components/Initiales.astro';
 import GraphiqueEtat from '../../components/GraphiqueEtat.astro';
+import VotesPasses from '../../components/VotesPasses.astro';
+import { getVotes } from '../../lib/votes-data';
 import { getEntry } from 'astro:content';
 import {
   getThemes,
@@ -36,6 +38,7 @@ const t = theme.data;
 const { candidats, parCandidat, etat, avis, verifications, promesses, sources } = await getThemeData(theme);
 // Same count as the home page badge: campaign positions, plus cards documenting earlier statements only.
 const couverture = (await getCouverture([theme], candidats))[theme.id];
+const votes = await getVotes();
 // Key figures from the overview, each linked to the first source of its statement.
 const chiffres = await Promise.all(
   etat.flatMap((e) =>
@@ -148,6 +151,8 @@ const nom = (id: string) => {
       {
         parCandidat.map(({ candidat: c, synthese, mesures, passe }) => {
           const bilan = passe.filter((e) => e.data.rubrique === 'bilan');
+          const vc = votes.get(c.id);
+          const nVotes = vc ? vc.lignes.filter((l) => l.scrutin.data.theme?.id === theme.id).length : 0;
           // Why the card is empty when the candidate has no summary on this theme.
           const abs = synthese ? null : absenceSur(c, theme.id);
           return (
@@ -188,9 +193,18 @@ const nom = (id: string) => {
                   <p class="nd">Aucune mesure détaillée saisie sur ce thème.</p>
                 )}
                 <h3>Bilan sur ce thème</h3>
-                {bilan.length ? bilan.map((e) => (
-                    <Item {...e.data} id={entryAnchor(e.id)} theme={undefined} qui={`${c.data.prenom} ${c.data.nom}`} />
-                  )) : <p class="nd">Aucun bilan saisi sur ce thème.</p>}
+                {nVotes > 0 && (
+                  <>
+                    <p class="votes-intro">
+                      Votes sur les grands textes (méthode et parcours sur <a href={`/candidats/${c.id}/#bilan`}>sa fiche</a>)&nbsp;:
+                    </p>
+                    <VotesPasses votes={vc!} theme={theme.id} />
+                  </>
+                )}
+                {bilan.map((e) => (
+                  <Item {...e.data} id={entryAnchor(e.id)} theme={undefined} qui={`${c.data.prenom} ${c.data.nom}`} />
+                ))}
+                {!bilan.length && !nVotes && <p class="nd">Aucun bilan saisi sur ce thème.</p>}
                 <p class="lien">
                   <a href={`/candidats/${c.id}/`}>
                     Voir le projet d'ensemble de {c.data.prenom} {c.data.nom} →
@@ -381,6 +395,11 @@ const nom = (id: string) => {
     gap: 0.25rem 0.5rem;
     font-size: 0.88rem;
     margin-top: -0.25rem;
+  }
+  .votes-intro {
+    margin: 0.3rem 0 0;
+    font-size: 0.85rem;
+    color: var(--muted);
   }
   .nd {
     background: var(--empty-bg);

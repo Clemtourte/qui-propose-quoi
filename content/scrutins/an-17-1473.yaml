@@ -1,0 +1,103 @@
+assemblee: an
+legislature: 17
+numero: 1473
+date: '2025-04-29'
+titre: Loi contre le narcotrafic
+intitule: sur l'ensemble de la proposition de loi visant à sortir la France du piège du narcotrafic (texte de la commission
+  mixte paritaire)
+objet: ensemble
+lecture: texte de la commission mixte paritaire
+rang: noyau
+texte: narcotrafic
+theme: securite-justice
+initiative: parlementaire
+majorite_requise: majorité absolue des suffrages exprimés (233)
+resultat: adopte
+totaux:
+  votants: 498
+  exprimes: 464
+  pour: 396
+  contre: 68
+  abstention: 34
+groupes:
+- nom: Rassemblement National
+  membres: 123
+  pour: 109
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Ensemble pour la République
+  membres: 94
+  pour: 73
+  contre: 0
+  abstention: 0
+  non_votant: 1
+- nom: La France insoumise - Nouveau Front Populaire
+  membres: 71
+  pour: 0
+  contre: 60
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 66
+  pour: 63
+  contre: 0
+  abstention: 1
+  non_votant: 0
+- nom: Droite Républicaine
+  membres: 48
+  pour: 38
+  contre: 0
+  abstention: 1
+  non_votant: 0
+- nom: Écologiste et Social
+  membres: 38
+  pour: 0
+  contre: 4
+  abstention: 25
+  non_votant: 0
+- nom: Les Démocrates
+  membres: 36
+  pour: 36
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Horizons & Indépendants
+  membres: 33
+  pour: 33
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 23
+  pour: 22
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Gauche Démocrate et Républicaine
+  membres: 17
+  pour: 1
+  contre: 4
+  abstention: 7
+  non_votant: 0
+- nom: UDR
+  membres: 16
+  pour: 13
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 11
+  pour: 8
+  contre: 0
+  abstention: 0
+  non_votant: 0
+votes:
+  le-pen:
+    position: pour
+    groupe: Rassemblement National
+  attal:
+    position: pour
+    groupe: Ensemble pour la République
+sources:
+- an-scrutin-17-1473-narcotrafic-2025-04-29

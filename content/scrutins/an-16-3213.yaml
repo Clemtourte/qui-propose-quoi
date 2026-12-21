@@ -1,0 +1,95 @@
+assemblee: an
+legislature: 16
+numero: 3213
+date: '2023-12-19'
+titre: Loi immigration de 2023
+intitule: sur l'ensemble du projet de loi pour contrôler l'immigration, améliorer l'intégration (texte de la commission mixte
+  paritaire)
+objet: ensemble
+lecture: texte de la commission mixte paritaire
+rang: noyau
+texte: immigration-2023
+theme: immigration
+initiative: gouvernement
+equivalent_senat: senat-2023-109
+majorite_requise: majorité absolue des suffrages exprimés (268)
+resultat: adopte
+totaux:
+  votants: 573
+  exprimes: 535
+  pour: 349
+  contre: 186
+  abstention: 38
+groupes:
+- nom: Renaissance
+  membres: 170
+  pour: 131
+  contre: 20
+  abstention: 17
+  non_votant: 0
+- nom: Rassemblement National
+  membres: 88
+  pour: 88
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise - Nouvelle Union Populaire écologique et sociale
+  membres: 75
+  pour: 0
+  contre: 75
+  abstention: 0
+  non_votant: 0
+- nom: Les Républicains
+  membres: 62
+  pour: 62
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Démocrate (MoDem et Indépendants)
+  membres: 51
+  pour: 30
+  contre: 5
+  abstention: 15
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 31
+  pour: 0
+  contre: 31
+  abstention: 0
+  non_votant: 0
+- nom: Horizons et apparentés
+  membres: 30
+  pour: 28
+  contre: 2
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste - NUPES
+  membres: 23
+  pour: 0
+  contre: 23
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine - NUPES
+  membres: 22
+  pour: 0
+  contre: 21
+  abstention: 0
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 21
+  pour: 8
+  contre: 8
+  abstention: 5
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 4
+  pour: 2
+  contre: 1
+  abstention: 1
+  non_votant: 0
+votes:
+  le-pen:
+    position: pour
+    groupe: Rassemblement National
+sources:
+- an-scrutin-16-3213-immigration-2023

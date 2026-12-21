@@ -1,0 +1,69 @@
+assemblee: senat
+legislature: 2016
+numero: 141
+date: '2017-07-27'
+titre: Habilitation à réformer le code du travail par ordonnances
+intitule: sur l'ensemble du projet de loi, adopté par l'Assemblée nationale après engagement de la procédure accélérée, d'habilitation
+  à prendre par ordonnances les mesures pour le renforcement du dialogue social
+objet: ensemble
+rang: noyau
+texte: ordonnances-travail-2017
+theme: social
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 338
+  exprimes: 292
+  pour: 186
+  contre: 106
+  abstention: 46
+groupes:
+- nom: Les Républicains
+  membres: 142
+  pour: 140
+  contre: 0
+  abstention: 1
+  non_votant: 1
+- nom: socialiste et républicain
+  membres: 86
+  pour: 0
+  contre: 84
+  abstention: 1
+  non_votant: 1
+- nom: Union Centriste
+  membres: 42
+  pour: 42
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: La République En Marche
+  membres: 30
+  pour: 0
+  contre: 0
+  abstention: 30
+  non_votant: 0
+- nom: communiste républicain et citoyen
+  membres: 18
+  pour: 0
+  contre: 18
+  abstention: 0
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 16
+  pour: 1
+  contre: 1
+  abstention: 14
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 12
+  pour: 3
+  contre: 3
+  abstention: 0
+  non_votant: 6
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2016-141-ordonnances-travail-2017

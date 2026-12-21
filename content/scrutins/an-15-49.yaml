@@ -1,0 +1,84 @@
+assemblee: an
+legislature: 15
+numero: 49
+date: '2017-07-13'
+titre: Habilitation à réformer le code du travail par ordonnances
+intitule: sur l'ensemble du projet de loi d'habilitation à prendre par ordonnances les mesures pour le renforcement du dialogue
+  social (première lecture)
+objet: ensemble
+lecture: première lecture
+rang: noyau
+texte: ordonnances-travail-2017
+theme: social
+initiative: gouvernement
+equivalent_senat: senat-2016-141
+majorite_requise: majorité absolue des suffrages exprimés (161)
+resultat: adopte
+totaux:
+  votants: 324
+  exprimes: 320
+  pour: 270
+  contre: 50
+  abstention: 4
+groupes:
+- nom: La République en Marche
+  membres: 314
+  pour: 215
+  contre: 0
+  abstention: 0
+  non_votant: 1
+- nom: Les Républicains
+  membres: 100
+  pour: 13
+  contre: 0
+  abstention: 2
+  non_votant: 0
+- nom: Mouvement Démocrate et apparentés
+  membres: 47
+  pour: 32
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: 'Les Constructifs : républicains, UDI, indépendants'
+  membres: 35
+  pour: 10
+  contre: 1
+  abstention: 2
+  non_votant: 0
+- nom: Nouvelle Gauche
+  membres: 31
+  pour: 0
+  contre: 13
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise
+  membres: 17
+  pour: 0
+  contre: 15
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine
+  membres: 16
+  pour: 0
+  contre: 16
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 17
+  pour: 0
+  contre: 4
+  abstention: 0
+  non_votant: 0
+votes:
+  attal:
+    position: pour
+    groupe: La République en Marche
+  melenchon:
+    position: contre
+    groupe: La France insoumise
+  le-pen:
+    position: contre
+    groupe: Députés non inscrits
+note: 'Écart imprimé sur la page officielle entre les groupes et le total (contre : 49 par groupe, 50 au total).'
+sources:
+- an-scrutin-15-49-ordonnances-travail-2017

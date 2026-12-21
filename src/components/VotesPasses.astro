@@ -1,0 +1,214 @@
+---
+// Past votes of one candidate on the common list of major texts: one line per scrutin, labelled by what the
+// candidate was at the date (own vote, minister, head of a party whose group voted, no role).
+import SourceRefs from './SourceRefs.astro';
+import { formatDate, typo } from '../lib/data';
+import { sourcesParcours, versRefs, type LigneAffichee, type VotesCandidat } from '../lib/votes-data';
+import type { Groupe } from '../lib/votes';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  votes: VotesCandidat;
+  // Theme card: only the lines of that theme, without the method and career summary.
+  theme?: string;
+}
+
+const { votes, theme } = Astro.props;
+const lignes = theme ? votes.lignes.filter((l) => l.scrutin.data.theme?.id === theme) : votes.lignes;
+
+const ETIQUETTES: Record<LigneAffichee['etiquette'], string> = {
+  personnel: 'Son vote',
+  absent: 'Pas de vote',
+  gouvernement: 'Au gouvernement',
+  formation: 'Vote du groupe de son parti',
+  sans_groupe: 'Pas de groupe',
+  sans_role: 'Aucun de ces rôles',
+};
+const POSITIONS = { pour: 'pour', contre: 'contre', abstention: 'abstention', non_votant: 'non-votant', absent: 'absent' };
+const ASSEMBLEES = { an: 'Assemblée nationale', senat: 'Sénat', congres: 'Congrès du Parlement' };
+
+const nombre = (n: number, un: string, plusieurs: string) => `${n.toLocaleString('fr-FR')} ${n > 1 ? plusieurs : un}`;
+const decompte = (g: Groupe) =>
+  [
+    nombre(g.pour, 'pour', 'pour'),
+    nombre(g.contre, 'contre', 'contre'),
+    nombre(g.abstention, 'abstention', 'abstentions'),
+    g.non_votant ? nombre(g.non_votant, 'non-votant', 'non-votants') : '',
+  ]
+    .filter(Boolean)
+    .join(', ') + ` (${nombre(g.membres, 'membre', 'membres')})`;
+
+function resultat(s: CollectionEntry<'scrutins'>) {
+  const d = s.data;
+  const t = d.totaux;
+  const parts = [nombre(t.pour, 'pour', 'pour')];
+  if (t.contre !== undefined) parts.push(nombre(t.contre, 'contre', 'contre'));
+  if (t.abstention) parts.push(nombre(t.abstention, 'abstention', 'abstentions'));
+  const objet = d.objet === 'motion_rejet' ? 'Motion' : d.objet === 'declaration' ? 'Déclaration' : d.objet === 'article' ? 'Article' : 'Texte';
+  const issue = d.resultat === 'adopte' ? (objet === 'Motion' || objet === 'Déclaration' ? 'adoptée' : 'adopté') : objet === 'Motion' || objet === 'Déclaration' ? 'rejetée' : 'rejeté';
+  return `${ASSEMBLEES[d.assemblee]}, ${formatDate(d.date)} : ${objet.toLowerCase()} ${issue}, ${parts.join(', ')}.`;
+}
+
+function phrase(l: LigneAffichee): string {
+  switch (l.etiquette) {
+    case 'personnel': {
+      const v = l.vote!;
+      const s = l.voteScrutin!;
+      const quoi = s.data.objet === 'motion_rejet' ? ' la motion qui rejette le texte' : '';
+      const verbe = v.position === 'abstention' ? `s’abstient${quoi ? ' sur' + quoi : ''}` : `vote ${POSITIONS[v.position]}${quoi}`;
+      const ou = s.id !== l.scrutin.id ? `Au Sénat, le ${formatDate(s.data.date)}, sur le même texte : ${verbe}` : verbe[0].toUpperCase() + verbe.slice(1);
+      const auteur = l.porteur === 'auteur' ? ' Auteur de la proposition de loi.' : '';
+      return `${ou}.${auteur}`;
+    }
+    case 'absent':
+      return l.vote?.position === 'non_votant'
+        ? 'Noté « non-votant » dans l’analyse officielle.'
+        : 'Siégeait à cette date, mais ne figure pas parmi les votants de l’analyse officielle.';
+    case 'gouvernement': {
+      const p = l.poste;
+      const role = p ? `${p.intitule} (gouvernement ${p.gouvernement})` : 'Membre du gouvernement';
+      const porteur =
+        l.porteur === 'premier_ministre' ? ' Présente ce texte comme Premier ministre.' : l.porteur === 'ministre' ? ' Porte ce texte au nom du gouvernement.' : '';
+      return `${role} : un membre du gouvernement ne vote pas au Parlement.${porteur}`;
+    }
+    case 'formation':
+      return `Sans mandat dans cette assemblée à cette date. ${l.direction!.intitule}. Vote du groupe ${l.groupe!.nom}${
+        l.scrutin.data.assemblee === 'congres' ? ' (députés)' : ''
+      } : ${decompte(l.groupe!)}. Ce n’est pas son vote personnel.`;
+    case 'sans_groupe':
+      return `Sans mandat parlementaire à cette date. ${l.direction!.intitule} ; ce parti n’a pas de groupe dans cette assemblée.`;
+    default:
+      return 'Ni parlementaire, ni membre du gouvernement, ni à la tête d’un parti ou d’un groupe à cette date.';
+  }
+}
+
+const parcours = votes.parcours;
+---
+
+{
+  !theme && (
+    <div class="methode">
+      <p>
+        <strong>Votes sur les grands textes depuis 2017.</strong> La même liste de {votes.lignes.length} votes pour les
+        huit candidats. Pour chacun : son vote s’il siégeait (pour un sénateur, son vote au Sénat sur le même texte) ;
+        s’il était ministre, son poste, car un ministre ne vote pas ; s’il dirigeait un parti, le vote du groupe de ce
+        parti, qui n’est pas son vote ; sinon, la mention qu’il n’avait aucun de ces rôles. Les analyses officielles ne
+        disent pas si un vote a été émis par délégation.
+      </p>
+      {
+        parcours && (
+          <>
+            <p>
+              <strong>Son parcours sur la période.</strong> {typo(parcours.data.resume)}
+            </p>
+            <SourceRefs sources={versRefs(sourcesParcours(parcours))} />
+          </>
+        )
+      }
+    </div>
+  )
+}
+
+<ol class="votes">
+  {
+    lignes.map((l) => (
+      <li class:list={['vote', l.etiquette]}>
+        <p class="tete">
+          <time datetime={l.scrutin.data.date}>{formatDate(l.scrutin.data.date)}</time>
+          <span class="titre">{typo(l.scrutin.data.titre)}</span>
+        </p>
+        <p class="ligne">
+          <span class="tag">{ETIQUETTES[l.etiquette]}</span> {typo(phrase(l))}
+          {l.surchargee && <span class="surcharge"> Étiquette fixée au cas par cas : {typo(l.justification ?? '')}</span>}
+        </p>
+        <p class="resultat">{resultat(l.scrutin)}</p>
+        {l.voteScrutin && l.voteScrutin.id !== l.scrutin.id && <p class="resultat">{resultat(l.voteScrutin)}</p>}
+        <details class="detail">
+          <summary>Intitulé officiel et sources</summary>
+          <p>
+            {typo(l.scrutin.data.intitule)}
+            {l.scrutin.data.lecture && !l.scrutin.data.intitule.includes(l.scrutin.data.lecture) && ` (${l.scrutin.data.lecture})`}.
+          </p>
+          {l.voteScrutin && l.voteScrutin.id !== l.scrutin.id && <p>Sénat : {typo(l.voteScrutin.data.intitule)}.</p>}
+          {l.scrutin.data.note && <p>{typo(l.scrutin.data.note)}</p>}
+          <SourceRefs sources={versRefs(l.sources)} />
+        </details>
+      </li>
+    ))
+  }
+</ol>
+
+<style>
+  .methode {
+    margin: 0 0 1rem;
+    padding: 0.7rem 0.9rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    font-size: 0.9rem;
+  }
+  .methode p {
+    margin: 0 0 0.5rem;
+  }
+  .votes {
+    list-style: none;
+    margin: 0 0 1.5rem;
+    padding: 0;
+  }
+  .vote {
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .tete {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 0.75rem;
+    margin: 0;
+    align-items: baseline;
+  }
+  time {
+    font-size: 0.8rem;
+    color: var(--muted);
+    min-width: 7.5rem;
+  }
+  .titre {
+    font-weight: 600;
+  }
+  .ligne {
+    margin: 0.3rem 0 0;
+  }
+  .tag {
+    display: inline-block;
+    margin-right: 0.3rem;
+    padding: 0 0.45rem;
+    border-radius: 0.6rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    background: var(--fait-bg);
+    color: var(--fait);
+  }
+  /* Only the candidate's own vote is set apart; every other label shares one neutral style. */
+  .personnel .tag {
+    background: var(--accent-bg);
+    color: var(--accent-strong);
+  }
+  .resultat {
+    margin: 0.2rem 0 0;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .surcharge {
+    font-style: italic;
+  }
+  .detail {
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+  }
+  .detail summary {
+    cursor: pointer;
+    color: var(--muted);
+  }
+  .detail p {
+    margin: 0.3rem 0;
+  }
+</style>

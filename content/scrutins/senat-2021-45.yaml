@@ -1,0 +1,82 @@
+assemblee: senat
+legislature: 2021
+numero: 45
+date: '2021-11-18'
+titre: Loi pour la confiance dans l'institution judiciaire
+intitule: sur l'ensemble du texte élaboré par la commission mixte paritaire sur le projet de loi pour la confiance dans l'institution
+  judiciaire, modifié par les amendements présentés par le Gouvernement
+objet: ensemble
+lecture: texte de la commission mixte paritaire
+rang: noyau
+texte: confiance-justice
+theme: securite-justice
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 342
+  exprimes: 329
+  pour: 235
+  contre: 94
+  abstention: 13
+groupes:
+- nom: Les Républicains
+  membres: 146
+  pour: 143
+  contre: 1
+  abstention: 1
+  non_votant: 1
+- nom: Socialiste, Écologiste et Républicain
+  membres: 65
+  pour: 0
+  contre: 65
+  abstention: 0
+  non_votant: 0
+- nom: Union Centriste
+  membres: 56
+  pour: 55
+  contre: 1
+  abstention: 0
+  non_votant: 0
+- nom: Rassemblement des démocrates, progressistes et indépendants
+  membres: 23
+  pour: 22
+  contre: 0
+  abstention: 0
+  non_votant: 1
+- nom: communiste républicain citoyen et écologiste
+  membres: 15
+  pour: 0
+  contre: 15
+  abstention: 0
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 15
+  pour: 14
+  contre: 0
+  abstention: 0
+  non_votant: 1
+- nom: Les Indépendants - République et Territoires
+  membres: 13
+  pour: 1
+  contre: 0
+  abstention: 12
+  non_votant: 0
+- nom: Écologiste - Solidarité et Territoires
+  membres: 12
+  pour: 0
+  contre: 12
+  abstention: 0
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 3
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 3
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2021-45-confiance-justice

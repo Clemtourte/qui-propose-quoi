@@ -1,0 +1,9 @@
+candidat: le-pen
+mandats:
+  - { assemblee: an, intitule: "Députée (15e législature)", debut: '2017-06-21', fin: '2022-06-21', sources: [an-depute-pa720614-fonctions-archives] }
+  - { assemblee: an, intitule: "Députée (16e législature)", debut: '2022-06-22', fin: '2024-06-09', sources: [an-depute-pa720614-fonctions-archives] }
+  - { assemblee: an, intitule: "Députée (17e législature)", debut: '2024-07-01', sources: [an-depute-pa720614-fonctions] }
+direction:
+  - { type: president_groupe, formation: rn, intitule: "Présidente du groupe Rassemblement National à l'Assemblée nationale", debut: '2022-06-29', fin: '2024-06-09', sources: [an-depute-pa720614-fonctions-archives] }
+  - { type: president_groupe, formation: rn, intitule: "Présidente du groupe Rassemblement National à l'Assemblée nationale", debut: '2024-07-19', fin: '2026-10-27', sources: [an-depute-pa720614-fonctions-archives] }
+resume: "Députée depuis juin 2017, réélue en 2022 et en 2024 : chaque vote affiché est le sien."

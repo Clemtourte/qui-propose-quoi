@@ -1,0 +1,3651 @@
+{
+ "an": {
+  "an-15-119": {
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/119",
+   "titre": "Scrutin public n°119 sur l'ensemble du projet de loi organique pour la confiance dans la vie politique (lecture définitive).",
+   "seance": "Unique séance du mercredi 9 août 2017",
+   "totaux": {
+    "Nombre de votants": 548,
+    "Nombre de suffrages exprimés": 486,
+    "Majorité des membres composants composant l'Assemblée nationale": 289,
+    "Pour l'adoption": 412,
+    "Contre": 74,
+    "Abstention": 62
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "La République en Marche",
+     "membres": 314,
+     "pour": 308,
+     "abstention": 1,
+     "non_votant": 1
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 100,
+     "pour": 2,
+     "contre": 73,
+     "abstention": 20
+    },
+    {
+     "nom": "Mouvement Démocrate et apparentés",
+     "membres": 47,
+     "pour": 46
+    },
+    {
+     "nom": "Les Constructifs : républicains, UDI, indépendants",
+     "membres": 35,
+     "pour": 23,
+     "contre": 1,
+     "abstention": 5
+    },
+    {
+     "nom": "Nouvelle Gauche",
+     "membres": 31,
+     "pour": 30,
+     "abstention": 1
+    },
+    {
+     "nom": "La France insoumise",
+     "membres": 17,
+     "abstention": 17
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "membres": 16,
+     "abstention": 10
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 17,
+     "pour": 3,
+     "abstention": 8
+    }
+   ],
+   "candidats": {
+    "Gabriel Attal": {
+     "position": "pour",
+     "groupe": "La République en Marche",
+     "ligne": "M. Gabriel Attal"
+    },
+    "Jean-Luc Mélenchon": {
+     "position": "abstention",
+     "groupe": "La France insoumise",
+     "ligne": "M. Jean-Luc Mélenchon"
+    },
+    "Marine Le Pen": {
+     "position": "abstention",
+     "groupe": "Députés non inscrits",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2017-08-09",
+   "texte": "confiance-vie-politique"
+  },
+  "an-15-49": {
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/49",
+   "titre": "Scrutin public n°49 sur l'ensemble du projet de loi d'habilitation à prendre par ordonnances les mesures pour le renforcement du dialogue social (première lecture).",
+   "seance": "Deuxième séance du jeudi 13 juillet 2017",
+   "totaux": {
+    "Nombre de votants": 324,
+    "Nombre de suffrages exprimés": 320,
+    "Majorité absolue des suffrages exprimés": 161,
+    "Pour l'adoption": 270,
+    "Contre": 50,
+    "Abstention": 4
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "La République en Marche",
+     "membres": 314,
+     "pour": 215,
+     "non_votant": 1
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 100,
+     "pour": 13,
+     "abstention": 2
+    },
+    {
+     "nom": "Mouvement Démocrate et apparentés",
+     "membres": 47,
+     "pour": 32
+    },
+    {
+     "nom": "Les Constructifs : républicains, UDI, indépendants",
+     "membres": 35,
+     "pour": 10,
+     "contre": 1,
+     "abstention": 2
+    },
+    {
+     "nom": "Nouvelle Gauche",
+     "membres": 31,
+     "contre": 13
+    },
+    {
+     "nom": "La France insoumise",
+     "membres": 17,
+     "contre": 15
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "membres": 16,
+     "contre": 16
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 17,
+     "contre": 4
+    }
+   ],
+   "candidats": {
+    "Gabriel Attal": {
+     "position": "pour",
+     "groupe": "La République en Marche",
+     "ligne": "M. Gabriel Attal"
+    },
+    "Jean-Luc Mélenchon": {
+     "position": "contre",
+     "groupe": "La France insoumise",
+     "ligne": "M. Jean-Luc Mélenchon"
+    },
+    "Marine Le Pen": {
+     "position": "contre",
+     "groupe": "Députés non inscrits",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2017-07-13",
+   "texte": "ordonnances-travail-2017"
+  },
+  "an-15-272": {
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/272",
+   "titre": "Scrutin public n°272 sur l'ensemble du projet de loi de finances pour 2018 (première lecture).",
+   "seance": "Première séance du mardi 21 novembre 2017",
+   "totaux": {
+    "Nombre de votants": 558,
+    "Nombre de suffrages exprimés": 531,
+    "Majorité absolue des suffrages exprimés": 266,
+    "Pour l'adoption": 356,
+    "Contre": 175,
+    "Abstention": 27
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "La République en Marche",
+     "membres": 312,
+     "pour": 298,
+     "non_votant": 1
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 100,
+     "contre": 98,
+     "abstention": 1
+    },
+    {
+     "nom": "Mouvement Démocrate et apparentés",
+     "membres": 47,
+     "pour": 46
+    },
+    {
+     "nom": "Les Constructifs : républicains, UDI, indépendants",
+     "membres": 35,
+     "pour": 11,
+     "abstention": 23
+    },
+    {
+     "nom": "Nouvelle Gauche",
+     "membres": 31,
+     "contre": 31
+    },
+    {
+     "nom": "La France insoumise",
+     "membres": 17,
+     "contre": 17
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "membres": 16,
+     "contre": 15
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 18,
+     "pour": 1,
+     "contre": 14,
+     "abstention": 3
+    }
+   ],
+   "candidats": {
+    "Gabriel Attal": {
+     "position": "pour",
+     "groupe": "La République en Marche",
+     "ligne": "M. Gabriel Attal"
+    },
+    "Jean-Luc Mélenchon": {
+     "position": "contre",
+     "groupe": "La France insoumise",
+     "ligne": "M. Jean-Luc Mélenchon"
+    },
+    "Marine Le Pen": {
+     "position": "contre",
+     "groupe": "Députés non inscrits",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2017-11-21",
+   "texte": "plf-2018"
+  },
+  "an-15-928": {
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/928",
+   "titre": "Scrutin public n°928 sur l'ensemble du projet de loi portant évolution du logement, de l'aménagement et du numérique (première lecture).",
+   "seance": "Deuxième séance du mardi 12 juin 2018",
+   "totaux": {
+    "Nombre de votants": 555,
+    "Nombre de suffrages exprimés": 511,
+    "Majorité absolue des suffrages exprimés": 256,
+    "Pour l'adoption": 342,
+    "Contre": 169,
+    "Abstention": 44
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "La République en Marche",
+     "membres": 313,
+     "pour": 302,
+     "abstention": 1,
+     "non_votant": 1
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 102,
+     "pour": 1,
+     "contre": 95,
+     "abstention": 5
+    },
+    {
+     "nom": "Mouvement Démocrate et apparentés",
+     "membres": 47,
+     "pour": 38,
+     "contre": 1,
+     "abstention": 4
+    },
+    {
+     "nom": "UDI, Agir et Indépendants",
+     "membres": 32,
+     "pour": 1,
+     "abstention": 30
+    },
+    {
+     "nom": "Nouvelle Gauche",
+     "membres": 30,
+     "contre": 30
+    },
+    {
+     "nom": "La France insoumise",
+     "membres": 17,
+     "contre": 17
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "membres": 16,
+     "contre": 12
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 20,
+     "contre": 14,
+     "abstention": 4
+    }
+   ],
+   "candidats": {
+    "Gabriel Attal": {
+     "position": "pour",
+     "groupe": "La République en Marche",
+     "ligne": "M. Gabriel Attal"
+    },
+    "Jean-Luc Mélenchon": {
+     "position": "contre",
+     "groupe": "La France insoumise",
+     "ligne": "M. Jean-Luc Mélenchon"
+    },
+    "Marine Le Pen": {
+     "position": "contre",
+     "groupe": "Députés non inscrits",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2018-06-12",
+   "texte": "elan"
+  },
+  "an-15-1709": {
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/1709",
+   "titre": "Scrutin public n°1709 sur l'ensemble du projet de loi pour une école de la confiance (première lecture).",
+   "seance": "Deuxième séance du mardi 19 février 2019",
+   "totaux": {
+    "Nombre de votants": 555,
+    "Nombre de suffrages exprimés": 524,
+    "Majorité absolue des suffrages exprimés": 263,
+    "Pour l'adoption": 353,
+    "Contre": 171,
+    "Abstention": 31
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "La République en Marche",
+     "membres": 306,
+     "pour": 289,
+     "abstention": 1,
+     "non_votant": 1
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 104,
+     "pour": 1,
+     "contre": 96,
+     "abstention": 6
+    },
+    {
+     "nom": "Mouvement Démocrate et apparentés",
+     "membres": 46,
+     "pour": 44
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 29,
+     "contre": 29
+    },
+    {
+     "nom": "UDI, Agir et Indépendants",
+     "membres": 29,
+     "pour": 16,
+     "contre": 1,
+     "abstention": 12
+    },
+    {
+     "nom": "La France insoumise",
+     "membres": 17,
+     "contre": 17
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "membres": 16,
+     "contre": 14,
+     "abstention": 2
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "membres": 16,
+     "pour": 2,
+     "contre": 5,
+     "abstention": 9
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 14,
+     "pour": 1,
+     "contre": 9,
+     "abstention": 1
+    }
+   ],
+   "candidats": {
+    "Jean-Luc Mélenchon": {
+     "position": "contre",
+     "groupe": "La France insoumise",
+     "ligne": "M. Jean-Luc Mélenchon"
+    },
+    "Marine Le Pen": {
+     "position": "contre",
+     "groupe": "Députés non inscrits",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2019-02-19",
+   "texte": "ecole-confiance"
+  },
+  "an-15-2736": {
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/2736",
+   "titre": "Scrutin public n°2736 sur l'ensemble du projet de loi d'urgence pour faire face à l'épidémie de covid-19 (texte de la commission mixte paritaire).",
+   "seance": "Unique séance du dimanche 22 mars 2020",
+   "totaux": {
+    "Nombre de votants": 572,
+    "Nombre de suffrages exprimés": 544,
+    "Majorité absolue des suffrages exprimés": 273,
+    "Pour l'adoption": 506,
+    "Contre": 38,
+    "Abstention": 28
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "La République en Marche",
+     "membres": 297,
+     "pour": 296,
+     "non_votant": 1
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 104,
+     "pour": 104
+    },
+    {
+     "nom": "Mouvement Démocrate et apparentés",
+     "membres": 46,
+     "pour": 46
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 30,
+     "contre": 3,
+     "abstention": 27
+    },
+    {
+     "nom": "UDI, Agir et Indépendants",
+     "membres": 27,
+     "pour": 27
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "membres": 20,
+     "pour": 19,
+     "contre": 1
+    },
+    {
+     "nom": "La France insoumise",
+     "membres": 17,
+     "contre": 17
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "membres": 16,
+     "contre": 16
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 20,
+     "pour": 14,
+     "contre": 1,
+     "abstention": 1
+    }
+   ],
+   "candidats": {
+    "Jean-Luc Mélenchon": {
+     "position": "contre",
+     "groupe": "La France insoumise",
+     "ligne": "M. Jean-Luc Mélenchon"
+    },
+    "Marine Le Pen": {
+     "position": "pour",
+     "groupe": "Députés non inscrits",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2020-03-22",
+   "texte": "urgence-covid"
+  },
+  "an-15-3254": {
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3254",
+   "titre": "Scrutin public n°3254 sur l'ensemble de la proposition de loi relative à la sécurité globale (première lecture).",
+   "seance": "Deuxième séance du mardi 24 novembre 2020",
+   "totaux": {
+    "Nombre de votants": 558,
+    "Nombre de suffrages exprimés": 492,
+    "Majorité absolue des suffrages exprimés": 247,
+    "Pour l'adoption": 388,
+    "Contre": 104,
+    "Abstention": 66
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "La République en Marche",
+     "membres": 271,
+     "pour": 220,
+     "contre": 10,
+     "abstention": 30,
+     "non_votant": 1
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 105,
+     "pour": 99,
+     "abstention": 4
+    },
+    {
+     "nom": "Mouvement Démocrate (MoDem) et Démocrates apparentés",
+     "membres": 56,
+     "pour": 33,
+     "contre": 5,
+     "abstention": 18
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 29,
+     "contre": 29
+    },
+    {
+     "nom": "Agir ensemble",
+     "membres": 20,
+     "pour": 18
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "membres": 18,
+     "contre": 14,
+     "abstention": 3
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "membres": 18,
+     "pour": 10,
+     "abstention": 8
+    },
+    {
+     "nom": "La France insoumise",
+     "membres": 17,
+     "contre": 17
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "membres": 16,
+     "contre": 16
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 25,
+     "pour": 8,
+     "contre": 13,
+     "abstention": 3
+    }
+   ],
+   "candidats": {
+    "Jean-Luc Mélenchon": {
+     "position": "contre",
+     "groupe": "La France insoumise",
+     "ligne": "M. Jean-Luc Mélenchon"
+    },
+    "Marine Le Pen": {
+     "position": "pour",
+     "groupe": "Députés non inscrits",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2020-11-24",
+   "texte": "securite-globale"
+  },
+  "an-15-3421": {
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3421",
+   "titre": "Scrutin public n°3421 sur l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).",
+   "seance": "Deuxième séance du mardi 16 février 2021",
+   "totaux": {
+    "Nombre de votants": 563,
+    "Nombre de suffrages exprimés": 498,
+    "Majorité absolue des suffrages exprimés": 250,
+    "Pour l'adoption": 347,
+    "Contre": 151,
+    "Abstention": 65
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "La République en Marche",
+     "membres": 269,
+     "pour": 252,
+     "contre": 1,
+     "abstention": 10,
+     "non_votant": 1
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 105,
+     "contre": 97,
+     "abstention": 5
+    },
+    {
+     "nom": "Mouvement Démocrate (MoDem) et Démocrates apparentés",
+     "membres": 58,
+     "pour": 58
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 29,
+     "contre": 1,
+     "abstention": 28
+    },
+    {
+     "nom": "Agir ensemble",
+     "membres": 21,
+     "pour": 19,
+     "abstention": 1
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "membres": 19,
+     "pour": 14,
+     "contre": 2,
+     "abstention": 3
+    },
+    {
+     "nom": "La France insoumise",
+     "membres": 17,
+     "contre": 17
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "membres": 17,
+     "pour": 2,
+     "contre": 12,
+     "abstention": 2
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "membres": 16,
+     "pour": 1,
+     "contre": 7,
+     "abstention": 8
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 24,
+     "pour": 1,
+     "contre": 14,
+     "abstention": 8
+    }
+   ],
+   "candidats": {
+    "Jean-Luc Mélenchon": {
+     "position": "contre",
+     "groupe": "La France insoumise",
+     "ligne": "M. Jean-Luc Mélenchon"
+    },
+    "Marine Le Pen": {
+     "position": "abstention",
+     "groupe": "Députés non inscrits",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2021-02-16",
+   "texte": "principes-republique"
+  },
+  "an-15-3738": {
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3738",
+   "titre": "Scrutin public n°3738 sur l'ensemble du projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets (première lecture).",
+   "seance": "Deuxième séance du mardi 4 mai 2021",
+   "totaux": {
+    "Nombre de votants": 554,
+    "Nombre de suffrages exprimés": 409,
+    "Majorité absolue des suffrages exprimés": 205,
+    "Pour l'adoption": 332,
+    "Contre": 77,
+    "Abstention": 145
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "La République en Marche",
+     "membres": 269,
+     "pour": 253,
+     "abstention": 6,
+     "non_votant": 1
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 104,
+     "pour": 1,
+     "contre": 3,
+     "abstention": 99
+    },
+    {
+     "nom": "Mouvement Démocrate (MoDem) et Démocrates apparentés",
+     "membres": 58,
+     "pour": 51,
+     "abstention": 4
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 29,
+     "contre": 29
+    },
+    {
+     "nom": "Agir ensemble",
+     "membres": 21,
+     "pour": 21
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "membres": 18,
+     "pour": 1,
+     "contre": 7,
+     "abstention": 8
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "membres": 18,
+     "pour": 3,
+     "contre": 1,
+     "abstention": 14
+    },
+    {
+     "nom": "La France insoumise",
+     "membres": 17,
+     "contre": 17
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "membres": 16,
+     "contre": 13,
+     "abstention": 2
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 23,
+     "pour": 2,
+     "contre": 7,
+     "abstention": 12
+    }
+   ],
+   "candidats": {
+    "Jean-Luc Mélenchon": {
+     "position": "contre",
+     "groupe": "La France insoumise",
+     "ligne": "M. Jean-Luc Mélenchon"
+    },
+    "Marine Le Pen": {
+     "position": "abstention",
+     "groupe": "Députés non inscrits",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2021-05-04",
+   "texte": "climat-resilience"
+  },
+  "an-15-3778": {
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3778",
+   "titre": "Scrutin public n°3778 sur l'ensemble du projet de loi pour la confiance dans l'institution judiciaire (première lecture).",
+   "seance": "Deuxième séance du mardi 25 mai 2021",
+   "totaux": {
+    "Nombre de votants": 543,
+    "Nombre de suffrages exprimés": 447,
+    "Majorité absolue des suffrages exprimés": 224,
+    "Pour l'adoption": 342,
+    "Contre": 105,
+    "Abstention": 96
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "La République en Marche",
+     "membres": 268,
+     "pour": 250,
+     "non_votant": 1
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 104,
+     "pour": 4,
+     "contre": 37,
+     "abstention": 59
+    },
+    {
+     "nom": "Mouvement Démocrate (MoDem) et Démocrates apparentés",
+     "membres": 58,
+     "pour": 58
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 29,
+     "contre": 24,
+     "abstention": 4
+    },
+    {
+     "nom": "Agir ensemble",
+     "membres": 21,
+     "pour": 21
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "membres": 18,
+     "pour": 3,
+     "contre": 2,
+     "abstention": 12
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "membres": 18,
+     "pour": 3,
+     "contre": 2,
+     "abstention": 13
+    },
+    {
+     "nom": "La France insoumise",
+     "membres": 17,
+     "contre": 17
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "membres": 16,
+     "contre": 12
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 23,
+     "pour": 2,
+     "contre": 11,
+     "abstention": 8
+    }
+   ],
+   "candidats": {
+    "Jean-Luc Mélenchon": {
+     "position": "contre",
+     "groupe": "La France insoumise",
+     "ligne": "M. Jean-Luc Mélenchon"
+    },
+    "Marine Le Pen": {
+     "position": "contre",
+     "groupe": "Députés non inscrits",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2021-05-25",
+   "texte": "confiance-justice"
+  },
+  "an-15-3855": {
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3855",
+   "titre": "Scrutin public n°3855 sur l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).",
+   "seance": "Première séance du mardi 29 juin 2021",
+   "totaux": {
+    "Nombre de votants": 483,
+    "Nombre de suffrages exprimés": 441,
+    "Majorité absolue des suffrages exprimés": 221,
+    "Pour l'adoption": 326,
+    "Contre": 115,
+    "Abstention": 42
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "La République en Marche",
+     "membres": 271,
+     "pour": 209,
+     "contre": 6,
+     "abstention": 20,
+     "non_votant": 1
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 105,
+     "pour": 5,
+     "contre": 77,
+     "abstention": 7
+    },
+    {
+     "nom": "Mouvement Démocrate (MoDem) et Démocrates apparentés",
+     "membres": 58,
+     "pour": 32,
+     "contre": 8,
+     "abstention": 4
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 30,
+     "pour": 24,
+     "contre": 2
+    },
+    {
+     "nom": "Agir ensemble",
+     "membres": 21,
+     "pour": 12,
+     "contre": 2,
+     "abstention": 2
+    },
+    {
+     "nom": "UDI et Indépendants",
+     "membres": 19,
+     "pour": 3,
+     "contre": 10,
+     "abstention": 2
+    },
+    {
+     "nom": "Libertés et Territoires",
+     "membres": 18,
+     "pour": 7,
+     "contre": 1,
+     "abstention": 3
+    },
+    {
+     "nom": "La France insoumise",
+     "membres": 17,
+     "pour": 16
+    },
+    {
+     "nom": "Gauche démocrate et républicaine",
+     "membres": 16,
+     "pour": 10,
+     "abstention": 4
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 21,
+     "pour": 8,
+     "contre": 9
+    }
+   ],
+   "candidats": {
+    "Jean-Luc Mélenchon": {
+     "position": "pour",
+     "groupe": "La France insoumise",
+     "ligne": "M. Jean-Luc Mélenchon"
+    },
+    "Marine Le Pen": {
+     "position": "contre",
+     "groupe": "Députés non inscrits",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2021-06-29",
+   "texte": "bioethique"
+  },
+  "an-16-1243": {
+   "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1243",
+   "titre": "Scrutin public n°1243 sur l'ensemble du projet de loi relatif à l’accélération des procédures liées à la construction de nouvelles installations nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes (première lecture).",
+   "seance": "Première séance du mardi 21 mars 2023",
+   "totaux": {
+    "Nombre de votants": 540,
+    "Nombre de suffrages exprimés": 532,
+    "Majorité absolue des suffrages exprimés": 267,
+    "Pour l'adoption": 402,
+    "Contre": 130,
+    "Abstention": 8
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "Renaissance",
+     "membres": 170,
+     "pour": 161,
+     "abstention": 1,
+     "non_votant": 1
+    },
+    {
+     "nom": "Rassemblement National",
+     "membres": 88,
+     "pour": 81
+    },
+    {
+     "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+     "membres": 74,
+     "contre": 70
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 61,
+     "pour": 59
+    },
+    {
+     "nom": "Démocrate (MoDem et Indépendants)",
+     "membres": 51,
+     "pour": 45,
+     "contre": 1
+    },
+    {
+     "nom": "Socialistes et apparentés (membre de l’intergroupe NUPES)",
+     "membres": 31,
+     "contre": 31
+    },
+    {
+     "nom": "Horizons et apparentés",
+     "membres": 29,
+     "pour": 29
+    },
+    {
+     "nom": "Écologiste - NUPES",
+     "membres": 22,
+     "contre": 22
+    },
+    {
+     "nom": "Gauche démocrate et républicaine - NUPES",
+     "membres": 22,
+     "pour": 10,
+     "contre": 4,
+     "abstention": 4
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "membres": 20,
+     "pour": 14,
+     "contre": 1,
+     "abstention": 3
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 5,
+     "pour": 3,
+     "contre": 1
+    }
+   ],
+   "candidats": {},
+   "date": "2023-03-21",
+   "texte": "nucleaire"
+  },
+  "an-16-1778": {
+   "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1778",
+   "titre": "Scrutin public n°1778 sur l’ensemble du projet de loi relatif à la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (première lecture).",
+   "seance": "Première séance du mercredi 7 juin 2023",
+   "totaux": {
+    "Nombre de votants": 548,
+    "Nombre de suffrages exprimés": 495,
+    "Majorité absolue des suffrages exprimés": 248,
+    "Pour l'adoption": 408,
+    "Contre": 87,
+    "Abstention": 53
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "Renaissance",
+     "membres": 171,
+     "pour": 162,
+     "non_votant": 1
+    },
+    {
+     "nom": "Rassemblement National",
+     "membres": 88,
+     "pour": 87
+    },
+    {
+     "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+     "membres": 75,
+     "contre": 70
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 62,
+     "pour": 61
+    },
+    {
+     "nom": "Démocrate (MoDem et Indépendants)",
+     "membres": 51,
+     "pour": 49
+    },
+    {
+     "nom": "Socialistes et apparentés (membre de l’intergroupe NUPES)",
+     "membres": 31,
+     "abstention": 31
+    },
+    {
+     "nom": "Horizons et apparentés",
+     "membres": 29,
+     "pour": 29
+    },
+    {
+     "nom": "Écologiste - NUPES",
+     "membres": 23,
+     "contre": 1,
+     "abstention": 20
+    },
+    {
+     "nom": "Gauche démocrate et républicaine - NUPES",
+     "membres": 22,
+     "contre": 16,
+     "abstention": 1
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "membres": 21,
+     "pour": 16,
+     "abstention": 1
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 4,
+     "pour": 4
+    }
+   ],
+   "candidats": {
+    "Marine Le Pen": {
+     "position": "pour",
+     "groupe": "Rassemblement National",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2023-06-07",
+   "texte": "lpm-2024-2030"
+  },
+  "an-16-2717": {
+   "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/2717",
+   "titre": "Scrutin public n°2717 sur l'ensemble du projet de loi pour le plein emploi (première lecture).",
+   "seance": "Première séance du mardi 10 octobre 2023",
+   "totaux": {
+    "Nombre de votants": 568,
+    "Nombre de suffrages exprimés": 561,
+    "Majorité absolue des suffrages exprimés": 281,
+    "Pour l'adoption": 310,
+    "Contre": 251,
+    "Abstention": 7
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "Renaissance",
+     "membres": 170,
+     "pour": 169,
+     "non_votant": 1
+    },
+    {
+     "nom": "Rassemblement National",
+     "membres": 88,
+     "contre": 88
+    },
+    {
+     "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+     "membres": 75,
+     "contre": 75
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 62,
+     "pour": 61
+    },
+    {
+     "nom": "Démocrate (MoDem et Indépendants)",
+     "membres": 51,
+     "pour": 49
+    },
+    {
+     "nom": "Socialistes et apparentés (membre de l’intergroupe NUPES)",
+     "membres": 31,
+     "contre": 29
+    },
+    {
+     "nom": "Horizons et apparentés",
+     "membres": 30,
+     "pour": 29
+    },
+    {
+     "nom": "Écologiste - NUPES",
+     "membres": 23,
+     "contre": 23
+    },
+    {
+     "nom": "Gauche démocrate et républicaine - NUPES",
+     "membres": 22,
+     "contre": 21
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "membres": 21,
+     "pour": 1,
+     "contre": 13,
+     "abstention": 6
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 4,
+     "pour": 1,
+     "contre": 2,
+     "abstention": 1
+    }
+   ],
+   "candidats": {
+    "Marine Le Pen": {
+     "position": "contre",
+     "groupe": "Rassemblement National",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2023-10-10",
+   "texte": "plein-emploi"
+  },
+  "an-16-3213": {
+   "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3213",
+   "titre": "Scrutin public n°3213 sur l'ensemble du projet de loi pour contrôler l'immigration, améliorer l'intégration (texte de la commission mixte paritaire).",
+   "seance": "Deuxième séance du mardi 19 décembre 2023",
+   "totaux": {
+    "Nombre de votants": 573,
+    "Nombre de suffrages exprimés": 535,
+    "Majorité absolue des suffrages exprimés": 268,
+    "Pour l'adoption": 349,
+    "Contre": 186,
+    "Abstention": 38
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "Renaissance",
+     "membres": 170,
+     "pour": 131,
+     "contre": 20,
+     "abstention": 17
+    },
+    {
+     "nom": "Rassemblement National",
+     "membres": 88,
+     "pour": 88
+    },
+    {
+     "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+     "membres": 75,
+     "contre": 75
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 62,
+     "pour": 62
+    },
+    {
+     "nom": "Démocrate (MoDem et Indépendants)",
+     "membres": 51,
+     "pour": 30,
+     "contre": 5,
+     "abstention": 15
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 31,
+     "contre": 31
+    },
+    {
+     "nom": "Horizons et apparentés",
+     "membres": 30,
+     "pour": 28,
+     "contre": 2
+    },
+    {
+     "nom": "Écologiste - NUPES",
+     "membres": 23,
+     "contre": 23
+    },
+    {
+     "nom": "Gauche démocrate et républicaine - NUPES",
+     "membres": 22,
+     "contre": 21
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "membres": 21,
+     "pour": 8,
+     "contre": 8,
+     "abstention": 5
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 4,
+     "pour": 2,
+     "contre": 1,
+     "abstention": 1
+    }
+   ],
+   "candidats": {
+    "Marine Le Pen": {
+     "position": "pour",
+     "groupe": "Rassemblement National",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2023-12-19",
+   "texte": "immigration-2023"
+  },
+  "an-16-3461": {
+   "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3461",
+   "titre": "Scrutin public n°3461 sur la déclaration du Gouvernement relative au débat sur l'accord de sécurité franco-ukrainien et la situation en Ukraine (application de l'article 50-1 de la Constitution).",
+   "seance": "Deuxième séance du mardi 12 mars 2024",
+   "totaux": {
+    "Nombre de votants": 572,
+    "Nombre de suffrages exprimés": 471,
+    "Majorité absolue des suffrages exprimés": 236,
+    "Pour l'adoption": 372,
+    "Contre": 99,
+    "Abstention": 101
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "Renaissance",
+     "membres": 169,
+     "pour": 169
+    },
+    {
+     "nom": "Rassemblement National",
+     "membres": 88,
+     "abstention": 88
+    },
+    {
+     "nom": "La France insoumise - Nouvelle Union Populaire écologique et sociale",
+     "membres": 75,
+     "contre": 75
+    },
+    {
+     "nom": "Les Républicains",
+     "membres": 62,
+     "pour": 49,
+     "abstention": 11
+    },
+    {
+     "nom": "Démocrate (MoDem et Indépendants)",
+     "membres": 50,
+     "pour": 49,
+     "abstention": 1
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 31,
+     "pour": 31
+    },
+    {
+     "nom": "Horizons et apparentés",
+     "membres": 30,
+     "pour": 30
+    },
+    {
+     "nom": "Écologiste - NUPES",
+     "membres": 22,
+     "pour": 20,
+     "contre": 1
+    },
+    {
+     "nom": "Gauche démocrate et républicaine - NUPES",
+     "membres": 22,
+     "contre": 22
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "membres": 22,
+     "pour": 20
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 6,
+     "pour": 4,
+     "contre": 1,
+     "abstention": 1
+    }
+   ],
+   "candidats": {
+    "Marine Le Pen": {
+     "position": "abstention",
+     "groupe": "Rassemblement National",
+     "ligne": "Mme Marine Le Pen"
+    }
+   },
+   "date": "2024-03-12",
+   "texte": "ukraine-accord-securite"
+  },
+  "an-17-1473": {
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1473",
+   "titre": "Scrutin public n°1473 sur l'ensemble de la proposition de loi visant à sortir la France du piège du narcotrafic (texte de la commission mixte paritaire).",
+   "seance": "Deuxième séance du mardi 29 avril 2025",
+   "totaux": {
+    "Nombre de votants": 498,
+    "Nombre de suffrages exprimés": 464,
+    "Majorité absolue des suffrages exprimés": 233,
+    "Pour l'adoption": 396,
+    "Contre": 68,
+    "Abstention": 34
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "Rassemblement National",
+     "membres": 123,
+     "pour": 109
+    },
+    {
+     "nom": "Ensemble pour la République",
+     "membres": 94,
+     "pour": 73,
+     "non_votant": 1
+    },
+    {
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "membres": 71,
+     "contre": 60
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 66,
+     "pour": 63,
+     "abstention": 1
+    },
+    {
+     "nom": "Droite Républicaine",
+     "membres": 48,
+     "pour": 38,
+     "abstention": 1
+    },
+    {
+     "nom": "Écologiste et Social",
+     "membres": 38,
+     "contre": 4,
+     "abstention": 25
+    },
+    {
+     "nom": "Les Démocrates",
+     "membres": 36,
+     "pour": 36
+    },
+    {
+     "nom": "Horizons & Indépendants",
+     "membres": 33,
+     "pour": 33
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "membres": 23,
+     "pour": 22
+    },
+    {
+     "nom": "Gauche Démocrate et Républicaine",
+     "membres": 17,
+     "pour": 1,
+     "contre": 4,
+     "abstention": 7
+    },
+    {
+     "nom": "UDR",
+     "membres": 16,
+     "pour": 13
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 11,
+     "pour": 8
+    }
+   ],
+   "candidats": {
+    "Marine Le Pen": {
+     "position": "pour",
+     "groupe": "Rassemblement National",
+     "ligne": "Mme Marine Le Pen"
+    },
+    "Gabriel Attal": {
+     "position": "pour",
+     "groupe": "Ensemble pour la République",
+     "ligne": "M. Gabriel Attal"
+    }
+   },
+   "date": "2025-04-29",
+   "texte": "narcotrafic"
+  },
+  "an-17-1624": {
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1624",
+   "titre": "Scrutin public n°1624 sur l'ensemble de la proposition de loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (texte de la commission mixte paritaire).",
+   "seance": "Première séance du mardi 13 mai 2025",
+   "totaux": {
+    "Nombre de votants": 536,
+    "Nombre de suffrages exprimés": 528,
+    "Majorité absolue des suffrages exprimés": 265,
+    "Pour l'adoption": 341,
+    "Contre": 187,
+    "Abstention": 8
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "Rassemblement National",
+     "membres": 123,
+     "pour": 119
+    },
+    {
+     "nom": "Ensemble pour la République",
+     "membres": 94,
+     "pour": 80,
+     "contre": 1,
+     "abstention": 4,
+     "non_votant": 1
+    },
+    {
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "membres": 71,
+     "contre": 67
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 66,
+     "contre": 62
+    },
+    {
+     "nom": "Droite Républicaine",
+     "membres": 48,
+     "pour": 45
+    },
+    {
+     "nom": "Écologiste et Social",
+     "membres": 38,
+     "contre": 36
+    },
+    {
+     "nom": "Les Démocrates",
+     "membres": 36,
+     "pour": 31
+    },
+    {
+     "nom": "Horizons & Indépendants",
+     "membres": 33,
+     "pour": 32
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "membres": 23,
+     "pour": 14,
+     "contre": 6,
+     "abstention": 3
+    },
+    {
+     "nom": "Gauche Démocrate et Républicaine",
+     "membres": 17,
+     "contre": 13
+    },
+    {
+     "nom": "UDR",
+     "membres": 16,
+     "pour": 16
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 11,
+     "pour": 4,
+     "contre": 2,
+     "abstention": 1
+    }
+   ],
+   "candidats": {
+    "Marine Le Pen": {
+     "position": "pour",
+     "groupe": "Rassemblement National",
+     "ligne": "Mme Marine Le Pen"
+    },
+    "Gabriel Attal": {
+     "position": "pour",
+     "groupe": "Ensemble pour la République",
+     "ligne": "M. Gabriel Attal"
+    }
+   },
+   "date": "2025-05-13",
+   "texte": "justice-mineurs"
+  },
+  "an-17-3684": {
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3684",
+   "titre": "Scrutin public n°3684 sur l'article 45 bis (examen prioritaire) du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).",
+   "seance": "Première séance du mercredi 12 novembre 2025",
+   "totaux": {
+    "Nombre de votants": 505,
+    "Nombre de suffrages exprimés": 401,
+    "Majorité absolue des suffrages exprimés": 201,
+    "Pour l'adoption": 255,
+    "Contre": 146,
+    "Abstention": 104
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "Rassemblement National",
+     "membres": 123,
+     "pour": 112
+    },
+    {
+     "nom": "Ensemble pour la République",
+     "membres": 92,
+     "pour": 3,
+     "contre": 5,
+     "abstention": 67,
+     "non_votant": 6
+    },
+    {
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "membres": 71,
+     "contre": 60
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 69,
+     "pour": 67
+    },
+    {
+     "nom": "Droite Républicaine",
+     "membres": 49,
+     "pour": 8,
+     "contre": 25,
+     "abstention": 9,
+     "non_votant": 3
+    },
+    {
+     "nom": "Écologiste et Social",
+     "membres": 38,
+     "pour": 30,
+     "abstention": 4
+    },
+    {
+     "nom": "Les Démocrates",
+     "membres": 36,
+     "pour": 11,
+     "contre": 1,
+     "abstention": 18,
+     "non_votant": 1
+    },
+    {
+     "nom": "Horizons & Indépendants",
+     "membres": 34,
+     "contre": 29,
+     "abstention": 1,
+     "non_votant": 2
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "membres": 22,
+     "pour": 17,
+     "abstention": 3,
+     "non_votant": 1
+    },
+    {
+     "nom": "Gauche Démocrate et Républicaine",
+     "membres": 17,
+     "pour": 1,
+     "contre": 11
+    },
+    {
+     "nom": "Union des droites pour la République",
+     "membres": 16,
+     "contre": 14
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 9,
+     "pour": 6,
+     "contre": 1,
+     "abstention": 2
+    }
+   ],
+   "candidats": {
+    "Marine Le Pen": {
+     "position": "pour",
+     "groupe": "Rassemblement National",
+     "ligne": "Mme Marine Le Pen"
+    },
+    "Gabriel Attal": {
+     "position": "abstention",
+     "groupe": "Ensemble pour la République",
+     "ligne": "M. Gabriel Attal"
+    }
+   },
+   "date": "2025-11-12",
+   "texte": "suspension-retraites"
+  },
+  "an-17-7987": {
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7987",
+   "titre": "Scrutin public n°7987 sur l'ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions (première lecture).",
+   "seance": "Première séance du mardi 7 juillet 2026",
+   "totaux": {
+    "Nombre de votants": 517,
+    "Nombre de suffrages exprimés": 512,
+    "Majorité absolue des suffrages exprimés": 257,
+    "Pour l'adoption": 313,
+    "Contre": 199,
+    "Abstention": 5
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "Rassemblement National",
+     "membres": 122,
+     "pour": 122
+    },
+    {
+     "nom": "Ensemble pour la République",
+     "membres": 91,
+     "pour": 55,
+     "contre": 12,
+     "non_votant": 1
+    },
+    {
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "membres": 71,
+     "contre": 69
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 68,
+     "contre": 62
+    },
+    {
+     "nom": "Droite Républicaine",
+     "membres": 48,
+     "pour": 48
+    },
+    {
+     "nom": "Écologiste et Social",
+     "membres": 38,
+     "contre": 29
+    },
+    {
+     "nom": "Les Démocrates",
+     "membres": 37,
+     "pour": 28,
+     "contre": 1,
+     "abstention": 5
+    },
+    {
+     "nom": "Horizons & Indépendants",
+     "membres": 35,
+     "pour": 31
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "membres": 23,
+     "pour": 9,
+     "contre": 8
+    },
+    {
+     "nom": "Gauche Démocrate et Républicaine",
+     "membres": 17,
+     "contre": 17
+    },
+    {
+     "nom": "Union des droites pour la République",
+     "membres": 17,
+     "pour": 14
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 10,
+     "pour": 6,
+     "contre": 1
+    }
+   ],
+   "candidats": {
+    "Marine Le Pen": {
+     "position": "pour",
+     "groupe": "Rassemblement National",
+     "ligne": "Mme Marine Le Pen"
+    },
+    "Gabriel Attal": {
+     "position": "pour",
+     "groupe": "Ensemble pour la République",
+     "ligne": "M. Gabriel Attal"
+    }
+   },
+   "date": "2026-07-07",
+   "texte": "presomption-legitime-defense"
+  },
+  "an-17-8280": {
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280",
+   "titre": "Scrutin public n°8280 sur l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).",
+   "seance": "Première séance du mercredi 15 juillet 2026",
+   "totaux": {
+    "Nombre de votants": 561,
+    "Nombre de suffrages exprimés": 532,
+    "Majorité absolue des suffrages exprimés": 267,
+    "Pour l'adoption": 291,
+    "Contre": 241,
+    "Abstention": 29
+   },
+   "resultat": "L'Assemblée nationale a adopté",
+   "groupes": [
+    {
+     "nom": "Rassemblement National",
+     "membres": 122,
+     "pour": 12,
+     "contre": 106
+    },
+    {
+     "nom": "Ensemble pour la République",
+     "membres": 91,
+     "pour": 64,
+     "contre": 18,
+     "abstention": 9
+    },
+    {
+     "nom": "La France insoumise - Nouveau Front Populaire",
+     "membres": 71,
+     "pour": 61,
+     "contre": 2,
+     "abstention": 3
+    },
+    {
+     "nom": "Socialistes et apparentés",
+     "membres": 68,
+     "pour": 57,
+     "contre": 4,
+     "abstention": 6
+    },
+    {
+     "nom": "Droite Républicaine",
+     "membres": 48,
+     "pour": 5,
+     "contre": 41,
+     "abstention": 2
+    },
+    {
+     "nom": "Écologiste et Social",
+     "membres": 38,
+     "pour": 33,
+     "contre": 2,
+     "abstention": 1
+    },
+    {
+     "nom": "Les Démocrates",
+     "membres": 37,
+     "pour": 20,
+     "contre": 16
+    },
+    {
+     "nom": "Horizons & Indépendants",
+     "membres": 35,
+     "pour": 16,
+     "contre": 18,
+     "abstention": 1
+    },
+    {
+     "nom": "Libertés, Indépendants, Outre-mer et Territoires",
+     "membres": 23,
+     "pour": 10,
+     "contre": 8,
+     "abstention": 4
+    },
+    {
+     "nom": "Gauche Démocrate et Républicaine",
+     "membres": 17,
+     "pour": 10,
+     "contre": 2,
+     "abstention": 3
+    },
+    {
+     "nom": "Union des droites pour la République",
+     "membres": 17,
+     "contre": 17
+    },
+    {
+     "nom": "Députés non inscrits",
+     "membres": 10,
+     "pour": 3,
+     "contre": 7
+    }
+   ],
+   "candidats": {
+    "Marine Le Pen": {
+     "position": "contre",
+     "groupe": "Rassemblement National",
+     "ligne": "Mme Marine Le Pen"
+    },
+    "Gabriel Attal": {
+     "position": "pour",
+     "groupe": "Ensemble pour la République",
+     "ligne": "M. Gabriel Attal"
+    }
+   },
+   "date": "2026-07-15",
+   "texte": "aide-a-mourir"
+  }
+ },
+ "senat": {
+  "senat-2016-144": {
+   "url": "https://www.senat.fr/scrutin-public/2016/scr2016-144.html",
+   "titre": "sur l'ensemble du projet de loi organique, adopté par l'Assemblée nationale en nouvelle lecture, pour la confiance dans la vie politique",
+   "seance": "Scrutin n°144 - séance du 4 août 2017",
+   "date": "2017-08-04",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 333,
+    "suffrages exprimés": 310,
+    "pour": 306,
+    "contre": 4,
+    "Abstention ": 23,
+    "N'ont pas pris part au vote ": 13,
+    "Analyse par groupes politiques": 13
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 142,
+     "pour": 140,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 2
+    },
+    {
+     "nom": "Groupe socialiste et républicain",
+     "membres": 86,
+     "pour": 86,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 42,
+     "pour": 39,
+     "contre": 1,
+     "abstention": 1,
+     "non_votant": 1
+    },
+    {
+     "nom": "La République En Marche",
+     "membres": 30,
+     "pour": 30,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe communiste républicain et citoyen",
+     "membres": 18,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 18,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 16,
+     "pour": 9,
+     "contre": 2,
+     "abstention": 4,
+     "non_votant": 1
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 12,
+     "pour": 2,
+     "contre": 1,
+     "abstention": 0,
+     "non_votant": 9
+    }
+   ],
+   "session": 2016,
+   "numero": 144,
+   "texte": "confiance-vie-politique",
+   "pour_an": "an-15-119"
+  },
+  "senat-2016-141": {
+   "url": "https://www.senat.fr/scrutin-public/2016/scr2016-141.html",
+   "titre": "sur l'ensemble du projet de loi, adopté par l'Assemblée nationale après engagement de la procédure accélérée, d'habilitation à prendre par ordonnances les mesures pour le renforcement du dialogue social",
+   "seance": "Scrutin n°141 - séance du 27 juillet 2017",
+   "date": "2017-07-27",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 338,
+    "suffrages exprimés": 292,
+    "pour": 186,
+    "contre": 106,
+    "Abstention ": 46,
+    "N'ont pas pris part au vote ": 8,
+    "(": 8
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 142,
+     "pour": 140,
+     "contre": 0,
+     "abstention": 1,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe socialiste et républicain",
+     "membres": 86,
+     "pour": 0,
+     "contre": 84,
+     "abstention": 1,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 42,
+     "pour": 42,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "La République En Marche",
+     "membres": 30,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 30,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe communiste républicain et citoyen",
+     "membres": 18,
+     "pour": 0,
+     "contre": 18,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 16,
+     "pour": 1,
+     "contre": 1,
+     "abstention": 14,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 12,
+     "pour": 3,
+     "contre": 3,
+     "abstention": 0,
+     "non_votant": 6
+    }
+   ],
+   "session": 2016,
+   "numero": 141,
+   "texte": "ordonnances-travail-2017",
+   "pour_an": "an-15-49"
+  },
+  "senat-2017-43": {
+   "url": "https://www.senat.fr/scrutin-public/2017/scr2017-43.html",
+   "titre": "sur l'ensemble du projet de loi de finances pour 2018, adopté par l'Assemblée nationale",
+   "seance": "Scrutin n°43 - séance du 12 décembre 2017",
+   "date": "2017-12-12",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 343,
+    "suffrages exprimés": 303,
+    "pour": 181,
+    "contre": 122,
+    "Abstention ": 40,
+    "N'ont pas pris part au vote ": 2,
+    "Analyse par groupes politiques": 2
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 145,
+     "pour": 144,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe socialiste et républicain",
+     "membres": 78,
+     "pour": 0,
+     "contre": 78,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 49,
+     "pour": 35,
+     "contre": 1,
+     "abstention": 13,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 21,
+     "pour": 0,
+     "contre": 7,
+     "abstention": 14,
+     "non_votant": 0
+    },
+    {
+     "nom": "La République En Marche",
+     "membres": 21,
+     "pour": 0,
+     "contre": 21,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe communiste républicain citoyen et écologiste",
+     "membres": 15,
+     "pour": 0,
+     "contre": 15,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 11,
+     "pour": 1,
+     "contre": 0,
+     "abstention": 10,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 5,
+     "pour": 1,
+     "contre": 0,
+     "abstention": 3,
+     "non_votant": 1
+    }
+   ],
+   "session": 2017,
+   "numero": 43,
+   "texte": "plf-2018",
+   "pour_an": "an-15-272"
+  },
+  "senat-2018-2": {
+   "url": "https://www.senat.fr/scrutin-public/2018/scr2018-2.html",
+   "titre": "sur l'ensemble du projet de loi portant évolution du logement, de l'aménagement et du numérique, dans la rédaction du texte proposé par la commission mixte paritaire, modifié par les amendements du Gouvernement",
+   "seance": "Scrutin n°2 - séance du 16 octobre 2018",
+   "date": "2018-10-16",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 344,
+    "suffrages exprimés": 328,
+    "pour": 201,
+    "contre": 127,
+    "Abstention ": 16,
+    "N'ont pas pris part au vote ": 4,
+    "(": 4
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 146,
+     "pour": 141,
+     "contre": 0,
+     "abstention": 4,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe socialiste et républicain",
+     "membres": 74,
+     "pour": 0,
+     "contre": 74,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 51,
+     "pour": 5,
+     "contre": 34,
+     "abstention": 12,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 23,
+     "pour": 20,
+     "contre": 2,
+     "abstention": 0,
+     "non_votant": 1
+    },
+    {
+     "nom": "La République En Marche",
+     "membres": 22,
+     "pour": 22,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe communiste républicain citoyen et écologiste",
+     "membres": 16,
+     "pour": 0,
+     "contre": 16,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 11,
+     "pour": 11,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 5,
+     "pour": 2,
+     "contre": 1,
+     "abstention": 0,
+     "non_votant": 2
+    }
+   ],
+   "session": 2018,
+   "numero": 2,
+   "texte": "elan",
+   "pour_an": "an-15-928"
+  },
+  "senat-2018-118": {
+   "url": "https://www.senat.fr/scrutin-public/2018/scr2018-118.html",
+   "titre": "sur l'ensemble du projet de loi, adopté par l'Assemblée nationale après engagement de la procédure accélérée, pour une école de la confiance",
+   "seance": "Scrutin n°118 - séance du 21 mai 2019",
+   "date": "2019-05-21",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 346,
+    "suffrages exprimés": 308,
+    "pour": 213,
+    "contre": 95,
+    "Abstention ": 38,
+    "N'ont pas pris part au vote ": 2,
+    "Analyse par groupes politiques": 2
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 144,
+     "pour": 142,
+     "contre": 0,
+     "abstention": 1,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe socialiste et républicain",
+     "membres": 73,
+     "pour": 0,
+     "contre": 73,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 51,
+     "pour": 50,
+     "contre": 0,
+     "abstention": 1,
+     "non_votant": 0
+    },
+    {
+     "nom": "La République En Marche",
+     "membres": 23,
+     "pour": 1,
+     "contre": 0,
+     "abstention": 22,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 22,
+     "pour": 4,
+     "contre": 6,
+     "abstention": 12,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe communiste républicain citoyen et écologiste",
+     "membres": 16,
+     "pour": 0,
+     "contre": 16,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 13,
+     "pour": 13,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 6,
+     "pour": 3,
+     "contre": 0,
+     "abstention": 2,
+     "non_votant": 1
+    }
+   ],
+   "session": 2018,
+   "numero": 118,
+   "texte": "ecole-confiance",
+   "pour_an": "an-15-1709"
+  },
+  "senat-2019-95": {
+   "url": "https://www.senat.fr/scrutin-public/2019/scr2019-95.html",
+   "titre": "sur l'ensemble du projet de loi d'urgence pour faire face à l'épidémie de covid-19 (procédure accélérée)",
+   "seance": "Scrutin n°95 - séance du 19 mars 2020",
+   "date": "2020-03-19",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 344,
+    "suffrages exprimés": 254,
+    "pour": 252,
+    "contre": 2,
+    "Abstention ": 90,
+    "N'ont pas pris part au vote ": 4,
+    "(": 4
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 144,
+     "pour": 138,
+     "contre": 2,
+     "abstention": 2,
+     "non_votant": 2
+    },
+    {
+     "nom": "Groupe socialiste et républicain",
+     "membres": 71,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 71,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 51,
+     "pour": 51,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "La République En Marche",
+     "membres": 23,
+     "pour": 23,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 22,
+     "pour": 21,
+     "contre": 0,
+     "abstention": 1,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe communiste républicain citoyen et écologiste",
+     "membres": 16,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 16,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 14,
+     "pour": 14,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 7,
+     "pour": 5,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 2
+    }
+   ],
+   "session": 2019,
+   "numero": 95,
+   "texte": "urgence-covid",
+   "pour_an": "an-15-2736"
+  },
+  "senat-2020-95": {
+   "url": "https://www.senat.fr/scrutin-public/2020/scr2020-95.html",
+   "titre": "sur l'ensemble de la proposition de loi, adoptée par l'Assemblée nationale après engagement de la procédure accélérée, relative à la sécurité globale",
+   "seance": "Scrutin n°95 - séance du 18 mars 2021",
+   "date": "2021-03-18",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 345,
+    "suffrages exprimés": 336,
+    "pour": 238,
+    "contre": 98,
+    "Abstention ": 9,
+    "N'ont pas pris part au vote ": 3,
+    "Analyse par groupes politiques": 3
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 148,
+     "pour": 146,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 2
+    },
+    {
+     "nom": "Groupe Socialiste, Écologiste et Républicain",
+     "membres": 65,
+     "pour": 0,
+     "contre": 65,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 55,
+     "pour": 53,
+     "contre": 1,
+     "abstention": 1,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+     "membres": 23,
+     "pour": 22,
+     "contre": 0,
+     "abstention": 1,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe communiste républicain citoyen et écologiste",
+     "membres": 15,
+     "pour": 0,
+     "contre": 15,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 15,
+     "pour": 3,
+     "contre": 5,
+     "abstention": 7,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 13,
+     "pour": 13,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Écologiste - Solidarité et Territoires",
+     "membres": 12,
+     "pour": 0,
+     "contre": 12,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 2,
+     "pour": 1,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 1
+    }
+   ],
+   "session": 2020,
+   "numero": 95,
+   "texte": "securite-globale",
+   "pour_an": "an-15-3254"
+  },
+  "senat-2020-112": {
+   "url": "https://www.senat.fr/scrutin-public/2020/scr2020-112.html",
+   "titre": "sur l'ensemble du projet de loi, adopté par l'Assemblée nationale après engagement de la procédure accélérée, confortant le respect des principes de la République et de lutte contre le séparatisme",
+   "seance": "Scrutin n°112 - séance du 12 avril 2021",
+   "date": "2021-04-12",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 344,
+    "suffrages exprimés": 317,
+    "pour": 208,
+    "contre": 109,
+    "Abstention ": 27,
+    "N'ont pas pris part au vote ": 4,
+    "Analyse par groupes politiques": 4
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 148,
+     "pour": 145,
+     "contre": 0,
+     "abstention": 1,
+     "non_votant": 2
+    },
+    {
+     "nom": "Groupe Socialiste, Écologiste et Républicain",
+     "membres": 65,
+     "pour": 0,
+     "contre": 65,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 55,
+     "pour": 46,
+     "contre": 8,
+     "abstention": 1,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+     "membres": 23,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 23,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe communiste républicain citoyen et écologiste",
+     "membres": 15,
+     "pour": 0,
+     "contre": 15,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 15,
+     "pour": 3,
+     "contre": 9,
+     "abstention": 2,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 13,
+     "pour": 13,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Écologiste - Solidarité et Territoires",
+     "membres": 12,
+     "pour": 0,
+     "contre": 12,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 2,
+     "pour": 1,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 1
+    }
+   ],
+   "session": 2020,
+   "numero": 112,
+   "texte": "principes-republique",
+   "pour_an": "an-15-3421"
+  },
+  "senat-2020-148": {
+   "url": "https://www.senat.fr/scrutin-public/2020/scr2020-148.html",
+   "titre": "sur l'ensemble du projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets",
+   "seance": "Scrutin n°148 - séance du 29 juin 2021",
+   "date": "2021-06-29",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 347,
+    "suffrages exprimés": 293,
+    "pour": 193,
+    "contre": 100,
+    "Abstention ": 54,
+    "N'ont pas pris part au vote ": 1,
+    "(": 1
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 148,
+     "pour": 128,
+     "contre": 8,
+     "abstention": 11,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe Socialiste, Écologiste et Républicain",
+     "membres": 65,
+     "pour": 0,
+     "contre": 65,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 55,
+     "pour": 49,
+     "contre": 0,
+     "abstention": 6,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+     "membres": 23,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 23,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe communiste républicain citoyen et écologiste",
+     "membres": 15,
+     "pour": 0,
+     "contre": 15,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 15,
+     "pour": 1,
+     "contre": 0,
+     "abstention": 14,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 13,
+     "pour": 13,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Écologiste - Solidarité et Territoires",
+     "membres": 12,
+     "pour": 0,
+     "contre": 12,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 2,
+     "pour": 2,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    }
+   ],
+   "session": 2020,
+   "numero": 148,
+   "texte": "climat-resilience",
+   "pour_an": "an-15-3738"
+  },
+  "senat-2021-45": {
+   "url": "https://www.senat.fr/scrutin-public/2021/scr2021-45.html",
+   "titre": "sur l'ensemble du texte élaboré par la commission mixte paritaire sur le projet de loi pour la confiance dans l'institution judiciaire, modifié par les amendements présentés par le Gouvernement",
+   "seance": "Scrutin n°45 - séance du 18 novembre 2021",
+   "date": "2021-11-18",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 342,
+    "suffrages exprimés": 329,
+    "pour": 235,
+    "contre": 94,
+    "Abstention ": 13,
+    "N'ont pas pris part au vote ": 6,
+    "Analyse par groupes politiques": 6
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 146,
+     "pour": 143,
+     "contre": 1,
+     "abstention": 1,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe Socialiste, Écologiste et Républicain",
+     "membres": 65,
+     "pour": 0,
+     "contre": 65,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 56,
+     "pour": 55,
+     "contre": 1,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+     "membres": 23,
+     "pour": 22,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe communiste républicain citoyen et écologiste",
+     "membres": 15,
+     "pour": 0,
+     "contre": 15,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 15,
+     "pour": 14,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 13,
+     "pour": 1,
+     "contre": 0,
+     "abstention": 12,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Écologiste - Solidarité et Territoires",
+     "membres": 12,
+     "pour": 0,
+     "contre": 12,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 3,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 3
+    }
+   ],
+   "session": 2021,
+   "numero": 45,
+   "texte": "confiance-justice",
+   "pour_an": "an-15-3778"
+  },
+  "senat-2020-136": {
+   "url": "https://www.senat.fr/scrutin-public/2020/scr2020-136.html",
+   "titre": "sur la motion n° 1, présentée par Mmes Muriel Jourda et Corinne Imbert et M. Olivier Henno au nom de la commission spéciale sur la bioéthique, tendant à opposer la question préalable au projet de loi, adopté par l'Assemblée nationale en nouvelle lecture, relatif à la bioéthique",
+   "seance": "Scrutin n°136 - séance du 24 juin 2021",
+   "date": "2021-06-24",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 343,
+    "suffrages exprimés": 252,
+    "pour": 191,
+    "contre": 61,
+    "Abstention ": 91,
+    "N'ont pas pris part au vote ": 5,
+    "Analyse par groupes politiques": 5
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 148,
+     "pour": 136,
+     "contre": 3,
+     "abstention": 6,
+     "non_votant": 3
+    },
+    {
+     "nom": "Groupe Socialiste, Écologiste et Républicain",
+     "membres": 65,
+     "pour": 1,
+     "contre": 0,
+     "abstention": 64,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 55,
+     "pour": 51,
+     "contre": 2,
+     "abstention": 2,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+     "membres": 23,
+     "pour": 0,
+     "contre": 23,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe communiste républicain citoyen et écologiste",
+     "membres": 15,
+     "pour": 0,
+     "contre": 15,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 15,
+     "pour": 0,
+     "contre": 15,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 13,
+     "pour": 3,
+     "contre": 3,
+     "abstention": 7,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Écologiste - Solidarité et Territoires",
+     "membres": 12,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 12,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 2,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 2
+    }
+   ],
+   "session": 2020,
+   "numero": 136,
+   "texte": "bioethique",
+   "pour_an": "an-15-3855"
+  },
+  "senat-2022-110": {
+   "url": "https://www.senat.fr/scrutin-public/2022/scr2022-110.html",
+   "titre": "sur l'ensemble du projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes (procédure accélérée)",
+   "seance": "Scrutin n°110 - séance du 24 janvier 2023",
+   "date": "2023-01-24",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 333,
+    "suffrages exprimés": 255,
+    "pour": 239,
+    "contre": 16,
+    "Abstention ": 78,
+    "N'ont pas pris part au vote ": 15,
+    "(": 15
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 145,
+     "pour": 134,
+     "contre": 0,
+     "abstention": 1,
+     "non_votant": 10
+    },
+    {
+     "nom": "Groupe Socialiste, Écologiste et Républicain",
+     "membres": 64,
+     "pour": 0,
+     "contre": 4,
+     "abstention": 56,
+     "non_votant": 4
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 57,
+     "pour": 57,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+     "membres": 24,
+     "pour": 23,
+     "contre": 0,
+     "abstention": 1,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe communiste républicain citoyen et écologiste",
+     "membres": 15,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 15,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 14,
+     "pour": 14,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 14,
+     "pour": 9,
+     "contre": 0,
+     "abstention": 5,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Écologiste - Solidarité et Territoires",
+     "membres": 12,
+     "pour": 0,
+     "contre": 11,
+     "abstention": 0,
+     "non_votant": 1
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 3,
+     "pour": 2,
+     "contre": 1,
+     "abstention": 0,
+     "non_votant": 0
+    }
+   ],
+   "session": 2022,
+   "numero": 110,
+   "texte": "nucleaire",
+   "pour_an": "an-16-1243"
+  },
+  "senat-2022-321": {
+   "url": "https://www.senat.fr/scrutin-public/2022/scr2022-321.html",
+   "titre": "sur l'ensemble du projet de loi relatif à la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense",
+   "seance": "Scrutin n°321 - séance du 29 juin 2023",
+   "date": "2023-06-29",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 343,
+    "suffrages exprimés": 331,
+    "pour": 314,
+    "contre": 17,
+    "Abstention ": 12,
+    "N'ont pas pris part au vote ": 5,
+    "Analyse par groupes politiques": 5
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 145,
+     "pour": 143,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 2
+    },
+    {
+     "nom": "Groupe Socialiste, Écologiste et Républicain",
+     "membres": 64,
+     "pour": 63,
+     "contre": 0,
+     "abstention": 1,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 57,
+     "pour": 56,
+     "contre": 0,
+     "abstention": 1,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+     "membres": 24,
+     "pour": 24,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe communiste républicain citoyen et écologiste",
+     "membres": 15,
+     "pour": 0,
+     "contre": 15,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 14,
+     "pour": 14,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 14,
+     "pour": 14,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Écologiste - Solidarité et Territoires",
+     "membres": 12,
+     "pour": 0,
+     "contre": 2,
+     "abstention": 10,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 3,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 3
+    }
+   ],
+   "session": 2022,
+   "numero": 321,
+   "texte": "lpm-2024-2030",
+   "pour_an": "an-16-1778"
+  },
+  "senat-2022-330": {
+   "url": "https://www.senat.fr/scrutin-public/2022/scr2022-330.html",
+   "titre": "sur l'ensemble du projet de loi pour le plein emploi",
+   "seance": "Scrutin n°330 - séance du 11 juillet 2023",
+   "date": "2023-07-11",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 343,
+    "suffrages exprimés": 341,
+    "pour": 250,
+    "contre": 91,
+    "Abstention ": 2,
+    "N'ont pas pris part au vote ": 5,
+    "(": 5
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 145,
+     "pour": 144,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe Socialiste, Écologiste et Républicain",
+     "membres": 64,
+     "pour": 0,
+     "contre": 64,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 57,
+     "pour": 56,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+     "membres": 24,
+     "pour": 24,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe communiste républicain citoyen et écologiste",
+     "membres": 15,
+     "pour": 0,
+     "contre": 15,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 14,
+     "pour": 14,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 14,
+     "pour": 12,
+     "contre": 0,
+     "abstention": 2,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Écologiste - Solidarité et Territoires",
+     "membres": 12,
+     "pour": 0,
+     "contre": 12,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 3,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 3
+    }
+   ],
+   "session": 2022,
+   "numero": 330,
+   "texte": "plein-emploi",
+   "pour_an": "an-16-2717"
+  },
+  "senat-2023-109": {
+   "url": "https://www.senat.fr/scrutin-public/2023/scr2023-109.html",
+   "titre": "sur l'ensemble du texte élaboré par la commission mixte paritaire sur le projet de loi pour contrôler l'immigration, améliorer l'intégration",
+   "seance": "Scrutin n°109 - séance du 19 décembre 2023",
+   "date": "2023-12-19",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 340,
+    "suffrages exprimés": 328,
+    "pour": 214,
+    "contre": 114,
+    "Abstention ": 12,
+    "N'ont pas pris part au vote ": 8,
+    "(": 8
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 133,
+     "pour": 128,
+     "contre": 0,
+     "abstention": 1,
+     "non_votant": 4
+    },
+    {
+     "nom": "Groupe Socialiste, Écologiste et Républicain",
+     "membres": 64,
+     "pour": 0,
+     "contre": 64,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 56,
+     "pour": 50,
+     "contre": 0,
+     "abstention": 5,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+     "membres": 22,
+     "pour": 15,
+     "contre": 4,
+     "abstention": 2,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
+     "membres": 18,
+     "pour": 0,
+     "contre": 18,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 18,
+     "pour": 17,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 16,
+     "pour": 1,
+     "contre": 11,
+     "abstention": 4,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Écologiste - Solidarité et Territoires",
+     "membres": 16,
+     "pour": 0,
+     "contre": 16,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 5,
+     "pour": 3,
+     "contre": 1,
+     "abstention": 0,
+     "non_votant": 1
+    }
+   ],
+   "session": 2023,
+   "numero": 109,
+   "texte": "immigration-2023",
+   "pour_an": "an-16-3213"
+  },
+  "senat-2023-155": {
+   "url": "https://www.senat.fr/scrutin-public/2023/scr2023-155.html",
+   "titre": "sur la déclaration du Gouvernement, en application de l'article 50-1 de la Constitution, relative au débat sur l'accord de sécurité franco-ukrainien et la situation en Ukraine",
+   "seance": "Scrutin n°155 - séance du 13 mars 2024",
+   "date": "2024-03-13",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 326,
+    "suffrages exprimés": 315,
+    "pour": 293,
+    "contre": 22,
+    "Abstention ": 11,
+    "N'ont pas pris part au vote ": 21,
+    "Analyse par groupes politiques": 21
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 132,
+     "pour": 105,
+     "contre": 6,
+     "abstention": 4,
+     "non_votant": 17
+    },
+    {
+     "nom": "Groupe Socialiste, Écologiste et Républicain",
+     "membres": 64,
+     "pour": 64,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 57,
+     "pour": 53,
+     "contre": 0,
+     "abstention": 4,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+     "membres": 22,
+     "pour": 22,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
+     "membres": 18,
+     "pour": 0,
+     "contre": 16,
+     "abstention": 0,
+     "non_votant": 2
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 18,
+     "pour": 17,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 16,
+     "pour": 16,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Écologiste - Solidarité et Territoires",
+     "membres": 16,
+     "pour": 16,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 4,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 3,
+     "non_votant": 1
+    }
+   ],
+   "session": 2023,
+   "numero": 155,
+   "texte": "ukraine-accord-securite",
+   "pour_an": "an-16-3461"
+  },
+  "senat-2026-145": {
+   "url": "https://www.senat.fr/scrutin-public/2026/scr2026-145.html",
+   "titre": "sur l'ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions",
+   "seance": "Scrutin n°145 - séance du 20 novembre 2026",
+   "date": "2026-11-20",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 342,
+    "suffrages exprimés": 315,
+    "pour": 205,
+    "contre": 110,
+    "Abstention ": 27,
+    "N'ont pas pris part au vote ": 6,
+    "(": 6
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 124,
+     "pour": 122,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 2
+    },
+    {
+     "nom": "Groupe Union Centriste et Indépendants",
+     "membres": 63,
+     "pour": 55,
+     "contre": 2,
+     "abstention": 4,
+     "non_votant": 2
+    },
+    {
+     "nom": "Groupe Socialiste, Écologiste et Républicain",
+     "membres": 62,
+     "pour": 0,
+     "contre": 62,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
+     "membres": 18,
+     "pour": 0,
+     "contre": 18,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 18,
+     "pour": 3,
+     "contre": 12,
+     "abstention": 3,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+     "membres": 16,
+     "pour": 0,
+     "contre": 0,
+     "abstention": 16,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Union Nationale pour les Territoires",
+     "membres": 15,
+     "pour": 15,
+     "contre": 0,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Écologiste - Solidarité et Territoires",
+     "membres": 15,
+     "pour": 0,
+     "contre": 15,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 14,
+     "pour": 10,
+     "contre": 0,
+     "abstention": 4,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 3,
+     "pour": 0,
+     "contre": 1,
+     "abstention": 0,
+     "non_votant": 2
+    }
+   ],
+   "session": 2026,
+   "numero": 145,
+   "texte": "presomption-legitime-defense",
+   "pour_an": "an-17-7987"
+  },
+  "senat-2025-328": {
+   "url": "https://www.senat.fr/scrutin-public/2025/scr2025-328.html",
+   "titre": "sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, tendant à opposer la question préalable à la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture)",
+   "seance": "Scrutin n°328 - séance du 7 juillet 2026",
+   "date": "2026-07-07",
+   "resultat": "Le Sénat a adopté",
+   "totaux": {
+    "votants": 344,
+    "suffrages exprimés": 333,
+    "pour": 169,
+    "contre": 164,
+    "Abstention ": 11,
+    "N'ont pas pris part au vote ": 4,
+    "Analyse par groupes politiques": 4
+   },
+   "candidats": {
+    "Retailleau": {
+     "groupe": "Groupe Les Républicains",
+     "position_groupe": "pour",
+     "position": "pour"
+    }
+   },
+   "groupes": [
+    {
+     "nom": "Groupe Les Républicains",
+     "membres": 131,
+     "pour": 126,
+     "contre": 3,
+     "abstention": 1,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe Socialiste, Écologiste et Républicain",
+     "membres": 65,
+     "pour": 0,
+     "contre": 63,
+     "abstention": 1,
+     "non_votant": 1
+    },
+    {
+     "nom": "Groupe Union Centriste",
+     "membres": 59,
+     "pour": 38,
+     "contre": 15,
+     "abstention": 4,
+     "non_votant": 2
+    },
+    {
+     "nom": "Groupe Les Indépendants - République et Territoires",
+     "membres": 20,
+     "pour": 2,
+     "contre": 18,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Rassemblement des démocrates, progressistes et indépendants",
+     "membres": 19,
+     "pour": 3,
+     "contre": 11,
+     "abstention": 5,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Communiste Républicain Citoyen et Écologiste - Kanaky",
+     "membres": 18,
+     "pour": 0,
+     "contre": 18,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe du Rassemblement Démocratique et Social Européen",
+     "membres": 16,
+     "pour": 0,
+     "contre": 16,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Groupe Écologiste - Solidarité et Territoires",
+     "membres": 16,
+     "pour": 0,
+     "contre": 16,
+     "abstention": 0,
+     "non_votant": 0
+    },
+    {
+     "nom": "Sénateurs ne figurant sur la liste d'aucun groupe",
+     "membres": 4,
+     "pour": 0,
+     "contre": 4,
+     "abstention": 0,
+     "non_votant": 0
+    }
+   ],
+   "session": 2025,
+   "numero": 328,
+   "texte": "aide-a-mourir",
+   "pour_an": "an-17-8280"
+  }
+ }
+}

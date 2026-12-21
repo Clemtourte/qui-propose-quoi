@@ -1,0 +1,74 @@
+assemblee: senat
+legislature: 2017
+numero: 43
+date: '2017-12-12'
+titre: Budget de l'État pour 2018
+intitule: sur l'ensemble du projet de loi de finances pour 2018, adopté par l'Assemblée nationale
+objet: ensemble
+rang: noyau
+texte: plf-2018
+theme: fiscalite-budget
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 343
+  exprimes: 303
+  pour: 181
+  contre: 122
+  abstention: 40
+groupes:
+- nom: Les Républicains
+  membres: 145
+  pour: 144
+  contre: 0
+  abstention: 0
+  non_votant: 1
+- nom: socialiste et républicain
+  membres: 78
+  pour: 0
+  contre: 78
+  abstention: 0
+  non_votant: 0
+- nom: Union Centriste
+  membres: 49
+  pour: 35
+  contre: 1
+  abstention: 13
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 21
+  pour: 0
+  contre: 7
+  abstention: 14
+  non_votant: 0
+- nom: La République En Marche
+  membres: 21
+  pour: 0
+  contre: 21
+  abstention: 0
+  non_votant: 0
+- nom: communiste républicain citoyen et écologiste
+  membres: 15
+  pour: 0
+  contre: 15
+  abstention: 0
+  non_votant: 0
+- nom: Les Indépendants - République et Territoires
+  membres: 11
+  pour: 1
+  contre: 0
+  abstention: 10
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 5
+  pour: 1
+  contre: 0
+  abstention: 3
+  non_votant: 1
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2017-43-plf-2018

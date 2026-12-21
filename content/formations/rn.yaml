@@ -1,0 +1,6 @@
+nom: Rassemblement national
+groupes:
+  - { assemblee: an, legislature: 16, nom: Rassemblement National, sources: [an-scrutin-16-1243-nucleaire] }
+  - { assemblee: an, legislature: 16, nom: Rassemblement national, sources: [congres-2024-03-04-ivg-compte-rendu] }
+  - { assemblee: an, legislature: 17, nom: Rassemblement National, sources: [an-scrutin-17-1473-narcotrafic-2025-04-29] }
+note: "Pendant la 15e législature (2017-2022), les députés RN siègent parmi les non-inscrits."

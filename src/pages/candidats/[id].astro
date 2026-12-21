@@ -11,6 +11,8 @@ import JusticeCard from '../../components/JusticeCard.astro';
 import NatureTag from '../../components/NatureTag.astro';
 import Initiales from '../../components/Initiales.astro';
 import Legende from '../../components/Legende.astro';
+import VotesPasses from '../../components/VotesPasses.astro';
+import { getVotes } from '../../lib/votes-data';
 import {
   getCandidats,
   getThemes,
@@ -56,6 +58,8 @@ const mesuresParTheme = themes
 
 // Past record and past promises (promise vs. what was done) are read together.
 const bilan = [...byRubrique('bilan'), ...byRubrique('promesse')].sort((a, b) => b.data.date.localeCompare(a.data.date));
+// Votes on the common list of major texts, derived from the scrutins and the candidate's dated career.
+const votes = (await getVotes()).get(id);
 const participation = byRubrique('participation');
 // Entries filed elsewhere (programme, record) that also concern popular participation.
 const participationAilleurs = entrees
@@ -273,7 +277,9 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
         )
       }
 
-      <Section id="bilan" numero={numero('bilan')} titre="Bilan et promesses passées" count={bilan.length} recherche={r.bilan}>
+      <Section id="bilan" numero={numero('bilan')} titre="Bilan et promesses passées" count={bilan.length + (votes?.lignes.length ?? 0)} recherche={r.bilan}>
+        {votes && <VotesPasses votes={votes} />}
+        {votes && bilan.length > 0 && <h3 class="sous-titre">Autres éléments de bilan</h3>}
         {bilan.map((e) => <Item {...itemProps(e)} />)}
       </Section>
 
@@ -622,5 +628,9 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
   .small {
     font-size: 0.85rem;
     margin-top: 0;
+  }
+  .sous-titre {
+    font-size: 1rem;
+    margin: 1.5rem 0 0.5rem;
   }
 </style>

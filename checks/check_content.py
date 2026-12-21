@@ -37,6 +37,9 @@ COLLECTIONS = (
     "verifications",
     "justice",
     "soutiens",
+    "scrutins",
+    "parcours",
+    "formations",
 )
 
 
@@ -261,10 +264,40 @@ def run_checks(data: dict) -> Report:
             report.error(where, "institution fictive citée pour un candidat réel")
         check_sourced(a, where, data, report, used, all_demo)
 
+    check_votes(data, report, used)
+
     for sid in sorted(set(data["sources"]) - used):
         report.warn(f"sources/{sid}", "source jamais citée")
 
     return report
+
+
+def check_votes(data: dict, report: Report, used: set[str]) -> None:
+    """Scrutins, careers and parties: references and sources (the labels themselves are tested in tests/)."""
+    for sid, s in data["scrutins"].items():
+        where = f"scrutins/{sid}"
+        check_ref("themes", s.get("theme"), where, data, report)
+        check_ref("scrutins", s.get("equivalent_senat"), where, data, report)
+        check_sourced(s, where, data, report, used, False)
+        for cid, v in (s.get("votes") or {}).items():
+            check_ref("candidats", cid, f"{where} (votes.{cid})", data, report)
+            if v.get("sources"):
+                check_sourced(v, f"{where} (votes.{cid})", data, report, used, False)
+    for pid, p in data["parcours"].items():
+        where = f"parcours/{pid}"
+        check_ref("candidats", p.get("candidat"), where, data, report)
+        for champ in ("mandats", "gouvernement", "direction"):
+            for i, periode in enumerate(p.get(champ) or []):
+                check_sourced(periode, f"{where} ({champ}[{i}])", data, report, used, False)
+                if champ == "direction":
+                    check_ref("formations", periode.get("formation"), f"{where} ({champ}[{i}])", data, report)
+    for fid, f in data["formations"].items():
+        where = f"formations/{fid}"
+        for i, g in enumerate(f.get("groupes") or []):
+            check_sourced(g, f"{where} (groupes[{i}])", data, report, used, False)
+        for src in f.get("sources") or []:
+            used.add(src)
+            check_ref("sources", src, where, data, report)
 
 
 def coverage(data: dict) -> list[str]:

@@ -255,3 +255,21 @@ def test_supporter_without_source_is_an_error(tmp_path):
     base = minimal_content(tmp_path)
     write(base, "soutiens/durand.yaml", {"nom": "Durand", "candidat": "dupont", "ralliement": {"sources": []}})
     assert any("soutiens/durand (ralliement)" in e for e in errors_for(base))
+
+
+def test_scrutin_with_unknown_source_or_candidate_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    write(
+        base,
+        "scrutins/an-17-1.yaml",
+        {
+            "assemblee": "an",
+            "titre": "t",
+            "theme": "retraites",
+            "votes": {"inconnu": {"position": "pour"}},
+            "sources": ["absente"],
+        },
+    )
+    errors = errors_for(base)
+    assert any("source inexistante « absente »" in e for e in errors)
+    assert any("candidats inexistant « inconnu »" in e for e in errors)

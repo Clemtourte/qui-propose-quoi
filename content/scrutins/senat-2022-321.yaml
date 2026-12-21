@@ -1,0 +1,81 @@
+assemblee: senat
+legislature: 2022
+numero: 321
+date: '2023-06-29'
+titre: Loi de programmation militaire 2024-2030
+intitule: sur l'ensemble du projet de loi relatif à la programmation militaire pour les années 2024 à 2030 et portant diverses
+  dispositions intéressant la défense
+objet: ensemble
+rang: noyau
+texte: lpm-2024-2030
+theme: europe-defense
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 343
+  exprimes: 331
+  pour: 314
+  contre: 17
+  abstention: 12
+groupes:
+- nom: Les Républicains
+  membres: 145
+  pour: 143
+  contre: 0
+  abstention: 0
+  non_votant: 2
+- nom: Socialiste, Écologiste et Républicain
+  membres: 64
+  pour: 63
+  contre: 0
+  abstention: 1
+  non_votant: 0
+- nom: Union Centriste
+  membres: 57
+  pour: 56
+  contre: 0
+  abstention: 1
+  non_votant: 0
+- nom: Rassemblement des démocrates, progressistes et indépendants
+  membres: 24
+  pour: 24
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: communiste républicain citoyen et écologiste
+  membres: 15
+  pour: 0
+  contre: 15
+  abstention: 0
+  non_votant: 0
+- nom: Les Indépendants - République et Territoires
+  membres: 14
+  pour: 14
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 14
+  pour: 14
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste - Solidarité et Territoires
+  membres: 12
+  pour: 0
+  contre: 2
+  abstention: 10
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 3
+  pour: 0
+  contre: 0
+  abstention: 0
+  non_votant: 3
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2022-321-lpm-2024-2030

@@ -1,0 +1,17 @@
+candidat: attal
+mandats:
+  - { assemblee: an, intitule: "Député (15e législature)", debut: '2017-06-21', fin: '2018-11-16', sources: [an-depute-pa722190-fonctions-archives] }
+  - { assemblee: an, intitule: "Député (16e législature)", debut: '2022-06-22', fin: '2022-07-22', sources: [an-depute-pa722190-fonctions-archives] }
+  - { assemblee: an, intitule: "Député (17e législature)", debut: '2024-07-08', sources: [an-depute-pa722190-fonctions] }
+gouvernement:
+  - { gouvernement: Philippe, intitule: "Secrétaire d'État auprès du ministre de l'Éducation nationale et de la Jeunesse", debut: '2018-10-16', fin: '2020-07-06', sources: [elysee-2018-10-16-remaniement, elysee-2020-07-06-gouvernement-castex] }
+  - { gouvernement: Castex, intitule: "Secrétaire d'État auprès du Premier ministre, porte-parole du Gouvernement", debut: '2020-07-06', fin: '2022-05-20', sources: [elysee-2020-07-06-gouvernement-castex, elysee-2022-05-20-gouvernement-borne] }
+  - { gouvernement: Borne, intitule: "Chargé des Comptes publics, auprès du ministre de l'Économie", debut: '2022-05-20', fin: '2023-07', sources: [elysee-2022-05-20-gouvernement-borne, elysee-2022-07-04-gouvernement-borne-2, elysee-2023-07-21-gouvernement] }
+  - { gouvernement: Borne, intitule: "Ministre de l'Éducation nationale et de la Jeunesse", debut: '2023-07', fin: '2024-01-09', sources: [elysee-2023-07-21-gouvernement, elysee-2024-01-09-attal-premier-ministre] }
+  - { gouvernement: Attal, premier_ministre: true, intitule: Premier ministre, debut: '2024-01-09', fin: '2024-09-21', sources: [elysee-2024-01-09-attal-premier-ministre, elysee-2024-09-21-gouvernement-barnier] }
+direction:
+  - { type: president_groupe, formation: renaissance, intitule: "Président du groupe Ensemble pour la République à l'Assemblée nationale", debut: '2024-07-19', sources: [an-depute-pa722190-fonctions] }
+  - { type: chef_de_parti, formation: renaissance, intitule: Secrétaire général de Renaissance, debut: '2024-12', sources: [franceinfo-2026-10-08-portraits-candidats] }
+resume: >-
+  Député de juin 2017 à novembre 2018, puis membre du gouvernement d'octobre 2018 à septembre 2024 (Premier ministre
+  à partir de janvier 2024) : ministre, il ne vote pas au Parlement. Député à nouveau depuis juillet 2024.

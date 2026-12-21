@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { getVotes, sourcesParcours } from './votes-data';
 
 // Demo content is visible in dev and on preview deployments (PUBLIC_SHOW_DEMO=true),
 // never in the production build.
@@ -280,6 +281,13 @@ export async function getRegistre(): Promise<LigneRegistre[]> {
   }
   for (const j of await getCollection('justice')) if (complet(j.data.candidat.id)) noter(j.data, [j.data.candidat.id]);
   for (const s of await getCollection('soutiens')) if (complet(s.data.candidat.id)) noter(s.data, [s.data.candidat.id]);
+  // Past votes: the career summary on the candidate page, each line on the candidate page and on its theme's card.
+  const ref = (id: string) => ({ collection: 'sources', id });
+  for (const [cid, v] of await getVotes()) {
+    if (!complet(cid)) continue;
+    if (v.parcours) noter(sourcesParcours(v.parcours).map(ref), [cid]);
+    for (const l of v.lignes) noter(l.sources.map(ref), [cid], l.scrutin.data.theme?.id);
+  }
 
   // One line per address: the same article saved twice under two ids is listed once, with both sets of citations.
   const cle = (url: string) => {

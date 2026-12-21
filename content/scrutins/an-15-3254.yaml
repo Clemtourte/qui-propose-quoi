@@ -1,0 +1,91 @@
+assemblee: an
+legislature: 15
+numero: 3254
+date: '2020-11-24'
+titre: Loi « sécurité globale »
+intitule: sur l'ensemble de la proposition de loi relative à la sécurité globale (première lecture)
+objet: ensemble
+lecture: première lecture
+rang: noyau
+texte: securite-globale
+theme: securite-justice
+initiative: parlementaire
+equivalent_senat: senat-2020-95
+majorite_requise: majorité absolue des suffrages exprimés (247)
+resultat: adopte
+totaux:
+  votants: 558
+  exprimes: 492
+  pour: 388
+  contre: 104
+  abstention: 66
+groupes:
+- nom: La République en Marche
+  membres: 271
+  pour: 220
+  contre: 10
+  abstention: 30
+  non_votant: 1
+- nom: Les Républicains
+  membres: 105
+  pour: 99
+  contre: 0
+  abstention: 4
+  non_votant: 0
+- nom: Mouvement Démocrate (MoDem) et Démocrates apparentés
+  membres: 56
+  pour: 33
+  contre: 5
+  abstention: 18
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 29
+  pour: 0
+  contre: 29
+  abstention: 0
+  non_votant: 0
+- nom: Agir ensemble
+  membres: 20
+  pour: 18
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés et Territoires
+  membres: 18
+  pour: 0
+  contre: 14
+  abstention: 3
+  non_votant: 0
+- nom: UDI et Indépendants
+  membres: 18
+  pour: 10
+  contre: 0
+  abstention: 8
+  non_votant: 0
+- nom: La France insoumise
+  membres: 17
+  pour: 0
+  contre: 17
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine
+  membres: 16
+  pour: 0
+  contre: 16
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 25
+  pour: 8
+  contre: 13
+  abstention: 3
+  non_votant: 0
+votes:
+  melenchon:
+    position: contre
+    groupe: La France insoumise
+  le-pen:
+    position: pour
+    groupe: Députés non inscrits
+sources:
+- an-scrutin-15-3254-securite-globale

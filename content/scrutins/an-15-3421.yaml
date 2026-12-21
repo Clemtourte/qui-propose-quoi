@@ -1,0 +1,91 @@
+assemblee: an
+legislature: 15
+numero: 3421
+date: '2021-02-16'
+titre: Loi confortant le respect des principes de la République
+intitule: sur l'ensemble du projet de loi confortant le respect des principes de la République (première lecture)
+objet: ensemble
+lecture: première lecture
+rang: noyau
+texte: principes-republique
+theme: securite-justice
+initiative: gouvernement
+equivalent_senat: senat-2020-112
+majorite_requise: majorité absolue des suffrages exprimés (250)
+resultat: adopte
+totaux:
+  votants: 563
+  exprimes: 498
+  pour: 347
+  contre: 151
+  abstention: 65
+groupes:
+- nom: La République en Marche
+  membres: 269
+  pour: 252
+  contre: 1
+  abstention: 10
+  non_votant: 1
+- nom: Les Républicains
+  membres: 105
+  pour: 0
+  contre: 97
+  abstention: 5
+  non_votant: 0
+- nom: Mouvement Démocrate (MoDem) et Démocrates apparentés
+  membres: 58
+  pour: 58
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 29
+  pour: 0
+  contre: 1
+  abstention: 28
+  non_votant: 0
+- nom: Agir ensemble
+  membres: 21
+  pour: 19
+  contre: 0
+  abstention: 1
+  non_votant: 0
+- nom: UDI et Indépendants
+  membres: 19
+  pour: 14
+  contre: 2
+  abstention: 3
+  non_votant: 0
+- nom: La France insoumise
+  membres: 17
+  pour: 0
+  contre: 17
+  abstention: 0
+  non_votant: 0
+- nom: Libertés et Territoires
+  membres: 17
+  pour: 2
+  contre: 12
+  abstention: 2
+  non_votant: 0
+- nom: Gauche démocrate et républicaine
+  membres: 16
+  pour: 1
+  contre: 7
+  abstention: 8
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 24
+  pour: 1
+  contre: 14
+  abstention: 8
+  non_votant: 0
+votes:
+  melenchon:
+    position: contre
+    groupe: La France insoumise
+  le-pen:
+    position: abstention
+    groupe: Députés non inscrits
+sources:
+- an-scrutin-15-3421-principes-republique

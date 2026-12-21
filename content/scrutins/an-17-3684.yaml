@@ -1,0 +1,106 @@
+assemblee: an
+legislature: 17
+numero: 3684
+date: '2025-11-12'
+titre: Suspension de la réforme des retraites de 2023 (article 45 bis du PLFSS 2026)
+intitule: sur l'article 45 bis (examen prioritaire) du projet de loi de financement de la sécurité sociale pour 2026 (première
+  lecture)
+objet: article
+lecture: première lecture
+rang: noyau
+texte: suspension-retraites
+theme: retraites
+initiative: gouvernement
+majorite_requise: majorité absolue des suffrages exprimés (201)
+resultat: adopte
+totaux:
+  votants: 505
+  exprimes: 401
+  pour: 255
+  contre: 146
+  abstention: 104
+groupes:
+- nom: Rassemblement National
+  membres: 123
+  pour: 112
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Ensemble pour la République
+  membres: 92
+  pour: 3
+  contre: 5
+  abstention: 67
+  non_votant: 6
+- nom: La France insoumise - Nouveau Front Populaire
+  membres: 71
+  pour: 0
+  contre: 60
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 69
+  pour: 67
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Droite Républicaine
+  membres: 49
+  pour: 8
+  contre: 25
+  abstention: 9
+  non_votant: 3
+- nom: Écologiste et Social
+  membres: 38
+  pour: 30
+  contre: 0
+  abstention: 4
+  non_votant: 0
+- nom: Les Démocrates
+  membres: 36
+  pour: 11
+  contre: 1
+  abstention: 18
+  non_votant: 1
+- nom: Horizons & Indépendants
+  membres: 34
+  pour: 0
+  contre: 29
+  abstention: 1
+  non_votant: 2
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 22
+  pour: 17
+  contre: 0
+  abstention: 3
+  non_votant: 1
+- nom: Gauche Démocrate et Républicaine
+  membres: 17
+  pour: 1
+  contre: 11
+  abstention: 0
+  non_votant: 0
+- nom: Union des droites pour la République
+  membres: 16
+  pour: 0
+  contre: 14
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 9
+  pour: 6
+  contre: 1
+  abstention: 2
+  non_votant: 0
+votes:
+  le-pen:
+    position: pour
+    groupe: Rassemblement National
+  attal:
+    position: abstention
+    groupe: Ensemble pour la République
+note: 'L''article suspend jusqu''au 1er janvier 2028 le relèvement de l''âge légal prévu par la réforme de 2023. Vote sur
+  un article, retenu par exception à la règle du vote sur l''ensemble : il porte sur la seule suspension.'
+sources:
+- an-scrutin-17-3684-suspension-retraites
+- publicsenat-2025-11-12-suspension-retraites

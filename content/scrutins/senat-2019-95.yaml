@@ -1,0 +1,74 @@
+assemblee: senat
+legislature: 2019
+numero: 95
+date: '2020-03-19'
+titre: Loi d'urgence pour faire face à l'épidémie de covid-19
+intitule: sur l'ensemble du projet de loi d'urgence pour faire face à l'épidémie de covid-19 (procédure accélérée)
+objet: ensemble
+rang: noyau
+texte: urgence-covid
+theme: sante
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 344
+  exprimes: 254
+  pour: 252
+  contre: 2
+  abstention: 90
+groupes:
+- nom: Les Républicains
+  membres: 144
+  pour: 138
+  contre: 2
+  abstention: 2
+  non_votant: 2
+- nom: socialiste et républicain
+  membres: 71
+  pour: 0
+  contre: 0
+  abstention: 71
+  non_votant: 0
+- nom: Union Centriste
+  membres: 51
+  pour: 51
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: La République En Marche
+  membres: 23
+  pour: 23
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 22
+  pour: 21
+  contre: 0
+  abstention: 1
+  non_votant: 0
+- nom: communiste républicain citoyen et écologiste
+  membres: 16
+  pour: 0
+  contre: 0
+  abstention: 16
+  non_votant: 0
+- nom: Les Indépendants - République et Territoires
+  membres: 14
+  pour: 14
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 7
+  pour: 5
+  contre: 0
+  abstention: 0
+  non_votant: 2
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2019-95-urgence-covid

@@ -1,0 +1,168 @@
+assemblee: congres
+legislature: 16
+date: '2024-03-04'
+titre: Liberté de recourir à l'IVG inscrite dans la Constitution
+intitule: Sur le projet de loi constitutionnelle relatif à la liberté de recourir à l'interruption volontaire de grossesse
+objet: ensemble
+rang: noyau
+texte: ivg-constitution
+theme: sante
+initiative: gouvernement
+majorite_requise: trois cinquièmes des suffrages exprimés (512)
+resultat: adopte
+totaux:
+  votants: 902
+  exprimes: 852
+  pour: 780
+  contre: 72
+groupes:
+- nom: Renaissance
+  chambre: an
+  membres: 167
+  pour: 166
+  contre: 0
+  abstention: 1
+  non_votant: 0
+- nom: Rassemblement national
+  chambre: an
+  membres: 88
+  pour: 46
+  contre: 11
+  abstention: 20
+  non_votant: 11
+- nom: La France insoumise - Nouvelle union populaire, écologique et sociale
+  chambre: an
+  membres: 75
+  pour: 75
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Les Républicains
+  chambre: an
+  membres: 62
+  pour: 43
+  contre: 12
+  abstention: 4
+  non_votant: 3
+- nom: Democrate (MODEM et indépendants)
+  chambre: an
+  membres: 49
+  pour: 48
+  contre: 0
+  abstention: 1
+  non_votant: 0
+- nom: Socialistes et apparentés
+  chambre: an
+  membres: 31
+  pour: 31
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Horizons et apparentés
+  chambre: an
+  membres: 29
+  pour: 28
+  contre: 0
+  abstention: 0
+  non_votant: 1
+- nom: Écologiste - NUPES
+  chambre: an
+  membres: 22
+  pour: 22
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine - NUPES
+  chambre: an
+  membres: 22
+  pour: 22
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés, indépendants, outre-mer et territoires
+  chambre: an
+  membres: 22
+  pour: 21
+  contre: 1
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  chambre: an
+  membres: 6
+  pour: 3
+  contre: 2
+  abstention: 0
+  non_votant: 1
+- nom: Les Républicains
+  chambre: senat
+  membres: 132
+  pour: 79
+  contre: 38
+  abstention: 14
+  non_votant: 1
+- nom: Socialiste, Écologiste et Républicain
+  chambre: senat
+  membres: 64
+  pour: 64
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Union Centriste
+  chambre: senat
+  membres: 56
+  pour: 42
+  contre: 6
+  abstention: 8
+  non_votant: 0
+- nom: Rassemblement des Démocrates, Progressistes et Indépendants
+  chambre: senat
+  membres: 22
+  pour: 21
+  contre: 1
+  abstention: 0
+  non_votant: 0
+- nom: Communiste Républicain Citoyen et Écologiste - Kanaky
+  chambre: senat
+  membres: 18
+  pour: 18
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Les Indépendants - République et Territoires
+  chambre: senat
+  membres: 18
+  pour: 15
+  contre: 0
+  abstention: 2
+  non_votant: 1
+- nom: Écologiste - Solidarité et Territoires
+  chambre: senat
+  membres: 16
+  pour: 16
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Rassemblement Démocratique et Social Européen
+  chambre: senat
+  membres: 16
+  pour: 16
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Sénateurs non inscrits
+  chambre: senat
+  membres: 5
+  pour: 4
+  contre: 1
+  abstention: 0
+  non_votant: 0
+votes:
+  le-pen:
+    position: pour
+    groupe: Rassemblement national
+  retailleau:
+    position: contre
+    groupe: Les Républicains
+note: Le Congrès réunit les députés et les sénateurs ; les groupes sont donnés pour chaque assemblée.
+sources:
+- congres-2024-03-04-ivg-compte-rendu

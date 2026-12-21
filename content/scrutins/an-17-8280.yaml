@@ -1,0 +1,103 @@
+assemblee: an
+legislature: 17
+numero: 8280
+date: '2026-07-15'
+titre: Aide à mourir
+intitule: sur l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive)
+objet: ensemble
+lecture: lecture définitive
+rang: noyau
+texte: aide-a-mourir
+theme: sante
+initiative: parlementaire
+equivalent_senat: senat-2025-328
+majorite_requise: majorité absolue des suffrages exprimés (267)
+resultat: adopte
+totaux:
+  votants: 561
+  exprimes: 532
+  pour: 291
+  contre: 241
+  abstention: 29
+groupes:
+- nom: Rassemblement National
+  membres: 122
+  pour: 12
+  contre: 106
+  abstention: 0
+  non_votant: 0
+- nom: Ensemble pour la République
+  membres: 91
+  pour: 64
+  contre: 18
+  abstention: 9
+  non_votant: 0
+- nom: La France insoumise - Nouveau Front Populaire
+  membres: 71
+  pour: 61
+  contre: 2
+  abstention: 3
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 68
+  pour: 57
+  contre: 4
+  abstention: 6
+  non_votant: 0
+- nom: Droite Républicaine
+  membres: 48
+  pour: 5
+  contre: 41
+  abstention: 2
+  non_votant: 0
+- nom: Écologiste et Social
+  membres: 38
+  pour: 33
+  contre: 2
+  abstention: 1
+  non_votant: 0
+- nom: Les Démocrates
+  membres: 37
+  pour: 20
+  contre: 16
+  abstention: 0
+  non_votant: 0
+- nom: Horizons & Indépendants
+  membres: 35
+  pour: 16
+  contre: 18
+  abstention: 1
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 23
+  pour: 10
+  contre: 8
+  abstention: 4
+  non_votant: 0
+- nom: Gauche Démocrate et Républicaine
+  membres: 17
+  pour: 10
+  contre: 2
+  abstention: 3
+  non_votant: 0
+- nom: Union des droites pour la République
+  membres: 17
+  pour: 0
+  contre: 17
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 10
+  pour: 3
+  contre: 7
+  abstention: 0
+  non_votant: 0
+votes:
+  le-pen:
+    position: contre
+    groupe: Rassemblement National
+  attal:
+    position: pour
+    groupe: Ensemble pour la République
+sources:
+- an-scrutin-17-8280-aide-a-mourir

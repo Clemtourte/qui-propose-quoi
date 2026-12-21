@@ -1,0 +1,9 @@
+candidat: melenchon
+mandats:
+  - { assemblee: an, intitule: "Député (15e législature)", debut: '2017-06-21', fin: '2022-06-21', sources: [an-depute-pa2150-fonctions-archives] }
+direction:
+  - { type: president_groupe, formation: lfi, intitule: "Président du groupe La France insoumise à l'Assemblée nationale", debut: '2017-06-27', fin: '2021-10-11', sources: [an-depute-pa2150-fonctions-archives] }
+  - { type: fondateur, formation: lfi, intitule: Fondateur de La France insoumise (2016), debut: '2016', sources: [franceinfo-2026-10-08-portraits-candidats] }
+resume: >-
+  Député de juin 2017 à juin 2022 : ses votes de cette période sont les siens. Depuis, il n'a plus de mandat
+  parlementaire ; on montre le vote du groupe de La France insoumise, le parti qu'il a fondé.

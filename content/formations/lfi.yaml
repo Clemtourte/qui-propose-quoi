@@ -1,0 +1,7 @@
+nom: La France insoumise
+groupes:
+  - { assemblee: an, legislature: 15, nom: La France insoumise, sources: [an-scrutin-15-119-confiance-vie-politique] }
+  - { assemblee: an, legislature: 16, nom: La France insoumise - Nouvelle Union Populaire écologique et sociale, sources: [an-scrutin-16-1243-nucleaire] }
+  - { assemblee: an, legislature: 16, nom: "La France insoumise - Nouvelle union populaire, écologique et sociale", sources: [congres-2024-03-04-ivg-compte-rendu] }
+  - { assemblee: an, legislature: 17, nom: La France insoumise - Nouveau Front Populaire, sources: [an-scrutin-17-1473-narcotrafic-2025-04-29] }
+note: "Le Congrès du 4 mars 2024 imprime le nom du groupe avec une autre casse et une virgule : les deux graphies sont gardées."

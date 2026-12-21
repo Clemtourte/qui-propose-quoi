@@ -1,0 +1,87 @@
+assemblee: senat
+legislature: 2026
+numero: 145
+date: '2026-11-20'
+titre: Présomption de légitime défense des forces de l'ordre
+intitule: sur l'ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces
+  de l'ordre dans l'exercice de leurs fonctions
+objet: ensemble
+rang: noyau
+texte: presomption-legitime-defense
+theme: securite-justice
+initiative: parlementaire
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 342
+  exprimes: 315
+  pour: 205
+  contre: 110
+  abstention: 27
+groupes:
+- nom: Les Républicains
+  membres: 124
+  pour: 122
+  contre: 0
+  abstention: 0
+  non_votant: 2
+- nom: Union Centriste et Indépendants
+  membres: 63
+  pour: 55
+  contre: 2
+  abstention: 4
+  non_votant: 2
+- nom: Socialiste, Écologiste et Républicain
+  membres: 62
+  pour: 0
+  contre: 62
+  abstention: 0
+  non_votant: 0
+- nom: Communiste Républicain Citoyen et Écologiste - Kanaky
+  membres: 18
+  pour: 0
+  contre: 18
+  abstention: 0
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 18
+  pour: 3
+  contre: 12
+  abstention: 3
+  non_votant: 0
+- nom: Rassemblement des démocrates, progressistes et indépendants
+  membres: 16
+  pour: 0
+  contre: 0
+  abstention: 16
+  non_votant: 0
+- nom: Union Nationale pour les Territoires
+  membres: 15
+  pour: 15
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste - Solidarité et Territoires
+  membres: 15
+  pour: 0
+  contre: 15
+  abstention: 0
+  non_votant: 0
+- nom: Les Indépendants - République et Territoires
+  membres: 14
+  pour: 10
+  contre: 0
+  abstention: 4
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 3
+  pour: 0
+  contre: 1
+  abstention: 0
+  non_votant: 2
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2026-145-presomption-legitime-defense

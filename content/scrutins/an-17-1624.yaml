@@ -1,0 +1,106 @@
+assemblee: an
+legislature: 17
+numero: 1624
+date: '2025-05-13'
+titre: Loi sur la justice des mineurs
+intitule: sur l'ensemble de la proposition de loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants
+  et de leurs parents (texte de la commission mixte paritaire)
+objet: ensemble
+lecture: texte de la commission mixte paritaire
+rang: noyau
+texte: justice-mineurs
+theme: securite-justice
+initiative: parlementaire
+majorite_requise: majorité absolue des suffrages exprimés (265)
+resultat: adopte
+totaux:
+  votants: 536
+  exprimes: 528
+  pour: 341
+  contre: 187
+  abstention: 8
+groupes:
+- nom: Rassemblement National
+  membres: 123
+  pour: 119
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Ensemble pour la République
+  membres: 94
+  pour: 80
+  contre: 1
+  abstention: 4
+  non_votant: 1
+- nom: La France insoumise - Nouveau Front Populaire
+  membres: 71
+  pour: 0
+  contre: 67
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 66
+  pour: 0
+  contre: 62
+  abstention: 0
+  non_votant: 0
+- nom: Droite Républicaine
+  membres: 48
+  pour: 45
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste et Social
+  membres: 38
+  pour: 0
+  contre: 36
+  abstention: 0
+  non_votant: 0
+- nom: Les Démocrates
+  membres: 36
+  pour: 31
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Horizons & Indépendants
+  membres: 33
+  pour: 32
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés, Indépendants, Outre-mer et Territoires
+  membres: 23
+  pour: 14
+  contre: 6
+  abstention: 3
+  non_votant: 0
+- nom: Gauche Démocrate et Républicaine
+  membres: 17
+  pour: 0
+  contre: 13
+  abstention: 0
+  non_votant: 0
+- nom: UDR
+  membres: 16
+  pour: 16
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 11
+  pour: 4
+  contre: 2
+  abstention: 1
+  non_votant: 0
+votes:
+  le-pen:
+    position: pour
+    groupe: Rassemblement National
+  attal:
+    position: pour
+    groupe: Ensemble pour la République
+    porteur: auteur
+    sources:
+    - an-dossier-17-justice-mineurs
+sources:
+- an-scrutin-17-1624-justice-mineurs-2025-05-13

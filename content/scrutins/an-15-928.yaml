@@ -1,0 +1,82 @@
+assemblee: an
+legislature: 15
+numero: 928
+date: '2018-06-12'
+titre: Loi ELAN (logement, aménagement, numérique)
+intitule: sur l'ensemble du projet de loi portant évolution du logement, de l'aménagement et du numérique (première lecture)
+objet: ensemble
+lecture: première lecture
+rang: noyau
+texte: elan
+theme: logement
+initiative: gouvernement
+equivalent_senat: senat-2018-2
+majorite_requise: majorité absolue des suffrages exprimés (256)
+resultat: adopte
+totaux:
+  votants: 555
+  exprimes: 511
+  pour: 342
+  contre: 169
+  abstention: 44
+groupes:
+- nom: La République en Marche
+  membres: 313
+  pour: 302
+  contre: 0
+  abstention: 1
+  non_votant: 1
+- nom: Les Républicains
+  membres: 102
+  pour: 1
+  contre: 95
+  abstention: 5
+  non_votant: 0
+- nom: Mouvement Démocrate et apparentés
+  membres: 47
+  pour: 38
+  contre: 1
+  abstention: 4
+  non_votant: 0
+- nom: UDI, Agir et Indépendants
+  membres: 32
+  pour: 1
+  contre: 0
+  abstention: 30
+  non_votant: 0
+- nom: Nouvelle Gauche
+  membres: 30
+  pour: 0
+  contre: 30
+  abstention: 0
+  non_votant: 0
+- nom: La France insoumise
+  membres: 17
+  pour: 0
+  contre: 17
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine
+  membres: 16
+  pour: 0
+  contre: 12
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 20
+  pour: 0
+  contre: 14
+  abstention: 4
+  non_votant: 0
+votes:
+  attal:
+    position: pour
+    groupe: La République en Marche
+  melenchon:
+    position: contre
+    groupe: La France insoumise
+  le-pen:
+    position: contre
+    groupe: Députés non inscrits
+sources:
+- an-scrutin-15-928-elan

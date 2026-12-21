@@ -1,0 +1,8 @@
+candidat: philippe
+gouvernement:
+  - { gouvernement: Philippe, premier_ministre: true, intitule: Premier ministre, debut: '2017-05-15', fin: '2020-07-03', sources: [publicsenat-2017-05-15-passation-matignon, elysee-2020-07-03-castex-premier-ministre] }
+direction:
+  - { type: fondateur, formation: horizons, intitule: Fondateur d'Horizons, debut: '2021-10-09', sources: [franceinfo-2021-10-09-horizons, franceinfo-horizons-fiche-parti] }
+resume: >-
+  Premier ministre de mai 2017 à juillet 2020, sans mandat parlementaire depuis. Il fonde Horizons le 9 octobre
+  2021 : à partir de là, on montre le vote du groupe Horizons à l'Assemblée.

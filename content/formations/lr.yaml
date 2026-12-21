@@ -1,0 +1,6 @@
+nom: Les Républicains
+groupes:
+  - { assemblee: an, legislature: 15, nom: Les Républicains, sources: [an-scrutin-15-119-confiance-vie-politique] }
+  - { assemblee: an, legislature: 16, nom: Les Républicains, sources: [an-scrutin-16-1243-nucleaire] }
+  - { assemblee: an, legislature: 17, nom: Droite Républicaine, sources: [an-scrutin-17-1473-narcotrafic-2025-04-29, an-depute-pa267285-wauquiez] }
+note: "À l'Assemblée, le groupe des députés LR s'appelle Droite Républicaine depuis juillet 2024 ; son président, Laurent Wauquiez, est rattaché aux Républicains pour le financement de la vie politique."

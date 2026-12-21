@@ -1,0 +1,76 @@
+assemblee: senat
+legislature: 2018
+numero: 2
+date: '2018-10-16'
+titre: Loi ELAN (logement, aménagement, numérique)
+intitule: sur l'ensemble du projet de loi portant évolution du logement, de l'aménagement et du numérique, dans la rédaction
+  du texte proposé par la commission mixte paritaire, modifié par les amendements du Gouvernement
+objet: ensemble
+lecture: texte de la commission mixte paritaire
+rang: noyau
+texte: elan
+theme: logement
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 344
+  exprimes: 328
+  pour: 201
+  contre: 127
+  abstention: 16
+groupes:
+- nom: Les Républicains
+  membres: 146
+  pour: 141
+  contre: 0
+  abstention: 4
+  non_votant: 1
+- nom: socialiste et républicain
+  membres: 74
+  pour: 0
+  contre: 74
+  abstention: 0
+  non_votant: 0
+- nom: Union Centriste
+  membres: 51
+  pour: 5
+  contre: 34
+  abstention: 12
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 23
+  pour: 20
+  contre: 2
+  abstention: 0
+  non_votant: 1
+- nom: La République En Marche
+  membres: 22
+  pour: 22
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: communiste républicain citoyen et écologiste
+  membres: 16
+  pour: 0
+  contre: 16
+  abstention: 0
+  non_votant: 0
+- nom: Les Indépendants - République et Territoires
+  membres: 11
+  pour: 11
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 5
+  pour: 2
+  contre: 1
+  abstention: 0
+  non_votant: 2
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2018-2-elan

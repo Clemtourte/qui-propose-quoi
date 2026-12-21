@@ -1,0 +1,92 @@
+assemblee: an
+legislature: 15
+numero: 3778
+date: '2021-05-25'
+titre: Loi pour la confiance dans l'institution judiciaire
+intitule: sur l'ensemble du projet de loi pour la confiance dans l'institution judiciaire (première lecture)
+objet: ensemble
+lecture: première lecture
+rang: noyau
+texte: confiance-justice
+theme: securite-justice
+initiative: gouvernement
+equivalent_senat: senat-2021-45
+majorite_requise: majorité absolue des suffrages exprimés (224)
+resultat: adopte
+totaux:
+  votants: 543
+  exprimes: 447
+  pour: 342
+  contre: 105
+  abstention: 96
+groupes:
+- nom: La République en Marche
+  membres: 268
+  pour: 250
+  contre: 0
+  abstention: 0
+  non_votant: 1
+- nom: Les Républicains
+  membres: 104
+  pour: 4
+  contre: 37
+  abstention: 59
+  non_votant: 0
+- nom: Mouvement Démocrate (MoDem) et Démocrates apparentés
+  membres: 58
+  pour: 58
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 29
+  pour: 0
+  contre: 24
+  abstention: 4
+  non_votant: 0
+- nom: Agir ensemble
+  membres: 21
+  pour: 21
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés et Territoires
+  membres: 18
+  pour: 3
+  contre: 2
+  abstention: 12
+  non_votant: 0
+- nom: UDI et Indépendants
+  membres: 18
+  pour: 3
+  contre: 2
+  abstention: 13
+  non_votant: 0
+- nom: La France insoumise
+  membres: 17
+  pour: 0
+  contre: 17
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine
+  membres: 16
+  pour: 0
+  contre: 12
+  abstention: 0
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 23
+  pour: 2
+  contre: 11
+  abstention: 8
+  non_votant: 0
+votes:
+  melenchon:
+    position: contre
+    groupe: La France insoumise
+  le-pen:
+    position: contre
+    groupe: Députés non inscrits
+note: 'Écart imprimé sur la page officielle entre les groupes et le total (pour : 341 par groupe, 342 au total).'
+sources:
+- an-scrutin-15-3778-confiance-justice

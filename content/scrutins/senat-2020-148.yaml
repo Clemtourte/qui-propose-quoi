@@ -1,0 +1,81 @@
+assemblee: senat
+legislature: 2020
+numero: 148
+date: '2021-06-29'
+titre: Loi « climat et résilience »
+intitule: sur l'ensemble du projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience
+  face à ses effets
+objet: ensemble
+rang: noyau
+texte: climat-resilience
+theme: ecologie-energie
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 347
+  exprimes: 293
+  pour: 193
+  contre: 100
+  abstention: 54
+groupes:
+- nom: Les Républicains
+  membres: 148
+  pour: 128
+  contre: 8
+  abstention: 11
+  non_votant: 1
+- nom: Socialiste, Écologiste et Républicain
+  membres: 65
+  pour: 0
+  contre: 65
+  abstention: 0
+  non_votant: 0
+- nom: Union Centriste
+  membres: 55
+  pour: 49
+  contre: 0
+  abstention: 6
+  non_votant: 0
+- nom: Rassemblement des démocrates, progressistes et indépendants
+  membres: 23
+  pour: 0
+  contre: 0
+  abstention: 23
+  non_votant: 0
+- nom: communiste républicain citoyen et écologiste
+  membres: 15
+  pour: 0
+  contre: 15
+  abstention: 0
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 15
+  pour: 1
+  contre: 0
+  abstention: 14
+  non_votant: 0
+- nom: Les Indépendants - République et Territoires
+  membres: 13
+  pour: 13
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Écologiste - Solidarité et Territoires
+  membres: 12
+  pour: 0
+  contre: 12
+  abstention: 0
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 2
+  pour: 2
+  contre: 0
+  abstention: 0
+  non_votant: 0
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2020-148-climat-resilience

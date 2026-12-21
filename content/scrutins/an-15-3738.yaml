@@ -1,0 +1,92 @@
+assemblee: an
+legislature: 15
+numero: 3738
+date: '2021-05-04'
+titre: Loi « climat et résilience »
+intitule: sur l'ensemble du projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience
+  face à ses effets (première lecture)
+objet: ensemble
+lecture: première lecture
+rang: noyau
+texte: climat-resilience
+theme: ecologie-energie
+initiative: gouvernement
+equivalent_senat: senat-2020-148
+majorite_requise: majorité absolue des suffrages exprimés (205)
+resultat: adopte
+totaux:
+  votants: 554
+  exprimes: 409
+  pour: 332
+  contre: 77
+  abstention: 145
+groupes:
+- nom: La République en Marche
+  membres: 269
+  pour: 253
+  contre: 0
+  abstention: 6
+  non_votant: 1
+- nom: Les Républicains
+  membres: 104
+  pour: 1
+  contre: 3
+  abstention: 99
+  non_votant: 0
+- nom: Mouvement Démocrate (MoDem) et Démocrates apparentés
+  membres: 58
+  pour: 51
+  contre: 0
+  abstention: 4
+  non_votant: 0
+- nom: Socialistes et apparentés
+  membres: 29
+  pour: 0
+  contre: 29
+  abstention: 0
+  non_votant: 0
+- nom: Agir ensemble
+  membres: 21
+  pour: 21
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Libertés et Territoires
+  membres: 18
+  pour: 1
+  contre: 7
+  abstention: 8
+  non_votant: 0
+- nom: UDI et Indépendants
+  membres: 18
+  pour: 3
+  contre: 1
+  abstention: 14
+  non_votant: 0
+- nom: La France insoumise
+  membres: 17
+  pour: 0
+  contre: 17
+  abstention: 0
+  non_votant: 0
+- nom: Gauche démocrate et républicaine
+  membres: 16
+  pour: 0
+  contre: 13
+  abstention: 2
+  non_votant: 0
+- nom: Députés non inscrits
+  membres: 23
+  pour: 2
+  contre: 7
+  abstention: 12
+  non_votant: 0
+votes:
+  melenchon:
+    position: contre
+    groupe: La France insoumise
+  le-pen:
+    position: abstention
+    groupe: Députés non inscrits
+sources:
+- an-scrutin-15-3738-climat-resilience

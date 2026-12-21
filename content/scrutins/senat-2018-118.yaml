@@ -1,0 +1,75 @@
+assemblee: senat
+legislature: 2018
+numero: 118
+date: '2019-05-21'
+titre: Loi pour une école de la confiance
+intitule: sur l'ensemble du projet de loi, adopté par l'Assemblée nationale après engagement de la procédure accélérée, pour
+  une école de la confiance
+objet: ensemble
+rang: noyau
+texte: ecole-confiance
+theme: education
+initiative: gouvernement
+majorite_requise: non indiquée sur la page du scrutin
+resultat: adopte
+totaux:
+  votants: 346
+  exprimes: 308
+  pour: 213
+  contre: 95
+  abstention: 38
+groupes:
+- nom: Les Républicains
+  membres: 144
+  pour: 142
+  contre: 0
+  abstention: 1
+  non_votant: 1
+- nom: socialiste et républicain
+  membres: 73
+  pour: 0
+  contre: 73
+  abstention: 0
+  non_votant: 0
+- nom: Union Centriste
+  membres: 51
+  pour: 50
+  contre: 0
+  abstention: 1
+  non_votant: 0
+- nom: La République En Marche
+  membres: 23
+  pour: 1
+  contre: 0
+  abstention: 22
+  non_votant: 0
+- nom: du Rassemblement Démocratique et Social Européen
+  membres: 22
+  pour: 4
+  contre: 6
+  abstention: 12
+  non_votant: 0
+- nom: communiste républicain citoyen et écologiste
+  membres: 16
+  pour: 0
+  contre: 16
+  abstention: 0
+  non_votant: 0
+- nom: Les Indépendants - République et Territoires
+  membres: 13
+  pour: 13
+  contre: 0
+  abstention: 0
+  non_votant: 0
+- nom: Sénateurs ne figurant sur la liste d'aucun groupe
+  membres: 6
+  pour: 3
+  contre: 0
+  abstention: 2
+  non_votant: 1
+votes:
+  retailleau:
+    position: pour
+    groupe: Les Républicains
+sources:
+- senat-scrutin-2018-118-ecole-confiance
