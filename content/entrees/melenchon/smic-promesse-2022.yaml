@@ -1,0 +1,19 @@
+candidat: melenchon
+theme: social
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: modifiee
+titre: Porter le Smic à 1 400 euros net
+promesse:
+  texte: Dès mon élection, le SMIC sera porté à 1 400 euros net
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: 'En 2017, la déclaration disait : « J’augmenterai le Smic de 175 euros net ». Pour 2027, le programme du
+  6 novembre 2026 prévoit un Smic à 1 700 euros net.'
+date: 2022-04
+sources:
+- declaration-2022-melenchon
+- declaration-2017-melenchon
+- aec-2026-11-06-economie-ch2
+- lcp-2026-11-06-programme-melenchon

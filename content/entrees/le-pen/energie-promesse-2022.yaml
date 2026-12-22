@@ -1,0 +1,19 @@
+candidat: le-pen
+theme: ecologie-energie
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: reprise
+titre: Baisser les taxes sur les carburants, le gaz et l'électricité
+promesse:
+  texte: je baisserai massivement les taxes sur le gazole, l’essence, le gaz, le fioul, l’électricité.
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: 'En 2017, la déclaration disait : « Baisser de 5 % les tarifs du gaz et de l’électricité. » Pour 2027, le
+  contre-budget du 6 octobre 2026 prévoit une TVA réduite sur les énergies, chiffrée à 12,2 milliards d''euros dans
+  son annexe.'
+date: 2022-04
+sources:
+- declaration-2022-le-pen
+- declaration-2017-le-pen
+- idep-2026-10-06-contre-budget-rn

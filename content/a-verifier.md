@@ -598,3 +598,20 @@ Dossier préparé par un autre outil ; chaque libellé a été relu sur la page 
 - `npm audit` signale 6 vulnérabilités des dépendances (5 modérées, 1 critique : Vite 8.3.0 à 8.3.6, serveur de développement exposé au réseau). Non traité dans ce ticket ; `npm audit fix` à évaluer.
 - Types de ralliement des 6 soutiens ajoutés d'après le texte déjà saisi et la définition du schéma, sans nouvelle recherche : à relire, notamment Sarah Knafo (« officiel » au titre du camp du candidat, sans rôle de campagne connu).
 
+## Ticket 5, promesses (22 décembre 2026)
+- La règle de sélection a été remplacée après lecture des déclarations, avant toute recherche sur 2027 (voir le manifeste). Le choix des six thèmes est éditorial.
+- Déclarations de 2017 : copie sur france-politique.fr (archives privées), pas sur un site officiel.
+- Le Pen, péages, et Zemmour, petites retraites, éoliennes, heures supplémentaires : « non documenté » au vu des seules sources lues ; les programmes 2027 ne sont pas publiés.
+- Le Pen, TVA sur l'énergie : classée « reprise » sur la seule note de l'Institut de l'Entreprise (annexe du contre-budget) ; la presse ouverte le 22 décembre ne la reprend pas.
+- Reste du ticket 5 : décisions prises en fonction (4 au plus par candidat), dont le ministère de Mélenchon de 2000 à 2002 en une ligne ancienne ; contrôle des fiches Attal, Philippe (5 entrées pour un plafond de 4), Glucksmann ; vote au Sénat de Retailleau encore rangé en bilan.
+
+## Ticket 5, décisions (22 décembre 2026)
+- Attal, règle appliquée dans l'ordre de sa biographie de campagne : retenus le projet de loi sur la douane, la note sur l'abaya, le projet de loi agricole et la coupure de TikTok.
+- Attal, écartés faute de texte ouvert : service national universel (la Cour des comptes, septembre 2024, rattache le dispositif principalement au décret du 29 juillet 2020, postérieur à son départ de la Jeunesse ; un décret d'organisation du 19 décembre 2019, n° 2019-1405, porterait sa signature, vu seulement sur une copie non officielle) ; « choc des savoirs » (annoncé comme ministre, textes parus en mars 2024, non ouverts : Légifrance derrière une vérification anti-robot).
+- Attal, hors plafond : décret du 21 février 2024 annulant environ 10 Md€ de crédits, documenté par le rapport du Sénat n° 153 (2024-2025) où il le défend ; le rapporteur général juge son effet plus que compensé par les reports. Non saisi.
+- Aucun thème « agriculture » parmi les quatorze : le projet de loi agricole d'Attal est rattaché à écologie et énergie.
+- Retailleau : Légifrance affiche une vérification anti-robot ; les deux circulaires ne sont pas lues dans leur texte officiel, mais par Vie publique et, pour la première, la décision du Conseil d'État.
+- Retailleau : la règle prévoyait le site de campagne ou le discours de départ ; aucun des deux ne citant d'acte, le bilan officiel à six mois a été retenu.
+- Lisnard : le rapport de la chambre relève aussi que la ville ne remplit pas ses obligations de logement social (prélèvements de 2018 à 2020) ; hors des trois indicateurs retenus, non saisi. Aucun chiffre d'effectifs après 2020 ; capacité d'autofinancement non contrôlée.
+- Mélenchon : dates exactes du ministère non établies par une source officielle ouverte.
+

@@ -349,3 +349,70 @@ def test_printed_gap_must_be_declared_explained_and_real(tmp_path):
     assert any("ecart_imprime sans note" in e for e in errors_for(base))
     write(base, "scrutins/an-17-1.yaml", scrutin(ecart_imprime=True, note="n"))
     assert any("ecart_imprime déclaré, mais les groupes donnent les totaux" in e for e in errors_for(base))
+
+
+def promesse(base: Path, **champs) -> list[str]:
+    entree = {
+        "candidat": "dupont",
+        "theme": "retraites",
+        "rubrique": "promesse",
+        "nature": "position",
+        "type_promesse": "non_testee",
+        "sort_2027": "reprise",
+        "sources": ["presse-1"],
+    } | champs
+    write(base, "entrees/dupont/p1.yaml", {k: v for k, v in entree.items() if v is not None})
+    return errors_for(base)
+
+
+def test_untested_promise_with_its_fate_is_valid(tmp_path):
+    assert promesse(minimal_content(tmp_path)) == []
+
+
+def test_untested_promise_takes_no_status_and_needs_its_fate(tmp_path):
+    errors = promesse(minimal_content(tmp_path), statut="non_tenue", sort_2027=None)
+    assert any("pas de statut de réalisation" in e for e in errors)
+    assert any("sans sort en 2027" in e for e in errors)
+
+
+def test_tested_promise_needs_a_status_from_an_act_or_a_report(tmp_path):
+    errors = promesse(minimal_content(tmp_path), type_promesse="testee", sort_2027=None)
+    assert any("sans statut" in e for e in errors)
+    assert any("ni rapport d'institution" in e for e in errors)
+
+
+def test_promise_without_type_or_theme_is_an_error(tmp_path):
+    errors = promesse(minimal_content(tmp_path), type_promesse=None, theme=None)
+    assert any("type_promesse manquant" in e for e in errors)
+    assert any("sans thème" in e for e in errors)
+
+
+def bilan(base: Path, nom: str = "b1", **champs) -> list[str]:
+    entree = {
+        "candidat": "dupont",
+        "theme": "retraites",
+        "rubrique": "bilan",
+        "type_bilan": "decision",
+        "nature": "fait",
+        "sources": ["acte"],
+    } | champs
+    write(base, "sources/acte.yaml", {"url": "https://example.com/acte", "type": "primaire"})
+    write(base, f"entrees/dupont/{nom}.yaml", {k: v for k, v in entree.items() if v is not None})
+    return errors_for(base)
+
+
+def test_decision_sourced_by_an_act_is_valid(tmp_path):
+    assert bilan(minimal_content(tmp_path)) == []
+
+
+def test_record_needs_a_type_and_a_decision_needs_an_act(tmp_path):
+    base = minimal_content(tmp_path)
+    assert any("sans type_bilan" in e for e in bilan(base, type_bilan=None))
+    assert any("ni rapport d'institution" in e for e in bilan(base, sources=["presse-1"]))
+
+
+def test_more_than_four_decisions_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    for n in range(4):
+        assert bilan(base, nom=f"b{n}") == []
+    assert any("5 décisions saisies, plafond 4" in e for e in bilan(base, nom="b4"))

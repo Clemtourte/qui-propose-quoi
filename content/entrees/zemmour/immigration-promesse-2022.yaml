@@ -1,0 +1,20 @@
+candidat: zemmour
+theme: immigration
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: reprise
+titre: Mettre fin à l'immigration
+promesse:
+  texte: 'je veux réussir ce qu’aucun politicien n’a tenté, ni même osé envisager réellement : mettre fin à l’immigration,
+    rétablir l’ordre et baisser les impôts.'
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: Pour 2027, ses « priorités » prévoient d'arrêter l'immigration légale et illégale, et ajoutent l'objectif
+  d'une « immigration négative » avec la « remigration » (deux millions d'immigrés en moins en cinq ans, annoncé
+  le 10 novembre 2026).
+date: 2022-04
+sources:
+- declaration-2022-zemmour
+- ericzemmour-priorites
+- sudradio-afp-2026-11-10-zemmour-candidature

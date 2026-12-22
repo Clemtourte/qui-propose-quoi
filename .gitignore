@@ -49,3 +49,6 @@ desktop.ini
 
 # --- Dumps open data volumineux (URL, date et empreinte dans donnees/votes/dumps.md) ---
 donnees/votes/dumps/*.zip
+
+# --- Documents de campagne en PDF (URL, date et empreinte dans donnees/bilan/documents.md) ---
+donnees/bilan/pdf/

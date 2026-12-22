@@ -1,0 +1,19 @@
+candidat: zemmour
+theme: fiscalite-budget
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: non_documente
+titre: Exonérer les heures supplémentaires d'impôts et de charges
+promesse:
+  texte: Exonérer d’impôts et de charges les heures supplémentaires
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: Pour 2027, rien de retrouvé sur les heures supplémentaires au 22 décembre 2026. Ses « priorités » prévoient
+  la suppression de la CSG, une baisse des taxes sur les carburants et la fin des droits de succession et de l'impôt
+  sur la fortune.
+date: 2022-04
+sources:
+- declaration-2022-zemmour
+- ericzemmour-priorites
+- ericzemmour-simulateur

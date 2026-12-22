@@ -1,0 +1,19 @@
+candidat: le-pen
+theme: fiscalite-budget
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: sans_objet
+titre: Supprimer la redevance audiovisuelle
+promesse:
+  texte: supprimerai la redevance audiovisuelle
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: 'La déclaration de 2017 ne parle pas de la redevance. La contribution à l''audiovisuel public a été supprimée
+  dès 2022 par la loi de finances rectificative du 16 août 2022, sous le gouvernement en place : la promesse n''a
+  plus d''objet.'
+date: 2022-04
+sources:
+- declaration-2022-le-pen
+- impots-2022-08-17-suppression-redevance
+- declaration-2017-le-pen

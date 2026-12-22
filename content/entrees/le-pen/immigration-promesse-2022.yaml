@@ -1,0 +1,21 @@
+candidat: le-pen
+theme: immigration
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: reprise
+titre: Restreindre l'immigration, dont le regroupement familial
+promesse:
+  texte: je restreindrai drastiquement l’immigration, notamment le regroupement familial, et mettrai fin à l’appel
+    d’air en réservant les aides sociales aux Français.
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: 'En 2017, la déclaration disait : « Réduire l’immigration légale à un solde annuel de 10000. » Pour 2027
+  (franceinfo, 13 octobre 2026), elle annonce un référendum constitutionnel mettant fin au regroupement familial
+  et au droit du sol et instaurant la préférence nationale pour les aides sociales.'
+date: 2022-04
+sources:
+- declaration-2022-le-pen
+- declaration-2017-le-pen
+- franceinfo-2026-10-13-ferrand-referendum
+- lagazettefrance-2026-12-09-le-pen-rip

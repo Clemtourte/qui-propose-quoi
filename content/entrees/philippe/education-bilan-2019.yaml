@@ -1,6 +1,7 @@
 candidat: philippe
 theme: education
 rubrique: bilan
+type_bilan: decision
 nature: fait
 titre: Instruction obligatoire à 3 ans et dédoublement des CP et CE1 en éducation prioritaire
 texte: >-
@@ -11,3 +12,4 @@ texte: >-
 date: '2019-08-30'
 sources:
 - banquedesterritoires-2019-08-30-rentree-2019
+- senat-dossier-2019-ecole-confiance

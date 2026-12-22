@@ -2,7 +2,7 @@
 // One sourced piece of information, styled by its level (fact / declared position / attributed judgement).
 import NatureTag from './NatureTag.astro';
 import SourceRefs from './SourceRefs.astro';
-import { ETIQUETTE_LABELS, formatDate, typo } from '../lib/data';
+import { ETIQUETTE_LABELS, SORT_PROMESSE_LABELS, STATUT_PROMESSE_LABELS, formatDate, typo } from '../lib/data';
 
 type Nature = 'fait' | 'position' | 'jugement';
 
@@ -17,6 +17,10 @@ interface Props {
   sources: Array<{ collection: 'sources'; id: string }>;
   citation?: { texte: string; date: string; contexte: string };
   promesse?: { texte: string; date: string; contexte: string };
+  type_bilan?: 'decision' | 'gestion_locale' | 'hors_decision';
+  type_promesse?: 'testee' | 'non_testee';
+  statut?: keyof typeof STATUT_PROMESSE_LABELS;
+  sort_2027?: keyof typeof SORT_PROMESSE_LABELS;
   appui?: {
     faits?: string;
     raisonnement?: string;
@@ -45,6 +49,10 @@ const {
   sources,
   citation,
   promesse,
+  type_bilan,
+  type_promesse,
+  statut,
+  sort_2027,
   appui,
   chiffres = [],
   reperes = [],
@@ -91,7 +99,17 @@ const {
       </figure>
     )
   }
-  {promesse && <p class="promesse-label">Ce qui a été fait</p>}
+  {type_bilan === 'gestion_locale' && <p class="promesse-label">Gestion locale</p>}
+  {
+    type_promesse === 'non_testee' && sort_2027 && (
+      <p class="promesse-label">Non testée · pour 2027 : {SORT_PROMESSE_LABELS[sort_2027]}</p>
+    )
+  }
+  {
+    type_promesse === 'testee' && statut && (
+      <p class="promesse-label">{STATUT_PROMESSE_LABELS[statut]} · ce qui a été fait</p>
+    )
+  }
   <p>{typo(texte)}</p>
   {
     appui && (

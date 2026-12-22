@@ -1,0 +1,21 @@
+candidat: le-pen
+theme: social
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: non_documente
+titre: Réduire les tarifs des péages
+promesse:
+  texte: Je réduirai également les tarifs des péages
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: 'En 2017, la déclaration disait : « Renationaliser les sociétés d’autoroutes ». Pour 2027, aucune position
+  sur les péages dans ce qui a été lu au 22 décembre 2026 : la présentation du contre-budget du 6 octobre (Public
+  Sénat, franceinfo) et l''entretien au Grand Continent du 9 décembre.'
+date: 2022-04
+sources:
+- declaration-2022-le-pen
+- declaration-2017-le-pen
+- publicsenat-2026-10-06-contre-budget-rn
+- franceinfo-2026-10-06-le-pen-140-milliards
+- grandcontinent-2026-12-09-le-pen

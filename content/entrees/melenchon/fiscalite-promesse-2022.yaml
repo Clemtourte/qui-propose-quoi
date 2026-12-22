@@ -1,0 +1,20 @@
+candidat: melenchon
+theme: fiscalite-budget
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: reprise
+titre: Moins d'impôts jusqu'à 4 000 euros de revenus par mois
+promesse:
+  texte: Et jusqu’à 4 000 euros de revenus mensuels, on paiera moins d’impôts !
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: 'En 2017, la déclaration disait : « J’engagerai la révolution fiscale pour baisser les impôts pour toute
+  personne gagnant moins de 4000 euros net par mois ». Pour 2027, l''amendement déposé par le groupe LFI le 7 octobre
+  2026, au nom du programme de son candidat, propose un barème à quatorze tranches et affirme que les personnes
+  gagnant moins de 4 000 euros nets par mois paieraient moins. L''amendement n''a pas été adopté.'
+date: 2022-04
+sources:
+- declaration-2022-melenchon
+- declaration-2017-melenchon
+- an-amendement-2026-10-07-plf2027-316

@@ -26,6 +26,7 @@ import {
   typo,
   entryAnchor,
   formatDate,
+  PROMESSES_NON_TESTEES,
 } from '../../lib/data';
 // « depuis mai 2024 » or « février 2024 – septembre 2024 », from fuzzy dates.
 const formatPeriode = (debut: string, fin?: string) =>
@@ -57,7 +58,16 @@ const mesuresParTheme = themes
   .filter((g) => g.items.length > 0);
 
 // Past record and past promises (promise vs. what was done) are read together.
-const bilan = [...byRubrique('bilan'), ...byRubrique('promesse')].sort((a, b) => b.data.date.localeCompare(a.data.date));
+const actes = byRubrique('bilan');
+const decisions = actes.filter((e) => e.data.type_bilan === 'decision');
+const gestionLocale = actes.filter((e) => e.data.type_bilan === 'gestion_locale');
+const autresActes = actes.filter((e) => !decisions.includes(e) && !gestionLocale.includes(e));
+// Promises are listed in the theme order of the site, so two candidates read the same way.
+const ordreTheme = new Map(themes.map((t, i) => [t.id, i]));
+const rang = (e: (typeof actes)[number]) => ordreTheme.get(e.data.theme?.id ?? '') ?? themes.length;
+const promesses = byRubrique('promesse').sort((a, b) => rang(a) - rang(b));
+const testees = promesses.filter((e) => e.data.type_promesse === 'testee');
+const nonTestees = promesses.filter((e) => e.data.type_promesse === 'non_testee');
 // Votes on the common list of major texts, derived from the scrutins and the candidate's dated career.
 const votes = (await getVotes()).get(id);
 const participation = byRubrique('participation');
@@ -277,10 +287,30 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
         )
       }
 
-      <Section id="bilan" numero={numero('bilan')} titre="Bilan et promesses passées" count={bilan.length + (votes ? votes.lignes.length + votes.censures.length : 0)} recherche={r.bilan}>
+      <Section id="bilan" numero={numero('bilan')} titre="Bilan et promesses passées" count={actes.length + promesses.length + (votes ? votes.lignes.length + votes.censures.length : 0)} recherche={r.bilan}>
+        {c.bilan_explication && <p class="muted">{typo(c.bilan_explication)}</p>}
         {votes && <VotesPasses votes={votes} />}
-        {votes && bilan.length > 0 && <h3 class="sous-titre">Autres éléments de bilan</h3>}
-        {bilan.map((e) => <Item {...itemProps(e)} />)}
+        {testees.length > 0 && <h3 class="sous-titre">Promesses testées en fonction</h3>}
+        {testees.map((e) => <Item {...itemProps(e)} />)}
+        {
+          nonTestees.length > 0 && (
+            <>
+              <h3 class="sous-titre">Promesses de campagne non testées</h3>
+              <p class="muted small">{PROMESSES_NON_TESTEES}</p>
+              {nonTestees.map((e) => <Item {...itemProps(e)} compact />)}
+            </>
+          )
+        }
+        {decisions.length > 0 && <h3 class="sous-titre">Décisions prises en fonction</h3>}
+        {decisions.map((e) => <Item {...itemProps(e)} />)}
+        {gestionLocale.length > 0 && <h3 class="sous-titre">Gestion locale</h3>}
+        {gestionLocale.map((e) => <Item {...itemProps(e)} />)}
+        {
+          (votes || promesses.length > 0 || decisions.length > 0 || gestionLocale.length > 0) && autresActes.length > 0 && (
+            <h3 class="sous-titre">Autres éléments de bilan</h3>
+          )
+        }
+        {autresActes.map((e) => <Item {...itemProps(e)} />)}
       </Section>
 
       <Section id="verifications" numero={numero('verifications')} titre="Affirmations vérifiées" count={verifications.length} recherche={r.verifications}>

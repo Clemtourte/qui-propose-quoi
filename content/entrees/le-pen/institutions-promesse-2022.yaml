@@ -1,0 +1,22 @@
+candidat: le-pen
+theme: institutions-participation
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: modifiee
+titre: Référendum d'initiative citoyenne et proportionnelle
+promesse:
+  texte: j’instaurerai le référendum d’initiative citoyenne (RIC) et la proportionnelle aux élections.
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: 'En 2017, la déclaration disait : « Instaurer le référendum d’initiative populaire. » Le programme de 2022
+  fixait le seuil à 500 000 électeurs. Pour 2027 (entretien du 9 décembre 2026) : un « référendum d''initiative
+  populaire » à partir de deux millions de signatures, qui ne pourrait pas modifier la Constitution, et une proportionnelle
+  avec prime majoritaire.'
+date: 2022-04
+sources:
+- declaration-2022-le-pen
+- declaration-2017-le-pen
+- publicsenat-2022-04-12-le-pen-referendum
+- grandcontinent-2026-12-09-le-pen
+- lagazettefrance-2026-12-09-le-pen-rip

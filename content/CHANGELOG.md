@@ -299,3 +299,17 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Nouveaux contrôles (`npm run check`), chacun testé : doublons d'URL de source (schéma, www, barre finale et ancre ignorés), totaux d'un scrutin égaux à la somme des groupes et cohérence votants / exprimés / pour / contre (écart imprimé sur la page officielle déclaré par `ecart_imprime`, avec note : 15/49 et 15/3778), une seule synthèse par candidat et par thème, type de ralliement obligatoire pour les soutiens.
 - Données corrigées par ces contrôles : 11 sources en double fusionnées (8 communiqués de l'Élysée créés deux fois, Euronews et franceinfo du 8-9 octobre sur Philippe, Public Sénat du 27 janvier 2026) ; type de ralliement saisi pour 6 soutiens selon la définition du schéma : officiel (Bardella, Panot, Knafo, du camp du candidat), ralliement (Bregeon, Cazeneuve, Kasbarian, venus d'un autre parti).
 
+## 22 décembre 2026 (ticket 5, premier lot : promesses passées)
+- 16 promesses « non testées » : Le Pen 6, Mélenchon 5, Zemmour 5, chacune rattachée à un thème, avec son sort pour 2027 (6 reprises, 5 modifiées, 4 non documentées, 1 sans objet, aucune abandonnée). Citations de 2017 et 2022 vérifiées par script contre le texte extrait (`donnees/bilan/pages`). Règle et liste : `donnees/bilan/manifeste-promesses.yaml`.
+- Nouveaux champs `type_promesse`, `statut`, `sort_2027` et contrôles : pas de statut sur une promesse non testée ; statut d'une promesse testée sourcé par un acte ou un rapport ; thème obligatoire pour le bilan et les promesses.
+- Affichage : le libellé « Ce qui a été fait » n'apparaît plus sur une promesse non testée ; bilan des fiches en liste par type.
+- Le Pen, institutions : synthèse mise à jour d'après l'entretien du 9 décembre (référendum d'initiative populaire à 2 millions de signatures, septennat, prime majoritaire).
+- Lisnard : entrée sur Cannes étiquetée « gestion locale » et rattachée à fiscalité et budget.
+
+## 22 décembre 2026 (ticket 5, second lot : décisions en fonction)
+- Retailleau : deux circulaires (régularisations, 23 janvier 2025 ; naturalisation, 2 mai 2025), en plus de la loi narcotrafic. Règle et liste : `donnees/bilan/manifeste-decisions.yaml`.
+- Lisnard : trois entrées de gestion locale (dette, impôts, effectifs) d'après la chambre régionale des comptes et la DGFiP, à côté de ses propres chiffres.
+- Mélenchon : une ligne ancienne sur le ministère de 2000-2002.
+- Nouveau champ `type_bilan` et contrôles : type obligatoire, décision sourcée par un acte ou un rapport, plafonds de 4 décisions et 6 promesses. Affichage du bilan par type, ligne d'explication pour les fiches sans fonction exécutive.
+- Contrôle des fiches Attal, Philippe et Glucksmann : entrées classées ; sources officielles ajoutées à deux actes de Philippe.
+- Attal, recherche complémentaire : quatre actes pris en fonction ajoutés (projet de loi sur la douane, 13 avril 2023 ; note sur l'abaya, 31 août 2023 ; projet de loi d'orientation agricole, 3 avril 2024 ; coupure de TikTok en Nouvelle-Calédonie, 14 mai 2024), 8 sources ouvertes (Sénat, Assemblée nationale, Conseil d'État). Règle écrite avant la recherche dans `donnees/bilan/manifeste-decisions.yaml`.

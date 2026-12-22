@@ -1,0 +1,22 @@
+candidat: melenchon
+theme: institutions-participation
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: reprise
+titre: Assemblée constituante, RIC et révocation des élus
+promesse:
+  texte: Il est temps de convoquer une Assemblée Constituante et de lui confier le pouvoir de fixer de nouvelles
+    règles démocratiques comme le droit au référendum d’initiative citoyenne ou le droit de révoquer un élu en cours
+    de mandat.
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: 'En 2017, la déclaration disait : « Aussitôt élu, je convoquerai une Assemblée constituante pour écrire une
+  nouvelle Constitution. » Pour 2027, le programme du 6 novembre 2026 prévoit un référendum pour engager le processus
+  constituant et un référendum d''initiative citoyenne permettant de révoquer des élus.'
+date: 2022-04
+sources:
+- declaration-2022-melenchon
+- declaration-2017-melenchon
+- aec-2026-11-06-6e-ch1
+- lcp-2026-11-06-programme-melenchon

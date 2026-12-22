@@ -1,0 +1,20 @@
+candidat: zemmour
+theme: social
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: modifiee
+titre: Augmenter le salaire net sous 2 000 euros
+promesse:
+  texte: Augmenter le salaire net des salariés, fonctionnaires, indépendants touchant - de 2000€/mois, jusqu’à un
+    13ème mois supplémentaire
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: 'Pour 2027, ses « priorités » (page non datée, lue le 22 décembre 2026) annoncent « 10 % de hausse de revenus
+  pour tous les actifs avec la suppression de la CSG » : la mesure ne vise plus seulement les revenus inférieurs
+  à 2 000 euros par mois.'
+date: 2022-04
+sources:
+- declaration-2022-zemmour
+- ericzemmour-priorites
+- ericzemmour-simulateur

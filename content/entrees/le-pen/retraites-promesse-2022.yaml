@@ -1,0 +1,21 @@
+candidat: le-pen
+theme: retraites
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: modifiee
+titre: Retraite à partir de 60 ans, 40 à 42 annuités
+promesse:
+  texte: Je garantirai à chacun une retraite juste et digne à partir de 60 ans avec un système progressif de 40
+    à 42 annuités.
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: 'En 2017, la déclaration disait : « Rétablir la retraite à 60 ans avec 40 annuités de cotisations pour percevoir
+  une retraite pleine. » Pour 2027 (annonce du 17 novembre 2026) : départ entre 60 et 62 ans selon l''âge du premier
+  emploi stable, avec 160 à 168 trimestres, soit 40 à 42 annuités.'
+date: 2022-04
+sources:
+- declaration-2022-le-pen
+- declaration-2017-le-pen
+- franceinfo-2026-11-17-reforme-retraites-rn
+- euronews-2026-11-17-reforme-retraites-rn

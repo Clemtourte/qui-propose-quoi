@@ -1,0 +1,54 @@
+# Ticket 5, premier lot : promesses de campagne présidentielle. Règle écrite le 22 décembre 2026 AVANT d'ouvrir les
+# documents de campagne, et avant toute recherche du sort de ces promesses en 2027. La liste retenue est ajoutée
+# ci-dessous après lecture, puis figée : rien n'est ajouté ni retiré ensuite (un écart se note dans a-verifier.md).
+#
+# Qui : les candidats qui ont fait campagne à la présidentielle en 2017 ou 2022, soit Marine Le Pen (2017, 2022),
+# Jean-Luc Mélenchon (2017, 2022) et Éric Zemmour (2022). Aucun autre des huit n'a été candidat à ces scrutins :
+# pour eux, absence documentée.
+#
+# Source : la déclaration (profession de foi) du premier tour, version générale et non FALC, publiée par la
+# commission de contrôle de la campagne.
+#
+# RÈGLE DE SÉLECTION, version 2 (22 décembre 2026, après lecture des cinq déclarations et AVANT toute recherche sur
+# 2027). La version 1 (« dans l'ordre d'apparition, au plus 2 par thème, 4 de 2022 puis 2 de 2017 ») est remplacée :
+# appliquée à la déclaration de Le Pen, elle retenait la redevance, les péages et les droits de succession et écartait
+# la retraite à 60 ans et l'immigration, contrairement au critère « promesse emblématique » de la grille.
+#
+# - Six thèmes, les mêmes pour les trois : retraites, écologie et énergie, immigration, fiscalité et budget, social,
+#   institutions et participation (choix éditorial).
+# - Par thème, la promesse de 2022 qui répond à la première question clé du thème (content/themes, questions fixées
+#   avant ce ticket) à laquelle la déclaration répond ; à défaut, la première promesse concrète sur le thème.
+# - Concrète : une action et son objet. Une même phrase ne compte que pour un thème, la fiscalité passant après les
+#   autres.
+# - 2017 (Le Pen, Mélenchon) : ce que la déclaration de 2017 disait sur le même sujet est noté dans la même entrée.
+# - Pas de promesse dans la déclaration sur un thème : case vide, et c'est dit. On ne remplace pas par un autre thème.
+# - Type : aucun des trois n'a exercé de fonction exécutive depuis 2017, toutes sont « non testées ».
+# - Sort en 2027 : reprise, modifiee, abandonnee (seulement si le candidat le dit), non_documente (pas retrouvée dans
+#   ce qui a été lu ; une absence d'un programme partiel n'est pas un abandon), sans_objet (mesure prise depuis par un
+#   autre gouvernement).
+#
+# Sources : déclaration du premier tour, version générale. 2022 : commission de contrôle (cnccep.fr). 2017 : copie sur
+# france-politique.fr (site d'archives privé), la commission ne l'ayant pas gardée en ligne. Texte par page : pages/.
+
+liste:
+  le-pen:
+    retraites: {page: 2, promesse: "retraite à partir de 60 ans, 40 à 42 annuités"}
+    ecologie-energie: {page: 2, promesse: "baisser les taxes sur le gazole, l'essence, le gaz, le fioul, l'électricité"}
+    immigration: {page: 2, promesse: "restreindre drastiquement l'immigration, notamment le regroupement familial"}
+    fiscalite-budget: {page: 2, promesse: "supprimer la redevance audiovisuelle"}
+    social: {page: 2, promesse: "réduire les tarifs des péages"}
+    institutions-participation: {page: 2, promesse: "référendum d'initiative citoyenne et proportionnelle"}
+  melenchon:
+    retraites: {page: 2, promesse: "retraite à 60 ans avec 40 années de cotisation"}
+    ecologie-energie: {page: 3, promesse: "100 % renouvelables et sortie du nucléaire"}
+    immigration: null  # aucune mesure sur ce thème en 2022 (ni en 2017)
+    fiscalite-budget: {page: 2, promesse: "moins d'impôts jusqu'à 4 000 euros de revenus mensuels"}
+    social: {page: 2, promesse: "Smic à 1 400 euros net"}
+    institutions-participation: {page: 2, promesse: "Assemblée constituante, RIC, révocation des élus"}
+  zemmour:
+    retraites: {page: 4, promesse: "revaloriser les petites retraites inférieures à 1 300 euros"}
+    ecologie-energie: {page: 4, promesse: "interdire tout nouveau projet d'éoliennes"}
+    immigration: {page: 2, promesse: "mettre fin à l'immigration"}
+    fiscalite-budget: {page: 4, promesse: "exonérer d'impôts et de charges les heures supplémentaires"}
+    social: {page: 4, promesse: "augmenter le salaire net sous 2 000 euros, jusqu'à un 13e mois"}
+    institutions-participation: null  # aucune mesure sur ce thème dans la déclaration

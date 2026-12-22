@@ -1,6 +1,7 @@
 candidat: philippe
 theme: retraites
 rubrique: bilan
+type_bilan: decision
 aussi_participation: true
 nature: fait
 titre: "Premier ministre : 49.3 sur le système universel de retraite (2020)"
@@ -10,4 +11,4 @@ texte: >-
   annonce la suspension de toutes les réformes en cours, « à commencer par la réforme des retraites ». Le projet
   est ensuite abandonné.
 date: 2020-02-29
-sources: [franceinfo-2020-02-29-philippe-49-3, europe1-2020-03-16-suspension-reformes, franceinfo-2026-09-30-philippe-65-ans]
+sources: [franceinfo-2020-02-29-philippe-49-3, europe1-2020-03-16-suspension-reformes, franceinfo-2026-09-30-philippe-65-ans, an-cr-2020-02-29-49-3]

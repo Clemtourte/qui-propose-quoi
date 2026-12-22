@@ -1,0 +1,17 @@
+candidat: zemmour
+theme: ecologie-energie
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: non_documente
+titre: Interdire tout nouveau projet d'éoliennes
+promesse:
+  texte: Interdire tout nouveau projet d’éoliennes
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: 'Pour 2027, rien de retrouvé sur les éoliennes au 22 décembre 2026 : ni dans ses « priorités », ni dans les
+  prises de position datées de 2026 relevées sur ce site.'
+date: 2022-04
+sources:
+- declaration-2022-zemmour
+- ericzemmour-priorites

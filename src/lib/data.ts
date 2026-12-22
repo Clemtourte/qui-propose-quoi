@@ -143,6 +143,27 @@ export const ETIQUETTE_LABELS = {
   declaration_campagne: 'Déclaration de campagne',
 } as const;
 
+/** What became of an untested promise in the 2027 campaign (entry field `sort_2027`). */
+export const SORT_PROMESSE_LABELS = {
+  reprise: 'reprise',
+  modifiee: 'modifiée',
+  abandonnee: 'abandonnée',
+  non_documente: 'non documenté',
+  sans_objet: 'sans objet, mesure prise depuis',
+} as const;
+
+/** Outcome of a promise its author was in a position to carry out (entry field `statut`). */
+export const STATUT_PROMESSE_LABELS = {
+  tenue: 'tenue',
+  partiellement_tenue: 'partiellement tenue',
+  non_tenue: 'non tenue',
+  abandonnee: 'abandonnée en cours de mandat',
+} as const;
+
+/** Shown above the untested promises, so their fate is not read as a record in office. */
+export const PROMESSES_NON_TESTEES =
+  "Faites lors d'une campagne perdue : leur auteur n'a pas été en position de les appliquer. Elles ne sont donc ni « tenues » ni « non tenues » ; on indique ce qu'elles deviennent pour 2027.";
+
 /** Tag of a leading supporter: how the support was given (field `ralliement.type`). */
 export function libelleSoutien(r: { type?: 'officiel' | 'ralliement' | 'favorable'; conditionnel: boolean }) {
   if (!r.type) return undefined;
@@ -374,7 +395,11 @@ export async function getThemeData(theme: CollectionEntry<'themes'>) {
   });
 
   const etat = visible(theme.data.etat_des_lieux);
-  const promesses = entrees.filter((e) => e.data.rubrique === 'promesse').sort(byDateDesc);
+  // Past promises follow the alphabetical order of the candidates, not their dates.
+  const rang = new Map(candidats.map((c, i) => [c.id, i]));
+  const promesses = entrees
+    .filter((e) => e.data.rubrique === 'promesse')
+    .sort((a, b) => (rang.get(a.data.candidat.id) ?? 0) - (rang.get(b.data.candidat.id) ?? 0));
   const sources = await sourcesDuTheme(theme.id);
 
   return { candidats, parCandidat, etat, avis, verifications, promesses, sources };

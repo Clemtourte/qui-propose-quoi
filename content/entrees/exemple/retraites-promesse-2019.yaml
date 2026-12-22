@@ -1,6 +1,8 @@
 candidat: exemple
 theme: retraites
 rubrique: promesse
+type_promesse: testee
+statut: abandonnee
 nature: fait
 titre: "[EXEMPLE] Promesse de 2019 sur le régime universel"
 promesse:
@@ -9,4 +11,4 @@ promesse:
   contexte: "[EXEMPLE] Discours fictif en tant que ministre"
 texte: "[EXEMPLE] Le projet de loi fictif a été suspendu en mars 2020 et n'a pas été repris."
 date: 2020-03-16
-sources: [exemple-source-presse]
+sources: [exemple-source-primaire]

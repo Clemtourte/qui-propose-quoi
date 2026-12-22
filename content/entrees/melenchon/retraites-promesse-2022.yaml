@@ -1,0 +1,20 @@
+candidat: melenchon
+theme: retraites
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: reprise
+titre: Retraite à 60 ans avec 40 années de cotisation
+promesse:
+  texte: Le droit à la retraite à 60 ans avec 40 années de cotisation sera rétabli
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: 'En 2017, la déclaration disait : « Je rétablirai le droit à la retraite à 60 ans avec 40 années de cotisations.
+  » Pour 2027, le programme du 6 novembre 2026 prévoit d''abroger la réforme portant l''âge à 64 ans, puis de revenir
+  à 60 ans à taux plein avec 40 annuités.'
+date: 2022-04
+sources:
+- declaration-2022-melenchon
+- declaration-2017-melenchon
+- aec-2026-11-06-securite-sociale-ch1
+- lcp-2026-11-06-programme-melenchon

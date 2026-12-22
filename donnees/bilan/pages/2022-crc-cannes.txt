@@ -1,0 +1,727 @@
+# url: https://www.ccomptes.fr/sites/default/files/2023-10/PAR2023-0137.pdf
+# lu le: 2026-12-22
+# sha256: 60c03610494d3c5460f8426c3649e859e0e34e68d1b5ddd38b9fe06e371bc252
+
+===== page 1 =====
+     RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+                      COMMUNE DE CANNES
+
+                   (département des Alpes-Maritimes)
+
+                                                      Exercices 2016 et suivants
+
+Le présent document, qui a fait l’objet d’une contradiction avec les destinataires concernés,
+                        a été délibéré par la chambre le 22 septembre 2022.
+
+                                    Chambre régionale des comptes Provence-Alpes-Côte d’Azur
+        17, traverse de Pomègues - 13295 Marseille Cedex 08 - www.ccomptes.fr/fr/crc-provence-alpes-cote-dazur
+
+===== page 2 =====
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+                            TABLE DES MATIERES
+
+SYNTHÈSE ...................................................................................................................... 4
+INTRODUCTION............................................................................................................. 5
+1 PRÉSENTATION......................................................................................................6
+
+   1.1 Une commune touristique ...................................................................................6
+   1.2 Le contexte intercommunal.................................................................................7
+
+       1.2.1 La réduction du nombre de syndicats intercommunaux...............................7
+2 LA SITUATION FINANCIÈRE ............................................................................... 8
+
+   2.1 Le budget principal concentre l’essentiel des enjeux..........................................8
+   2.2 La section de fonctionnement et l’autofinancement ...........................................9
+
+       2.2.1 Une baisse des charges qui s’explique par les transferts à la CACPL
+               et par les efforts de gestion réalisés ............................................................10
+
+       2.2.2 Des produits de gestion qui se maintiennent, malgré la baisse des
+               ressources institutionnelles.........................................................................10
+
+       2.2.3 Un excédent brut de fonctionnement et une capacité
+               d’autofinancement confortables .................................................................11
+
+   2.3 Les investissements et leur financement ...........................................................12
+       2.3.1 Une politique d’investissement très active .................................................12
+       2.3.2 Le financement des investissements...........................................................12
+       2.3.3 Un endettement maîtrisé.............................................................................13
+
+   2.4 L’IMPACT DE LA CRISE SANITAIRE.........................................................15
+       2.4.1 Les actions engagées par la collectivité......................................................15
+       2.4.2 L’impact modéré de la crise sur le budget et les finances communales.....15
+
+3 LA POLITIQUE CULTURELLE ........................................................................... 16
+       3.1.1 Présentation de l’offre culturelle cannoise .................................................16
+
+   3.2 L’impact de la crise sanitaire sur l’offre et la fréquentation culturelles ...........17
+   3.3 La direction de la culture ..................................................................................18
+   3.4 Le budget consacré à la politique culturelle......................................................18
+   3.5 Les aides en faveur des associations culturelles ...............................................19
+   3.6 Les relations avec la société d’économie mixte des événements cannois
+
+          (SEMEC) ........................................................................................................... 21
+4 LA POLITIQUE SPORTIVE .................................................................................. 21
+
+   4.1 Présentation de l’offre sportive cannoise ..........................................................21
+   4.2 Le budget consacré à la politique sportive........................................................22
+   4.3 Les aides en faveur des associations sportives..................................................23
+   4.4 Les conventions.................................................................................................26
+   4.5 Le suivi et le contrôle des associations sportives..............................................28
+5 LES RELATIONS DE LA VILLE AVEC SES TROIS CASINOS ....................... 29
+   5.1 Une ville, trois casinos ......................................................................................29
+
+       5.1.1 Présentation ................................................................................................29
+       5.1.2 Une répartition variable d’activité et du chiffre d’affaires .........................32
+       5.1.3 Des acteurs économiques importants sur le territoire.................................34
+       5.1.4 L’impact de la crise sanitaire......................................................................37
+
+2
+
+===== page 3 =====
+                                                                                                COMMUNE DE CANNES
+
+   5.2 Les contrats de délégation de service public conclus entre la ville de
+          Cannes et les trois casinotiers ...........................................................................39
+
+       5.2.1 Des contrats assez complets, qui pourraient permettre un suivi fin de
+               l’activité et des finances des casinos ..........................................................40
+
+       5.2.2 Les principales obligations faites aux délégataires ....................................41
+       5.2.3 Des contributions financières variables......................................................41
+       5.2.4 Suivi et contrôle des délégations de service public par la commune .........42
+   5.3 Les renouvellements de deux délégations de service public et leurs
+
+          conséquences ..................................................................................................... 43
+       5.3.1 La prolongation de l’exploitation du casino Les Princes jusqu’au 31
+
+               octobre 2021 ............................................................................................... 44
+       5.3.2 L’échec de la première procédure de renouvellement des deux
+
+               délégations de service public et leur prolongation provisoire. ...................44
+       5.3.3 La conclusion de conventions transitoires dans l’attente du
+
+               renouvellement des délégations de service public......................................46
+       5.3.4 La nouvelle procédure pour l’attribution des nouvelles délégations de
+
+               service public..............................................................................................47
+ANNEXES ...................................................................................................................... 48
+
+   Annexe n° 1. Éléments de l’analyse financière ..........................................................49
+   Annexe n° 2. Données relatives aux trois casinos ......................................................52
+
+                                                                                                                                                       3
+
+===== page 4 =====
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+                              SYNTHÈSE
+
+        Deuxième plus grande ville des Alpes-Maritimes après Nice, Cannes présente une
+situation financière saine qui lui a permis de faire face à la crise sanitaire. Toutefois, la baisse
+des recettes enregistrée en 2020 a été plus marquée que dans la moyenne des communes, en
+raison notamment du caractère touristique de la ville. Au total, le coût net de la crise sanitaire
+s’élèverait, selon la commune, à 7,8 M€ en 2020 et 5,1 M€ en 2021, soit 12,9 M€ sur les
+deux exercices.
+
+        Les évolutions constatées depuis 2016 dans les finances et les ressources humaines
+reflètent des efforts de gestion de la commune, mais traduisent également la montée en
+compétence de la communauté d’agglomération Cannes Pays de Lérins (CACPL) ainsi que la
+rationalisation de la carte intercommunale.
+
+        La ville consacre aux subventions de fonctionnement aux associations un budget moyen
+par habitant plus élevé que la moyenne des communes de la même strate géographique.
+En 2020, elle a choisi de maintenir l’essentiel de ces subventions, les baisses constatées
+s’expliquant essentiellement par l’annulation d’évènements.
+
+        Par ailleurs, les trois casinos cannois constituent des acteurs économiques locaux
+importants qui ont été particulièrement affectés par la crise sanitaire en raison des fermetures
+imposées. Les casinos versent des sommes conséquentes à la commune. Ainsi, les prélèvements
+sur les produits des jeux se sont élevés à un total de 21 917 350 € pour les quatre exercices
+2017 à 2020.
+
+        Les procédures pour le renouvellement des délégations de service public relatives à
+l’exploitation des casinos « Croisette » et « les Princes » se sont révélées infructueuses.
+La ville a donc choisi de relancer les mises en concurrence, et a tenté de bouleverser le marché
+en autorisant la société d’économie mixte pour les événements cannois (SEMEC) à se
+porter candidate.
+
+        Par délibérations du 27 juin 2022, la ville a finalement attribué la DSP pour l'exploitation
+du casino Croisette à la société fermière du casino municipal de Cannes (groupe Barrière)
+délégataire antérieur. Par délibération du même jour, la DSP pour l’exploitation du casino les
+Princes a, quant à elle, était attribuée à la SAS Casino Les Princes (groupe Jesta).
+
+4
+
+===== page 5 =====
+                                                                                                COMMUNE DE CANNES
+
+                          INTRODUCTION
+
+        La chambre a inscrit à son programme 2021 le contrôle des comptes et de la gestion de la
+commune de Cannes à compter de l’année 2016. Par lettre du 8 janvier 2021, le président de la
+chambre a informé M. David Lisnard, ordonnateur de la collectivité depuis avril 2014,
+de l’ouverture de la procédure et de la composition de l’équipe de contrôle. L’entretien
+de fin de contrôle prévu à l’article L. 243-1 du code des juridictions financières a eu lieu le
+8 novembre 2021 avec l’ordonnateur.
+
+        Les observations provisoires arrêtées par la chambre, dans sa séance du 23 février 2022,
+ont été envoyées à M. David Lisnard. Des extraits de ce rapport ont été également envoyés aux
+personnes explicitement mises en cause.
+
+        Après avoir examiné les réponses écrites qui lui sont parvenues, la chambre a, dans sa
+séance du 22 septembre 2022, arrêté ses observations reproduites ci-après.
+
+                                                                                                                                                       5
+
+===== page 6 =====
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+1 PRÉSENTATION
+
+1.1 Une commune touristique
+
+        La commune de Cannes comptait 73 965 habitants en 20181, dont un peu plus d’un
+tiers âgé de plus de 60 ans. C’est la deuxième plus grande ville des Alpes-Maritimes, après
+Nice (341 032 habitants en 2018), et devant Antibes (72 915 habitants en 2018).
+Elle connaît une croissance démographique modérée (+ 0,2 % de taux de croissance moyen
+entre 2013 et 2018) et se singularise par la part importante des résidences secondaires et
+occasionnelles (45,1 % en 2018 selon l’INSEE) au sein de son parc de logements. En effet,
+Cannes est une ville très touristique qui accueille trois millions de visiteurs par an en raison
+notamment d’événements internationaux récurrents (une vingtaine dont le festival de
+Cannes) et de multiples congrès professionnels. Les croisiéristes sont également nombreux
+(320 000 croisiéristes en 2017). La ville possède également cinq ports de plaisance, et
+accueille le site Thales Alenia Space. Du fait de son activité touristique, la ville présente
+des dépenses et recettes supérieures à la moyenne des communes de la même strate2 et
+bénéficie d’un surclassement démographique.
+
+        La ville de Cannes dispose de ressources fiscales importantes (cf. infra chapitre 2),
+malgré la situation contrastée de sa population. En 2018, le revenu médian disponible par unité
+de consommation y était ainsi plus faible (20 230 €) que dans le reste de l’agglomération
+(21 590 €) et dans la région. Le taux de pauvreté y était également plus élevé (20 % contre
+16,5 % dans la communauté d’agglomération et 17,3 % en moyenne dans la région)3.
+Elle compte également deux quartiers prioritaires politique de la ville (QPV) :
+Ranguin-Frayère4 (moins de 5 000 habitants, 23,5 % de ménages imposés en 2016 contre 50 %
+au niveau communal) et Genêts-Oliviers-Saint-Pierre (moins de 2 000 habitants, 27,2 % de
+ménages imposés en 2016).
+
+        La ville ne remplit pas ses obligations en matière de logement social, et a fait l’objet
+d’un prélèvement à ce titre sur les trois exercices 2018 à 20205. En réponse aux observations
+provisoires de la chambre régionale des comptes, l’ordonnateur a souligné l’augmentation du
+taux de logements sociaux (passé de 13,61 % en 2001 à 17,32 % en 2022), estimant
+« irréaliste » les objectifs fixés par le législateur compte tenu du foncier disponible restreint en
+raison de l’exposition aux risques majeurs de la commune. En effet, elle est exposée à 14 risques
+majeurs6 et a connu de fortes intempéries à l’automne 2015 et 20197.
+
+1 Source : INSEE.
+2 Communes de 50 000 à 100 000 habitants appartenant à un groupement fiscalisé.
+3 Source : INSEE, comparateur de territoires.
+4 Dont une partie de la population réside sur le Cannet.
+5 291 496,92 € en 2018, 45 216,73 € en 2019 et 350 008 en 2020-Source : comptes de gestion.
+6Tempête, inondations, submersion marine, mouvements de terrain, feu de forêt, séisme, tsunami, canicule,
+sécheresse, grand froid / fortes chutes de neige, transports de matières dangereuses, rupture de barrage,
+risques sanitaires et terroristes.
+7 Événement reconnu catastrophe naturelle.
+
+6
+
+===== page 7 =====
+                                                                                                COMMUNE DE CANNES
+
+        La ville de Cannes est membre de la communauté d’agglomération Cannes Pays de
+Lérins (CACPL8) constituée de cinq communes (Cannes, Le Cannet, Mandelieu-la-Napoule,
+Mougins et Théoule-sur-Mer) et de trois syndicats intercommunaux9
+
+1.2 Le contexte intercommunal
+
+1.2.1 La réduction du nombre de syndicats intercommunaux
+
+        La création de la CACPL au 1er janvier 2014 a permis une certaine rationalisation de la
+carte intercommunale. Ainsi, la ville de Cannes, qui était membre de huit syndicats
+intercommunaux en 2016, n’adhère plus qu’à trois syndicats intercommunaux en 2020 :
+le Syndicat intercommunal des Communes alimentées par les canaux de la Siagne et du Loup
+(SICASIL) pour la compétence optionnelle « défense extérieure contre l’incendie » ;
+le syndicat de gestion d’une fourrière intercommunale (SGFI) et le Syndicat Intercommunal
+des Collectivités Territoriales Informatisées des Alpes Méditerranée (S.I.C.T.I.A.M), qui
+exerce en lieu et place des communes membres des compétences en matière de systèmes
+d’information. Les montants versés par la commune au titre de sa participation à ces syndicats
+intercommunaux sont ainsi passés de 3,45 M€ en 2016 à 109 960 € en 202010. La commune
+délibère chaque année sur les rapports d’activités de ces organismes, comme le prévoit
+la réglementation.
+
+        Le périmètre géographique de la CACPL est resté inchangé depuis sa création.
+Elle regroupe 158 111 habitants en 201811. La ville de Cannes dispose de 29 des 62 sièges au
+conseil communautaire (soit 47 %). Elle a transféré à la communauté d’agglomération un
+nombre croissant de compétences.
+
+1.2.1.1 L’augmentation du nombre de compétences
+        Conformément à l’article L. 5216-5 du CGCT, les compétences obligatoires portent sur
+
+le développement économique, l’aménagement de l’espace communautaire, l’équilibre social
+de l’habitat, la politique de la ville, la gestion des milieux aquatiques et prévention des
+inondations (GEMAPI), l’accueil des gens du voyage, la collecte et le traitement des déchets
+des ménages, l’eau et l’assainissement des eaux usées et pluviales.
+
+8 158 111 habitants en 2018 (source : CACPL).
+9 S.G.F.I. Syndicat de Gestion d'une Fourrière Intercommunale, et S.I.C.A.S.I.L. Syndicat Intercommunal des
+Communes alimentées par les canaux de la Siagne et du Loup, et le Syndicat Intercommunal des Collectivités
+Territoriales Informatisées des Alpes Méditerranée (S.I.C.T.I.A.M), soit un nombre beaucoup plus réduit que lors
+du dernier contrôle (8).
+10 Source : comptabilité d’engagement (cotisations et factures).
+11 INSEE.
+
+                                                                                                                                                       7
+
+===== page 8 =====
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+        Les compétences supplémentaires exercées à titre optionnel par la CACPL concernent
+l’environnement et le cadre de vie, les équipements culturels et sportifs d’intérêt
+communautaire, la voirie et les parcs de stationnement d’intérêt communautaire. Les communes
+ont également transféré des compétences facultatives à la CACPL12. Toutefois, la commune de
+Cannes a tenu à conserver la compétence tourisme, et la compétence « élaboration du plan
+local d’urbanisme », comme la loi l’y autorise.
+
+1.2.1.2 Les flux financiers entre la commune et la CACPL
+        Les flux financiers entre la commune et la CACPL s’expliquent essentiellement par les
+
+transferts de ressources et de charges (qui donnent lieu au calcul et au versement de l’attribution
+de compensation), par les mises à disposition et mutualisation de personnel, par les fonds de
+concours pour travaux (par exemple, l’opération « Bocca Centre » en 2019 et 2020 à hauteur
+de 2,8 M€), et par quelques prestations de services réciproques. Avec un solde annuel moyen
+de 22,7 M€13, ces flux bénéficient à la commune.
+
+1.2.1.3 Mutualisation et rationalisation de la gestion
+        En 2015, la commune et la CACPL ont adopté un schéma de mutualisation.
+
+Ces mutualisations concernent les directions des systèmes d’information géographique, des
+systèmes d’information et des télécommunications, de l’habitat et du logement, les services
+communs de l’aménagement du territoire, les services reprographie et routage, ainsi que la
+direction générale des services techniques (cette dernière mutualisation ayant été étendue au
+SICASIL et au SMED, le syndicat mixte d’élimination des déchets). En 2021, le directeur des
+finances de la ville a été mis à disposition de la CACPL à temps partiel. Au total, près de
+400 agents communaux ont été transférés à la CACPL (à temps partiel ou temps complet).
+
+        La commune et la CACPL ont également mis en place plusieurs groupements d’achats
+(carburant, prestations de nettoyage, achats pour les bâtiments sportifs et les centres
+aquatiques, etc.).
+
+2 LA SITUATION FINANCIÈRE
+
+2.1 Le budget principal concentre l’essentiel des enjeux
+
+        La commune de Cannes possède un budget principal et plusieurs budgets annexes
+(crématorium, ports communaux, faculté des métiers, gestion des parkings aménagés).
+
+12 Elles portent sur les missions GEMAPI non comprises dans les compétences obligatoires, et notamment la
+politique de prévention et de lutte contre les inondations, ainsi que sur la création, l’aménagement et la gestion du
+parc naturel marin des Pays de Lérins, la politique culturelle et sportive communautaire, la collecte des dépôts
+sauvages, la contribution obligatoire au service départemental d’incendie et de secours, la création, l’aménagement
+et la gestion de réseaux d’eau brute à partir d’eaux usées traitées de la station d’épuration Aquaviva, la gestion des
+réseaux publics d’irrigation de la basse vallée de la Siagne, et la création, l’aménagement et la gestion de réseaux
+de chaleur ou de froids urbains sur certains quartiers.
+13 Différence entre les sommes mandatées par la commune au profit de la communauté d’agglomération et les
+sommes versées par la communauté d’agglomération à la commune.
+
+8
+
+===== page 9 =====
+                                                                                                COMMUNE DE CANNES
+
+Le nombre de ces budgets annexes a évolué sur la période (cinq budgets annexes en 2016
+et 2017, du fait de la création du budget annexe parkings aménagés en 2016, puis quatre par la
+suite du fait de la dissolution du budget pépinières d’entreprises en 2017).
+
+        L’analyse budgétaire et financière se concentre sur le budget principal, qui représente
+l’essentiel des dépenses et des recettes de la collectivité (90 % des recettes de fonctionnement
+et 95 % des recettes d’investissement en 2020). Sur la période 2016-2020, l’analyse doit tenir
+compte de la crise sanitaire intervenue en fin de période même si son impact a été limité.
+
+        Les comparaisons aux moyennes par référence aux données 2019 publiées
+par la direction générale des finances publiques, intéressant les communes de 50 000 à
+100 000 habitants appartenant à un groupement fiscalisé, sont réalisées à titre
+purement indicatif.
+
+        Ainsi, compte tenu de ses spécificités liées notamment à sa situation géographique,
+son caractère touristique et à ses modes de gestion, la ville de Cannes a un budget principal qui
+se caractérise par des produits et des charges aux sections de fonctionnement et
+d’investissement très supérieurs à ceux constatés en moyenne dans les communes de la même
+strate géographique. En réponse aux observations provisoires de la chambre, l’ordonnateur a
+indiqué qu’il considérait qu’une comparaison fondée sur la population servant au calcul de la
+dotation globale de fonctionnement (DGF) se révèlerait plus pertinente.
+
+2.2 La section de fonctionnement et l’autofinancement
+
+        Entre 2016 et 2020, les charges de gestion ont enregistré une baisse plus rapide (- 13,2%)
+que celle des produits de même nature (- 5,9 %).
+
+                                             Tableau n° 1 : La section de fonctionnement
+
+                    en €                        2016         2017          2018     2019    2020             Var. annuelle  Evol. sur la
+Produits de gestion                          234 181 922  218 842 702  232 542 382                             mo yenne       pério de
+                                                          140 454 184  143 010 228
+                                                          24 816 958   24 683 256   228 207 202 220 343 915 -1,5%             -5,9%
+                                                          165 271 142  167 693 484                                            -13,6%
+Ressources fiscales propres                  163 363 336  23 696 385   35 337 737   149 198 759 141 211 977 -3,6%             41,7%
+                                                                                                                              -8,0%
+Fiscalité reversée                           18 171 307   29 763 629   29 374 646   25 758 144 25 745 950 9,1%                -10,2%
+
+= Fiscalité totale (nette)                   181 534 643    111 547      136 515    174 956 903 166 957 927 -2,1%              9,1%
+                                                          173 275 354  172 556 679                                             4,6%
+Ressources d'exploitation                    20 948 002   45 159 703   43 737 971   24 191 016 18 806 491 -2,7%               -13,2%
+ Ressources institutionnelles (dotations et  31 564 029   102 102 625  101 671 080                                            -18,2%
+participations)                                           23 524 144   24 151 139   28 962 884 34 437 979 2,2%                -2,9%
+Production immobilisée, travaux en régie      135 249      2 488 883    2 996 490                                             -6,2%
+                                                                                    96 399  141 518           1,1%            -80,4%
+                                                                                                             -3,5%
+Charges de gestion                           192 794 690                            174 430 841 167 353 384  -4,9%
+                                                                                                             -0,7%
+Charges à caractère général                  46 919 257                             43 331 417 38 393 537    -1,6%
+                                                                                                             -33,4%
++ Charges de personnel                       106 569 196                            103 105 437 103 502 959
+
++ Subventions de fonctionnement              23 902 592                             24 321 353 22 430 717
+
++ Autres charges de gestion                  15 403 645                             3 672 634 3 026 171
+
+Source : Logiciel ANAFI d'après les comptes de gestion
+
+                                                                                                                                          9
+
+===== page 10 =====
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+2.2.1 Une baisse des charges qui s’explique par les transferts à la CACPL et par
+        les efforts de gestion réalisés
+
+        Les charges de gestion ont fortement baissé (- 13,2 %) entre 2016 et 2020, passant de
+196,4 M€ à 170,6 M€, sous l’effet conjugué des transferts de compétences à la CACPL,
+des efforts de gestion ayant permis des économies et des changements de mode de gestion14.
+
+        Sur la même période, les charges à caractère général ont été réduites de plus de 8,5 M€
+(soit -18,2 %) du fait essentiellement d’une diminution des dépenses liées aux « contrats de
+prestations de services avec des entreprises » (- 7,4 M€) sur le dernier exercice en raison
+notamment de la baisse des achats de prestations liées aux manifestations événementielles,
+culturelles et sportives.
+
+        De même, les charges totales de personnel ont enregistré une baisse de 4,3 % sur la
+période, passant de près de 106 M€ à 101,4 M€, en raison notamment d’une baisse des effectifs
+de 9,1 % (2 331 agents équivalent temps plein en 2020 contre 2 565 en 2016).
+
+        La baisse importante des autres charges de gestion sur la période (- 80,4 %) s’explique
+par le transfert à la CACPL de la contribution obligatoire au financement du SDIS
+(-9,8 M€ en 2016) et de la rationalisation de la carte intercommunale (cf. supra) à compter
+de 2017.
+
+2.2.2 Des produits de gestion qui se maintiennent, malgré la baisse des ressources
+        institutionnelles
+
+        Entre 2016 et 2020, les produits de gestion ont enregistré une baisse de près de 6 % entre
+passant de 234 M€ à 220 M€. Les recettes fiscales propres de la commune en représentaient 64 %
+en 2020. Elles ont fortement baissé en 2017 en raison de la création de la CACPL. Elles ont
+ensuite connu une légère croissance, stoppée en 2020 par la crise sanitaire. Au total, sur la
+période, elles ont baissé de 13,6 %. Elles proviennent essentiellement des impôts locaux nets
+des restitutions (taxes foncières et d'habitation principalement), des autres taxes (notamment
+les droits de mutation à titre onéreux) et des taxes sur les activités de service et les domaines.
+
+        Sur la période, la politique fiscale de la commune est restée stable (maintien des taux
+des impôts locaux et des abattements). Elle se caractérise par l’importance relative du taux de
+la taxe d’habitation par rapport à celui constaté en moyenne dans les communes de même strate
+(27,88 % à Cannes contre 20,85 % dans les communes de même strate), et par la faiblesse
+relative des taux de taxe foncière (17,50 % à Cannes pour la taxe foncière sur les propriétés
+bâties, contre 21,25 % en moyenne dans les communes de même strate, et 14,22 % pour la taxe
+foncière sur les propriétés non bâties, contre 38,26 % dans les communes de même strate).
+La collectivité n’a pas souhaité mettre en place la surtaxe sur les résidences secondaires. Selon
+elle, la taxe d’habitation des résidences secondaires cannoises représentait en 2020,
+54 % du produit total de la taxe d’habitation soit 40,16 M€. L’importance des ressources
+fiscales propres (141,2 M€ en 2020) s’explique notamment par le niveau élevé des
+bases fiscales.
+
+14 Dans son ROB 2019, la commune met ainsi en avant plusieurs changements de mode de gestion de services
+publics, ayant permis selon elle, la réalisation d’économies : « reprises en régie des prestations de nettoiement qui
+ont débuté en 2016 (balayage des voies périphériques - 726 K€, enlèvement des posidonies - 32 K€ ; nettoyage du
+parking de la Verrerie - 10 K€) ».
+
+10
+
+===== page 11 =====
+                                                                                            COMMUNE DE CANNES
+
+        La fiscalité reversée (25,8 M€ en 2020) a fortement augmenté sur la période 2016-2020
+(+ 41,7 %), en raison notamment de la hausse de l’attribution de compensation et du transfert à
+la CACPL de la contribution aux fonds nationaux de garantie individuelle des ressources
+(FNGIR)15, à compter de 2017.
+
+         Les ressources institutionnelles ont enregistré une baisse de 8,2 % entre 2016 et 2019
+sous l’effet de la réduction de la dotation globale de fonctionnement. Leur hausse en 2020
+(34,5 M€ en 2020 contre 29 M€ en 2019) s’explique par le versement de l’acompte de la
+dotation prévue par l’article 21 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative
+pour 2020 relatif aux collectivités confrontés à des pertes de certaines recettes fiscales et de
+produits d'utilisation du domaine liées aux conséquences économiques de l'épidémie de
+COVID-19. En 2021, leur montant a été réduit à 27,4 M€.
+
+        Les ressources d’exploitation16 ont représenté en moyenne sur la période 24,6 M€ par
+an, avec d’importantes variations annuelles, notamment en 2018, du fait des redevances liées
+au renouvellement des délégations de service public des plages (+ 10,5 M€ en 2018). En 2020,
+ces ressources ont baissé, compte tenu des réductions accordées sur les redevances d’occupation
+du domaine public, et de la moindre fréquentation des équipements municipaux, notamment
+culturels. La collectivité revalorise chaque année ses tarifs. Ainsi, sur la période 2016-2019,
+la revalorisation des tarifs d’occupation du domaine public s’est établie en moyenne à 1,4 %
+par an.
+
+2.2.3 Un excédent brut de fonctionnement et une capacité d’autofinancement
+        confortables
+
+        L’excédent brut de fonctionnement (EBF), calculé par différence entre les produits de
+gestion et les charges de gestion, permet d’apprécier le premier niveau d’équilibre financier de
+la commune. Les produits diminuant moins vite que les charges, l’EBF est passé de 17,7 % des
+produits de gestion en 2016 à 24 % en 2020 (les juridictions financières considèrent ce
+ratio élevé, lorsqu’il est supérieur à 22 %).
+
+                                        Tableau n° 2 : L’EBF et la CAF
+
+                                  en €                      2016        2017        2018        2019        2020
+Excédent brut de fonctionnement (A-B)                   41 387 233  45 567 348  59 985 703  53 776 362  52 990 531
+
+    en % des produits de gestion                          17,7%        20,8%       25,8%       23,6%         24%
+                                                              0            0           0           0     4 500 000
+- Subventions exceptionnelles versées aux services
+publics industriels et commerciaux                        -3 144       -2 155      -5 795      -3 890      -5 543
++/- Solde des opérations d'aménagements de              4 315 431   -2 517 772   -555 569    1 089 567  -2 048 299
+terrains (ou +/- values de cession de stocks)                       38 948 974  55 741 151  51 388 386  43 186 726
++/- Autres produits et charges excep. réels                         30 477 738  13 513 118  14 370 265  14 074 633
+                                                                    8 471 236   42 228 034  37 018 121  29 112 093
+= CAF brute                                             42 134 823
+
+- Annuité en capital de la dette                        26 330 268
+
+= CAF nette                                             15 804 555
+
+Source : Logiciel ANAFI d'après les comptes de gestion
+
+15 Diminution du même montant de l’attribution de compensation versée par la CACPL à la ville.
+16 Les ressources d’exploitation intègrent notamment les remboursements de frais et de charges de personnels mis
+à disposition effectuées pour le compte notamment de la CACPL.
+
+                                                                                                                                                     11
+
+===== page 12 =====
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+        La capacité d’autofinancement (CAF) brute est la différence entre les recettes et les
+dépenses réelles de fonctionnement17. Elle doit permettre à la collectivité de financer tout ou
+partie de ses dépenses d’investissement (remboursement de la dette en capital et dépenses
+d’équipement). Sur la période, elle a été comprise entre 17,8 % et 24 % des produits de gestion
+soit un niveau satisfaisant (les juridictions financières considèrent en effet que la capacité
+d’autofinancement d’une collectivité doit être supérieure à 15 % des produits de gestion).
+
+        La CAF nette est l’épargne nette que dégage la commune, après avoir remboursé
+l’annuité de sa dette en capital. Positive, mais variable en montant d’un exercice à l’autre, elle
+a permis à la collectivité de financer partiellement les investissements nouveaux.
+
+2.3 Les investissements et leur financement
+
+2.3.1 Une politique d’investissement très active
+
+        Entre 2016-2020, la commune a réalisé près de 287 M€ de dépenses d’équipement et
+attribué 10,9 M€ de subventions d’équipement. Le montant moyen des dépenses d’équipement
+par habitant est supérieur au niveau moyen observé dans les communes de même strate, sur
+l’ensemble de la période 2016-2020 (cf. annexe n° 1).
+
+        Sur la période, les dépenses d’investissements ont essentiellement concerné :
+l’aménagement et les services urbains (140,2 M€ sur la période) ; l’enseignement et la
+formation (43,8 M€) ; le sport et à la jeunesse (30,2 M€) ; la culture (26,7 M€) ; la sécurité et
+la salubrité publiques (24,3 M€). Parmi les grandes opérations d’aménagement, on peut citer
+l’aménagement et l’embellissement du centre de la Bocca, le réaménagement du site de la
+Bastide Rouge en vue de la création d’un centre universitaire, la rénovation du quartier du
+Suquet ainsi que l’embellissement du front de mer.
+
+        La ville a également investi pour la rénovation et la mise aux normes du Palais des
+Festivals et des Congrès, l’acquisition et la création de la médiathèque Romain Gary,
+la rénovation de l’école des Broussailles et du stade des Hespérides. En outre, la collectivité a
+dû intervenir au titre des réparations après les dégâts liés aux intempéries de 2015 et 2019, et
+par la suite, pour la réfection et le confortement des digues Laubeuf et du Large, en partenariat
+sur ce dernier projet avec la chambre de commerce et d’industrie.
+
+2.3.2 Le financement des investissements
+
+        La commune a essentiellement financé ces dépenses grâce à sa capacité
+d’autofinancement nette (132,6 M€ au total sur 2016-2020) et à l’emprunt (78,2 M€)
+(cf. annexe n° 1).
+
+17 C’est-à-dire le solde des produits et charges de gestion auxquels on ajoute le résultat financier et le
+résultat exceptionnel.
+12
+
+===== page 13 =====
+                                                                                                  COMMUNE DE CANNES
+
+                               Tableau n° 3 : Le financement des investissements
+
+                         en €                                2016        2017        2018        2019        2020   Cumul sur les années
+                                                        15 804 555  8 471 236   42 228 034  37 018 121  29 112 093
+CAF nette (C)                                           12 027 001  23 252 221  28 158 706  20 374 275                132 634 039
+
+Recettes d'inv. hors emprunt                              751 641     586 254     411 678     189 017   16 860 876 100 673 079
+                                                        3 982 172   3 845 887   5 614 394   6 830 686
+TLE et taxe d'am énagem ent                             2 716 136   3 006 165   3 195 460   3 699 207    651 848    2 590 438
+                                                                                                        8 445 020   28 718 159
++ Fonds de com pens ation de la TVA                     3 069 697   3 175 683   3 739 569   3 230 909
++ Subventions d'inves tis s em ent reçues hors                                                          3 640 609   16 257 577
+attributions de com pens ation                                      12 585 586  15 197 605  6 424 456
+                                                                       52 646           0           0
++ Fonds affectés à l'équipem ent (am endes de                                                           3 088 449   16 304 306
+police en particulier)                                              28 123 200  7 700 000   9 120 000
+                                                                                                          586 868   36 189 661
++ Produits de ces s ion                                 1 395 145                                         448 083     612 937
+                                                                                                        11 075 000
++ Autres recettes                                       112 209                                                     78 026 060
+
+Nouveaux emprunts de l'année                            22 007 860
+
+Source : Logiciel ANAFI d'après les comptes de gestion
+
+        Comme ses recettes propres d’investissement ont été inférieures à ses dépenses, la ville
+a couvert son besoin de financement sur tous les exercices (à l’exception de 2018) par le recours
+à l’emprunt. Elle a cependant mobilisé des montants d’emprunts (78 M€ sur la période)
+supérieurs à ses besoins de financement (62,7 M€), ce qui lui a permis de reconstituer son fonds
+de roulement net global18 (+ 15,3 M€).
+
+2.3.3 Un endettement maîtrisé
+
+        Entre 2016 et 2020, l’encours de dette du budget principal a baissé de 7,5 %, passant
+de 213,4 M€ à 197,3 M€, suivant la tendance à la réduction de l’encours de dette observée pour
+les communes de 50 000 à 100 000 habitants19. Toutefois, le transfert de 5 M€ de dette en 2016
+à la CACPL au titre du transfert du centre aquatique contribue pour près d’un tiers à cette
+réduction de l’endettement. Le montant des annuités en capital a fortement diminué à partir
+de 2018, en raison du remboursement fin 2017 des derniers emprunts obligataires20. En réponse
+aux observations provisoires de la chambre, l’ordonnateur a souligné que la politique de
+désendettement avait commencé en 2014 et s’était poursuivie en 2021.
+
+                               Tableau n° 4 : L’encours de dette et la capacité de désendettement
+
+                                                        2016        2017                    2018        2019        2020
+
+Encours de dette du budget principal au                 213 415 402 211 052 522 205 598 508 200 375 392 197 337 423
+31 décembre (en €)
+                                                        5,1         5,4                     3,7         3,9         4,6
+Capacité de désendettement BP en
+années (dette / CAF brute du BP)
+
+Source : logiciel ANAFI des chambres régionales des comptes, à partir des comptes de gestion.
+
+18 Le fonds de roulement représente la différence entre les financements disponibles à plus d'un an (les dotations
+et réserves, les subventions, les emprunts) et les immobilisations (les investissements réalisés et en cours de
+réalisation). Cette différence correspond, en comptabilité budgétaire, à la somme des excédents définitifs que la
+commune a dégagés au cours du temps.
+19 Source : Les finances des communes en 2020, bulletin d’information statistique de la DGCL, n° 154, juillet 2021.
+20 Emprunts 00412 et 00414 souscrits auprès de la banque HSBC, pour 15 M€ chacun, avec remboursement pour
+l’un au 13 décembre 2016 et pour l’autre 12 décembre 2017 (source : compte administratif 2016).
+
+                                                                                                                                                     13
+
+===== page 14 =====
+RAPPORT D’OBSERVATIONS DÉFINITIVES
+
+        La dette du budget principal de la commune présente un taux moyen21 de 1,6 % en 2020,
+inférieur à celui constaté dans l’ensemble des collectivités (1,89 %), et dans les villes et EPCI
+de 50 000 à 100 000 habitants (2,20 %)22. Au 31 décembre 2020, cette dette se composait de
+62,1 % d’emprunts à taux fixe, 27,4 % d’emprunts à taux variable, 10,5 % d’emprunts à
+taux structuré.
+
+        La ville, qui conduit une politique de gestion active de la dette23, se fait accompagner
+dans cette démarche par un cabinet spécialisé. Entre 2016 et 2020, la collectivité a vu son
+exposition au risque de taux se réduire : la part des emprunts à taux fixe dans l’encours du
+budget principal est ainsi de 31,8 % à 62,1 %24 (au 31 décembre de chaque année), la part des
+emprunts « à barrière » passant de 19,8 % de l’encours à 10,5 %. Au 31 décembre 2020,
+la commune a effectivement deux emprunts structurés, classés respectivement 1B25
+(produit à risque « faible ») et 1E26(produit à risque « élevé » pour un capital restant dû au
+31 décembre 2020 de 12 305 601 €.) selon la charte de bonne conduite entre les établissements
+bancaires et les collectivités locales, dite charte « Gissler ».
+
+        En réponse aux observations provisoires de la chambre, l’ordonnateur a relativisé le
+risque associé, en notant que le taux barrière sous-jacent à l’emprunt considéré lui paraissait
+élevé. La chambre note toutefois que l’emprunt court jusqu’en 2028 et que la dynamique des
+taux peut fluctuer d’ici à l’échéance de l’emprunt.
+
+        Les emprunts à taux variable, qui représentaient 48,2 % de la dette du budget principal
+en 2016, ne constituent plus que 27,4 % en 2020.
+
+        Sur la période contrôlée, la collectivité présente ainsi un niveau d’endettement maitrisé
+marqué par une capacité de désendettement27 oscillant entre 5,4 ans en 2017 et 4,6 ans en 2020
+(pour une moyenne de 5,4 ans observée en 2020 dans le bloc communal28). Ce niveau reste très
+inférieur au seuil d’alerte de 12 années défini par la loi de programmation 2018-2022.
+
+        En réponse aux observations provisoires de la chambre, l’ordonnateur a indiqué que le
+taux moyen de l'encours de la dette cannoise lui apparaissait « particulièrement compétitif
+s'établissant à 1,53 % en 2021 [et que] La durée de vie résiduelle de la dette de la ville de
+13 ans est pour sa part en totale adéquation avec ce qui est observé en moyenne dans la strate
+(13,1 ans). » Il a également souligné que la dette était financée par l’ensemble des
+contribuables, résidents principaux et secondaires.
+
+21 « Le taux moyen de la dette correspond à la moyenne des taux de chaque emprunt, pondérée par leur capital
+restant dû. Il s'interprète comme une mesure instantanée, à la date d'analyse, de la vitesse à laquelle courent les
+intérêts. » (source : Finance Active).
+22 Source : Finance Active.
+23 La commune a par exemple remboursé par anticipation au 1er janvier 2020 le prêt E424 (3 666 667 € de capital
+restant dû) souscrit en 2015 auprès de la banque postale, moyennant une indemnité de 60 500 €.
+24 L’augmentation de la part de taux fixe entre 2019 et 2020 s’explique par les nouveaux emprunts souscrits
+majoritairement à taux fixe et le remboursement anticipé d’une ligne à taux variable. (Source : Finance Active).
+25 Indices zone euros, emprunt à barrière simple, sans effet levier.
+26 Indices zone euros, emprunt à barrière, avec multiplicateur pouvant aller jusqu’à 5.
+27 La capacité de désendettement se définit comme le temps que mettrait la commune pour se désendetter si elle
+consacrait toute son épargne au remboursement de ses emprunts. Les juridictions financières considèrent comme
+maîtrisé l’endettement permettant à un organisme d’afficher une capacité de désendettement comprise entre
+trois et six ans.
+28 Source : Cour des comptes, « les finances publiques locales en 2021, rapport sur la situation financière et la
+gestion des collectivités territoriales et de leurs établissements publics en 2020 ».
+
+14
+
+===== page 15 =====
+                                                                                                COMMUNE DE CANNES
+
+2.4 L’IMPACT DE LA CRISE SANITAIRE
+
+2.4.1 Les actions engagées par la collectivité
+
+        En 2020, la ville de Cannes a mis en place un certain nombre d’aides et de dispositifs
+pour faire face à la crise et soutenir les entreprises de son territoire (aides économiques en lien
+notamment avec la CACPL, recueil de dons pour les commerçants, création d’un service de
+livraison de courses, etc.).
+
+        La commune a ainsi accordé des aides et des exonérations aux entreprises. Des aides et
+actions spécifiques (à hauteur de 13,4 M€ en 2020 dont 10,1 M€ d’aides) ont également été
+mises en place en faveur des entreprises et professionnels du tourisme. En 2021, la commune a
+prolongé certaines exonérations de charges pour les entreprises, les professionnels et les
+associations. La ville a également accordé une réduction de 50 % de la contribution du casino
+aux manifestations artistiques de qualité (cf. infra), à hauteur de 350 000 €.
+
+        Par ailleurs, la collectivité a prolongé de cinq contrats de délégation de services publics,
+pour tenir compte de l’impact de la crise sanitaire et améliorer l’efficacité de leur procédure
+de renouvellement.
+
+2.4.2 L’impact modéré de la crise sur le budget et les finances communales
+
+        La crise sanitaire a eu un impact limité sur la section de fonctionnement. La commune
+estime le coût net de la crise sanitaire à 7,8 M€ en 2020 et 5,1 M€ en 2021, soit 12,9 M€ sur les
+deux exercices. Ce montant résulte des dépenses supplémentaires et des pertes de recettes d’une
+part, et des économies et des recettes supplémentaires d’autre part.
+
+        La collectivité n’a pas intégré dans ce calcul la suppression du jour de carence (130 K€)
+qu’elle estime compensée par les économies réalisées sur les heures supplémentaires
+(- 175 K€). De même, elle n’a pas intégré le montant des autres aides versées pour l’achat de
+masques (24 816 € du département et 37 523 € de la région).
+
+        Par ailleurs, la ville a chiffré à 886 K€ le montant des charges éligibles au financement
+de l’Agence régionale de santé (ARS) au titre des centres de vaccination. Après plusieurs
+mois de négociation, elle a obtenu un remboursement de l’ARS de 636 K€
+(incluant le fonctionnement des centres sur le 1er trimestre 2022).
+
+        Les produits de gestion ont, quant à eux, été réduits de 3,4 % (soit - 7,9 M€). En effet,
+la baisse des ressources fiscales totales (- 8 M€) et des ressources d’exploitation (- 5,4 M€)
+n’a été que partiellement compensée par la hausse des ressources institutionnelles (+ 5,5 M€).
+
+                                                                                                                                                     15

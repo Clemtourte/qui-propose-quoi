@@ -146,6 +146,49 @@ def check_ref(collection: str, ref: str | None, where: str, data: dict, report: 
         report.error(where, f"{collection} inexistant « {ref} »")
 
 
+def check_bilan(e: dict, where: str, data: dict, report: Report) -> None:
+    """Past record and promises: a theme for reuse on theme pages, and no verdict on an untested promise."""
+    rubrique = e.get("rubrique")
+    if rubrique in ("bilan", "promesse") and not e.get("soutien") and not e.get("theme"):
+        report.error(where, "bilan ou promesse sans thème")
+    if rubrique == "bilan" and not e.get("soutien"):
+        kind = e.get("type_bilan")
+        if not kind:
+            report.error(where, "bilan sans type_bilan (decision, gestion_locale ou hors_decision)")
+        types = {data["sources"].get(s, {}).get("type") for s in e.get("sources") or []}
+        if kind == "decision" and not types & {"primaire", "institution"}:
+            report.error(where, "décision sans acte ni rapport d'institution en source")
+    if rubrique != "promesse":
+        return
+    kind = e.get("type_promesse")
+    if kind == "non_testee":
+        if e.get("statut"):
+            report.error(where, "promesse non testée : pas de statut de réalisation")
+        if not e.get("sort_2027"):
+            report.error(where, "promesse non testée sans sort en 2027 (sort_2027)")
+    elif kind == "testee":
+        if not e.get("statut"):
+            report.error(where, "promesse testée sans statut")
+        types = {data["sources"].get(s, {}).get("type") for s in e.get("sources") or []}
+        if not types & {"primaire", "institution"}:
+            report.error(where, "statut sans acte ni rapport d'institution en source")
+    else:
+        report.error(where, "type_promesse manquant (testee ou non_testee)")
+
+
+def check_plafonds(data: dict, report: Report) -> None:
+    """Same ceilings for every candidate, so no page is padded."""
+    plafonds = {("type_bilan", "decision"): (4, "décisions"), ("rubrique", "promesse"): (6, "promesses")}
+    for (champ, valeur), (maximum, nom) in plafonds.items():
+        comptes: dict[str, int] = {}
+        for e in data["entrees"].values():
+            if e.get(champ) == valeur and not e.get("soutien"):
+                comptes[e.get("candidat")] = comptes.get(e.get("candidat"), 0) + 1
+        for cid, n in comptes.items():
+            if n > maximum:
+                report.error(f"candidats/{cid}", f"{n} {nom} saisies, plafond {maximum}")
+
+
 def run_checks(data: dict) -> Report:
     report = Report()
     used: set[str] = set()
@@ -203,12 +246,16 @@ def run_checks(data: dict) -> Report:
                 for cid in camp.get("candidats") or []:
                     check_ref("candidats", cid, where, data, report)
 
+    check_plafonds(data, report)
+
     for name in ("entrees", "syntheses", "verifications", "justice"):
         for eid, e in data[name].items():
             where = f"{name}/{eid}"
             check_ref("candidats", e.get("candidat"), where, data, report)
             check_ref("themes", e.get("theme"), where, data, report)
             check_sourced(e, where, data, report, used, e.get("candidat") in demos)
+            if name == "entrees":
+                check_bilan(e, where, data, report)
             # A supporter's record is shown on the page of the candidate they support, never on another's.
             if e.get("soutien"):
                 check_ref("soutiens", e["soutien"], where, data, report)

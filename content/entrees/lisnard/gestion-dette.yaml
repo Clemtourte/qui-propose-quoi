@@ -1,0 +1,15 @@
+candidat: lisnard
+theme: fiscalite-budget
+rubrique: bilan
+type_bilan: gestion_locale
+nature: fait
+titre: Dette de la ville de Cannes, fin 2013 à fin 2025
+texte: L'encours de dette du budget principal passe de 255,5 M€ fin 2013, avant son élection en avril 2014, à 174,2
+  M€ fin 2025, soit 81,3 M€ de moins (comptes publiés par la DGFiP). La chambre régionale des comptes relève une
+  baisse de 213,4 à 197,3 M€ entre 2016 et 2020, dont près d'un tiers vient du transfert de 5 M€ de dette à la communauté
+  d'agglomération, et juge l'endettement « maîtrisé ».
+date: '2025-12-31'
+sources:
+- dgfip-comptes-communes-2011-2015
+- dgfip-comptes-communes-2025
+- crc-paca-2022-cannes

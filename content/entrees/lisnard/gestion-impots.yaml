@@ -1,0 +1,18 @@
+candidat: lisnard
+theme: fiscalite-budget
+rubrique: bilan
+type_bilan: gestion_locale
+nature: fait
+titre: 'Impôts locaux à Cannes : des taux stables, puis abaissés en 2025'
+texte: 'Les taux votés par la commune (taxe d''habitation 27,88 %, foncier bâti 17,50 %, foncier non bâti 14,22
+  %) sont les mêmes de 2013 à 2020. En 2021, le taux du foncier bâti passe à 28,12 % par l''ajout de la part départementale,
+  à la suite d''une réforme nationale. En 2025, les trois taux baissent d''environ 3,6 % par rapport à 2024 : 26,89
+  % (taxe d''habitation, qui ne porte plus sur les résidences principales), 27,12 % (foncier bâti) et 13,71 % (foncier
+  non bâti).'
+date: '2025'
+sources:
+- dgfip-comptes-communes-2011-2015
+- crc-paca-2022-cannes
+- impots-2021-08-06-transfert-taxe-fonciere
+- dgfip-comptes-communes-2023-2024
+- dgfip-comptes-communes-2025

@@ -1,0 +1,41 @@
+# Ticket 5, second lot : décisions prises en fonction. Règle écrite le 22 décembre 2026, avant toute recherche.
+regle:
+  periode: fonctions exécutives publiques exercées depuis 2017 (gouvernement, tête d'un exécutif local)
+  exclus: direction de parti et mandats parlementaires (les votes sont affichés à part)
+  decision: >-
+    acte daté signé ou porté par la personne dans sa fonction, sourcé par l'acte (Journal officiel, Légifrance,
+    publication officielle) ou par un rapport d'institution. Une annonce ou un discours n'est pas une décision.
+  plafond: 4 par candidat, entrées existantes comprises
+candidats:
+  retailleau:
+    fonction: ministre de l'Intérieur, 21 septembre 2024 - 12 octobre 2025
+    choix: >-
+      la loi narcotrafic, déjà saisie, compte pour une. Trois au plus en ajout : les actes qu'il présente lui-même
+      comme son bilan de ministre (site de campagne ou discours de départ), dans son ordre, s'il existe un acte
+      publié qu'il a signé ou contresigné ; un par sujet.
+  lisnard:
+    fonction: maire de Cannes depuis 2014 (gestion locale)
+    choix: >-
+      les trois indicateurs qu'il met en avant (dette, impôts, effectifs), confrontés au rapport de la chambre
+      régionale des comptes et aux comptes publiés des communes. Aucun autre sujet.
+  melenchon:
+    fonction: ministre délégué à l'Enseignement professionnel, 2000-2002
+    choix: une ligne datée, marquée ancienne, sans évaluation
+  le-pen: {fonction: aucune, choix: absence expliquée}
+  zemmour: {fonction: aucune, choix: absence expliquée}
+  glucksmann: {fonction: aucune, choix: absence expliquée}
+  attal:
+    fonction: membre du gouvernement, octobre 2018 - septembre 2024 (Premier ministre en 2024)
+    choix: >-
+      recherche demandée par l'utilisateur le 22 décembre 2026, règle écrite avant de chercher. Quatre actes au plus,
+      un par sujet, parmi ceux qu'il présente lui-même comme son bilan, pris dans son ordre : sur son site de
+      campagne ; à défaut d'actes cités, dans son discours de départ de Matignon (5 septembre 2024) ; puis dans celui
+      de l'Éducation nationale (janvier 2024). Un acte n'est retenu que s'il l'a signé ou contresigné et qu'un texte
+      officiel ou un rapport d'institution s'ouvre. Une annonce sans acte est écartée.
+    retenus: >-
+      projet de loi sur la douane (2023), note de service sur l'abaya (2023), projet de loi d'orientation agricole
+      (2024), coupure de TikTok en Nouvelle-Calédonie (2024). Écartés et hors plafond : voir content/a-verifier.md.
+  philippe: {choix: contrôle des entrées existantes, sans nouvelle recherche}
+non_couvert: >-
+  Les mandats locaux autres que celui de David Lisnard (mairie du Havre pour Édouard Philippe, présidence de la région
+  Pays de la Loire pour Bruno Retailleau jusqu'en 2017) : extension non validée dans la grille.

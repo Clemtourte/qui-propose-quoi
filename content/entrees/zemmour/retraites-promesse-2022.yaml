@@ -1,0 +1,20 @@
+candidat: zemmour
+theme: retraites
+rubrique: promesse
+nature: position
+type_promesse: non_testee
+sort_2027: non_documente
+titre: Revaloriser les petites retraites inférieures à 1 300 euros
+promesse:
+  texte: Revaloriser jusqu’à 600€/an les petites retraites inférieures à 1300€ en les exonérant totalement de CSG
+    et CRDS
+  date: 2022-04
+  contexte: déclaration du premier tour de la présidentielle de 2022 (référence ancienne)
+texte: Pour 2027, rien de retrouvé sur les petites retraites au 22 décembre 2026. Ses « priorités » prévoient de
+  supprimer la CSG « pour tous les actifs » ; son simulateur ne compte, pour un retraité, que les baisses de taxes
+  sur le carburant et l'électricité.
+date: 2022-04
+sources:
+- declaration-2022-zemmour
+- ericzemmour-priorites
+- ericzemmour-simulateur

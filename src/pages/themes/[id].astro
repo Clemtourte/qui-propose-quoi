@@ -26,6 +26,7 @@ import {
   libelleCouverture,
   estPosition2027,
   SANS_POSITION_2027,
+  PROMESSES_NON_TESTEES,
 } from '../../lib/data';
 
 export async function getStaticPaths() {
@@ -271,6 +272,9 @@ const nom = (id: string) => {
       {
         promesses.length > 0 && (
           <Section id="promesses" titre="Promesses passées" count={promesses.length} recherche={t.recherches.promesses}>
+            {promesses.some((e) => e.data.type_promesse === 'non_testee') && (
+              <p class="muted small">{PROMESSES_NON_TESTEES}</p>
+            )}
             {promesses.map((e) => (
               <div class="promesse-bloc">
                 <p class="promesse-qui">

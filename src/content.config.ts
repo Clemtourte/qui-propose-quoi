@@ -141,6 +141,8 @@ const candidats = defineCollection({
       .object({ libelle: z.string(), verifie_le: fuzzyDate, lien: reference('sources').optional() })
       .optional(),
     vision: z.array(sourcedItem).default([]),
+    // Shown at the top of « Bilan » when there is little to show for a structural reason (no executive office).
+    bilan_explication: z.string().optional(),
     // What was searched for each section, shown when the section is empty.
     recherches: z.record(z.string(), z.string()).default({}),
     // Why a theme has no summary for this candidate, by theme id. Without an entry the cell reads
@@ -268,6 +270,14 @@ const entrees = defineCollection({
       titre: z.string(),
       // For rubrique "promesse": `promesse` is what was promised, `texte` what was actually done.
       promesse: quote.optional(),
+      // A promise is « testée » only if its author then held the office that could carry it out. Only then does it
+      // get a status; otherwise we record what became of it in the 2027 campaign. Rules checked by check_content.py.
+      // For rubrique « bilan » : an act signed or carried in an executive office, the running of a town, or anything
+      // else (vote, announcement, statement, project never adopted). Rules checked by check_content.py.
+      type_bilan: z.enum(['decision', 'gestion_locale', 'hors_decision']).optional(),
+      type_promesse: z.enum(['testee', 'non_testee']).optional(),
+      statut: z.enum(['tenue', 'partiellement_tenue', 'non_tenue', 'abandonnee']).optional(),
+      sort_2027: z.enum(['reprise', 'modifiee', 'abandonnee', 'non_documente', 'sans_objet']).optional(),
       texte: z.string(),
       appui: appui.optional(),
       citation: quote.optional(),
