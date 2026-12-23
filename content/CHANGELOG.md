@@ -328,3 +328,6 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Nouveau bloc « Absences, refus et défections » (champ `mouvements_soutiens`) : trois faits datés et sourcés au plus par candidat, hors badge et hors couverture. Aucun trouvé pour Le Pen et Lisnard, dit sur leur fiche.
 - Nombre de soutiens détaillés : 3 ou 4 par fiche, 1 pour Zemmour, écart expliqué sur sa fiche. Personne n'a été ajouté au manifeste.
 - Contrôles ajoutés et testés : quatre soutiens et trois mouvements au plus par candidat, chaque mouvement sourcé.
+
+## 23 décembre 2026 (ticket 7, lot 1 : thèmes sans vérification et CheckNews)
+- Recomptage et liste fermée des recherches (`donnees/verifications/`). Premières vérifications sur les retraites (Lisnard), l'Ukraine (Mélenchon) et la transparence (Mélenchon, Lisnard), d'après Les Surligneurs et franceinfo. Articles de CheckNews ouverts (partie gratuite) : un intégré, sept écartés avec leur motif. Une affirmation contrôlée par plusieurs vérificateurs peut désormais porter tous leurs verdicts sur une seule fiche ; premier cas, Marine Le Pen sur les discriminations (AFP Factuel, Les Décodeurs, CheckNews).

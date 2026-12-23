@@ -15,3 +15,16 @@ resume: >-
   hors UE, 6,9 % pour ceux de l'UE et 7,5 % pour les Français.
 date_verification: '2026-11-10'
 sources: [afp-factuel-2026-11-10-le-pen-discriminations]
+autres_verdicts:
+  - verificateur: Les Décodeurs (Le Monde)
+    verdict: "« Faux »"
+    resume: "Selon le baromètre du Défenseur des droits (2025), plus de neuf personnes sur dix estiment qu'il existe des discriminations à l'embauche, l'origine perçue en étant le premier motif. Les tests par candidatures fictives confirment un désavantage pour les noms d'origine étrangère, en particulier maghrébine."
+    date_verification: '2026-11-09'
+    sources: [lemonde-2026-12-14-verificateur-decodeurs]
+  - verificateur: CheckNews (Libération)
+    verdict: "Des travaux cités « en leur faisant dire ce qu'ils ne disent pas »"
+    resume: >-
+      Le verdict porte sur l'étude qu'elle a ensuite invoquée pour se justifier : des travaux sur les effets du CV
+      anonyme. L'article est réservé aux abonnés ; seule sa partie gratuite a été lue, sans le détail de l'analyse.
+    date_verification: '2026-11-25'
+    sources: [liberation-2026-11-25-checknews-le-pen-discriminations]

@@ -53,6 +53,21 @@ def test_missing_source_is_an_error(tmp_path):
     assert any("source inexistante « absente »" in e for e in errors_for(base))
 
 
+def test_missing_source_in_autre_verdict_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    write(
+        base,
+        "verifications/dupont-x.yaml",
+        {
+            "candidat": "dupont",
+            "theme": "retraites",
+            "sources": ["presse-1"],
+            "autres_verdicts": [{"sources": ["absente-1"]}],
+        },
+    )
+    assert any("(autre verdict 1): source inexistante « absente-1 »" in e for e in errors_for(base))
+
+
 def test_missing_source_in_appui_is_an_error(tmp_path):
     base = minimal_content(tmp_path)
     write(

@@ -347,6 +347,15 @@ const avis = defineCollection({
   }),
 });
 
+const verdictRendu = {
+  verificateur: z.string(),
+  // The checker's own verdict wording, never ours.
+  verdict: z.string(),
+  resume: z.string(),
+  date_verification: fuzzyDate,
+  sources: sourcesList,
+};
+
 const verifications = defineCollection({
   loader: yaml('./content/verifications'),
   schema: z.strictObject({
@@ -355,12 +364,9 @@ const verifications = defineCollection({
     soutien: reference('soutiens').optional(),
     theme: reference('themes').optional(),
     declaration: quote,
-    verificateur: z.string(),
-    // The checker's own verdict wording, never ours.
-    verdict: z.string(),
-    resume: z.string(),
-    date_verification: fuzzyDate,
-    sources: sourcesList,
+    ...verdictRendu,
+    // Same statement checked by someone else: one record per statement, so that it is counted once.
+    autres_verdicts: z.array(z.strictObject(verdictRendu)).default([]),
   }),
 });
 

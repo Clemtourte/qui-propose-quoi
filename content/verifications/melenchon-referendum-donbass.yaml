@@ -1,0 +1,20 @@
+candidat: melenchon
+theme: ukraine-russie
+declaration:
+  texte: >-
+    Nous n'acceptons pas qu'on envisage une paix avec des concessions territoriales en Ukraine sans qu'on demande aux
+    populations concernées si elles sont d'accord pour se trouver de ce côté-ci de la frontière ou de l'autre. La
+    population du Donbass, elle a le droit de savoir si elle veut être ukrainienne ou russe
+  date: '2026-11-07'
+  contexte: Meeting du Bourget, à propos de la résolution du conflit en Ukraine
+verificateur: franceinfo (Vrai ou faux)
+verdict: >-
+  « Consulter uniquement les habitants du Donbass serait donc contraire à la Constitution ukrainienne »
+resume: >-
+  L'article 73 de la Constitution ukrainienne réserve toute modification du territoire à un référendum national.
+  franceinfo ajoute que le vote serait difficile à rendre fiable, à cause de l'occupation russe et des déplacements de
+  population. Jean-Luc Mélenchon a répondu en citant Volodymyr Zelensky, favorable à un référendum : il s'agissait d'une
+  consultation nationale, précise franceinfo. En 1991, 83 % des votants du Donbass avaient approuvé l'indépendance de
+  l'Ukraine.
+date_verification: '2026-11-11'
+sources: [franceinfo-2026-11-11-vof-melenchon-donbass, lcp-2026-11-10-melenchon-donbass]

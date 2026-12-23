@@ -1,5 +1,5 @@
 ---
-// A fact-checked statement: dated quote, named checker, the checker's own verdict.
+// A fact-checked statement: dated quote, then each named checker with their own verdict.
 import { getEntry, type CollectionEntry } from 'astro:content';
 import SourceRefs from './SourceRefs.astro';
 import { formatDate } from '../lib/data';
@@ -43,13 +43,19 @@ const deVerificateur = (nom: string) =>
   }
   <blockquote>« {v.declaration.texte} »</blockquote>
   <p class="muted small">{formatDate(v.declaration.date)}, {v.declaration.contexte}</p>
-  <p class="verdict">
-    <span class="label">Verdict {deVerificateur(v.verificateur)}</span>
-    <strong>{v.verdict}</strong>
-    <span class="muted small">({formatDate(v.date_verification)})</span>
-  </p>
-  <p>{v.resume}</p>
-  <SourceRefs sources={v.sources} />
+  {
+    [v, ...v.autres_verdicts].map((r) => (
+      <div class="rendu">
+        <p class="verdict">
+          <span class="label">Verdict {deVerificateur(r.verificateur)}</span>
+          <strong>{r.verdict}</strong>
+          <span class="muted small">({formatDate(r.date_verification)})</span>
+        </p>
+        <p>{r.resume}</p>
+        <SourceRefs sources={r.sources} />
+      </div>
+    ))
+  }
 </article>
 
 <style>
@@ -61,6 +67,9 @@ const deVerificateur = (nom: string) =>
   }
   p {
     margin: 0 0 0.4rem;
+  }
+  .rendu + .rendu {
+    margin-top: 0.8rem;
   }
   .qui {
     font-weight: 600;

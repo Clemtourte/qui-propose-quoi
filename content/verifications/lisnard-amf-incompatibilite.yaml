@@ -1,0 +1,19 @@
+candidat: lisnard
+theme: transparence-probite
+declaration:
+  texte: Il n'y a pas d'incompatibilité
+  date: '2026-11-04'
+  contexte: >-
+    Conférence de presse de l'Association des maires de France (AMF), sur le cumul de sa présidence et d'une candidature
+    à l'Élysée ; à Public Sénat, le même jour, il dit ne voir aucune « incompatibilité juridique, éthique »
+verificateur: Les Surligneurs
+verdict: >-
+  « Ça dépend » : « Sur le cumul, il a raison, mais le droit électoral encadre strictement l'usage qu'il peut faire de
+  l'association jusqu'au scrutin »
+resume: >-
+  La vérification porte sur le droit, pas sur l'éthique. David Lisnard a été réélu à la tête de l'AMF le 25 novembre 2026
+  et a annoncé qu'il se mettrait en retrait pendant la campagne, au profit d'une « direction collégiale ». Des maires
+  socialistes et Philippe Laurent, son concurrent à l'AMF, dénoncent un « mélange des genres » ou une
+  « instrumentalisation » de l'association.
+date_verification: '2026-12-07'
+sources: [surligneurs-2026-12-07-lisnard-amf, publicsenat-2026-11-04-lisnard-amf-presidentielle, maireinfo-2026-11-lisnard-congres-amf]

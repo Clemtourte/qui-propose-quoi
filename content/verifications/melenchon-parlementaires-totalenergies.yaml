@@ -1,0 +1,21 @@
+candidat: melenchon
+theme: transparence-probite
+declaration:
+  texte: >-
+    14 parlementaires de la majorité de Lecornu, dont la présidente de l'Assemblée nationale, sont actionnaires de Total !
+    [...] Sinon des méchantes langues diront qu'ils refusent le blocage des prix pour protéger leurs revenus
+  date: '2026-03-30'
+  contexte: Message sur X, pendant la hausse des prix des carburants
+verificateur: franceinfo (Le vrai du faux)
+verdict: >-
+  « 19 parlementaires » sont actionnaires de TotalEnergies ; le plus gros porteur « n'a donc pas de pouvoir d'influence sur
+  les décisions qui y sont prises »
+resume: >-
+  franceinfo a compté 12 députés et 7 sénateurs dans les déclarations d'intérêts, de plusieurs bords (dont
+  Renaissance, MoDem, LR, PS, RN), dont Yaël Braun-Pivet, avec 150 actions. Les portefeuilles vont de 10 à 539 actions, soit
+  34 à 1 833 euros de dividendes en 2025. Après examen de leurs votes et amendements passés, l'article conclut
+  qu'ils sont « bien plus influencés par leur groupe politique que par leurs actions ». Il ne rend pas de verdict
+  séparé sur le chiffre de 14. Les élus qui ont répondu contestent tout conflit d'intérêts ; Manuel Bompard (LFI)
+  parle d'un « risque ».
+date_verification: '2026-04-24'
+sources: [franceinfo-2026-04-24-vdf-parlementaires-totalenergies]

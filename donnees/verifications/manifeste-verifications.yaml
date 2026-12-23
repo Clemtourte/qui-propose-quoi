@@ -1,0 +1,134 @@
+# Ticket 7, affirmations vérifiées. Recomptage et manifeste fermé, écrits le 23 décembre 2026 AVANT d'ouvrir les
+# articles de la liste (sauf ceux marqués « lu au repérage »). Rien n'est ajouté ensuite sans un amendement daté en fin
+# de fichier.
+
+recomptage:  # content/ au commit aa2e2d9, fiches fictives et Marine Tondelier (fiche courte) exclues
+  affirmations: 83
+  dont_soutiens: {bardella: 1, knafo: 1, panot: 1}
+  par_candidat:  # propos du candidat seul, comme la section de sa fiche les compte
+    {attal: 8, glucksmann: 12, le-pen: 24, lisnard: 7, melenchon: 12, philippe: 6, retailleau: 10, zemmour: 1}
+  par_theme:
+    fiscalite-budget: 18
+    social: 15
+    immigration: 14
+    education: 10
+    securite-justice: 5
+    ecologie-energie: 5
+    logement: 4
+    europe-defense: 2
+    institutions-participation: 2
+    sante: 2
+    proche-orient: 1
+    retraites: 0
+    ukraine-russie: 0
+    transparence-probite: 0
+  ecart_entre_vues: >-
+    80 côté candidat, 78 côté thème. La fiche ne compte pas les 3 propos de soutiens (affichés dans le bloc du
+    soutien) ; le thème les compte, mais perd 5 propos saisis sans thème. 80 - 5 + 3 = 78.
+  sans_theme:
+    - attal-finlande-formation-ia
+    - glucksmann-empire-ottoman-imprimerie
+    - le-pen-licences-logicielles-americaines
+    - lisnard-deranque-neonazi
+    - lisnard-jamais-voulu-gouvernement
+  doublons:  # un même propos saisi deux fois, une fois par vérificateur
+    - [le-pen-pas-de-discriminations, le-pen-pas-de-discriminations-decodeurs]
+    - [le-pen-logement-social, le-pen-70-pourcent-eligibles-hlm]  # en plus, deux thèmes différents
+    - [retailleau-1-7-smic-afp, retailleau-1-7-smic-sans-travailler]
+  checknews_non_lus: >-
+    La mention figure dans la note de recherche des 8 fiches (et non 6), dans soutiens/bardella et dans a-verifier.md.
+    Quatre articles visent un candidat, un cinquième un soutien (Bardella) et un sixième une soutien (Knafo).
+  verificateurs: {decodeurs: 56, franceinfo: 20, afp_factuel: 6, 20_minutes: 1}
+
+regles:
+  propos: Mots exacts du candidat, datés, avec leur contexte. Une paraphrase du vérificateur ne suffit pas.
+  verdict: Dans les termes du vérificateur, jamais plus tranché. Sans verdict formulé, sa conclusion citée.
+  source_primaire: >-
+    Le propos est cherché à sa source (message, vidéo, entretien), 10 minutes au plus. À défaut, « non retrouvé » est
+    noté dans a-verifier.md et la citation reste celle du vérificateur.
+  article_tronque: >-
+    Article réservé aux abonnés ou aux adhérents : retenu seulement si le propos, sa date, le verdict et sa raison
+    sont lisibles dans la partie gratuite. Sinon écarté, avec un motif daté.
+  anciennete: >-
+    Propos tenus depuis le 1er janvier 2026. Un propos plus ancien n'est retenu que si le candidat défend encore la
+    mesure qu'il justifie en 2027 ; il porte alors sa date. La même règle est appliquée aux 8.
+  propos_d_un_tiers: Vérification du propos d'un tiers (allié, adversaire, porte-parole non retenu comme soutien) écartée.
+  plusieurs_verificateurs: Une seule fiche par propos, qui porte tous les verdicts.
+  theme_obligatoire: >-
+    Le thème est celui de la question que le propos sert à défendre. Rattachement des 5 propos sans thème :
+    formation à l'IA -> education ; imprimerie et retard technologique, licences américaines -> europe-defense
+    (souveraineté numérique) ; Quentin Deranque -> securite-justice (violence politique) ; refus d'entrer au
+    gouvernement -> institutions-participation.
+
+recherche:  # la même pour les 8 candidats
+  candidats: [attal, glucksmann, le-pen, lisnard, melenchon, philippe, retailleau, zemmour]
+  verificateurs:
+    franceinfo: rubriques « Vrai ou faux » (20 pages) et « Le vrai du faux » (30 pages), tous les titres
+    les_surligneurs: 15 pages d'accueil (depuis septembre 2025) et recherche par nom de famille
+    euronews: moteur de recherche, une requête identique par nom
+    checknews: page de la rubrique (articles du 19 novembre au 22 décembre 2026), partie gratuite des articles
+    afp_factuel: non rouvert ; passe du 18 décembre 2026 sur les 8 candidats
+    decodeurs: non rouvert ; passe du 18 décembre 2026, toutes les lignes des 8 candidats
+    20_minutes_et_tf1: non parcourus ; quelques pages ouvertes au repérage, avant arrêt, et non utilisées
+
+a_ouvrir:
+  checknews:
+    - {candidat: le-pen, sujet: "étude sur les discriminations", date: 2026-11-25}
+    - {candidat: le-pen, sujet: "exonération d'impôt des moins de 30 ans", date: 2026-11-18}
+    - {candidat: lisnard, sujet: "programme pour les retraités", date: 2026-12-04, lu_au_reperage: true}
+    - {candidat: lisnard, sujet: "soupçons de bots", date: 2026-12-10}
+    - {soutien: bardella, sujet: "plainte contre Mediapart", date: 2026-11-28}
+    - {soutien: knafo, sujet: "droits de succession", date: 2026-12-10}
+    - {candidat: lisnard, sujet: "Quentin Deranque", date: 2026-12-15}
+  retraites:
+    - {candidat: philippe, source: les_surligneurs, sujet: "capitalisation des fonctionnaires", lu_au_reperage: true}
+    - {candidat: attal, source: les_surligneurs, sujet: "retraite additionnelle, 2025", lu_au_reperage: true}
+    - {candidat: lisnard, source: les_surligneurs, sujet: "capitalisation obligatoire, 2025", lu_au_reperage: true}
+  ukraine-russie:
+    - {candidat: melenchon, source: franceinfo, sujet: "référendum dans le Donbass", lu_au_reperage: true}
+  transparence-probite:
+    - {candidat: melenchon, source: franceinfo, sujet: "parlementaires actionnaires de TotalEnergies", lu_au_reperage: true}
+    - {candidat: lisnard, source: les_surligneurs, sujet: "présidence de l'AMF et candidature", lu_au_reperage: true}
+  reequilibrage:
+    attal: [surligneurs-constitution-du-travail, surligneurs-blocage-plateformes]
+    glucksmann: [surligneurs-proportionnelle-avant-dissolution, surligneurs-bannir-tiktok]
+    le-pen: [franceinfo-plainte-igpn, franceinfo-video-melenchon, surligneurs-associations-politisees]
+    lisnard:
+      - franceinfo-inflation-du-droit
+      - franceinfo-experience-dans-le-prive
+      - franceinfo-decheance-de-nationalite
+      - surligneurs-europe-constitution
+    melenchon:
+      - franceinfo-nobel-d-economie
+      - franceinfo-hantavirus-zoonoses
+      - surligneurs-arcelormittal
+      - surligneurs-versements-ue
+      - surligneurs-commission-d-enquete
+    philippe:
+      - surligneurs-smic-partenaires-sociaux
+      - surligneurs-changer-de-premier-ministre
+      - surligneurs-syndicats-de-magistrats
+      - surligneurs-droit-d-asile
+    retailleau:
+      - franceinfo-certificats-economie-energie
+      - surligneurs-sanctions-magistrats
+      - surligneurs-juge-application-des-peines
+      - surligneurs-mariage-oqtf
+      - surligneurs-censure-conseil-constitutionnel
+      - surligneurs-souverainete-du-peuple
+    zemmour:
+      - franceinfo-reseaux-sociaux-15-ans
+      - surligneurs-defense-europeenne
+      - surligneurs-laicite-discretion
+  anciens_a_reexaminer:  # écartés le 18 décembre avec le seul seuil du 1er janvier 2026
+    - {candidat: zemmour, sujet: "Robert Badinter et 40 % de détenus libérés", source: afp_factuel, date: 2025-10}
+    - {candidat: le-pen, sujet: "langue française et 95 % de la délinquance", source: afp_factuel, date: 2022}
+    - {candidat: melenchon, sujet: "chantage à l'exclusion de l'UE", source: afp_factuel, date: 2025}
+
+amendements:  # 23 décembre 2026
+  - >-
+    CheckNews : ajout de l'article du 19 novembre sur les villes RN et les associations (Le Pen), que la page de
+    rubrique relue au repérage ne montrait pas. Titres parcourus jusqu'au 3 novembre (deux pages).
+  - >-
+    Propos connu seulement par une paraphrase du vérificateur : écarté, pour tous (capitalisation des fonctionnaires,
+    Attal et Philippe).

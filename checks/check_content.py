@@ -114,6 +114,9 @@ def check_sourced(item: dict, where: str, data: dict, report: Report, used: set[
             check_sourced(
                 {"sources": donnee.get("sources")}, f"{where} (appui, donnée {i + 1})", data, report, used, demo
             )
+    # A statement checked by several fact-checkers: each verdict has its own sources.
+    for i, autre in enumerate(item.get("autres_verdicts") or []):
+        check_sourced({"sources": autre.get("sources")}, f"{where} (autre verdict {i + 1})", data, report, used, demo)
     known = [data["sources"][s] for s in sources if s in data["sources"]]
     if known and all(s.get("type") == "agregateur" for s in known):
         report.error(where, "uniquement des sources de type agrégateur (à confirmer)")
