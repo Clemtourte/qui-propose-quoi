@@ -21,6 +21,7 @@ from __future__ import annotations
 import re
 import sys
 from dataclasses import dataclass, field
+from difflib import SequenceMatcher
 from pathlib import Path
 
 import yaml
@@ -127,6 +128,10 @@ def fr_number(value: float) -> str:
     return str(int(value)) if float(value).is_integer() else str(value).replace(".", ",")
 
 
+# Two statements of the same day that share this part of the shorter one are the same statement.
+PART_COMMUNE = 0.5
+BLOC_MIN = 10
+
 # A full answer up to this length fits in a table cell: a short value would only repeat it.
 LONGUEUR_SANS_COURTE = 70
 
@@ -201,6 +206,27 @@ def check_plafonds(data: dict, report: Report) -> None:
                 report.error(f"candidats/{cid}", f"{n} {nom} saisies, plafond {maximum}")
 
 
+def check_propos_uniques(data: dict, report: Report) -> None:
+    """One record per statement: a second checker goes in `autres_verdicts`, or the statement is counted twice."""
+    vus: dict[tuple, list[tuple[str, str, str]]] = {}
+    for vid, v in sorted(data["verifications"].items()):
+        propos = v.get("declaration") or {}
+        texte = "".join(re.findall(r"\w", str(propos.get("texte", "")).lower()))
+        date = str(propos.get("date"))
+        deja_vus = vus.setdefault((v.get("candidat"), v.get("soutien")), [])
+        for autre, autre_date, autre_texte in deja_vus:
+            # « 2026-11 » and « 2026-11-05 » can be the same day.
+            if not (date.startswith(autre_date) or autre_date.startswith(date)):
+                continue
+            court = min(len(texte), len(autre_texte))
+            blocs = SequenceMatcher(None, texte, autre_texte, autojunk=False).get_matching_blocks()
+            # Short blocks are common letters, not common words; several long ones are a quote with cuts.
+            commun = sum(b.size for b in blocs if b.size >= BLOC_MIN)
+            if court and commun >= PART_COMMUNE * court:
+                report.error(f"verifications/{vid}", f"même propos que verifications/{autre} (voir autres_verdicts)")
+        deja_vus.append((vid, date, texte))
+
+
 def run_checks(data: dict) -> Report:
     report = Report()
     used: set[str] = set()
@@ -268,6 +294,7 @@ def run_checks(data: dict) -> Report:
                     check_ref("candidats", cid, where, data, report)
 
     check_plafonds(data, report)
+    check_propos_uniques(data, report)
 
     for name in ("entrees", "syntheses", "verifications", "justice"):
         for eid, e in data[name].items():
@@ -277,6 +304,8 @@ def run_checks(data: dict) -> Report:
             check_sourced(e, where, data, report, used, e.get("candidat") in demos)
             if name == "entrees":
                 check_bilan(e, where, data, report)
+            if name == "verifications" and not e.get("theme"):
+                report.error(where, "affirmation vérifiée sans thème")
             # A supporter's record is shown on the page of the candidate they support, never on another's.
             if e.get("soutien"):
                 check_ref("soutiens", e["soutien"], where, data, report)

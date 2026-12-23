@@ -37,6 +37,7 @@ export async function getStaticPaths() {
 const { theme } = Astro.props;
 const t = theme.data;
 const { candidats, parCandidat, etat, avis, verifications, promesses, sources } = await getThemeData(theme);
+const verifsSoutiens = verifications.filter((v) => v.data.soutien).length;
 // Same count as the home page badge: campaign positions, plus cards documenting earlier statements only.
 const couverture = (await getCouverture([theme], candidats))[theme.id];
 const votes = await getVotes();
@@ -265,6 +266,11 @@ const nom = (id: string) => {
         // unfinished. Candidate cards and candidate pages keep their "Rien trouvé" / "Pas encore cherché" states.
         verifications.length > 0 && (
           <Section id="verifications" titre="Affirmations vérifiées" count={verifications.length} recherche={t.recherches.verifications}>
+            {verifsSoutiens > 0 && (
+              <p class="muted small">
+                Dont {verifsSoutiens} {verifsSoutiens > 1 ? 'affirmations de soutiens' : "affirmation d'un soutien"}, et non d'un candidat.
+              </p>
+            )}
             {verifications.map((v) => <VerifCard verification={v} showCandidat />)}
           </Section>
         )

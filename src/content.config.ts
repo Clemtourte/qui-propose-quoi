@@ -362,7 +362,8 @@ const verifications = defineCollection({
     candidat: reference('candidats'),
     // Set when the checked statement was made by one of the candidate's leading supporters.
     soutien: reference('soutiens').optional(),
-    theme: reference('themes').optional(),
+    // Required: the statement is shown on the candidate page and on this theme's page, and both totals must agree.
+    theme: reference('themes'),
     declaration: quote,
     ...verdictRendu,
     // Same statement checked by someone else: one record per statement, so that it is counted once.

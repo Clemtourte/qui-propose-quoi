@@ -331,3 +331,10 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 
 ## 23 décembre 2026 (ticket 7, lot 1 : thèmes sans vérification et CheckNews)
 - Recomptage et liste fermée des recherches (`donnees/verifications/`). Premières vérifications sur les retraites (Lisnard), l'Ukraine (Mélenchon) et la transparence (Mélenchon, Lisnard), d'après Les Surligneurs et franceinfo. Articles de CheckNews ouverts (partie gratuite) : un intégré, sept écartés avec leur motif. Une affirmation contrôlée par plusieurs vérificateurs peut désormais porter tous leurs verdicts sur une seule fiche ; premier cas, Marine Le Pen sur les discriminations (AFP Factuel, Les Décodeurs, CheckNews).
+
+## 23 décembre 2026 (ticket 7, lot 2 : rééquilibrage et totaux)
+- 15 affirmations ajoutées avec la même recherche pour les huit candidats : Philippe 3, Mélenchon 3, Attal 2, Lisnard 2, Retailleau 2, Glucksmann 1, Le Pen 1, Zemmour 1 (Les Surligneurs et franceinfo), et un second verdict sur les associations « politisées » (Le Pen).
+- Une fiche par propos : fusion des doublons sur le logement social (Le Pen, rattaché au logement) et le « 1,7 smic » (Retailleau).
+- Totaux réconciliés : thème désormais obligatoire (cinq affirmations rattachées), affirmations de soutiens signalées sur la fiche et sur le thème. 99 affirmations des deux côtés.
+- Contrôles ajoutés et testés : affirmation sans thème, même propos saisi deux fois, affirmation absente ou répétée d'un côté du site construit.
+- Notes de recherche réécrites sur les huit fiches et les quatorze thèmes : ce qui a été parcouru, ce qui est écarté et pourquoi, d'où vient l'écart de volume.

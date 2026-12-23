@@ -56,6 +56,39 @@ def test_faulty_site(site, capsys, fichier, texte, attendu):
     assert code == 1 and attendu in out
 
 
+FICHE = '<article data-verification="dupont-x"></article>'
+
+
+@pytest.fixture
+def verification(site):
+    write(site, "content/verifications/dupont-x.yaml", "candidat: dupont\ntheme: sante\n")
+    write(site, "content/verifications/exemple-x.yaml", "candidat: exemple\ntheme: sante\n")
+    write(site, "dist/candidats/dupont/index.html", ROBOTS + FICHE)
+    write(site, "dist/themes/sante/index.html", f'{ROBOTS}<h2 id="a">A</h2>{FICHE}')
+    return site
+
+
+def test_verification_on_both_pages(verification, capsys):
+    assert run(verification, capsys)[0] == 0
+
+
+@pytest.mark.parametrize("absentes", [["candidats/dupont"], ["themes/sante"], ["candidats/dupont", "themes/sante"]])
+def test_verification_missing(verification, capsys, absentes):
+    for page in absentes:
+        write(verification, f"dist/{page}/index.html", f'{ROBOTS}<h2 id="a">A</h2>')
+    code, out = run(verification, capsys)
+    assert code == 1 and "verifications/dupont-x: affichée sur" in out
+    assert "exemple-x" not in out
+
+
+def test_verification_on_the_wrong_theme_or_without_record(verification, capsys):
+    write(verification, "content/themes/logement.yaml", "titre: Logement\n")
+    write(verification, "dist/themes/sante/index.html", f'{ROBOTS}<h2 id="a">A</h2>')
+    write(verification, "dist/themes/logement/index.html", ROBOTS + FICHE + FICHE.replace("dupont-x", "inconnue"))
+    code, out = run(verification, capsys)
+    assert code == 1 and "verifications/dupont-x: affichée sur" in out and "verifications/inconnue" in out
+
+
 def test_missing_page(site, capsys):
     (site / "dist/candidats/dupont/index.html").unlink()
     code, out = run(site, capsys)

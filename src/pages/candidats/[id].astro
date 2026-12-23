@@ -90,6 +90,7 @@ const toutesVerifications = (await getCollection('verifications', ({ data }) => 
   b.data.declaration.date.localeCompare(a.data.declaration.date),
 );
 const verifications = toutesVerifications.filter((v) => !v.data.soutien);
+const verifsSoutiens = toutesVerifications.length - verifications.length;
 
 // Leading supporters (alphabetical, like candidates), each with their own record, statements and checked claims.
 const soutiensPremierPlan = (await getCollection('soutiens', ({ data }) => data.candidat.id === id))
@@ -315,6 +316,15 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
 
       <Section id="verifications" numero={numero('verifications')} titre="Affirmations vérifiées" count={verifications.length} recherche={r.verifications}>
         {verifications.map((v) => <VerifCard verification={v} />)}
+        {
+          // Theme pages count these too: saying it here lets the reader reconcile the two totals.
+          verifsSoutiens > 0 && (
+            <p class="muted small">
+              À part, dans <a href="#entourage">ses soutiens</a> : {verifsSoutiens}{' '}
+              {verifsSoutiens > 1 ? 'affirmations vérifiées, comptées' : 'affirmation vérifiée, comptée'} dans les pages thème.
+            </p>
+          )
+        }
       </Section>
 
       <Section id="justice" numero={numero('justice')} titre="Décisions de justice" count={justice.length} recherche={r.justice}>

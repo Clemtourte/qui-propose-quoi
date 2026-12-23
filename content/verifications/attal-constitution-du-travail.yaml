@@ -1,0 +1,19 @@
+candidat: attal
+theme: social
+declaration:
+  texte: >-
+    Je propose que le Gouvernement, des experts et les partenaires sociaux réécrivent un code plus simple, structuré
+    autour de quelques articles fondamentaux, une Constitution du travail, le reste relevant des branches et des
+    entreprises.
+  date: '2026-11'
+  contexte: >-
+    Programme présidentiel, phrase citée le 13 novembre par Les Surligneurs (mesure en ligne depuis le 27 août) ; la page de son site de campagne en confie l'écriture aux seuls
+    partenaires sociaux
+verificateur: Les Surligneurs
+verdict: >-
+  « Pas sûr »
+resume: >-
+  À la question « va-t-elle simplifier le droit du travail ? », l'article répond que cette promesse, déjà ancienne,
+  « se heurte pourtant à l'histoire du code, à la Constitution et à la réalité du dialogue social ».
+date_verification: '2026-11-13'
+sources: [surligneurs-2026-11-13-attal-constitution-travail, attal-programme-constitution-travail]

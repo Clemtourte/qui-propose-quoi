@@ -1,0 +1,19 @@
+candidat: retailleau
+theme: ecologie-energie
+declaration:
+  texte: >-
+    Je propose de supprimer les CEE, cette taxe cachée et opaque qui pèse jusqu'à 17 centimes par litre
+  date: '2026-09-16'
+  contexte: >-
+    Message sur X, sur les certificats d'économie d'énergie (CEE) ; il en attend une économie de « 8,5 euros par
+    plein »
+verificateur: franceinfo (Vrai ou faux)
+verdict: >-
+  « Un chiffrage qui correspond bien à la réalité »
+resume: >-
+  Les CEE pesaient 16,57 centimes par litre le 11 septembre, selon l'organisation professionnelle du secteur ; 17
+  centimes sur un plein de 50 litres donnent 8,5 euros. Les CEE sont une obligation faite aux fournisseurs
+  d'énergie, qui la répercutent sur les prix. Sans eux, les aides à la transition écologique qu'ils financent ne le
+  seraient plus ; l'équipe du candidat évoque des crédits d'impôt.
+date_verification: '2026-09-18'
+sources: [franceinfo-2026-09-18-vof-retailleau-cee]

@@ -293,7 +293,7 @@ export async function getRegistre(): Promise<LigneRegistre[]> {
     if (complet(s.data.candidat.id)) noter(s.data, [s.data.candidat.id], s.data.theme.id);
   }
   for (const v of await getCollection('verifications')) {
-    if (complet(v.data.candidat.id)) noter(v.data, [v.data.candidat.id], v.data.theme?.id);
+    if (complet(v.data.candidat.id)) noter(v.data, [v.data.candidat.id], v.data.theme.id);
   }
   for (const a of await getCollection('avis')) {
     const ids = a.data.candidats.map((c) => c.id).filter(complet);

@@ -1,0 +1,17 @@
+candidat: philippe
+theme: institutions-participation
+declaration:
+  texte: >-
+    Le Président m'a dit de partir. C'est dans ses prérogatives […], il a le droit de changer de Premier ministre.
+  date: '2026-12'
+  contexte: >-
+    Documentaire de France Télévisions sur les présidents et leurs Premiers ministres, à propos de son départ en
+    2020
+verificateur: Les Surligneurs
+verdict: >-
+  « Faux en droit » ; « une affirmation certes vraie en pratique »
+resume: >-
+  Selon la Constitution, les fonctions du Premier ministre ne prennent fin que s'il remet la démission de son
+  gouvernement.
+date_verification: '2026-12-17'
+sources: [surligneurs-2026-12-17-philippe-premier-ministre]

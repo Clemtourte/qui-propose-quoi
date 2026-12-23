@@ -1,0 +1,18 @@
+candidat: lisnard
+theme: institutions-participation
+declaration:
+  texte: >-
+    Le droit en France a une inflation de plus de 50 % en 20 ans
+  date: '2026-05-06'
+  contexte: >-
+    Sur franceinfo, pour défendre la suppression de 300 textes au premier jour de son mandat
+verificateur: franceinfo (Le vrai du faux)
+verdict: >-
+  « David Lisnard est donc largement en dessous de la réalité lorsqu'il évoque "plus de 50 %" »
+resume: >-
+  Selon le Secrétariat général du gouvernement, les textes en vigueur sont passés d'environ 224 000 articles en 2003
+  à près de 360 000, soit près de 60 % de plus. En nombre de mots, l'indicateur que retient David Lisnard, le volume
+  a plus que doublé. franceinfo ajoute que 78 % des lois adoptées depuis 2002 transposent ou ratifient des textes
+  européens et internationaux, selon le conseiller d'État Christophe Eoche-Duval.
+date_verification: '2026-05-07'
+sources: [franceinfo-2026-05-07-vdf-lisnard-inflation-droit]

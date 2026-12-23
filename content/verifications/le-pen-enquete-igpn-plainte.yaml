@@ -1,0 +1,17 @@
+candidat: le-pen
+theme: securite-justice
+declaration:
+  texte: >-
+    Lorsqu'il y a une plainte qui est formulée, il y a une enquête de l'IGPN
+  date: '2026-10'
+  contexte: >-
+    Après les violences du 17 octobre, sur le contrôle de la police ; jour et émission non précisés par franceinfo
+verificateur: franceinfo (Le vrai du faux)
+verdict: >-
+  « Cette affirmation est fausse »
+resume: >-
+  Une plainte contre un policier est transmise au procureur, qui décide ou non de saisir l'Inspection générale de la
+  police nationale (IGPN). En 2025, selon son rapport, 31 % de ses enquêtes ont suivi la plainte d'un citoyen et 47
+  % ont été ouvertes par le procureur sans plainte.
+date_verification: '2026-10-22'
+sources: [franceinfo-2026-10-22-vdf-le-pen-igpn]

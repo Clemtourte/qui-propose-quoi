@@ -4,7 +4,8 @@ Errors (exit code 1):
 - an internal link or resource points to a missing file, or an anchor to a missing id;
 - a page without `noindex`, or the hosting files that forbid indexing are missing;
 - fictional [EXEMPLE] content on a page (allowed only when PUBLIC_SHOW_DEMO=true);
-- a real candidate or a theme without its page, or a page without its record.
+- a real candidate or a theme without its page, or a page without its record;
+- a fact-checked statement missing from its candidate page or its theme page, or shown twice.
 
 Usage: uv run python checks/check_dist.py [dist_dir] [content_dir]
 """
@@ -15,6 +16,7 @@ import html
 import os
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
@@ -22,6 +24,7 @@ import yaml
 
 LINK = re.compile(r"""\s(?:href|src)=(?:"([^"]*)"|'([^']*)')""")
 ID = re.compile(r"""\sid=(?:"([^"]*)"|'([^']*)')""")
+VERIFICATION = re.compile(r'\sdata-verification="([^"]+)"')
 ROBOTS = re.compile(r"<meta\b(?=[^>]*\bname=[\"']robots[\"'])(?=[^>]*\bnoindex\b)[^>]*>", re.IGNORECASE)
 
 
@@ -85,6 +88,27 @@ def check_pages(dist: Path, content: Path, demo: bool) -> list[str]:
     return errors + [f"{p}: page sans fiche dans content/" for p in sorted(built - expected - {"candidats/autres"})]
 
 
+def check_verifications(dist: Path, content: Path, demo: bool, pages: dict[Path, str]) -> list[str]:
+    """Each fact-checked statement is shown once on its candidate page and once on its theme page, and nowhere else."""
+    vues: dict[str, Counter] = {}
+    for p, t in pages.items():
+        page = p.parent.relative_to(dist).as_posix()
+        for i in VERIFICATION.findall(t):
+            vues.setdefault(i, Counter())[page] += 1
+    # Expected from content/, not from the pages: a statement missing everywhere must fail too.
+    completes = expected_pages(content, demo)
+    attendues = {}
+    for p in (content / "verifications").glob("*.yaml"):
+        v = yaml.safe_load(p.read_text("utf-8"))
+        if f"candidats/{v.get('candidat')}" in completes:
+            attendues[p.stem] = Counter([f"candidats/{v['candidat']}", f"themes/{v.get('theme')}"])
+    return [
+        f"verifications/{i}: affichée sur {dict(vues.get(i, {})) or 'aucune page'}, attendue sur {dict(attendues.get(i, {}))}"
+        for i in sorted(attendues.keys() | vues.keys())
+        if attendues.get(i) != vues.get(i)
+    ]
+
+
 def main(argv: list[str]) -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     root = Path(__file__).resolve().parent.parent
@@ -96,7 +120,9 @@ def main(argv: list[str]) -> int:
         print(f"ERREUR         aucune page dans {dist}")
         return 1
     errors, links = check_links(dist, pages)
-    errors += check_noindex(dist, pages) + check_pages(dist, content, demo)
+    errors += (
+        check_noindex(dist, pages) + check_pages(dist, content, demo) + check_verifications(dist, content, demo, pages)
+    )
     if not demo:
         errors += check_demo(dist, pages)
     for e in errors:

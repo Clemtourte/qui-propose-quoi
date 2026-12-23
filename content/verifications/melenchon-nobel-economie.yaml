@@ -1,0 +1,19 @@
+candidat: melenchon
+theme: fiscalite-budget
+declaration:
+  texte: >-
+    Ce n'est pas le même prix Nobel que celui de médecine ou de physique. C'est le prix créé par une banque suédoise
+    qu'ils ont eux-mêmes appelé "Nobel" en prétendu hommage à l'inventeur de la dynamite.
+  date: '2026-09-06'
+  contexte: >-
+    Message sur X, en réponse à l'économiste Philippe Aghion, qui critiquait sa proposition d'annuler une partie de
+    la dette
+verificateur: franceinfo (Vrai ou faux)
+verdict: >-
+  « Sur l'origine du prix, Jean-Luc Mélenchon vise juste », mais son histoire est « plus complexe »
+resume: >-
+  Le prix a été créé en 1968 par la Banque de Suède et ne figure pas dans le testament d'Alfred Nobel. La banque ne
+  l'a toutefois jamais officiellement appelé « Nobel d'économie » : son nom est « prix de la Banque de Suède en
+  sciences économiques en mémoire d'Alfred Nobel », et la Fondation Nobel a été associée à sa création.
+date_verification: '2026-09-09'
+sources: [franceinfo-2026-09-06-vof-melenchon-nobel]

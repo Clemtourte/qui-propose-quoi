@@ -1,0 +1,17 @@
+candidat: attal
+theme: securite-justice
+declaration:
+  texte: >-
+    Lors des émeutes, nous devons pouvoir bloquer temporairement et de manière ciblée l'accès à certaines
+    plateformes pour stopper l'effet de meute
+  date: '2026-10-19'
+  contexte: >-
+    Message sur X, après les violences du 17 octobre
+verificateur: Les Surligneurs
+verdict: >-
+  « Difficile »
+resume: >-
+  Le droit français permet déjà ce blocage « en cas de crise grave, mais de manière extrêmement restrictive », ce
+  qui en fait « une solution d'ultime recours », selon l'article.
+date_verification: '2026-10-21'
+sources: [surligneurs-2026-10-21-attal-plateformes]

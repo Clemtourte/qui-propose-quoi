@@ -19,3 +19,13 @@ resume: >-
   préfet de la Vienne, qui voulait retirer la sienne à Alternatiba Poitiers.
 date_verification: 2026-11-18
 sources: [franceinfo-2026-11-18-vdf-associations]
+autres_verdicts:
+  - verificateur: Les Surligneurs
+    verdict: >-
+      « Flou » ; « juridiquement faux »
+    resume: >-
+      Un parti politique est une association, mais toute association qui s'exprime n'est pas un parti. Une loi
+      supprimant les subventions aux « associations politisées » serait « probablement inconstitutionnelle », selon
+      l'article.
+    date_verification: '2026-11-23'
+    sources: [surligneurs-2026-11-23-le-pen-associations]

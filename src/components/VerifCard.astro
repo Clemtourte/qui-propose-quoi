@@ -24,7 +24,7 @@ const deVerificateur = (nom: string) =>
   : `de ${nom}`;
 ---
 
-<article class="card">
+<article class="card" data-verification={verification.id}>
   {
     soutien && candidat ? (
       <p class="qui">

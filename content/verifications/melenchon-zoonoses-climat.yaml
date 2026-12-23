@@ -1,0 +1,18 @@
+candidat: melenchon
+theme: sante
+declaration:
+  texte: >-
+    Hantavirus : nouvel exemple de maladie écologique. Les zoonoses se multiplient à cause de la chute de la
+    biodiversité et du changement climatique.
+  date: '2026-05'
+  contexte: >-
+    Message sur X, pendant l'épisode d'hantavirus à bord d'un navire de croisière
+verificateur: franceinfo (Le vrai du faux)
+verdict: >-
+  « C'est vrai sur le premier point, plus nuancé sur le second »
+resume: >-
+  Le lien entre recul de la biodiversité et zoonoses est « largement documenté ». Pour le climat, il n'existe pas de
+  lien direct établi avec l'hantavirus, mais un effet indirect. Une semaine plus tard, une autre équipe de
+  franceinfo conclut que, « sur le fond, les experts considèrent bien que le climat est un facteur aggravant ».
+date_verification: '2026-05-08'
+sources: [franceinfo-2026-05-08-vdf-melenchon-zoonoses, franceinfo-2026-05-15-vof-melenchon-pandemies]

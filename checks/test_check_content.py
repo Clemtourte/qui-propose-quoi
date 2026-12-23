@@ -68,6 +68,46 @@ def test_missing_source_in_autre_verdict_is_an_error(tmp_path):
     assert any("(autre verdict 1): source inexistante « absente-1 »" in e for e in errors_for(base))
 
 
+def verification(texte: str, **champs) -> dict:
+    propos = {"texte": texte, "date": "2026-11-08"}
+    return {"candidat": "dupont", "theme": "retraites", "sources": ["presse-1"], "declaration": propos} | champs
+
+
+def test_verification_without_theme_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    write(base, "verifications/dupont-x.yaml", verification("Un propos", theme=None))
+    assert any("affirmation vérifiée sans thème" in e for e in errors_for(base))
+
+
+def test_same_statement_twice_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    write(base, "verifications/dupont-a.yaml", verification("Non non (...) Non, il n'y a pas de fraude en France"))
+    write(base, "verifications/dupont-b.yaml", verification("Non, il n'y a pas de fraude en France."))
+    write(base, "verifications/dupont-c.yaml", verification("Les prix ont doublé depuis dix ans"))
+    autre_jour = {"texte": "Non, il n'y a pas de fraude en France", "date": "2026-11-09"}
+    write(base, "verifications/dupont-d.yaml", verification("", declaration=autre_jour))
+    assert [e for e in errors_for(base) if "même propos" in e] == [
+        "verifications/dupont-b: même propos que verifications/dupont-a (voir autres_verdicts)"
+    ]
+
+
+def test_same_statement_with_several_cuts_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    coupe = "Les prix montent [...] depuis vingt ans [...] partout en France"
+    write(base, "verifications/dupont-a.yaml", verification(coupe))
+    entier = "Les prix montent vite, depuis vingt ans au moins, partout en France"
+    write(base, "verifications/dupont-b.yaml", verification(entier))
+    assert any("dupont-b: même propos" in e for e in errors_for(base))
+
+
+def test_same_statement_with_a_less_precise_date_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    write(base, "verifications/dupont-a.yaml", verification("Les prix ont doublé depuis dix ans"))
+    au_mois = {"texte": "Les prix ont doublé depuis dix ans", "date": "2026-11"}
+    write(base, "verifications/dupont-b.yaml", verification("", declaration=au_mois))
+    assert any("dupont-b: même propos" in e for e in errors_for(base))
+
+
 def test_missing_source_in_appui_is_an_error(tmp_path):
     base = minimal_content(tmp_path)
     write(

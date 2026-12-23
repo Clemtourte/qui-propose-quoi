@@ -1,0 +1,20 @@
+candidat: zemmour
+theme: securite-justice
+declaration:
+  texte: >-
+    Évidemment, pour vérifier que chaque utilisateur a plus de 15 ans, c'est VOTRE carte d'identité qu'on vous
+    demandera. Tout le monde sera fliqué au nom de la protection de l'enfance.
+  date: '2026-01'
+  contexte: >-
+    Message sur X, contre la proposition de loi interdisant les réseaux sociaux aux moins de 15 ans
+verificateur: franceinfo (Vrai ou faux)
+verdict: >-
+  Si une preuve d'identité était demandée, « cela ne veut pas dire pour autant que le site auquel vous voulez accéder aura une copie numérique de votre pièce
+  d'identité, ni que le gouvernement en sera informé »
+resume: >-
+  franceinfo ne tranche pas par vrai ou faux : à la date de l'article, les modalités n'étaient pas fixées. Deux
+  méthodes existent, l'estimation de l'âge par selfie et la preuve d'identité. Le ministère du Numérique dit vouloir
+  ne transmettre qu'une information, « âge requis atteint ou non ». Certains tiers chargés de vérifier l'âge ont
+  déjà subi des fuites de données.
+date_verification: '2026-01-29'
+sources: [franceinfo-2026-01-29-vof-reseaux-sociaux-15-ans]

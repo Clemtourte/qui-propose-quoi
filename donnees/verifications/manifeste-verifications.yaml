@@ -132,3 +132,17 @@ amendements:  # 23 décembre 2026
   - >-
     Propos connu seulement par une paraphrase du vérificateur : écarté, pour tous (capitalisation des fonctionnaires,
     Attal et Philippe).
+  - >-
+    franceinfo : « Vrai ou faux » ne remonte qu'à mai 2026 environ. Ajout d'une requête par nom, identique pour les
+    huit (« <nom> affirmation vérification vrai ou faux 2026 présidentielle », sur franceinfo, Les Surligneurs et
+    Euronews) ; elle a donné l'article sur Zemmour et les réseaux sociaux (29 janvier 2026).
+  - >-
+    Anciens à réexaminer (AFP Factuel) : non rouverts, accès à autoriser. Écartés par la règle d'ancienneté ; motif
+    sur la fiche de chaque candidat.
+
+resultat:  # après les deux lots
+  affirmations: 99
+  dont_soutiens: 3
+  par_candidat:
+    {attal: 10, glucksmann: 13, le-pen: 23, lisnard: 11, melenchon: 17, philippe: 9, retailleau: 11, zemmour: 2}
+  verdicts: {decodeurs: 56, franceinfo: 28, les_surligneurs: 12, afp_factuel: 6, checknews: 1, 20_minutes: 1}

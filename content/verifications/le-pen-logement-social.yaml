@@ -1,5 +1,5 @@
 candidat: le-pen
-theme: immigration
+theme: logement
 declaration:
   texte: Aujourd'hui, 70% des Français sont éligibles au parc social et seulement 11% en bénéficient.
   date: 2026-09-13
@@ -14,3 +14,13 @@ resume: >-
   avaient une personne de référence française de naissance et 8,6 % française par naturalisation.
 date_verification: 2026-09-17
 sources: [franceinfo-2026-09-17-vof-le-pen-logement-social]
+autres_verdicts:
+  - verificateur: Les Décodeurs (Le Monde)
+    verdict: >-
+      « Trompeur »
+    resume: >-
+      Les 70 % désignent des ménages, pas des Français, et incluent les logements à loyer intermédiaire : seuls 54 %
+      des ménages sont éligibles aux HLM classiques. Les Décodeurs relèvent aussi que les 11 % ne mesurent pas ce
+      qu'elle leur fait dire.
+    date_verification: '2026-09-22'
+    sources: [lemonde-2026-12-14-verificateur-decodeurs]
