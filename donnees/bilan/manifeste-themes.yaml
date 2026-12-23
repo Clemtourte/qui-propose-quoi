@@ -1,0 +1,98 @@
+# Ticket 8, bilan par thème. Recomptage et manifeste fermé, écrits le 23 décembre 2026 AVANT toute modification de
+# l'affichage. Aucune entrée ni carte n'est ajoutée ensuite sans un amendement daté en fin de fichier.
+
+recomptage:  # content/ et site construit au commit aabc1d8, 14 thèmes x 8 candidats
+  cartes: 112
+  entrees:  # rubriques bilan et promesse, hors soutiens
+    bilan: 28
+    promesse: 16
+    sans_theme: 0  # aucun rattachement à corriger
+  cartes_avec_entrees: 36
+  cartes_sans_entree: 76  # dont 63 où la carte affiche des votes (ticket 4) et 13 sans rien
+  placeholder:  # « Aucun bilan saisi sur ce thème »
+    cartes: 15  # proche-orient 8, institutions-participation 7
+    dont_faux: 2  # Le Pen et Mélenchon, institutions : une promesse passée existe, la carte ne la montrait pas
+    comparateur: 76  # dont 63 où la carte du même candidat montre des votes
+    recherche_interne: 15  # les cartes sont indexées, le comparateur ne l'est pas
+  ecarts_d_affichage:
+    - Les 16 promesses manquent dans la carte du candidat (seulement en bas de page et dans le comparateur).
+    - Le type du bilan (décision en fonction, gestion locale) est un intertitre de la fiche, absent des deux autres vues.
+    - Le comparateur ne dit rien des votes que la carte affiche.
+
+regle:
+  - Une carte avec entrées les affiche toutes, avec les intertitres de la fiche, dans la carte et le comparateur.
+  - >-
+    Une carte sans entrée affiche la même phrase datée pour les huit candidats, dans la carte et le comparateur :
+    « Aucun bilan documenté sur ce thème au 22 décembre 2026, hors votes sur les grands textes. » La date est celle de la dernière vérification du bilan du candidat (ticket 5, 22 décembre 2026).
+  - >-
+    « Hors votes » est dit partout, même sans vote affiché : un vote (ticket 4) n'est pas une entrée du ticket 5, et la
+    carte liste aussi des scrutins où le candidat n'avait aucun rôle.
+  - Aucune recherche nouvelle, aucune entrée nouvelle. Le bilan ne compte dans aucune couverture x / 8.
+
+avec_entrees:  # 36 cartes, 44 entrées
+  retraites:
+    le-pen: [retraites-promesse-2022]
+    melenchon: [retraites-promesse-2022]
+    philippe: [retraites-49-3-2020]
+    retailleau: [retraites-vote-2023]
+    zemmour: [retraites-promesse-2022]
+  fiscalite-budget:
+    attal: [fiscalite-fonctionnaires-2022]
+    glucksmann: [bilan-pe-regles-budgetaires]
+    le-pen: [fiscalite-promesse-2022]
+    lisnard: [bilan-cannes, gestion-dette, gestion-effectifs, gestion-impots]
+    melenchon: [fiscalite-promesse-2022]
+    zemmour: [fiscalite-promesse-2022]
+  immigration:
+    glucksmann: [bilan-pe-pacte-asile-migration]
+    le-pen: [immigration-promesse-2022]
+    retailleau: [immigration-circulaire-naturalisation-2025, immigration-circulaire-regularisation-2025]
+    zemmour: [immigration-promesse-2022]
+  securite-justice:
+    attal: [securite-loi-douanes-2023, securite-loi-mineurs-2025, securite-tiktok-nouvelle-caledonie-2024]
+    philippe: [securite-loi-2019]
+    retailleau: [securite-loi-narcotrafic]
+  ecologie-energie:
+    attal: [ecologie-loi-agricole-2024]
+    glucksmann: [bilan-pe-restauration-nature]
+    le-pen: [energie-promesse-2022]
+    melenchon: [energie-promesse-2022]
+    zemmour: [energie-promesse-2022]
+  education:
+    attal: [education-abaya-2023, education-bilan-ministre]
+    melenchon: [education-ministere-2000]
+    philippe: [education-bilan-2019]
+  sante:
+    attal: [sante-annonces-2024]
+  europe-defense:
+    glucksmann: [bilan-pe-asap-munitions, bilan-pe-edip]
+  ukraine-russie:
+    glucksmann: [bilan-pe-facilite-ukraine]
+  institutions-participation:
+    le-pen: [institutions-promesse-2022]
+    melenchon: [institutions-promesse-2022]
+    philippe: [institutions-reforme-2018]
+  social:
+    le-pen: [peages-promesse-2022]
+    melenchon: [smic-promesse-2022]
+    zemmour: [salaires-promesse-2022]
+  transparence-probite:
+    philippe: [transparence-loi-confiance-2017]
+
+sans_entree:  # 76 cartes
+  retraites: [attal, glucksmann, lisnard]
+  fiscalite-budget: [philippe, retailleau]
+  immigration: [attal, lisnard, melenchon, philippe]
+  securite-justice: [glucksmann, le-pen, lisnard, melenchon, zemmour]
+  ecologie-energie: [lisnard, philippe, retailleau]
+  education: [glucksmann, le-pen, lisnard, retailleau, zemmour]
+  sante: [glucksmann, le-pen, lisnard, melenchon, philippe, retailleau, zemmour]
+  europe-defense: [attal, le-pen, lisnard, melenchon, philippe, retailleau, zemmour]
+  ukraine-russie: [attal, le-pen, lisnard, melenchon, philippe, retailleau, zemmour]
+  proche-orient: [attal, glucksmann, le-pen, lisnard, melenchon, philippe, retailleau, zemmour]
+  institutions-participation: [attal, glucksmann, lisnard, retailleau, zemmour]
+  logement: [attal, glucksmann, le-pen, lisnard, melenchon, philippe, retailleau, zemmour]
+  social: [attal, glucksmann, lisnard, philippe, retailleau]
+  transparence-probite: [attal, glucksmann, le-pen, lisnard, melenchon, retailleau, zemmour]
+
+amendements: []
