@@ -130,6 +130,43 @@ def test_bilan_without_record(avec_bilan, capsys):
     assert code == 1 and "entrees/dupont/inconnue: bilan affiché sur" in out
 
 
+def absence(vue: str, texte: str = "Aucun bilan documenté sur ce thème au 1er mai 2026.") -> str:
+    return f'<p class="nd" data-pagefind-ignore data-bilan-absent="{vue}:dupont">{texte}</p>'
+
+
+CARTE = '<h2 id="a">A</h2><details id="carte-dupont"></details>'
+
+
+def test_bilan_absent_on_both_views(site, capsys):
+    write(site, "dist/themes/sante/index.html", ROBOTS + CARTE + absence("carte") + absence("comparateur"))
+    assert run(site, capsys)[0] == 0
+
+
+@pytest.mark.parametrize(
+    ("contenu", "attendu"),
+    [
+        ("", "dupont (carte), ni bilan ni absence"),
+        (absence("carte"), "dupont (comparateur), ni bilan ni absence"),
+        (absence("carte") + absence("carte") + absence("comparateur"), "dupont (carte), ni bilan ni absence"),
+        (
+            absence("carte") + absence("comparateur") + bilan("carte"),
+            "dupont (carte), ni bilan ni absence, ou les deux",
+        ),
+        (
+            absence("carte") + absence("comparateur", "Aucun bilan documenté."),
+            "(comparateur), absence de bilan sans date",
+        ),
+        (absence("carte").replace(" data-pagefind-ignore", ""), "dans l'index de recherche"),
+        ("<div data-bilan-rappel>x</div>", "dans l'index de recherche"),
+        ("<p>Aucun bilan saisi sur ce thème</p>", "« Aucun bilan saisi » encore affiché"),
+    ],
+)
+def test_bilan_absent_faulty(site, capsys, contenu, attendu):
+    write(site, "dist/themes/sante/index.html", ROBOTS + CARTE + contenu)
+    code, out = run(site, capsys)
+    assert code == 1 and attendu in out
+
+
 def test_missing_page(site, capsys):
     (site / "dist/candidats/dupont/index.html").unlink()
     code, out = run(site, capsys)

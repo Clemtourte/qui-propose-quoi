@@ -347,3 +347,10 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Recomptage avant modification : 44 entrées de bilan (28 actes, 16 promesses), toutes déjà rattachées à un thème, réparties sur 36 des 112 cartes. Manifeste fermé : `donnees/bilan/manifeste-themes.yaml`. Aucune entrée ajoutée ni déplacée.
 - Les promesses passées s'affichent désormais dans la carte du candidat ; les cartes et le comparateur reprennent les intertitres de la fiche (promesses testées, non testées, décisions prises en fonction, gestion locale, autres éléments).
 - Les trois vues utilisent le même composant et les mêmes fichiers. Contrôle ajouté et testé : chaque entrée apparaît une fois, et une seule, sur la fiche, dans la carte et dans le comparateur.
+
+## 23 décembre 2026 (ticket 8, lot 2 : absences datées, recherche et compteurs)
+- La mention « Aucun bilan saisi sur ce thème » disparaît. Les 76 cartes sans entrée portent toutes la même phrase, dans la carte et le comparateur : « Aucun bilan documenté sur ce thème au 22 décembre 2026, hors votes sur les grands textes. »
+- La date vient d'un nouveau champ des fiches, `bilan_verifie_le` (dernière vérification du bilan, ticket 5 ; pour Édouard Philippe, relecture des entrées sans nouvelle recherche de décisions). Il ne change que si cette vérification est refaite ; obligatoire sur une fiche complète.
+- Recherche interne : l'absence n'est plus indexée, et sur une page thème, une promesse passée n'est indexée qu'une fois, dans la carte du candidat (la fiche l'indexe aussi, comme avant).
+- À propos : ce que le bilan dit et ne dit pas, et pourquoi l'absence est affichée plutôt que masquée.
+- Couverture des thèmes et nombre de sources inchangés. Contrôles ajoutés et testés : chaque carte et chaque colonne du comparateur montre un bilan ou une absence datée, jamais les deux ; l'ancienne mention fait échouer la vérification.

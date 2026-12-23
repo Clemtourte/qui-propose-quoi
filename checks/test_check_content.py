@@ -19,12 +19,23 @@ def minimal_content(base: Path) -> Path:
     write(
         base,
         "candidats/dupont.yaml",
-        {"nom": "Dupont", "fiche": "complete", "candidature": {"sources": ["presse-1"]}},
+        {
+            "nom": "Dupont",
+            "fiche": "complete",
+            "candidature": {"sources": ["presse-1"]},
+            "bilan_verifie_le": "2026-12-22",
+        },
     )
     write(
         base,
         "candidats/exemple.yaml",
-        {"nom": "Exemple", "fiche": "complete", "demo": True, "candidature": {"sources": ["exemple-fictive"]}},
+        {
+            "nom": "Exemple",
+            "fiche": "complete",
+            "demo": True,
+            "candidature": {"sources": ["exemple-fictive"]},
+            "bilan_verifie_le": "2026-10-19",
+        },
     )
     return base
 
@@ -35,6 +46,15 @@ def errors_for(base: Path) -> list[str]:
 
 def test_minimal_content_is_valid(tmp_path):
     assert errors_for(minimal_content(tmp_path)) == []
+
+
+def test_full_page_without_date_of_past_record_search_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    dupont = {"nom": "Dupont", "candidature": {"sources": ["presse-1"]}}
+    write(base, "candidats/dupont.yaml", dupont | {"fiche": "complete"})
+    assert any("bilan_verifie_le manquant" in e for e in errors_for(base))
+    write(base, "candidats/dupont.yaml", dupont | {"fiche": "courte"})
+    assert errors_for(base) == []
 
 
 def test_missing_source_is_an_error(tmp_path):
@@ -276,6 +296,7 @@ def test_quick_read_figures_must_come_from_main_proposals(tmp_path):
     candidat = {
         "nom": "Dupont",
         "fiche": "complete",
+        "bilan_verifie_le": "2026-12-22",
         "candidature": {"sources": ["presse-1"]},
         "en_30_secondes": {
             "sources": ["presse-1"],

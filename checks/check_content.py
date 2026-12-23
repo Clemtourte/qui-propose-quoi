@@ -251,6 +251,9 @@ def run_checks(data: dict) -> Report:
             check_sourced(c["en_30_secondes"], f"{where} (en_30_secondes)", data, report, used, demo)
         for i, item in enumerate(c.get("vision") or []):
             check_sourced(item, f"{where} (vision[{i}])", data, report, used, demo)
+        # Theme cards date the absence of a past record with it.
+        if c.get("fiche") == "complete" and not c.get("bilan_verifie_le"):
+            report.error(where, "bilan_verifie_le manquant (date de la dernière vérification du bilan)")
         mouvements = c.get("mouvements_soutiens") or []
         for i, item in enumerate(mouvements):
             check_sourced(item, f"{where} (mouvements_soutiens[{i}])", data, report, used, demo)

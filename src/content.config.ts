@@ -143,6 +143,10 @@ const candidats = defineCollection({
     vision: z.array(sourcedItem).default([]),
     // Shown at the top of « Bilan » when there is little to show for a structural reason (no executive office).
     bilan_explication: z.string().optional(),
+    // Date the past record and promises were last checked (scope in `recherches.bilan`, which may be a rereading without
+    // a new search): it dates the « aucun bilan documenté » line of theme cards. Changes only when that check is done
+    // again. Required for a full page (checked).
+    bilan_verifie_le: fuzzyDate.optional(),
     // Dated absences, refusals to rally and defections around the candidate, at most three (same search for everyone),
     // shown under the leading supporters. Not supporters: never counted in the badge nor in the coverage.
     mouvements_soutiens: z

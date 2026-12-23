@@ -21,6 +21,7 @@ import {
   getThemeData,
   entryAnchor,
   absenceSur,
+  absenceBilan,
   typo,
   formatDate,
   getCouverture,
@@ -202,7 +203,9 @@ const nom = (id: string) => {
                   </>
                 )}
                 <BilanEntrees entrees={passe} vue="carte" qui={`${c.data.prenom} ${c.data.nom}`} />
-                {!passe.length && !nVotes && <p class="nd">Aucun bilan saisi sur ce thème.</p>}
+                {!passe.length && (
+                  <p class="nd" data-pagefind-ignore data-bilan-absent={`carte:${c.id}`}>{absenceBilan(c)}</p>
+                )}
                 <p class="lien">
                   <a href={`/candidats/${c.id}/`}>
                     Voir le projet d'ensemble de {c.data.prenom} {c.data.nom} →
@@ -278,7 +281,8 @@ const nom = (id: string) => {
               <p class="muted small">{PROMESSES_NON_TESTEES}</p>
             )}
             {promesses.map((e) => (
-              <div class="promesse-bloc">
+              // Already indexed in the candidate's card.
+              <div class="promesse-bloc" data-bilan-rappel data-pagefind-ignore>
                 <p class="promesse-qui">
                   <a href={`/candidats/${e.data.candidat.id}/`}>{nom(e.data.candidat.id)}</a>
                 </p>

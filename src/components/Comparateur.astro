@@ -4,7 +4,7 @@
 // (?comparer=a,b) shareable. Without JavaScript the section stays hidden.
 import Item from './Item.astro';
 import BilanEntrees from './BilanEntrees.astro';
-import { typo, absenceSur, SANS_REPONSE, estPosition2027, SANS_POSITION_2027, type CandidatTheme } from '../lib/data';
+import { typo, absenceSur, absenceBilan, SANS_REPONSE, estPosition2027, SANS_POSITION_2027, type CandidatTheme } from '../lib/data';
 
 interface Props {
   questions: Array<{ id: string; libelle: string }>;
@@ -117,7 +117,7 @@ const MAX = 3;
                     <BilanEntrees entrees={passe} vue="comparateur" />
                   </div>
                 ) : (
-                  <p class="nd">Aucun bilan saisi sur ce thème</p>
+                  <p class="nd" data-bilan-absent={`comparateur:${c.id}`}>{absenceBilan(c)}</p>
                 )}
               </td>
             ))

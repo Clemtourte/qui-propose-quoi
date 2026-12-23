@@ -6,7 +6,9 @@ Errors (exit code 1):
 - fictional [EXEMPLE] content on a page (allowed only when PUBLIC_SHOW_DEMO=true);
 - a real candidate or a theme without its page, or a page without its record;
 - a fact-checked statement missing from its candidate page or its theme page, or shown twice;
-- a past record or promise missing from its candidate page, its theme card or the comparator, or shown twice in one.
+- a past record or promise missing from its candidate page, its theme card or the comparator, or shown twice in one;
+- a theme card or comparator column with neither a record entry nor the dated absence, or with both;
+- an absence or a repeated promise left in the search index.
 
 Usage: uv run python checks/check_dist.py [dist_dir] [content_dir]
 """
@@ -27,6 +29,9 @@ LINK = re.compile(r"""\s(?:href|src)=(?:"([^"]*)"|'([^']*)')""")
 ID = re.compile(r"""\sid=(?:"([^"]*)"|'([^']*)')""")
 VERIFICATION = re.compile(r'\sdata-verification="([^"]+)"')
 BILAN = re.compile(r'\sdata-bilan="([^":]+):([^"]+)"')
+BILAN_ABSENT = re.compile(r'\sdata-bilan-absent="([^":]+):([^"]+)"[^>]*>([^<]*)<')
+HORS_INDEX = re.compile(r"<(\w+)\b([^>]*\sdata-bilan-(?:absent=\"carte:|rappel)[^>]*)>")
+CARTE = re.compile(r'\sid="carte-([^"]+)"')
 ROBOTS = re.compile(r"<meta\b(?=[^>]*\bname=[\"']robots[\"'])(?=[^>]*\bnoindex\b)[^>]*>", re.IGNORECASE)
 
 
@@ -136,6 +141,30 @@ def check_bilan(dist: Path, content: Path, demo: bool, pages: dict[Path, str]) -
     ]
 
 
+def check_bilan_absent(dist: Path, pages: dict[Path, str]) -> list[str]:
+    """On a theme page, each candidate has record entries or one dated absence, on the card as in the comparator."""
+    errors = []
+    for p, t in pages.items():
+        page = p.parent.relative_to(dist).as_posix()
+        if "Aucun bilan saisi" in t:
+            errors.append(f"{page}: « Aucun bilan saisi » encore affiché")
+        presents = {(vue, i.split("/")[0]) for vue, i in BILAN.findall(t)}
+        absents = Counter((vue, cid) for vue, cid, _ in BILAN_ABSENT.findall(t))
+        for cid in CARTE.findall(t):
+            for vue in ("carte", "comparateur"):
+                if absents[(vue, cid)] + ((vue, cid) in presents) != 1:
+                    errors.append(f"{page}: {cid} ({vue}), ni bilan ni absence, ou les deux")
+        errors += [
+            f"{page}: {cid} ({vue}), absence de bilan sans date"
+            for vue, cid, texte in BILAN_ABSENT.findall(t)
+            if not re.search(r" au (\d+(er)? )?(\w+ )?\d{4}\b", html.unescape(texte))
+        ]
+        # The comparator is out of the index as a whole.
+        if any("data-pagefind-ignore" not in attributs for _, attributs in HORS_INDEX.findall(t)):
+            errors.append(f"{page}: absence de bilan ou rappel de promesse dans l'index de recherche")
+    return errors
+
+
 def main(argv: list[str]) -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     root = Path(__file__).resolve().parent.parent
@@ -152,6 +181,7 @@ def main(argv: list[str]) -> int:
         + check_pages(dist, content, demo)
         + check_verifications(dist, content, demo, pages)
         + check_bilan(dist, content, demo, pages)
+        + check_bilan_absent(dist, pages)
     )
     if not demo:
         errors += check_demo(dist, pages)

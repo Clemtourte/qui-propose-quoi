@@ -186,6 +186,15 @@ export function groupesBilan(entrees: CollectionEntry<'entrees'>[]) {
   ].filter((g) => g.entrees.length > 0);
 }
 
+/**
+ * Same line for every candidate without a record entry on a theme, on the card and in the comparator. Votes come from
+ * another collection and are shown apart, hence « hors votes ».
+ */
+export function absenceBilan(candidat: CollectionEntry<'candidats'>): string {
+  const date = candidat.data.bilan_verifie_le;
+  return `Aucun bilan documenté sur ce thème${date ? ` au ${formatDate(date)}` : ''}, hors votes sur les grands textes.`;
+}
+
 /** Tag of a leading supporter: how the support was given (field `ralliement.type`). */
 export function libelleSoutien(r: { type: 'officiel' | 'ralliement' | 'favorable'; conditionnel: boolean }) {
   const base = { officiel: 'Soutien officiel', ralliement: 'Ralliement', favorable: 'Déclaration favorable' }[r.type];
