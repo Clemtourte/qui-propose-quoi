@@ -1,0 +1,82 @@
+# Ticket 6, soutiens restants. Recomptage et manifeste fermé, écrits le 22 décembre 2026 avant toute recherche.
+# Aucune personne hors de cette liste n'est ajoutée sans amendement daté en bas du fichier.
+recomptage:
+  date: 2026-12-22
+  methode: fichiers de content/soutiens (badge de la fiche = nombre de fichiers) et notes recherches.entourage des 8 fiches
+  etat: # traités = badge actuel ; nommes_non_traites = noms cités comme « pas encore traités » sur la fiche
+    attal:
+      badge: 3
+      traites: {lescure: favorable conditionnel, pannier-runacher: officiel, riester: officiel}
+      nommes_non_traites: [David Amiel, Prisca Thévenot, Paul Midy, Thomas Cazenave, Violette Spillebout, Jad Zahab]
+    glucksmann:
+      badge: 1
+      traites: {cazeneuve: ralliement}
+      nommes_non_traites: [Laurence Rossignol, Yannick Jadot]
+    le-pen:
+      badge: 1
+      traites: {bardella: officiel}
+      nommes_non_traites: [Laure Lavalette, Andréa Kotarac, Charles Alloncle]
+    lisnard:
+      badge: 1
+      traites: {kasbarian: ralliement}
+      nommes_non_traites: [Étienne Blanc, Hervé Novelli]
+    melenchon:
+      badge: 1
+      traites: {panot: officiel}
+      nommes_non_traites: [Manuel Bompard, Marine Tondelier]
+    philippe:
+      badge: 4
+      traites: {bregeon: ralliement, darmanin: ralliement, kosciusko-morizet: ralliement, raffarin: favorable}
+      nommes_non_traites: [Marie Guévenoux, Mathieu Lefèvre, Maël de Calan, Nathalie Loiseau]
+    retailleau:
+      badge: 3
+      traites: {barnier: officiel, fillon: officiel, pecresse: officiel}
+      nommes_non_traites: [Othman Nasrou, François-Xavier Bellamy]
+    zemmour:
+      badge: 1
+      traites: {knafo: officiel}
+      nommes_non_traites: []
+  total: {badges: 15, nommes_non_traites: 21}
+  ecart_avec_le_ticket: >-
+    Le ticket compte 9 soutiens nommés non traités ; les fiches d'Attal, Philippe et Retailleau en nomment 12 de plus.
+    Le retrait de Marine Tondelier et les 67 % figurent déjà dans la candidature de Jean-Luc Mélenchon, avec des
+    sources de presse seulement.
+
+regle:
+  eligibilite: >-
+    soutien public d'une personne qui a été ministre, chef de parti, président de groupe parlementaire ou candidate à
+    une présidentielle, ou qui a un rôle officiel dans la campagne. La limite « depuis 2012 » portait sur la fonction ;
+    elle ne porte plus que sur le bilan recherché. Sans cela, Hervé Novelli, Yannick Jadot et Jean-Pierre Raffarin,
+    demandés par l'utilisateur, seraient hors règle. Même texte sur les 8 fiches.
+  plafond: 4 soutiens détaillés par fiche. L'objectif est 3 ou 4 ; en dessous, l'écart est expliqué sur la fiche.
+  priorite: soutiens déjà en ligne, puis noms du ticket ; les autres noms sont cités avec leur rôle, sans fiche détaillée.
+  types: [officiel, ralliement, favorable, favorable conditionnel]
+
+grille: # la même pour chaque personne, une recherche par ligne, 10 minutes au plus par fait difficile
+  rattachement: type, date, citation ou acte, source ouverte
+  fonctions: fonctions nationales et rôle de campagne, avec « depuis quand »
+  bilan: deux actes au plus par fonction nationale exercée depuis 2012 (texte porté, rapport, proposition de loi)
+  propos: une déclaration datée au plus qui éclaire le candidat (accord, désaccord ou condition)
+  polemique: une au plus, si elle a suscité au moins une réaction nommée
+  verifications: AFP Factuel, Les Décodeurs, franceinfo, depuis le 1er janvier 2026
+  justice: procédures visant la personne, avec leur stade
+  absence: « rien trouvé », daté, seulement si la recherche a été faite
+
+lot_1:
+  glucksmann: [rossignol, jadot]
+  le-pen: [lavalette, kotarac, alloncle]
+  lisnard: [blanc, novelli]
+  melenchon: [bompard, tondelier]
+lot_2:
+  a_completer: [bardella, panot, knafo]
+  passe_courte: # polémique, vérifications et justice, encore « pas cherchées » sur les fiches en ligne
+    [barnier, bregeon, darmanin, fillon, kosciusko-morizet, lescure, pannier-runacher, pecresse, raffarin, riester]
+  zemmour: recherche bornée de la direction de Reconquête et de l'équipe de campagne ; amendement si une personne est retenue
+  mouvements: absences, refus de rassemblement et défections, datés et sourcés, trois au plus par fiche
+
+cites_sans_fiche_detaillee: # plafond atteint ou priorité aux noms du ticket
+  attal: [David Amiel, Prisca Thévenot, Paul Midy, Thomas Cazenave, Violette Spillebout, Jad Zahab]
+  philippe: [Marie Guévenoux, Mathieu Lefèvre, Maël de Calan, Nathalie Loiseau]
+  retailleau: [Othman Nasrou, François-Xavier Bellamy]
+
+amendements: []
