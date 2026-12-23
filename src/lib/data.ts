@@ -407,7 +407,7 @@ export async function getThemeData(theme: CollectionEntry<'themes'>) {
 // Workshop notes kept in the data (what was read, what could not be opened) but not shown to readers (audit of
 // 19 Dec. 2026). A clause is dropped when it talks about the reading itself; the rest of the note stays.
 const NOTE_ATELIER =
-  /(?<!\p{L})(re)?lu(e|s|es)?(?!\p{L})|été ouverte?|non ouverte?|pu être ouverte?|inaccessible|extraction|recouper|directement|maintenance|erreur \d{3}|retrouvée?|relevée?s?|premiers caractères|réservée? aux abonnés|payant|tronqué|à vérifier|à ajouter|à ne pas|ne pas en tirer|parcourue?s?/iu;
+  /(?<!\p{L})(re)?lu(e|s|es)?(?!\p{L})|été ouverte?|non ouverte?|pu être ouverte?|inaccessible|extraction|recouper|directement|maintenance|erreur \d{3}|retrouvée?|relevée?s?|premiers caractères|réservée? aux abonnés|payant|tronqué|à vérifier|à ajouter|à ne pas|ne pas en tirer|parcourue?s?|donnees\//iu;
 
 /** Public part of a source note, without the clauses about how much of the source was read. */
 export function notePublique(note: string | undefined): string | undefined {
