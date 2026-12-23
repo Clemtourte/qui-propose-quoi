@@ -303,6 +303,26 @@ def test_supporter_without_rally_type_is_an_error(tmp_path):
     assert not any("type de ralliement" in e for e in errors_for(base))
 
 
+def test_supporters_and_movements_are_capped_and_sourced(tmp_path):
+    base = minimal_content(tmp_path)
+    ralliement = {"texte": "t", "date": "2026-12-01", "sources": ["presse-1"], "type": "officiel"}
+    for i in range(4):
+        write(base, f"soutiens/s{i}.yaml", {"nom": f"S{i}", "candidat": "dupont", "ralliement": ralliement})
+    assert not any("soutiens détaillés" in e for e in errors_for(base))
+    write(base, "soutiens/s4.yaml", {"nom": "S4", "candidat": "dupont", "ralliement": ralliement})
+    assert any("5 soutiens détaillés, 4 au plus" in e for e in errors_for(base))
+
+    path = base / "candidats/dupont.yaml"
+    candidat = yaml.safe_load(path.read_text(encoding="utf-8"))
+    mouvement = {"date": "2026-12-01", "texte": "t", "sources": ["presse-1"]}
+    write(base, "candidats/dupont.yaml", {**candidat, "mouvements_soutiens": [mouvement] * 3})
+    assert not any("mouvements_soutiens" in e for e in errors_for(base))
+    write(base, "candidats/dupont.yaml", {**candidat, "mouvements_soutiens": [mouvement] * 4})
+    assert any("plus de 3 mouvements" in e for e in errors_for(base))
+    write(base, "candidats/dupont.yaml", {**candidat, "mouvements_soutiens": [{**mouvement, "sources": []}]})
+    assert any("mouvements_soutiens[0]" in e and "aucune source" in e for e in errors_for(base))
+
+
 def test_second_synthesis_for_the_same_candidate_and_theme_is_an_error(tmp_path):
     base = minimal_content(tmp_path)
     synthese = {"candidat": "dupont", "theme": "retraites", "phrase": "p", "sources": ["presse-1"]}

@@ -176,6 +176,11 @@ def check_bilan(e: dict, where: str, data: dict, report: Report) -> None:
         report.error(where, "type_promesse manquant (testee ou non_testee)")
 
 
+# Leading supporters detailed per candidate, and dated absences, refusals or defections (ticket 6).
+MAX_SOUTIENS = 4
+MAX_MOUVEMENTS = 3
+
+
 def check_plafonds(data: dict, report: Report) -> None:
     """Same ceilings for every candidate, so no page is padded."""
     plafonds = {("type_bilan", "decision"): (4, "décisions"), ("rubrique", "promesse"): (6, "promesses")}
@@ -213,6 +218,15 @@ def run_checks(data: dict) -> Report:
             check_sourced(c["en_30_secondes"], f"{where} (en_30_secondes)", data, report, used, demo)
         for i, item in enumerate(c.get("vision") or []):
             check_sourced(item, f"{where} (vision[{i}])", data, report, used, demo)
+        mouvements = c.get("mouvements_soutiens") or []
+        for i, item in enumerate(mouvements):
+            check_sourced(item, f"{where} (mouvements_soutiens[{i}])", data, report, used, demo)
+        # Same ceilings for every candidate, so that no page is padded.
+        if len(mouvements) > MAX_MOUVEMENTS:
+            report.error(f"{where} (mouvements_soutiens)", f"plus de {MAX_MOUVEMENTS} mouvements")
+        nb_soutiens = sum(s.get("candidat") == cid for s in data["soutiens"].values())
+        if nb_soutiens > MAX_SOUTIENS:
+            report.error(where, f"{nb_soutiens} soutiens détaillés, {MAX_SOUTIENS} au plus")
         # The quick-read lines only condense the main proposals: each figure they give must be written there.
         trente = c.get("en_30_secondes") or {}
         complet = " ".join(str(p) for p in trente.get("propose") or [])

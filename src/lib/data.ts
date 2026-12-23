@@ -270,7 +270,7 @@ export async function getRegistre(): Promise<LigneRegistre[]> {
     const d = c.data;
     if (complet(c.id)) {
       // Full page: candidacy, quick read, programme state, vision. Empty-cell sources show on theme cards only.
-      noter([d.candidature, d.en_30_secondes, d.programme_statut, visible(d.vision)], [c.id]);
+      noter([d.candidature, d.en_30_secondes, d.programme_statut, visible(d.vision), d.mouvements_soutiens], [c.id]);
       for (const [themeId, a] of Object.entries(d.absences)) noter(a.sources, [], themeId);
     } else {
       noter([d.candidature, d.en_30_secondes], [c.id]);

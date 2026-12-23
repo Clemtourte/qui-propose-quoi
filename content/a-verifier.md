@@ -527,9 +527,8 @@ Les entrées « participation » des fiches candidat (déjà publiées) servent 
 
 ## Soutiens de premier plan (18 décembre 2026)
 - Guillaume Kasbarian : fin de fonction à la Fonction publique (« décembre 2024 ») déduite d'une source indirecte (Public Sénat, 18 janvier 2025, qui nomme son successeur) ; date exacte à confirmer par le Journal officiel. Date de nomination au Logement : Maire-info, publié par l'Association des maires de France, présidée par David Lisnard ; source retenue pour la date seule, à doubler.
-- Sarah Knafo : sa fonction dans la direction de Reconquête (vice-présidente selon Paris Match Belgique, février 2026, non ouvert) et un éventuel rôle officiel dans la campagne restent à confirmer. Rattachée comme soutien parce que la vérification porte sur son livre, pas sur une déclaration d'Éric Zemmour.
-- Mathilde Panot, Jordan Bardella : fiches réduites à leur rattachement et à leurs affirmations vérifiées ; bilan et polémiques pas encore cherchés.
-- Pas encore traités : Attal, Philippe, Retailleau (aucun soutien), et les autres noms listés dans `recherches.entourage` de chaque candidat. Les vérifications des Décodeurs visant des soutiens (Bellamy, Tanguy, Odoul, Aliot, Chenu, Bompard…) restent à ajouter après validation de la règle.
+- Sarah Knafo : vice-présidente et directrice de campagne selon l'AFP et Éric Zemmour (26 novembre 2026) ; confirmation par le parti non trouvée.
+- Vérifications des Décodeurs visant des soutiens (Bellamy, Tanguy, Odoul, Aliot, Chenu, Bompard…) : non lues, voir le second lot du ticket 6.
 - Loi sur la sécurité publique de 2017 : déposée par Bruno Le Roux et Jean-Jacques Urvoas sous le gouvernement Cazeneuve ; le nom « loi Cazeneuve » est celui de l'usage (programme de LFI). Lu sur le site du Sénat ; Légifrance inaccessible (vérification anti-robot).
 
 ## Transparence et probité, re-recherche du 19 décembre 2026
@@ -551,10 +550,10 @@ Dossier préparé par un autre outil ; chaque élément retenu a été relu dans
 Dossier préparé par un autre outil ; chaque ralliement et chaque fonction ont été relus dans leur source. Les fonctions viennent des annonces de composition des gouvernements sur elysee.fr et de vie-publique.fr (les pages ministérielles d'info.gouv.fr étaient bloquées par une vérification anti-robot).
 - **Réintégré le 20 décembre 2026** (correctifs du ticket 2) : Jean-Pierre Raffarin (Philippe), déclaration favorable du 18 décembre 2026 (BFMTV, vidéo reprise par Orange). Il n'entre pas dans la règle commune telle qu'écrite (aucune fonction nationale depuis 2012 ni rôle officiel de campagne trouvé) : à trancher, élargir la règle (et refaire la même recherche pour les 8) ou l'afficher à part. Maud Bregeon reste comme soutien supplémentaire. Le dossier le dit « conditionnel » et cite TIME France (18 décembre) : page non retrouvée, condition non relevée dans la source BFMTV, donc pas d'étiquette « conditionnelle ».
 - **Citations du dossier non reprises, faute de source rouverte** : appel de Franck Riester du 18 mai 2026 et ses propos sur Sud Radio du 1er décembre (transcription de second niveau) ; propos d'Agnès Pannier-Runacher sur RCF du 9 décembre (idem) ; Roland Lescure sur BFMTV le 4 novembre (« je choisirai le candidat quand j'aurai […] la ligne de départ ») ; Darmanin à Tourcoing le 30 août et ses propos du 4 décembre ; Michel Barnier au Crif (10 septembre) et au Figaro (9 octobre), remplacés par Sud Radio (4 juin) et Public Sénat (22 octobre) ; Raffarin à TIME France (18 décembre).
-- **Bilans et polémiques à compléter** : textes portés pour les autres fonctions (Commerce extérieur et Relations avec le Parlement pour Riester, Industrie et Agriculture pour Pannier-Runacher, Économie pour Lescure, Justice et Comptes publics pour Darmanin, Matignon pour Barnier) ; révélations de Disclose de 2022 sur Pannier-Runacher et Perenco, avec sa réponse et l'avis de la HATVP ; polémiques, affirmations vérifiées et décisions de justice pour tous, sauf la condamnation définitive de François Fillon, intégrée (Le Temps avec AFP, 16 février 2026, et AFP, 17 octobre 2026).
+- **Bilans à compléter** : textes portés pour les autres fonctions (Commerce extérieur et Relations avec le Parlement pour Riester, Industrie et Agriculture pour Pannier-Runacher, Économie pour Lescure, Justice et Comptes publics pour Darmanin). Polémiques, vérifications et justice : cherchées le 22 décembre 2026 (ticket 6).
 - **Dates à préciser** : début des fonctions de Gérald Darmanin aux Comptes publics (2017), de François Fillon à Matignon (2007) et de Valérie Pécresse au Budget (2011), et leurs fins en 2012, connus seulement à l'année.
-- **Soutiens nommés, pas encore traités** : listés dans la note de recherche de chaque fiche. Non vérifiés : Christophe Béchu et Gilles Boyer à la direction de campagne d'Édouard Philippe, François Baroin et Gérard Larcher pour Bruno Retailleau, Antoine Armand et Julien Cornillet pour Gabriel Attal.
-- **Absences signalées par le dossier, non vérifiées** : Élisabeth Borne, Yaël Braun-Pivet et Aurore Bergé absentes du meeting d'Attal du 30 mai ; position de Laurent Wauquiez sur Philippe (1er juillet) ; Nicolas Sarkozy et Xavier Bertrand. Seuls figurent sur les fiches les ralliements relus (Bregeon et Darmanin vers Philippe, Kasbarian vers Lisnard).
+- **Noms non vérifiés** : Christophe Béchu et Gilles Boyer à la direction de campagne d'Édouard Philippe, François Baroin et Gérard Larcher pour Bruno Retailleau, Antoine Armand et Julien Cornillet pour Gabriel Attal.
+- **Absences** : Borne, Braun-Pivet, Bergé et la position de Laurent Wauquiez relues et affichées le 22 décembre 2026. Restent non vérifiés : Nicolas Sarkozy et Xavier Bertrand.
 
 ## Statuts de programme des 8 candidats (20 décembre 2026)
 Dossier préparé par un autre outil ; chaque libellé a été relu sur la page officielle et, pour les dates annoncées, dans la presse.
@@ -575,7 +574,6 @@ Dossier préparé par un autre outil ; chaque libellé a été relu sur la page 
 - **Zemmour, Iran (26 juin 2025)** : rattaché à BFMTV par le compte rendu d'i24NEWS ; le message X n'est plus cité. Aucune page BFMTV retrouvée.
 - **Zemmour, reconnaissance (25 juillet 2025)** : le titre du dossier, Macron « bâtit sur des chimères », n'est pas mot pour mot ; le message dit « croit bâtir sur des chimères », gardé tel quel.
 - **Lisnard** : date du Crif (3 novembre 2025) confirmée sur crif.org. Le passage sur i24NEWS le 9 juin 2026 et la publication de L'Express le 15 décembre 2026 viennent du dossier ; les comptes rendus du parti (11 juin, 18 décembre) ne donnent pas ces dates, pages originales d'i24NEWS et de L'Express non lues.
-- **Soutiens sans étiquette** (le dossier n'en donne pas) : Bardella, Bregeon, Cazeneuve, Kasbarian, Knafo, Panot gardent l'étiquette « Fait ».
 
 ## Votes passés, noyau commun (20 décembre 2026)
 - Délégations de vote : aucune page d'analyse (Assemblée, Sénat, Congrès) ne dit si un vote a été émis par délégation ; champ `delegation` laissé à « non documenté » partout.
@@ -596,7 +594,7 @@ Dossier préparé par un autre outil ; chaque libellé a été relu sur la page 
 
 ## Garde-fous de l'audit (21 décembre 2026), notés en passant
 - `npm audit` signale 6 vulnérabilités des dépendances (5 modérées, 1 critique : Vite 8.3.0 à 8.3.6, serveur de développement exposé au réseau). Non traité dans ce ticket ; `npm audit fix` à évaluer.
-- Types de ralliement des 6 soutiens ajoutés d'après le texte déjà saisi et la définition du schéma, sans nouvelle recherche : à relire, notamment Sarah Knafo (« officiel » au titre du camp du candidat, sans rôle de campagne connu).
+- Types de ralliement des 6 soutiens (Bardella, Bregeon, Cazeneuve, Kasbarian, Knafo, Panot) : celui de Sarah Knafo est confirmé par son rôle de direction de campagne (26 novembre 2026).
 
 ## Ticket 5, promesses (22 décembre 2026)
 - La règle de sélection a été remplacée après lecture des déclarations, avant toute recherche sur 2027 (voir le manifeste). Le choix des six thèmes est éditorial.
@@ -624,3 +622,12 @@ Dossier préparé par un autre outil ; chaque libellé a été relu sur la page 
 - Yannick Jadot : appel éventuel de TotalEnergies après la relaxe du 6 juin 2025 non documenté.
 - Accord entre LFI et Les Écologistes : le PDF publié par le parti ne s'est pas ouvert ; le contenu de l'accord n'est pas repris.
 - Hors ticket, vu en passant : la fiche courte de Marine Tondelier indique encore, dans l'état du programme, l'absence d'accord au 27 novembre (ticket 9).
+
+## Soutiens, second lot du ticket 6 (22 décembre 2026)
+- **Repéré, non lu** : plainte d'Anticor contre Jordan Bardella sur son emploi de 2015 (janvier 2026, puis constitution de partie civile annoncée à l'été) et enquête pour faux ouverte en décembre après sa plainte contre X visant Mediapart (AFP) ; pages inaccessibles. Conclusion de la HATVP sur Agnès Pannier-Runacher, qui l'aurait mise hors de cause selon un résumé de moteur de recherche : aucune page lisible, à confirmer avant de modifier la fiche.
+- **Issue inconnue** : les deux enquêtes de 2022 et 2023 sur la campagne de Valérie Pécresse (rien trouvé après juillet 2023).
+- **Une seule source** : le chiffre de 21 amendements de Jordan Bardella (Manon Aubry, attribué) ; phrase de Roland Lescure du 28 octobre (site spécialisé, plus ses excuses dans la transcription officielle) ; non-lieu de Gérald Darmanin (Le Temps avec AFP) ; score de Sarah Knafo à Paris (Public Sénat).
+- **Non retenus** : enquête ouverte après la collision du 11 juin 2026 impliquant la voiture officielle de Jean-Pierre Raffarin (blessures involontaires par conducteur ; il n'est pas le conducteur, hors du périmètre « procédures visant personnellement ») ; message de Mathilde Panot de juillet 2022 sur le Vel d'Hiv (une polémique au plus par personne) ; défense de Brigitte Macron par Maud Bregeon (aucune réaction nommée la visant) ; prix du passe Navigo cité par Sarah Knafo (source faible).
+- **Absences et défections** : présence de Marion Maréchal au meeting d'Orléans non établie ; position de l'UDI sur David Lisnard connue par un seul site, non retenue ; ralliement de Christophe Naegelen à David Lisnard (Brut, DH) non détaillé, à ajouter à la liste des noms cités s'il est daté.
+- **Dates** : prise de fonction de Mathilde Panot (année seule), début du mandat européen de Sarah Knafo.
+- **Hors périmètre, notés** : sort de la fiche courte de Marine Tondelier et filtres de la page Sources (ticket 9).

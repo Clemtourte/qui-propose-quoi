@@ -450,6 +450,18 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
             </section>
           ))
         }
+        {c.mouvements_soutiens.length > 0 && (
+          <section class="mouvements">
+            <h3>Absences, refus et défections</h3>
+            <ul>
+              {c.mouvements_soutiens.map((m) => (
+                <li>
+                  <strong>{formatDate(m.date)}.</strong> {typo(m.texte)} <SourceRefs sources={m.sources} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </Section>
 
       <Section id="soutiens" numero={numero('soutiens')} titre="Ce qu'en disent soutiens et adversaires" count={soutiens.length} recherche={r.soutiens}>
@@ -474,6 +486,17 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
   .personne h3 {
     margin: 0 0 0.4rem;
     font-size: 1.15rem;
+  }
+  .mouvements h3 {
+    margin: 0 0 0.4rem;
+    font-size: 1.15rem;
+  }
+  .mouvements ul {
+    padding-left: 1.2rem;
+    max-width: var(--measure);
+  }
+  .mouvements li {
+    margin-bottom: 0.5rem;
   }
   .personne .role {
     font-weight: 400;

@@ -321,3 +321,10 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Mélenchon : le communiqué des Écologistes du 13 décembre (67 % des suffrages exprimés, 75 % de participation) devient la source primaire de l'accord, en candidature et sur la fiche de Marine Tondelier. Son retrait reste sourcé par la presse, le communiqué n'en parle pas.
 - Corrections : Laurence Rossignol préside l'association de financement, elle n'est pas porte-parole ; Étienne Blanc est aussi trésorier de campagne.
 - Schéma : type de soutien obligatoire, « conditionnel » réservé à une déclaration favorable, plus d'étiquette « Fait » sur un soutien. L'introduction de la section dit qu'un soutien ne prouve pas la position du candidat. Couverture inchangée.
+
+## 22 décembre 2026 (ticket 6, second lot : compléments et symétrie)
+- Jordan Bardella, Mathilde Panot, Sarah Knafo : fonctions, bilan, propos, polémique et procédures ajoutés. Le soutien de Sarah Knafo s'appuie désormais sur la déclaration d'Éric Zemmour, qui dit qu'elle dirige la campagne.
+- Les dix soutiens déjà en ligne pour Attal, Philippe et Retailleau passent par la même grille : une polémique avec réaction nommée au plus, procédures avec leur stade. Rien trouvé pour Nathalie Kosciusko-Morizet et Jean-Pierre Raffarin, absence datée sur leur fiche.
+- Nouveau bloc « Absences, refus et défections » (champ `mouvements_soutiens`) : trois faits datés et sourcés au plus par candidat, hors badge et hors couverture. Aucun trouvé pour Le Pen et Lisnard, dit sur leur fiche.
+- Nombre de soutiens détaillés : 3 ou 4 par fiche, 1 pour Zemmour, écart expliqué sur sa fiche. Personne n'a été ajouté au manifeste.
+- Contrôles ajoutés et testés : quatre soutiens et trois mouvements au plus par candidat, chaque mouvement sourcé.

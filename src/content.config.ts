@@ -143,6 +143,12 @@ const candidats = defineCollection({
     vision: z.array(sourcedItem).default([]),
     // Shown at the top of « Bilan » when there is little to show for a structural reason (no executive office).
     bilan_explication: z.string().optional(),
+    // Dated absences, refusals to rally and defections around the candidate, at most three (same search for everyone),
+    // shown under the leading supporters. Not supporters: never counted in the badge nor in the coverage.
+    mouvements_soutiens: z
+      .array(z.object({ date: fuzzyDate, texte: z.string(), sources: sourcesList }))
+      .max(3)
+      .default([]),
     // What was searched for each section, shown when the section is empty.
     recherches: z.record(z.string(), z.string()).default({}),
     // Why a theme has no summary for this candidate, by theme id. Without an entry the cell reads
