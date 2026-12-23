@@ -26,7 +26,7 @@ const sourcesList = z.array(reference('sources')).min(1, 'Au moins une source');
 // An order of magnitude that helps a reader picture a figure (e.g. "15 GW" in reactors or in a share of
 // today's fleet). Always a computation shown step by step from sourced data, never a rhetorical comparison;
 // the same kind of reference is used for every candidate.
-const repere = z.object({
+const repere = z.strictObject({
   // Key question of the theme this reference illustrates: the overview table shows it only in that column.
   question: z.string().optional(),
   mesure: z.string(),
@@ -35,7 +35,7 @@ const repere = z.object({
   sources: sourcesList,
 });
 
-const quote = z.object({
+const quote = z.strictObject({
   texte: z.string(),
   date: fuzzyDate,
   contexte: z.string(),
@@ -43,7 +43,7 @@ const quote = z.object({
 
 // A sourced statement block, reused in several places (vision, theme overview...).
 const sourcedItem = z
-  .object({
+  .strictObject({
     nature,
     // Fixed heading of the block (the candidate's "vision" uses the same headings for everyone).
     titre: z.string().optional(),
@@ -52,7 +52,7 @@ const sourcedItem = z
     date: fuzzyDate,
     sources: sourcesList,
     // Key figures quoted from `texte`, shown as large numbers at the top of a theme page.
-    chiffres_cles: z.array(z.object({ valeur: z.string(), libelle: z.string() })).default([]),
+    chiffres_cles: z.array(z.strictObject({ valeur: z.string(), libelle: z.string() })).default([]),
     reperes: z.array(repere).default([]),
     // Placeholder items attached to real records (e.g. a theme overview), hidden in production.
     demo: z.boolean().default(false),
@@ -67,30 +67,30 @@ const sourcedItem = z
 // our assessment. `donnees`: figure published by an official body on a checkable point the candidate invokes:
 // figure, date and scope only, no verdict; says so when the measure differs or when nothing was found.
 const appui = z
-  .object({
+  .strictObject({
     faits: z.string().optional(),
     raisonnement: z.string().optional(),
     sources: sourcesList,
-    donnees: z.array(z.object({ texte: z.string(), sources: sourcesList })).default([]),
+    donnees: z.array(z.strictObject({ texte: z.string(), sources: sourcesList })).default([]),
   })
   .refine((d) => !!d.faits || !!d.raisonnement, { message: 'Un appui donne des faits invoqués ou un raisonnement' });
 
 // One debate of a theme: readings by named authors, then which candidates stand where. Candidates are listed by
 // reference so that their positions stay in their entries (never entered twice).
-const raisonnement = z.object({
+const raisonnement = z.strictObject({
   question: z.string(),
   lectures: z
     // A reading is an attributed opinion unless it reports a checkable fact or a court decision.
-    .array(z.object({ auteur: z.string(), date: fuzzyDate, texte: z.string(), nature: nature.default('jugement'), sources: sourcesList }))
+    .array(z.strictObject({ auteur: z.string(), date: fuzzyDate, texte: z.string(), nature: nature.default('jugement'), sources: sourcesList }))
     .min(1),
-  camps: z.array(z.object({ libelle: z.string(), candidats: z.array(reference('candidats')).min(1) })).default([]),
+  camps: z.array(z.strictObject({ libelle: z.string(), candidats: z.array(reference('candidats')).min(1) })).default([]),
 });
 
 const yaml = (base: string) => glob({ pattern: '**/*.yaml', base });
 
 const sources = defineCollection({
   loader: yaml('./content/sources'),
-  schema: z.object({
+  schema: z.strictObject({
     url: z.url(),
     titre: z.string(),
     media: z.string(),
@@ -107,7 +107,7 @@ const sources = defineCollection({
 
 const candidats = defineCollection({
   loader: yaml('./content/candidats'),
-  schema: z.object({
+  schema: z.strictObject({
     prenom: z.string(),
     nom: z.string(),
     // Grammatical gender for generated sentences (« cette candidate n'est pas suivie »).
@@ -117,13 +117,13 @@ const candidats = defineCollection({
     // Demo entries hold placeholder text to validate the design; hidden in production.
     demo: z.boolean().default(false),
     fonction: z.string().optional(),
-    candidature: z.object({
+    candidature: z.strictObject({
       texte: z.string(),
       date: fuzzyDate,
       sources: sourcesList,
     }),
     en_30_secondes: z
-      .object({
+      .strictObject({
         parcours: z.string(),
         // Empty until the programme is published: the page then shows the theme summaries instead.
         propose: z.array(z.string()).max(3).default([]),
@@ -138,7 +138,7 @@ const candidats = defineCollection({
     // partiel : … », « Programme par livrets : … », « Programme pas encore publié, vérifié le… »), shown at the top of
     // every candidate page, with the official programme page when there is one. Detailed in « Où en est le programme ».
     programme_statut: z
-      .object({ libelle: z.string(), verifie_le: fuzzyDate, lien: reference('sources').optional() })
+      .strictObject({ libelle: z.string(), verifie_le: fuzzyDate, lien: reference('sources').optional() })
       .optional(),
     vision: z.array(sourcedItem).default([]),
     // Shown at the top of « Bilan » when there is little to show for a structural reason (no executive office).
@@ -146,7 +146,7 @@ const candidats = defineCollection({
     // Dated absences, refusals to rally and defections around the candidate, at most three (same search for everyone),
     // shown under the leading supporters. Not supporters: never counted in the badge nor in the coverage.
     mouvements_soutiens: z
-      .array(z.object({ date: fuzzyDate, texte: z.string(), sources: sourcesList }))
+      .array(z.strictObject({ date: fuzzyDate, texte: z.string(), sources: sourcesList }))
       .max(3)
       .default([]),
     // What was searched for each section, shown when the section is empty.
@@ -156,7 +156,7 @@ const candidats = defineCollection({
     absences: z
       .record(
         z.string(),
-        z.object({
+        z.strictObject({
           statut: z.enum(['non_trouve', 'programme_attendu', 'pas_cherche']),
           note: z.string().optional(),
           sources: z.array(reference('sources')).default([]),
@@ -169,28 +169,28 @@ const candidats = defineCollection({
 
 const themes = defineCollection({
   loader: yaml('./content/themes'),
-  schema: z.object({
+  schema: z.strictObject({
     titre: z.string(),
     ordre: z.number(),
     accroche: z.string(),
     etat_des_lieux: z.array(sourcedItem).default([]),
     // Key questions used as columns of the overview table and rows of the comparator.
-    questions: z.array(z.object({ id: z.string(), libelle: z.string() })).default([]),
+    questions: z.array(z.strictObject({ id: z.string(), libelle: z.string() })).default([]),
     raisonnements: z.array(raisonnement).default([]),
     // Chart of the opening "état des lieux": a few dated values per series, each series on its own scale.
     // Values must already be stated in the état des lieux texts (checked); projections are marked as such.
     etat_graphique: z
-      .object({
+      .strictObject({
         titre: z.string(),
         legende: z.string(),
         auteur: z.string(),
         series: z
           .array(
-            z.object({
+            z.strictObject({
               libelle: z.string(),
               unite: z.string(),
               points: z
-                .array(z.object({ annee: z.number(), valeur: z.number(), projection: z.boolean().default(false) }))
+                .array(z.strictObject({ annee: z.number(), valeur: z.number(), projection: z.boolean().default(false) }))
                 .min(2),
             }),
           )
@@ -206,7 +206,7 @@ const themes = defineCollection({
 
 const institutions = defineCollection({
   loader: yaml('./content/institutions'),
-  schema: z.object({
+  schema: z.strictObject({
     nom: z.string(),
     sigle: z.string().optional(),
     categorie: z.enum([
@@ -230,7 +230,7 @@ const institutions = defineCollection({
 // page, never mixed with the candidate's. Someone who changes camp gets a new dated record, not an overwrite.
 const soutiens = defineCollection({
   loader: yaml('./content/soutiens'),
-  schema: z.object({
+  schema: z.strictObject({
     prenom: z.string(),
     nom: z.string(),
     candidat: reference('candidats'),
@@ -240,7 +240,7 @@ const soutiens = defineCollection({
     // rallying (someone coming from another party or camp), or favourable statement without commitment;
     // `conditionnel` when the person attaches a condition (rally, primary...). Shown instead of a generic "Fait" tag.
     ralliement: z
-      .object({
+      .strictObject({
         texte: z.string(),
         date: fuzzyDate,
         sources: sourcesList,
@@ -252,7 +252,7 @@ const soutiens = defineCollection({
       }),
     // National functions since 2012, most recent first.
     fonctions: z
-      .array(z.object({ intitule: z.string(), debut: fuzzyDate, fin: fuzzyDate.optional(), sources: sourcesList }))
+      .array(z.strictObject({ intitule: z.string(), debut: fuzzyDate, fin: fuzzyDate.optional(), sources: sourcesList }))
       .default([]),
     // What was searched for this person, shown under the block (same scope for every supporter).
     recherche: z.string(),
@@ -263,7 +263,7 @@ const soutiens = defineCollection({
 const entrees = defineCollection({
   loader: yaml('./content/entrees'),
   schema: z
-    .object({
+    .strictObject({
       candidat: reference('candidats'),
       // Set when the entry is about one of the candidate's leading supporters, not the candidate.
       soutien: reference('soutiens').optional(),
@@ -293,7 +293,7 @@ const entrees = defineCollection({
       appui: appui.optional(),
       citation: quote.optional(),
       chiffres: z
-        .array(z.object({ libelle: z.string(), valeur: z.string(), nature }))
+        .array(z.strictObject({ libelle: z.string(), valeur: z.string(), nature }))
         .default([]),
       reperes: z.array(repere).default([]),
       // Ids of the theme's key questions this entry details: the overview table links to it.
@@ -315,7 +315,7 @@ const entrees = defineCollection({
 // answers to the theme's key questions. Always a declared position.
 const syntheses = defineCollection({
   loader: yaml('./content/syntheses'),
-  schema: z.object({
+  schema: z.strictObject({
     candidat: reference('candidats'),
     theme: reference('themes'),
     phrase: z.string(),
@@ -336,7 +336,7 @@ const syntheses = defineCollection({
 
 const avis = defineCollection({
   loader: yaml('./content/avis'),
-  schema: z.object({
+  schema: z.strictObject({
     institution: reference('institutions'),
     candidats: z.array(reference('candidats')).min(1),
     theme: reference('themes').optional(),
@@ -349,7 +349,7 @@ const avis = defineCollection({
 
 const verifications = defineCollection({
   loader: yaml('./content/verifications'),
-  schema: z.object({
+  schema: z.strictObject({
     candidat: reference('candidats'),
     // Set when the checked statement was made by one of the candidate's leading supporters.
     soutien: reference('soutiens').optional(),
@@ -378,7 +378,7 @@ const stade = z.enum([
 
 const justice = defineCollection({
   loader: yaml('./content/justice'),
-  schema: z.object({
+  schema: z.strictObject({
     candidat: reference('candidats'),
     affaire: z.string(),
     // The candidate's own position in the case (defendant, assisted witness, not charged...).
@@ -391,7 +391,7 @@ const justice = defineCollection({
     // 'non_documente': no source states whether the decision became final.
     definitive: z.union([z.boolean(), z.literal('non_documente')]),
     etapes: z
-      .array(z.object({ date: fuzzyDate, stade, juridiction: z.string(), decision: z.string() }))
+      .array(z.strictObject({ date: fuzzyDate, stade, juridiction: z.string(), decision: z.string() }))
       .min(1),
     prochaine_etape: z.string().optional(),
     sources: sourcesList,
@@ -417,7 +417,7 @@ const etiquetteVote = z.enum(ETIQUETTES_VOTE);
 const scrutins = defineCollection({
   loader: yaml('./content/scrutins'),
   schema: z
-    .object({
+    .strictObject({
       assemblee: z.enum(['an', 'senat', 'congres']),
       // Assemblée and Congrès: legislature number of the Assemblée (15, 16, 17). Sénat: first year of the session (2022 for 2022-2023).
       legislature: z.number().int(),
@@ -450,7 +450,7 @@ const scrutins = defineCollection({
       equivalent_senat: z.union([reference('scrutins'), z.null()]).optional(),
       majorite_requise: z.string(),
       resultat: z.enum(['adopte', 'rejete']),
-      totaux: z.object({
+      totaux: z.strictObject({
         votants: z.number().int().optional(),
         exprimes: z.number().int().optional(),
         pour: z.number().int(),
@@ -462,7 +462,7 @@ const scrutins = defineCollection({
       // Every group as printed in the analysis, with its exact name at the date. `chambre` for the Congrès.
       groupes: z
         .array(
-          z.object({
+          z.strictObject({
             nom: z.string(),
             chambre: z.enum(['an', 'senat']).optional(),
             membres: z.number().int(),
@@ -479,7 +479,7 @@ const scrutins = defineCollection({
         .record(
           z.string(),
           z
-            .object({
+            .strictObject({
               position: positionVote.optional(),
               // Group under which the candidate is listed in the analysis.
               groupe: z.string().optional(),
@@ -531,18 +531,18 @@ const periode = {
 
 const parcours = defineCollection({
   loader: yaml('./content/parcours'),
-  schema: z.object({
+  schema: z.strictObject({
     candidat: reference('candidats'),
-    mandats: z.array(z.object({ assemblee: z.enum(['an', 'senat', 'pe']), ...periode })).default([]),
+    mandats: z.array(z.strictObject({ assemblee: z.enum(['an', 'senat', 'pe']), ...periode })).default([]),
     gouvernement: z
-      .array(z.object({ gouvernement: z.string(), premier_ministre: z.boolean().default(false), ...periode }))
+      .array(z.strictObject({ gouvernement: z.string(), premier_ministre: z.boolean().default(false), ...periode }))
       .default([]),
     // chef_de_parti: elected head of a party, under its statutory title (président, secrétaire général...);
     // president_groupe: president of a parliamentary group; fondateur: recognised founder (named as such by the party
     // or by the press), with the exact wording of the role in `intitule`.
     direction: z
       .array(
-        z.object({
+        z.strictObject({
           type: z.enum(['chef_de_parti', 'president_groupe', 'fondateur']),
           formation: reference('formations'),
           ...periode,
@@ -557,11 +557,11 @@ const parcours = defineCollection({
 // A party and the parliamentary groups that are its own, by legislature and exact name at the time.
 const formations = defineCollection({
   loader: yaml('./content/formations'),
-  schema: z.object({
+  schema: z.strictObject({
     nom: z.string(),
     groupes: z
       .array(
-        z.object({
+        z.strictObject({
           assemblee: z.enum(['an', 'senat']),
           legislature: z.number().int(),
           nom: z.string(),

@@ -237,7 +237,9 @@ def test_quick_read_figures_must_come_from_main_proposals(tmp_path):
 
 def test_supporter_of_another_candidate_is_an_error(tmp_path):
     base = minimal_content(tmp_path)
-    write(base, "candidats/martin.yaml", {"nom": "Martin", "fiche": "complete", "candidature": {"sources": ["presse-1"]}})
+    write(
+        base, "candidats/martin.yaml", {"nom": "Martin", "fiche": "complete", "candidature": {"sources": ["presse-1"]}}
+    )
     write(
         base,
         "soutiens/durand.yaml",
@@ -329,7 +331,9 @@ def test_second_synthesis_for_the_same_candidate_and_theme_is_an_error(tmp_path)
     write(base, "syntheses/dupont/retraites.yaml", synthese)
     write(base, "syntheses/dupont/retraites-bis.yaml", synthese)
     errors = errors_for(base)
-    assert any("syntheses/dupont/retraites-bis" in e and "deuxième synthèse pour dupont × retraites" in e for e in errors)
+    assert any(
+        "syntheses/dupont/retraites-bis" in e and "deuxième synthèse pour dupont × retraites" in e for e in errors
+    )
 
 
 def scrutin(**champs) -> dict:
@@ -436,3 +440,13 @@ def test_more_than_four_decisions_is_an_error(tmp_path):
     for n in range(4):
         assert bilan(base, nom=f"b{n}") == []
     assert any("5 décisions saisies, plafond 4" in e for e in bilan(base, nom="b4"))
+
+
+def test_aggregator_alone_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    write(base, "sources/agregateur-1.yaml", {"url": "https://example.net/a", "type": "agregateur"})
+    entree = {"candidat": "dupont", "theme": "retraites", "rubrique": "mesure", "nature": "position"}
+    write(base, "entrees/dupont/m1.yaml", {**entree, "sources": ["agregateur-1"]})
+    assert any("uniquement des sources de type agrégateur" in e for e in errors_for(base))
+    write(base, "entrees/dupont/m1.yaml", {**entree, "sources": ["agregateur-1", "presse-1"]})
+    assert errors_for(base) == []

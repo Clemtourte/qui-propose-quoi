@@ -31,7 +31,13 @@ yarn-error.log*
 pnpm-debug.log*
 
 # --- Claude / Claude Code ---
-.claude/
+# Versionnés : réglages partagés, hooks, relecteur, skills et règles. Le reste est propre au poste.
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
+!.claude/agents/
+!.claude/skills/
+!.claude/rules/
 CLAUDE.md
 CLAUDE.local.md
 .mcp.json

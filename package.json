@@ -11,8 +11,11 @@
     "check": "uv run python checks/check_content.py",
     "test:py": "uv run pytest -q",
     "test:votes": "node --test tests/votes.test.ts tests/votes.donnees.test.ts",
+    "test:outillage": "node --test tests/outillage.test.mjs",
     "lint": "uv run ruff check checks donnees",
-    "verify": "npm run check && npm run test:py && npm run test:votes && npm run lint && npm run build",
+    "typecheck": "astro check",
+    "verify": "node checks/verifier.mjs",
+    "verify:rapide": "node checks/verifier.mjs --rapide",
     "deploy": "npm run verify && wrangler deploy",
     "preview": "astro preview",
     "astro": "astro"
@@ -24,6 +27,8 @@
     "pagefind": "^1.5.2"
   },
   "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3",
     "wrangler": "^4.176.1",
     "yaml": "^2.9.1"
   }

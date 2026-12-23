@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(!.env.example)",
+      "Read(.dev.vars)",
+      "Read(.dev.vars.*)",
+      "Read(~/.wrangler/**)",
+      "Read(~/AppData/Roaming/xdg.config/.wrangler/**)",
+      "Edit(/dist/**)",
+      "Edit(/.astro/**)",
+      "Edit(/node_modules/**)",
+      "Edit(/.venv/**)",
+      "Edit(/content/scrutins/**)",
+      "Edit(/donnees/votes/pages/**)",
+      "Edit(/donnees/votes/index/**)",
+      "Edit(/donnees/votes/releves/**)",
+      "Edit(/donnees/votes/dumps/**)",
+      "Edit(/donnees/bilan/pages/**)",
+      "Edit(/donnees/soutiens/pages/**)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/stop-verification.mjs"],
+            "timeout": 300,
+            "statusMessage": "Vérification rapide"
+          }
+        ]
+      }
+    ]
+  }
+}

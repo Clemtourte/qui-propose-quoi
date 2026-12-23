@@ -1,0 +1,109 @@
+"""Checks on the built site (dist/), run after the build.
+
+Errors (exit code 1):
+- an internal link or resource points to a missing file, or an anchor to a missing id;
+- a page without `noindex`, or the hosting files that forbid indexing are missing;
+- fictional [EXEMPLE] content on a page (allowed only when PUBLIC_SHOW_DEMO=true);
+- a real candidate or a theme without its page, or a page without its record.
+
+Usage: uv run python checks/check_dist.py [dist_dir] [content_dir]
+"""
+
+from __future__ import annotations
+
+import html
+import os
+import re
+import sys
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+
+import yaml
+
+LINK = re.compile(r"""\s(?:href|src)=(?:"([^"]*)"|'([^']*)')""")
+ID = re.compile(r"""\sid=(?:"([^"]*)"|'([^']*)')""")
+ROBOTS = re.compile(r"<meta\b(?=[^>]*\bname=[\"']robots[\"'])(?=[^>]*\bnoindex\b)[^>]*>", re.IGNORECASE)
+
+
+def check_links(dist: Path, pages: dict[Path, str]) -> tuple[list[str], int]:
+    ids = {p: {html.unescape(a or b) for a, b in ID.findall(t)} for p, t in pages.items()}
+    errors, total = set(), 0
+    for page, text in pages.items():
+        for a, b in LINK.findall(text):
+            link = html.unescape(a or b)
+            url = urlsplit(link)
+            if url.scheme or url.netloc:
+                continue
+            total += 1
+            path = unquote(url.path)
+            if not path:
+                target = page
+            else:
+                target = dist / path.lstrip("/") if path.startswith("/") else page.parent / path
+            target = target.resolve()
+            if target.is_dir():
+                target = target / "index.html"
+            where = page.relative_to(dist).as_posix()
+            if not target.is_file():
+                errors.add(f"{where}: lien cassé « {link} »")
+            elif url.fragment and target in ids and unquote(url.fragment) not in ids[target]:
+                errors.add(f"{where}: ancre absente « {link} »")
+    return sorted(errors), total
+
+
+def check_noindex(dist: Path, pages: dict[Path, str]) -> list[str]:
+    errors = [f"{p.relative_to(dist).as_posix()}: noindex manquant" for p, t in pages.items() if not ROBOTS.search(t)]
+    for name, needle in (("_headers", r"X-Robots-Tag:.*\bnoindex\b"), ("robots.txt", r"^Disallow: /\s*$")):
+        f = dist / name
+        if not f.is_file() or not re.search(needle, f.read_text("utf-8"), re.MULTILINE):
+            errors.append(f"{name}: absent, ou n'interdit plus l'indexation de tout le site")
+    return errors
+
+
+def check_demo(dist: Path, pages: dict[Path, str]) -> list[str]:
+    return [f"{p.relative_to(dist).as_posix()}: contenu fictif [EXEMPLE]" for p, t in pages.items() if "[EXEMPLE]" in t]
+
+
+def expected_pages(content: Path, demo: bool) -> set[str]:
+    expected = {f"themes/{p.stem}" for p in (content / "themes").glob("*.yaml")}
+    for p in (content / "candidats").glob("*.yaml"):
+        c = yaml.safe_load(p.read_text("utf-8"))
+        if demo or not c.get("demo"):
+            expected.add(f"candidats/{p.stem}" if c.get("fiche") == "complete" else f"candidats/autres/{p.stem}")
+    return expected
+
+
+def check_pages(dist: Path, content: Path, demo: bool) -> list[str]:
+    built = {
+        p.parent.relative_to(dist).as_posix()
+        for base in ("themes", "candidats", "candidats/autres")
+        for p in (dist / base).glob("*/index.html")
+    }
+    expected = expected_pages(content, demo)
+    errors = [f"{p}: page attendue, non construite" for p in sorted(expected - built)]
+    # An index page of its own (candidats/autres/) is not a record.
+    return errors + [f"{p}: page sans fiche dans content/" for p in sorted(built - expected - {"candidats/autres"})]
+
+
+def main(argv: list[str]) -> int:
+    sys.stdout.reconfigure(encoding="utf-8")
+    root = Path(__file__).resolve().parent.parent
+    dist = (Path(argv[1]) if len(argv) > 1 else root / "dist").resolve()
+    content = Path(argv[2]) if len(argv) > 2 else root / "content"
+    demo = os.environ.get("PUBLIC_SHOW_DEMO") == "true"
+    pages = {p.resolve(): p.read_text("utf-8") for p in sorted(dist.rglob("*.html"))}
+    if not pages:
+        print(f"ERREUR         aucune page dans {dist}")
+        return 1
+    errors, links = check_links(dist, pages)
+    errors += check_noindex(dist, pages) + check_pages(dist, content, demo)
+    if not demo:
+        errors += check_demo(dist, pages)
+    for e in errors:
+        print(f"ERREUR         {e}")
+    print(f"{len(pages)} pages, {links} liens internes, {len(errors)} erreur(s).")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

@@ -25,11 +25,14 @@ uv sync         # facultatif : uv le fait à la première commande `uv run`
 |---|---|
 | `npm run dev` | Site local sur http://localhost:4321, contenu de démonstration visible |
 | `npm run build` | Construit `dist/` (Astro, puis index de recherche Pagefind). Les schémas Zod de `src/content.config.ts` sont vérifiés à cette étape : une entrée invalide fait échouer le build. **Le build ne lance pas les contrôles éditoriaux.** |
-| `npm run check` | Contrôles éditoriaux Python (`checks/check_content.py`) : références vers des sources, thèmes ou candidats inexistants, source fictive dans du contenu réel, domaine exclu, jugement sans auteur, doublons d'URL de source, une seule synthèse par candidat et par thème, type de ralliement des soutiens, arithmétique des scrutins ; affiche le tableau de couverture candidat × thème |
+| `npm run check` | Contrôles éditoriaux Python (`checks/check_content.py`) : références vers des sources, thèmes ou candidats inexistants, source fictive dans du contenu réel, domaine exclu, jugement sans auteur, source de type agrégateur seule, doublons d'URL de source, une seule synthèse par candidat et par thème, type de ralliement des soutiens, arithmétique des scrutins ; affiche le tableau de couverture candidat × thème |
 | `npm run test:py` | Tests des contrôles (`uv run pytest`) |
 | `npm run test:votes` | Tests des règles d'étiquetage des votes passés, y compris sur les données réelles |
+| `npm run test:outillage` | Tests du Stop hook, des codes de sortie de `verify` et des schémas stricts |
 | `npm run lint` | `ruff` sur `checks/` et `donnees/` |
-| `npm run verify` | **Tout ce qui précède, puis le build** ; s'arrête et échoue au premier contrôle cassé. À lancer avant chaque commit. |
+| `npm run typecheck` | `astro check` : types de `src/` et `tests/`, et schémas du contenu |
+| `npm run verify` | **La vérification complète, à lancer avant chaque commit** (`checks/verifier.mjs`) : format, lint, contenu, dépôt (secrets, textes provisoires, fichiers générés modifiés à la main), tests, types et schémas, build, puis site construit (liens, ancres, `noindex`, contenu fictif). Code 0 : tout passe ; 1 : un contrôle échoue ; 3 : contrôle impossible à lancer. La CI lance la même commande à chaque push. |
+| `npm run verify:rapide` | La même chose sans le build ni le contrôle du site construit |
 | `npm run deploy` | `verify`, puis `wrangler deploy` |
 
 ## Déploiement (Cloudflare Workers)

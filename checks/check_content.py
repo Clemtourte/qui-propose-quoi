@@ -6,9 +6,10 @@ Errors (exit code 1):
 - an excluded source domain is cited (elyseescope.com);
 - a fictional "exemple-*" source or record is used by real content;
 - a synthesis answers a question its theme does not declare;
+- an item is backed only by aggregator sources;
 - an `absences` entry of a candidate names an unknown theme or source, or contradicts an existing synthesis.
 
-Warnings: unused sources, items backed only by aggregator sources.
+Warnings: unused sources.
 
 Also prints a coverage matrix (candidate x theme) for complete, non-demo candidates.
 
@@ -23,6 +24,9 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 import yaml
+
+# Same result as safe_load, about ten times faster; the pure Python loader is the fallback without libyaml.
+LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 
 EXCLUDED_DOMAINS = ("elyseescope.com",)
 DEMO_PREFIX = "exemple"
@@ -64,7 +68,7 @@ def load(content_dir: Path) -> dict[str, dict[str, dict]]:
         if base.is_dir():
             for path in sorted(base.rglob("*.yaml")):
                 entry_id = path.relative_to(base).with_suffix("").as_posix().lower()
-                entries[entry_id] = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+                entries[entry_id] = yaml.load(path.read_text(encoding="utf-8"), Loader=LOADER) or {}
         data[name] = entries
     return data
 
@@ -112,7 +116,7 @@ def check_sourced(item: dict, where: str, data: dict, report: Report, used: set[
             )
     known = [data["sources"][s] for s in sources if s in data["sources"]]
     if known and all(s.get("type") == "agregateur" for s in known):
-        report.warn(where, "uniquement des sources de type agrégateur (à confirmer)")
+        report.error(where, "uniquement des sources de type agrégateur (à confirmer)")
 
 
 def fr_number(value: float) -> str:
