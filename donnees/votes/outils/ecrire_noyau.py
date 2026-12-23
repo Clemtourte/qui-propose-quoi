@@ -112,7 +112,10 @@ def initiative(intitule: str) -> str | None:
 def depute(candidat: str, jour: str) -> bool:
     """Was the candidate a deputy on that day, according to content/parcours/<candidat>.yaml?"""
     p = yaml.safe_load((RACINE / "content" / "parcours" / f"{candidat}.yaml").read_text(encoding="utf-8"))
-    return any(m["assemblee"] == "an" and str(m["debut"]) <= jour and ("fin" not in m or jour <= str(m["fin"])) for m in p.get("mandats", []))
+    return any(
+        m["assemblee"] == "an" and str(m["debut"]) <= jour and ("fin" not in m or jour <= str(m["fin"]))
+        for m in p.get("mandats", [])
+    )
 
 
 def source(ident: str, url: str, titre: str, publie: str, note: str | None = None) -> None:
@@ -162,7 +165,9 @@ def totaux_an(t: dict) -> tuple[dict, str]:
     }
     maj = next(((k, v) for k, v in t.items() if k.startswith("Majorit")), None)
     return {k: v for k, v in tot.items() if v is not None}, (
-        f"{maj[0][0].lower()}{maj[0][1:]} ({maj[1]})".replace("membres composants composant", "membres composant") if maj else "non indiquée sur la page du scrutin"
+        f"{maj[0][0].lower()}{maj[0][1:]} ({maj[1]})".replace("membres composants composant", "membres composant")
+        if maj
+        else "non indiquée sur la page du scrutin"
     )
 
 

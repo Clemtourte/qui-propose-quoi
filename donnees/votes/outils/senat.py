@@ -10,7 +10,20 @@ import sys
 
 import an_scrutin as a
 
-MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+MOIS = [
+    "janvier",
+    "février",
+    "mars",
+    "avril",
+    "mai",
+    "juin",
+    "juillet",
+    "août",
+    "septembre",
+    "octobre",
+    "novembre",
+    "décembre",
+]
 
 
 def date_fr(s: str):
@@ -72,7 +85,12 @@ def voir(session: str, n: str, noms: list[str]) -> dict:
     nominatif = texte[g0:] if g0 >= 0 else ""
     texte = texte[:g0] if g0 >= 0 else texte
     # Group headings as printed: « Groupe X : n sénateurs », and a few without « Groupe » (La République En Marche, 2017-2020).
-    heads = list(re.finditer(r"((Groupe .+?|La République En Marche) : (\d+) sénateurs?|(Sénateurs ne figurant sur la liste d'aucun groupe) : (\d+))", texte))
+    heads = list(
+        re.finditer(
+            r"((Groupe .+?|La République En Marche) : (\d+) sénateurs?|(Sénateurs ne figurant sur la liste d'aucun groupe) : (\d+))",
+            texte,
+        )
+    )
     LAB = r"(Pour|Contre|Abstentions?|N'ont pas pris part au vote|N'a pas pris part au vote) :"
     groupes = []
     for idx, h in enumerate(heads):
@@ -88,14 +106,22 @@ def voir(session: str, n: str, noms: list[str]) -> dict:
                 c["groupe"] = g["nom"]
                 labs = list(re.finditer(LAB, seg[:k]))
                 c["position_groupe"] = POS.get(labs[-1].group(1), "non_votant") if labs else None
-    GLOB = {"Ont voté pour": "pour", "Ont voté contre": "contre", "Abstentions": "abstention", "Abstention": "abstention", "N'ont pas pris part au vote": "non_votant"}
+    GLOB = {
+        "Ont voté pour": "pour",
+        "Ont voté contre": "contre",
+        "Abstentions": "abstention",
+        "Abstention": "abstention",
+        "N'ont pas pris part au vote": "non_votant",
+    }
     for nom in noms:
         k = nominatif.find(nom)
         c = res.setdefault("candidats", {}).setdefault(nom, {})
         if k < 0:
             c["position"] = "absent_des_listes"
             continue
-        labs = list(re.finditer(r"(Ont voté pour|Ont voté contre|Abstentions?|N'ont pas pris part au vote)", nominatif[:k]))
+        labs = list(
+            re.finditer(r"(Ont voté pour|Ont voté contre|Abstentions?|N'ont pas pris part au vote)", nominatif[:k])
+        )
         c["position"] = GLOB[labs[-1].group(1)]
         if c.get("position_groupe") and c["position_groupe"] != c["position"]:
             c["incoherence"] = True

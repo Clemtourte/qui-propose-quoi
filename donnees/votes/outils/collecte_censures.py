@@ -74,7 +74,9 @@ def main() -> None:
             ecarts.append(f"candidats page {cand_page} ≠ dump {d['candidats']}")
         print(it["id"], r["seance"], "ok" if not ecarts else "ÉCART " + " ; ".join(ecarts), cand_page)
         out[it["id"]] = {**r, "manifeste": it, "ecarts": ecarts}
-    (RACINE / "releves" / "censures.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
+    (RACINE / "releves" / "censures.json").write_text(
+        json.dumps(out, ensure_ascii=False, indent=1, default=str), encoding="utf-8"
+    )
 
 
 if __name__ == "__main__":

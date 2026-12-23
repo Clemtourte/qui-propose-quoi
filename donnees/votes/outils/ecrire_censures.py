@@ -178,7 +178,9 @@ def recap(url: str) -> list[str]:
     return [x.replace("\xa0", " ") for x in page(url)]
 
 
-def verifier_ligne(L: list[str], jour: str, gouvernement: str, mot: str | None, requis: int | None, pour: int | None) -> None:
+def verifier_ligne(
+    L: list[str], jour: str, gouvernement: str, mot: str | None, requis: int | None, pour: int | None
+) -> None:
     """The official list must hold, around one occurrence of the vote date, the government, the words, and both counts."""
     j, m, a = jour[8:10], jour[5:7], jour[:4]
     dates = {f"{j}.{m}.{a}", f"{int(j)}.{m}.{a}"}
@@ -255,7 +257,9 @@ def main() -> None:
                 maj = "non indiquée sur la page du scrutin ni encore dans la liste officielle des motions de censure"
             else:
                 requis = index[ident]
-                verifier_ligne(L3 if alinea3 else L2, jour, man["gouvernement"], mot, requis, ECARTS_LISTE.get(ident, tot["pour"]))
+                verifier_ligne(
+                    L3 if alinea3 else L2, jour, man["gouvernement"], mot, requis, ECARTS_LISTE.get(ident, tot["pour"])
+                )
                 tot["requis"] = requis
                 maj = f"majorité des membres composant l'Assemblée ({requis}), d'après la liste officielle des motions de censure"
             sources.append(SRC_493 if alinea3 else SRC_492)
@@ -285,7 +289,9 @@ def main() -> None:
                 "theme": theme,
                 "initiative": "gouvernement" if confiance else "parlementaire",
                 "gouvernement": man["gouvernement"],
-                "deposants": None if confiance else re.sub(r" de l'Assemblée$", "", deposants.group(1)).replace("CIotti", "Ciotti"),
+                "deposants": None
+                if confiance
+                else re.sub(r" de l'Assemblée$", "", deposants.group(1)).replace("CIotti", "Ciotti"),
                 "equivalent_senat": None,
                 "ecart_imprime": True if ecart(tot, groupes) else None,
                 "majorite_requise": maj,
