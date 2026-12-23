@@ -1,0 +1,60 @@
+---
+// Past record and past promises, grouped under the same headings on the candidate page, the theme card and the
+// comparator: the three views render this one component from the same entries, so they cannot diverge.
+import type { CollectionEntry } from 'astro:content';
+import Item from './Item.astro';
+import { PROMESSES_NON_TESTEES, entryAnchor, groupesBilan } from '../lib/data';
+
+interface Props {
+  // Already sorted by the page.
+  entrees: CollectionEntry<'entrees'>[];
+  // Checked on the built site: each entry once per view (checks/check_dist.py).
+  vue: 'fiche' | 'carte' | 'comparateur';
+  // Theme titles, when the page mixes several themes.
+  themes?: Map<string, { id: string; titre: string }>;
+  // Who the record is about, for search results on theme pages.
+  qui?: string;
+}
+
+const { entrees, vue, themes, qui } = Astro.props;
+const Titre = vue === 'fiche' ? 'h3' : 'p';
+---
+
+{
+  groupesBilan(entrees).map((g) => (
+    <>
+      <Titre class:list={['sous-titre', vue]}>{g.titre}</Titre>
+      {g.id === 'non_testees' && <p class="muted small">{PROMESSES_NON_TESTEES}</p>}
+      {g.entrees.map((e) => (
+        <Item
+          {...e.data}
+          id={vue === 'comparateur' ? undefined : entryAnchor(e.id)}
+          theme={e.data.theme ? themes?.get(e.data.theme.id) : undefined}
+          compact={vue === 'comparateur' || g.id === 'non_testees'}
+          qui={qui}
+          bilan={`${vue}:${e.id}`}
+        />
+      ))}
+    </>
+  ))
+}
+
+<style>
+  .sous-titre {
+    font-size: 1rem;
+    margin: 1.5rem 0 0.5rem;
+  }
+  .carte,
+  .comparateur {
+    margin: 0.25rem 0 0;
+    font-size: 0.9rem;
+    font-weight: 650;
+  }
+  .small {
+    margin: 0;
+  }
+  /* Narrow columns. */
+  .comparateur + .small {
+    font-size: 0.85rem;
+  }
+</style>

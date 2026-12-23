@@ -3,6 +3,7 @@
 // at build time; a small script only shows the selected ones and keeps the URL
 // (?comparer=a,b) shareable. Without JavaScript the section stays hidden.
 import Item from './Item.astro';
+import BilanEntrees from './BilanEntrees.astro';
 import { typo, absenceSur, SANS_REPONSE, estPosition2027, SANS_POSITION_2027, type CandidatTheme } from '../lib/data';
 
 interface Props {
@@ -113,9 +114,7 @@ const MAX = 3;
               <td data-col={c.id} data-name={`${c.data.prenom} ${c.data.nom}`}>
                 {passe.length ? (
                   <div class="stack">
-                    {passe.map((e) => (
-                      <Item {...e.data} theme={undefined} compact />
-                    ))}
+                    <BilanEntrees entrees={passe} vue="comparateur" />
                   </div>
                 ) : (
                   <p class="nd">Aucun bilan saisi sur ce thème</p>

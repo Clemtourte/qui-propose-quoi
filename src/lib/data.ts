@@ -164,6 +164,28 @@ export const STATUT_PROMESSE_LABELS = {
 export const PROMESSES_NON_TESTEES =
   "Faites lors d'une campagne perdue : leur auteur n'a pas été en position de les appliquer. Elles ne sont donc ni « tenues » ni « non tenues » ; on indique ce qu'elles deviennent pour 2027.";
 
+/**
+ * Past record and promises, in the order and under the headings used everywhere they are shown. A vote, an
+ * announcement or a statement is not a decision: it goes last, under its own heading.
+ */
+export function groupesBilan(entrees: CollectionEntry<'entrees'>[]) {
+  const promesse = (type: string) => (e: CollectionEntry<'entrees'>) =>
+    e.data.rubrique === 'promesse' && e.data.type_promesse === type;
+  const acte = (type: string) => (e: CollectionEntry<'entrees'>) => e.data.rubrique === 'bilan' && e.data.type_bilan === type;
+  const groupes = [
+    { id: 'testees', titre: 'Promesses testées en fonction', garde: promesse('testee') },
+    { id: 'non_testees', titre: 'Promesses de campagne non testées', garde: promesse('non_testee') },
+    { id: 'decisions', titre: 'Décisions prises en fonction', garde: acte('decision') },
+    { id: 'gestion_locale', titre: 'Gestion locale', garde: acte('gestion_locale') },
+  ].map(({ garde, ...g }) => ({ ...g, entrees: entrees.filter(garde) }));
+  // Whatever fits no group is still shown.
+  const classees = new Set(groupes.flatMap((g) => g.entrees));
+  return [
+    ...groupes,
+    { id: 'autres', titre: 'Autres éléments de bilan', entrees: entrees.filter((e) => !classees.has(e)) },
+  ].filter((g) => g.entrees.length > 0);
+}
+
 /** Tag of a leading supporter: how the support was given (field `ralliement.type`). */
 export function libelleSoutien(r: { type: 'officiel' | 'ralliement' | 'favorable'; conditionnel: boolean }) {
   const base = { officiel: 'Soutien officiel', ralliement: 'Ralliement', favorable: 'Déclaration favorable' }[r.type];

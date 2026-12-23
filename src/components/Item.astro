@@ -37,6 +37,8 @@ interface Props {
   // Who the item is about, read before the title by screen readers and search results only
   // (on theme pages the card already shows the name).
   qui?: string;
+  // Past record or promise: « view:entry », read by the check of the built site.
+  bilan?: string;
 }
 
 const {
@@ -60,11 +62,12 @@ const {
   theme,
   compact = false,
   qui,
+  bilan,
 } = Astro.props;
 ---
 
 <!-- The anchor sits on the title when there is one, so search results can point to this item. -->
-<article class:list={['item', nature, { compact }]} id={titre ? undefined : id}>
+<article class:list={['item', nature, { compact }]} id={titre ? undefined : id} data-bilan={bilan}>
   <div class="meta">
     <NatureTag nature={nature} auteur={auteur} libelle={etiquette ? ETIQUETTE_LABELS[etiquette] : undefined} />
     <time datetime={date}>{formatDate(date)}</time>

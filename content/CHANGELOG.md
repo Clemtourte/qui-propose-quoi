@@ -342,3 +342,8 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 ## 23 décembre 2026 (texte superflu)
 - Phrases qui décrivaient l'écran retirées à la source : renvois « juste en dessous » et « plus bas », « Ordre alphabétique » (reste dit sur la page À propos), aide de la recherche, présentation des sources et des fiches courtes, renvoi vers Sources sur la page À propos, fin de la note de bilan de quatre fiches. Aucune mention de vide, d'étiquette, de méthode ou de périmètre retirée.
 - Page Sources : le chemin interne d'une copie de fichier (Sénat) n'est plus affiché ; le filtre des notes de source écarte désormais ces chemins.
+
+## 23 décembre 2026 (ticket 8, lot 1 : le bilan dans les thèmes et le comparateur)
+- Recomptage avant modification : 44 entrées de bilan (28 actes, 16 promesses), toutes déjà rattachées à un thème, réparties sur 36 des 112 cartes. Manifeste fermé : `donnees/bilan/manifeste-themes.yaml`. Aucune entrée ajoutée ni déplacée.
+- Les promesses passées s'affichent désormais dans la carte du candidat ; les cartes et le comparateur reprennent les intertitres de la fiche (promesses testées, non testées, décisions prises en fonction, gestion locale, autres éléments).
+- Les trois vues utilisent le même composant et les mêmes fichiers. Contrôle ajouté et testé : chaque entrée apparaît une fois, et une seule, sur la fiche, dans la carte et dans le comparateur.

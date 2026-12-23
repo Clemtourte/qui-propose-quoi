@@ -89,6 +89,47 @@ def test_verification_on_the_wrong_theme_or_without_record(verification, capsys)
     assert code == 1 and "verifications/dupont-x: affichée sur" in out and "verifications/inconnue" in out
 
 
+def bilan(vue: str, entree: str = "dupont/sante-loi") -> str:
+    return f'<article data-bilan="{vue}:{entree}"></article>'
+
+
+@pytest.fixture
+def avec_bilan(site):
+    entree = "candidat: dupont\ntheme: sante\nrubrique: "
+    write(site, "content/entrees/dupont/sante-loi.yaml", f"{entree}bilan\n")
+    write(site, "content/entrees/dupont/sante-mesure.yaml", f"{entree}mesure\n")
+    write(site, "content/entrees/dupont/soutien-loi.yaml", f"{entree}bilan\nsoutien: durand\n")
+    write(site, "content/entrees/exemple/sante-loi.yaml", "candidat: exemple\ntheme: sante\nrubrique: bilan\n")
+    write(site, "dist/candidats/dupont/index.html", ROBOTS + bilan("fiche"))
+    write(site, "dist/themes/sante/index.html", f'{ROBOTS}<h2 id="a">A</h2>{bilan("carte")}{bilan("comparateur")}')
+    return site
+
+
+def test_bilan_on_every_view(avec_bilan, capsys):
+    assert run(avec_bilan, capsys)[0] == 0
+
+
+@pytest.mark.parametrize(
+    ("page", "contenu"),
+    [
+        ("candidats/dupont", ""),
+        ("themes/sante", bilan("carte")),
+        ("themes/sante", bilan("comparateur")),
+        ("themes/sante", bilan("carte") * 2 + bilan("comparateur")),
+    ],
+)
+def test_bilan_missing_or_repeated(avec_bilan, capsys, page, contenu):
+    write(avec_bilan, f"dist/{page}/index.html", f'{ROBOTS}<h2 id="a">A</h2>{contenu}')
+    code, out = run(avec_bilan, capsys)
+    assert code == 1 and "entrees/dupont/sante-loi: bilan affiché sur" in out
+
+
+def test_bilan_without_record(avec_bilan, capsys):
+    write(avec_bilan, "dist/index.html", f'{ROBOTS}<a href="/themes/sante/#a">x</a>{bilan("carte", "dupont/inconnue")}')
+    code, out = run(avec_bilan, capsys)
+    assert code == 1 and "entrees/dupont/inconnue: bilan affiché sur" in out
+
+
 def test_missing_page(site, capsys):
     (site / "dist/candidats/dupont/index.html").unlink()
     code, out = run(site, capsys)

@@ -5,7 +5,8 @@ Errors (exit code 1):
 - a page without `noindex`, or the hosting files that forbid indexing are missing;
 - fictional [EXEMPLE] content on a page (allowed only when PUBLIC_SHOW_DEMO=true);
 - a real candidate or a theme without its page, or a page without its record;
-- a fact-checked statement missing from its candidate page or its theme page, or shown twice.
+- a fact-checked statement missing from its candidate page or its theme page, or shown twice;
+- a past record or promise missing from its candidate page, its theme card or the comparator, or shown twice in one.
 
 Usage: uv run python checks/check_dist.py [dist_dir] [content_dir]
 """
@@ -25,6 +26,7 @@ import yaml
 LINK = re.compile(r"""\s(?:href|src)=(?:"([^"]*)"|'([^']*)')""")
 ID = re.compile(r"""\sid=(?:"([^"]*)"|'([^']*)')""")
 VERIFICATION = re.compile(r'\sdata-verification="([^"]+)"')
+BILAN = re.compile(r'\sdata-bilan="([^":]+):([^"]+)"')
 ROBOTS = re.compile(r"<meta\b(?=[^>]*\bname=[\"']robots[\"'])(?=[^>]*\bnoindex\b)[^>]*>", re.IGNORECASE)
 
 
@@ -109,6 +111,31 @@ def check_verifications(dist: Path, content: Path, demo: bool, pages: dict[Path,
     ]
 
 
+def check_bilan(dist: Path, content: Path, demo: bool, pages: dict[Path, str]) -> list[str]:
+    """Each past record or promise is shown once per view: candidate page, theme card and comparator."""
+    vues: dict[str, Counter] = {}
+    for p, t in pages.items():
+        page = p.parent.relative_to(dist).as_posix()
+        for vue, i in BILAN.findall(t):
+            vues.setdefault(i, Counter())[f"{page} ({vue})"] += 1
+    completes = expected_pages(content, demo)
+    attendues = {}
+    for p in (content / "entrees").rglob("*.yaml"):
+        e = yaml.safe_load(p.read_text("utf-8"))
+        if e.get("rubrique") not in ("bilan", "promesse") or e.get("soutien"):
+            continue
+        if f"candidats/{e.get('candidat')}" in completes:
+            theme = f"themes/{e.get('theme')}"
+            attendues[p.relative_to(content / "entrees").with_suffix("").as_posix()] = Counter(
+                [f"candidats/{e['candidat']} (fiche)", f"{theme} (carte)", f"{theme} (comparateur)"]
+            )
+    return [
+        f"entrees/{i}: bilan affiché sur {dict(vues.get(i, {})) or 'aucune page'}, attendu sur {dict(attendues.get(i, {}))}"
+        for i in sorted(attendues.keys() | vues.keys())
+        if attendues.get(i) != vues.get(i)
+    ]
+
+
 def main(argv: list[str]) -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     root = Path(__file__).resolve().parent.parent
@@ -121,7 +148,10 @@ def main(argv: list[str]) -> int:
         return 1
     errors, links = check_links(dist, pages)
     errors += (
-        check_noindex(dist, pages) + check_pages(dist, content, demo) + check_verifications(dist, content, demo, pages)
+        check_noindex(dist, pages)
+        + check_pages(dist, content, demo)
+        + check_verifications(dist, content, demo, pages)
+        + check_bilan(dist, content, demo, pages)
     )
     if not demo:
         errors += check_demo(dist, pages)

@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Item from '../../components/Item.astro';
+import BilanEntrees from '../../components/BilanEntrees.astro';
 import Section from '../../components/Section.astro';
 import Survol from '../../components/Survol.astro';
 import Comparateur from '../../components/Comparateur.astro';
@@ -150,7 +151,6 @@ const nom = (id: string) => {
       {couverture.documentees > 0 && <p class="muted note">{libelleCouverture(couverture, candidats.length)}.</p>}
       {
         parCandidat.map(({ candidat: c, synthese, mesures, passe }) => {
-          const bilan = passe.filter((e) => e.data.rubrique === 'bilan');
           const vc = votes.get(c.id);
           const nVotes = vc ? [...vc.lignes, ...vc.censures].filter((l) => l.scrutin.data.theme?.id === theme.id).length : 0;
           // Why the card is empty when the candidate has no summary on this theme.
@@ -192,7 +192,7 @@ const nom = (id: string) => {
                 ) : (
                   <p class="nd">Aucune mesure détaillée saisie sur ce thème.</p>
                 )}
-                <h3>Bilan sur ce thème</h3>
+                <h3>Bilan et promesses passées</h3>
                 {nVotes > 0 && (
                   <>
                     <p class="votes-intro">
@@ -201,10 +201,8 @@ const nom = (id: string) => {
                     <VotesPasses votes={vc!} theme={theme.id} />
                   </>
                 )}
-                {bilan.map((e) => (
-                  <Item {...e.data} id={entryAnchor(e.id)} theme={undefined} qui={`${c.data.prenom} ${c.data.nom}`} />
-                ))}
-                {!bilan.length && !nVotes && <p class="nd">Aucun bilan saisi sur ce thème.</p>}
+                <BilanEntrees entrees={passe} vue="carte" qui={`${c.data.prenom} ${c.data.nom}`} />
+                {!passe.length && !nVotes && <p class="nd">Aucun bilan saisi sur ce thème.</p>}
                 <p class="lien">
                   <a href={`/candidats/${c.id}/`}>
                     Voir le projet d'ensemble de {c.data.prenom} {c.data.nom} →
