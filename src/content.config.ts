@@ -217,8 +217,9 @@ const institutions = defineCollection({
   }),
 });
 
-// A leading supporter of a candidate. Rule, same for all: national function held since 2012 (minister, party leader,
-// president of a parliamentary group) or official role in the campaign (spokesperson, campaign director). Their own
+// A leading supporter of a candidate. Rule, same for all: has been minister, party leader, president of a parliamentary
+// group or presidential candidate, or holds an official role in the campaign (spokesperson, campaign director...).
+// Four detailed supporters per candidate at most (donnees/soutiens/manifeste-soutiens.yaml). Their own
 // record, statements and checked claims are entries carrying `soutien`, shown in a block of their own on the candidate
 // page, never mixed with the candidate's. Someone who changes camp gets a new dated record, not an overwrite.
 const soutiens = defineCollection({
@@ -232,13 +233,17 @@ const soutiens = defineCollection({
     // When and how the support was given. `type`: official support (campaign role or the candidate's own camp),
     // rallying (someone coming from another party or camp), or favourable statement without commitment;
     // `conditionnel` when the person attaches a condition (rally, primary...). Shown instead of a generic "Fait" tag.
-    ralliement: z.object({
-      texte: z.string(),
-      date: fuzzyDate,
-      sources: sourcesList,
-      type: z.enum(['officiel', 'ralliement', 'favorable']).optional(),
-      conditionnel: z.boolean().default(false),
-    }),
+    ralliement: z
+      .object({
+        texte: z.string(),
+        date: fuzzyDate,
+        sources: sourcesList,
+        type: z.enum(['officiel', 'ralliement', 'favorable']),
+        conditionnel: z.boolean().default(false),
+      })
+      .refine((r) => !r.conditionnel || r.type === 'favorable', {
+        message: 'conditionnel ne vaut que pour une déclaration favorable',
+      }),
     // National functions since 2012, most recent first.
     fonctions: z
       .array(z.object({ intitule: z.string(), debut: fuzzyDate, fin: fuzzyDate.optional(), sources: sourcesList }))

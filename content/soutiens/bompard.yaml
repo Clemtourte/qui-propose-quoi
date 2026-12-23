@@ -1,0 +1,20 @@
+prenom: Manuel
+nom: Bompard
+candidat: melenchon
+role: député des Bouches-du-Rhône, coordinateur de La France insoumise, directeur de campagne
+ralliement:
+  texte: >-
+    Directeur de la campagne présidentielle, reçu à ce titre par l'Institut Montaigne le 14 octobre 2026. Il avait déjà
+    dirigé celles de 2017 et de 2022.
+  date: 2026-10-14
+  sources: [institutmontaigne-2026-10-14-bompard, lessentieldeleco-2026-11-23-bompard]
+  type: officiel
+fonctions:
+  - intitule: Coordinateur de La France insoumise
+    debut: '2022-12'
+    sources: [politis-2022-12-12-bompard-coordinateur, institutmontaigne-2026-10-14-bompard]
+recherche: >-
+  Fonctions nationales depuis 2012, textes portés, propos, polémiques avec réaction nommée, affirmations vérifiées depuis
+  le 1er janvier 2026, décisions de justice (22 décembre 2026). Les Décodeurs ont vérifié au moins une de ses affirmations,
+  repérée le 18 décembre ; leur Vérificateur n'a pas pu être rouvert, elle n'est donc pas reprise. Aucune décision de
+  justice trouvée.

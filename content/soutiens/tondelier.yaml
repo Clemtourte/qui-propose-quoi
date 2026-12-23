@@ -1,0 +1,23 @@
+prenom: Marine
+nom: Tondelier
+candidat: melenchon
+role: secrétaire nationale des Écologistes, candidate jusqu'au 13 décembre 2026
+ralliement:
+  texte: >-
+    Le 13 décembre 2026, les adhérents écologistes approuvent à 67 % des suffrages exprimés, avec 75 % de participation, l'accord
+    de coalition signé avec La France insoumise. Il « porte la candidature de Jean-Luc Mélenchon », écrit le parti. Marine
+    Tondelier retire la sienne (Public Sénat, France 24). Le 15 décembre, à Lille, elle tient son premier meeting commun avec LFI : « Ensemble,
+    nous pouvons gagner. »
+  date: 2026-12-13
+  sources: [lesecologistes-2026-12-13-accord-approuve, publicsenat-2026-12-13-ecologistes-coalition-67, france24-2026-12-13-ecologistes-ralliement-melenchon, sudradio-2026-12-15-tondelier-lille]
+  type: ralliement
+fonctions:
+  - intitule: Secrétaire nationale des Écologistes
+    debut: '2022-12'
+    sources: [publicsenat-2025-04-18-tondelier-reelection, lagazette-afp-2026-12-16-tondelier-lfi]
+recherche: >-
+  Fonctions nationales depuis 2012, textes portés, propos, polémiques avec réaction nommée, affirmations vérifiées depuis
+  le 1er janvier 2026, décisions de justice (22 décembre 2026). Ni ministre ni parlementaire : aucun texte de loi à
+  présenter. Son programme, une affirmation vérifiée et une procédure close, qui datent de sa propre candidature ou d'avant,
+  figurent sur sa fiche. Le communiqué du parti ne mentionne pas lui-même son retrait, rapporté par la presse. Le Vérificateur des
+  Décodeurs n'a pas pu être rouvert à cette date.

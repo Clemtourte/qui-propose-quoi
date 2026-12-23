@@ -419,9 +419,10 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
         recherche={r.entourage}
       >
         <p class="intro-entourage">
-          Personnes qui soutiennent publiquement le candidat et qui ont exercé une fonction nationale depuis 2012 (ministre,
-          chef de parti, président de groupe parlementaire) ou ont un rôle officiel dans sa campagne. Leur bilan et leurs
-          propos sont les leurs, pas ceux du candidat.
+          Personnes qui soutiennent publiquement le candidat et qui ont été ministre, chef de parti, président de groupe
+          parlementaire ou candidat à la présidentielle, ou qui ont un rôle officiel dans sa campagne : quatre au plus par
+          candidat. Leur bilan et leurs propos sont les leurs, pas ceux du candidat : ils éclairent son entourage, ils ne
+          prouvent pas sa position.
         </p>
         {
           soutiensPremierPlan.map(({ s, entrees: es, verifications: vs }) => (

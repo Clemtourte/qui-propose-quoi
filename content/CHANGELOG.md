@@ -313,3 +313,11 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Nouveau champ `type_bilan` et contrôles : type obligatoire, décision sourcée par un acte ou un rapport, plafonds de 4 décisions et 6 promesses. Affichage du bilan par type, ligne d'explication pour les fiches sans fonction exécutive.
 - Contrôle des fiches Attal, Philippe et Glucksmann : entrées classées ; sources officielles ajoutées à deux actes de Philippe.
 - Attal, recherche complémentaire : quatre actes pris en fonction ajoutés (projet de loi sur la douane, 13 avril 2023 ; note sur l'abaya, 31 août 2023 ; projet de loi d'orientation agricole, 3 avril 2024 ; coupure de TikTok en Nouvelle-Calédonie, 14 mai 2024), 8 sources ouvertes (Sénat, Assemblée nationale, Conseil d'État). Règle écrite avant la recherche dans `donnees/bilan/manifeste-decisions.yaml`.
+
+## 22 décembre 2026 (ticket 6, premier lot : neuf soutiens non traités)
+- Recomptage avant recherche : 15 soutiens détaillés et 21 noms « pas encore traités », et non 9. Manifeste fermé : `donnees/soutiens/manifeste-soutiens.yaml`.
+- Règle réécrite, identique sur les 8 fiches : a été ministre, chef de parti, président de groupe parlementaire ou candidat à la présidentielle, ou a un rôle officiel dans la campagne. Quatre soutiens détaillés au plus par fiche ; les 12 autres noms sont cités avec leur rôle.
+- Neuf soutiens ajoutés : Laurence Rossignol, Yannick Jadot (Glucksmann) ; Laure Lavalette, Andréa Kotarac, Charles Alloncle (Le Pen) ; Étienne Blanc, Hervé Novelli (Lisnard) ; Manuel Bompard, Marine Tondelier (Mélenchon). Sept soutiens officiels et deux ralliements (Jadot, Tondelier), sources ouvertes le 22 décembre.
+- Mélenchon : le communiqué des Écologistes du 13 décembre (67 % des suffrages exprimés, 75 % de participation) devient la source primaire de l'accord, en candidature et sur la fiche de Marine Tondelier. Son retrait reste sourcé par la presse, le communiqué n'en parle pas.
+- Corrections : Laurence Rossignol préside l'association de financement, elle n'est pas porte-parole ; Étienne Blanc est aussi trésorier de campagne.
+- Schéma : type de soutien obligatoire, « conditionnel » réservé à une déclaration favorable, plus d'étiquette « Fait » sur un soutien. L'introduction de la section dit qu'un soutien ne prouve pas la position du candidat. Couverture inchangée.

@@ -165,8 +165,7 @@ export const PROMESSES_NON_TESTEES =
   "Faites lors d'une campagne perdue : leur auteur n'a pas été en position de les appliquer. Elles ne sont donc ni « tenues » ni « non tenues » ; on indique ce qu'elles deviennent pour 2027.";
 
 /** Tag of a leading supporter: how the support was given (field `ralliement.type`). */
-export function libelleSoutien(r: { type?: 'officiel' | 'ralliement' | 'favorable'; conditionnel: boolean }) {
-  if (!r.type) return undefined;
+export function libelleSoutien(r: { type: 'officiel' | 'ralliement' | 'favorable'; conditionnel: boolean }) {
   const base = { officiel: 'Soutien officiel', ralliement: 'Ralliement', favorable: 'Déclaration favorable' }[r.type];
   return r.conditionnel ? `${base} conditionnelle` : base;
 }

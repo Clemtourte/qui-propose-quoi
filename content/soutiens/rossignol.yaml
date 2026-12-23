@@ -1,0 +1,26 @@
+prenom: Laurence
+nom: Rossignol
+candidat: glucksmann
+role: sénatrice PS, ancienne ministre, présidente de l'association de financement de la campagne
+ralliement:
+  texte: >-
+    Nommée présidente de l'association de financement de la campagne, c'est-à-dire mandataire financière, annonce du 27
+    octobre 2026. Elle reste membre du Parti socialiste, allié de Place publique dans la primaire d'octobre 2026. Elle
+    assistait déjà, le 13 juin 2026, au meeting de Raphaël Glucksmann à Aubervilliers.
+  date: 2026-10-27
+  sources: [publicsenat-2026-10-27-rossignol-financement, lcp-2026-11-05-equipe-glucksmann, publicsenat-2026-06-17-jadot-glucksmann]
+  type: officiel
+fonctions:
+  - intitule: Ministre des Familles, de l'Enfance et des Droits des femmes
+    debut: 2016-02-11
+    fin: 2017
+    sources: [slate-2016-02-11-rossignol-ministre, senat-rossignol]
+  - intitule: Secrétaire d'État chargée de la Famille, des Personnes âgées et de l'Autonomie
+    debut: '2014-04'
+    fin: 2016-02-11
+    sources: [maireinfo-2014-04-gouvernement, slate-2016-02-11-rossignol-ministre]
+recherche: >-
+  Fonctions nationales depuis 2012, textes portés, propos, polémiques avec réaction nommée, affirmations vérifiées depuis
+  le 1er janvier 2026, décisions de justice (22 décembre 2026). Aucun texte retenu pour le secrétariat d'État de 2014 à
+  2016. Aucune affirmation vérifiée ni décision de justice trouvée. Le Vérificateur des Décodeurs n'a pas pu être rouvert
+  à cette date.

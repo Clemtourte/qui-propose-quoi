@@ -615,3 +615,12 @@ Dossier préparé par un autre outil ; chaque libellé a été relu sur la page 
 - Lisnard : le rapport de la chambre relève aussi que la ville ne remplit pas ses obligations de logement social (prélèvements de 2018 à 2020) ; hors des trois indicateurs retenus, non saisi. Aucun chiffre d'effectifs après 2020 ; capacité d'autofinancement non contrôlée.
 - Mélenchon : dates exactes du ministère non établies par une source officielle ouverte.
 
+## Soutiens, premier lot du ticket 6 (22 décembre 2026)
+- Vérificateur des Décodeurs non rouvert (accès refusé au navigateur) : les vérifications visant Bompard et Tondelier, repérées le 18 décembre, ne sont pas saisies. À reprendre avec un accès au Monde.
+- Dates de nomination non retrouvées : Laure Lavalette (porte-parole, avant le 14 septembre 2026), Étienne Blanc (porte-parole et trésorier, avant le 14 décembre 2026).
+- Étienne Blanc : la polémique de décembre 2026 repose sur un compte rendu de jeanmarcmorandini.com ; ni l'entretien de RTL ni le message de Renaissance n'ont été ouverts. L'entretien de 2021 au JDD est cité par Lyon Capitale.
+- Andréa Kotarac : jour de publication de l'article de Brut non affiché ; son passage par LFI avant 2019 n'est pas repris, faute de source ouverte.
+- Hervé Novelli : article du Temps lu dans son introduction seulement (abonnés).
+- Yannick Jadot : appel éventuel de TotalEnergies après la relaxe du 6 juin 2025 non documenté.
+- Accord entre LFI et Les Écologistes : le PDF publié par le parti ne s'est pas ouvert ; le contenu de l'accord n'est pas repris.
+- Hors ticket, vu en passant : la fiche courte de Marine Tondelier indique encore, dans l'état du programme, l'absence d'accord au 27 novembre (ticket 9).

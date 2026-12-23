@@ -93,7 +93,7 @@ bilan_explication: >-
   Aucun mandat ni fonction gouvernementale : il n'y a pas de décision d'exécution à évaluer (vérifié le 22 décembre 2026). Restent ses promesses de campagne.
 recherches:
   entourage: >-
-    Règle commune aux 8 candidats : soutien public d'une personne qui a exercé une fonction nationale depuis 2012 (ministre, chef de parti, président de groupe parlementaire) ou qui a un rôle officiel dans la campagne (porte-parole, direction de campagne). Les autres parlementaires apparaissent par les votes de leur groupe. Pour chaque personne : fonctions, textes portés et mesures appliquées (deux au plus par fonction), polémiques ayant suscité une réaction nommée, affirmations vérifiées, décisions de justice. Traité le 18 décembre 2026 : Sarah Knafo (affirmations vérifiées seulement ; sa fonction dans la direction de Reconquête reste à confirmer).
+    Recherché jusqu'au 22 décembre 2026. Règle commune aux 8 candidats : soutien public d'une personne qui a été ministre, chef de parti, président de groupe parlementaire ou candidate à une présidentielle, ou qui a un rôle officiel dans la campagne. Quatre personnes au plus sont détaillées par candidat ; les autres sont citées avec leur rôle. Les autres parlementaires apparaissent par les votes de leur groupe. Pour chaque personne : fonctions, textes portés (deux au plus par fonction nationale exercée depuis 2012), un propos, une polémique ayant suscité une réaction nommée, affirmations vérifiées, décisions de justice. Détaillée : Sarah Knafo (affirmations vérifiées seulement ; sa fonction dans la direction de Reconquête reste à confirmer).
   discriminations: >-
     Même recherche pour les 8 candidats, le 1er novembre 2026, en un passage : moteur de recherche et articles lus. Complété le 28 novembre 2026 par ce qu'a apporté la recherche des déclarations du 1er septembre au 27 novembre, menée pour les 8. Périmètre : le candidat, les dirigeants nationaux et les parlementaires de son parti, ses proches collaborateurs. Retenus : condamnations pour racisme, antisémitisme ou discrimination, avec leur stade ; sanctions parlementaires ; propos cités mot pour mot ; parcours établi par la presse, avec la réponse de la personne. Les élus locaux sont hors périmètre. Liste non exhaustive.
   en_30_secondes: >-
@@ -127,7 +127,7 @@ recherches:
     documenter, quel que soit le thème (constat étendu le 18 décembre 2026 à la fiscalité et à l'immigration). Promesses, recherché le 22 décembre 2026 : déclarations de premier tour de la présidentielle de 2022, sur six thèmes communs (retraites, écologie et énergie, immigration, fiscalité et budget, social, institutions), une promesse par thème, choisie selon une règle fixée avant de chercher leur sort pour 2027. Aucune mesure sur les institutions dans cette déclaration. Sans mandat ni fonction gouvernementale, il n'y a pas non plus de décision prise en fonction à relever.
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ». Aucune réaction attribuée trouvée.
-derniere_verification: 2026-12-20
+derniere_verification: 2026-12-22
 absences:
   transparence-probite:
     statut: programme_attendu
