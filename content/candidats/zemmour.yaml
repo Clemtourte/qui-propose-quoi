@@ -3,6 +3,7 @@ genre: m
 nom: Zemmour
 parti: Reconquête
 fiche: complete
+selection: elus_2024
 fonctions:
 - { intitule: Président de Reconquête, verifie_le: 2026-12-23, sources: [publicsenat-2026-09-18-zemmour-candidature] }
 candidature:

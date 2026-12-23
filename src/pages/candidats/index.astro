@@ -15,9 +15,9 @@ const courts = await getCandidatsCourts();
     {
       courts.length > 0 && (
         <section class="autres" aria-labelledby="autres">
-          <h2 id="autres">Autres candidats déclarés</h2>
+          <h2 id="autres">Fiches courtes</h2>
           <p class="muted">
-            Fiches courtes : ces candidats n'apparaissent pas dans les pages thème.
+            Ces candidatures n'apparaissent pas dans les pages thème.
           </p>
           <CandidatGrid candidats={courts} base="/candidats/autres/" />
         </section>

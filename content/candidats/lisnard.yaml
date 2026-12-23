@@ -3,6 +3,7 @@ genre: m
 nom: Lisnard
 parti: Nouvelle Énergie
 fiche: complete
+selection: choix_editorial
 fonctions:
 - { intitule: Maire de Cannes, verifie_le: 2026-12-23, sources: [nouvelleenergie-2026-11-biographie-lisnard] }
 - { intitule: président de l'Association des maires de France (AMF), verifie_le: 2026-12-23, sources: [publicsenat-2026-11-25-lisnard-amf, nouvelleenergie-2026-11-biographie-lisnard] }

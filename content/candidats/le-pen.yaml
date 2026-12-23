@@ -3,6 +3,7 @@ genre: f
 nom: Le Pen
 parti: Rassemblement national
 fiche: complete
+selection: elus_2024
 fonctions:
 - { intitule: Députée du Pas-de-Calais, periode: { liste: mandats, debut: '2024-07-01' }, verifie_le: 2026-12-23, sources: [an-depute-pa720614-fonctions] }
 candidature:

@@ -275,6 +275,9 @@ const RUBRIQUES_THEME = new Set(['mesure', 'participation', 'bilan', 'promesse']
 /** Short profiles show statements and reactions only. */
 const RUBRIQUES_COURTES = new Set(['declaration', 'soutien_adversaire']);
 
+/** Source of the selection criterion, cited on « À propos » only (also in checks/check_content.py). */
+export const SOURCE_CRITERE = 'interieur-2024-06-12-resultats-europeennes';
+
 /**
  * The source register: every source cited on a visible page, once per address, with the pages that cite it.
  * Candidate pages, theme pages and /sources/ all read their lists and counts from here, so the numbers agree.
@@ -296,6 +299,9 @@ export async function getRegistre(): Promise<LigneRegistre[]> {
       cites.set(s, c);
     }
   };
+
+  // No candidate and no theme: the register shows it as cited on « À propos ».
+  cites.set(SOURCE_CRITERE, { candidats: new Set(), themes: new Set() });
 
   for (const c of candidats) {
     const d = c.data;

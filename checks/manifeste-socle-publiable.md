@@ -40,6 +40,17 @@ depuis le même `main`.
 Contact et « Signaler une erreur » (pied de page, À propos), correction et droit de réponse, mentions légales,
 financement, critère de sélection des candidats, sort de la fiche courte dans les filtres du registre.
 
+Critère testé et écarté le 23 décembre : « parti représenté au Parlement français ou européen, ou 5 % en 2022 ».
+Il retient bien David Lisnard, mais impose aussi Fabien Roussel (PCF), candidat, et sans doute Delphine Batho
+(Génération écologie). Ajouter des candidats est hors périmètre.
+Critère retenu par l'utilisateur : seuil de 5 % aux européennes de 2024, écrit « a obtenu des élus », et David Lisnard en exception.
+
+Livré sans contact, à la demande de l'utilisateur. Reste ouvert avant une diffusion plus large :
+
+- adresse e-mail et « Signaler une erreur » (pied de page, À propos), avec la procédure de correction ;
+- phrase sur le financement, à confirmer par l'utilisateur ;
+- identité complète à jour chez l'hébergeur, condition de l'anonymat, à confirmer par l'utilisateur.
+
 ## Accessibilité : constaté, non traité
 
 - Tableau « En un coup d'œil » : la raison d'une case vide n'est donnée qu'au survol de la souris (`title`), donc ni au doigt ni au clavier.

@@ -3,9 +3,15 @@
 // Decided with the user on 19 Dec. 2026 (audit). No personal detail about the author on this page.
 import Base from '../layouts/Base.astro';
 import Legende from '../components/Legende.astro';
-import { derniereMiseAJour, formatDate, getCandidats, getThemes } from '../lib/data';
+import { getEntry } from 'astro:content';
+import { derniereMiseAJour, formatDate, getCandidats, getThemes, SOURCE_CRITERE } from '../lib/data';
 
-const nbCandidats = (await getCandidats()).length;
+const candidats = await getCandidats();
+const nbCandidats = candidats.length;
+const exceptions = new Intl.ListFormat('fr').format(
+  candidats.filter((c) => c.data.selection === 'choix_editorial').map((c) => `${c.data.prenom} ${c.data.nom}`),
+);
+const resultats2024 = (await getEntry('sources', SOURCE_CRITERE))!.data;
 const nbThemes = (await getThemes()).length;
 const miseAJour = await derniereMiseAJour();
 ---
@@ -57,10 +63,13 @@ const miseAJour = await derniereMiseAJour();
 
     <h2>Pourquoi ces candidats et ces thèmes</h2>
     <p>
-      Les {nbCandidats} candidats suivis thème par thème sont les candidatures les plus en vue au lancement du site, en
-      octobre 2026. La liste suit la campagne&nbsp;: David Lisnard est suivi thème par thème depuis le 11 décembre 2026,
-      et Marine Tondelier est passée en fiche courte après le retrait de sa candidature, le 13 décembre 2026. Les
-      candidats qui ne sont pas suivis thème par thème ont une fiche courte.
+      {nbCandidats} candidats sont suivis thème par thème. Un candidat l'est si un parti qui le soutient a obtenu des
+      élus aux élections européennes de 2024, ce qui demande au moins 5&nbsp;% des voix (<a
+        href={resultats2024.url}
+        target="_blank"
+        rel="noopener noreferrer">résultats officiels</a
+      >). {exceptions && `Exception, par choix éditorial : ${exceptions}. `}Un candidat suivi qui se retire passe en
+      fiche courte. Ce critère a été écrit en décembre 2026, après les premiers choix.
     </p>
     <p>
       Les {nbThemes} thèmes couvrent les sujets qui reviennent dans les programmes et dans le débat de la campagne&nbsp;;
@@ -79,7 +88,7 @@ const miseAJour = await derniereMiseAJour();
 
     <h2>Mises à jour</h2>
     <p>
-      Chaque page indique la date de sa dernière vérification. Dernière mise à jour des données&nbsp;:
+      Chaque page indique la date de sa dernière vérification. Dernière mise à jour des données&nbsp;:{' '}
       {formatDate(miseAJour)}.
     </p>
   </div>

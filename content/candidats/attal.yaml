@@ -3,6 +3,7 @@ genre: m
 nom: Attal
 parti: Renaissance
 fiche: complete
+selection: elus_2024
 fonctions:
 - { intitule: Secrétaire général de Renaissance, periode: { liste: direction, debut: '2024-12' }, verifie_le: 2026-12-23, sources: [franceinfo-2026-10-08-portraits-candidats] }
 - { intitule: président du groupe Ensemble pour la République à l'Assemblée nationale, periode: { liste: direction, debut: '2024-07-19' }, verifie_le: 2026-12-23, sources: [an-depute-pa722190-fonctions] }

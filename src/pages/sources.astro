@@ -79,6 +79,7 @@ const norm = (s: string) =>
               {note && <p class="note">{note}</p>}
               <p class="cite">
                 Citée dans&nbsp;:{' '}
+                {th.length + ca.length === 0 && <a href="/a-propos/">Qui fait ce site, et comment</a>}
                 {th.map((id, i) => (
                   <>
                     {i > 0 && ', '}

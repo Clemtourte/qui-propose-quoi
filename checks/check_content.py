@@ -9,6 +9,7 @@ Errors (exit code 1):
 - an item is backed only by aggregator sources;
 - a public source note holds a workshop remark or a broken sentence (those go to `note_interne`);
 - a function in a page header is not the one the dated career gives, or a check date is typed into a text;
+- a full page does not say why its candidate is followed (`selection`), or a short one still does;
 - a correction names an unknown candidate or theme;
 - an `absences` entry of a candidate names an unknown theme or source, or contradicts an existing synthesis.
 
@@ -35,6 +36,8 @@ LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 
 EXCLUDED_DOMAINS = ("elyseescope.com",)
 DEMO_PREFIX = "exemple"
+# Cited by a page, not by a record: the selection criterion on « À propos » (SOURCE_CRITERE in src/lib/data.ts).
+SOURCES_PAGES = {"interieur-2024-06-12-resultats-europeennes"}
 COLLECTIONS = (
     "sources",
     "candidats",
@@ -340,6 +343,9 @@ def run_checks(data: dict) -> Report:
         # Theme cards date the absence of a past record with it.
         if c.get("fiche") == "complete" and not c.get("bilan_verifie_le"):
             report.error(where, "bilan_verifie_le manquant (date de la dernière vérification du bilan)")
+        # « À propos » states the criterion and names the exceptions from this field.
+        if not demo and (c.get("fiche") == "complete") != bool(c.get("selection")):
+            report.error(where, "selection : obligatoire sur une fiche complète, absente d'une fiche courte")
         mouvements = c.get("mouvements_soutiens") or []
         for i, item in enumerate(mouvements):
             check_sourced(item, f"{where} (mouvements_soutiens[{i}])", data, report, used, demo)
@@ -478,7 +484,7 @@ def run_checks(data: dict) -> Report:
             for ref in c.get(name) or []:
                 check_ref(name, ref, f"corrections/{cid}", data, report)
 
-    for sid in sorted(set(data["sources"]) - used):
+    for sid in sorted(set(data["sources"]) - used - SOURCES_PAGES):
         report.warn(f"sources/{sid}", "source jamais citée")
 
     return report

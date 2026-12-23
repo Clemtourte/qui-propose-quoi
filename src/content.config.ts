@@ -117,6 +117,9 @@ const candidats = defineCollection({
     genre: z.enum(['f', 'm']),
     parti: z.string(),
     fiche: z.enum(['complete', 'courte']),
+    // Why the candidate is followed theme by theme, as stated on « À propos »: a supporting party had members elected at
+    // the 2024 European election, or an editorial exception, named there. Required on every full page (checked).
+    selection: z.enum(['elus_2024', 'choix_editorial']).optional(),
     // Demo entries hold placeholder text to validate the design; hidden in production.
     demo: z.boolean().default(false),
     // Functions shown under the name, in display order. `periode` points to the dated career (content/parcours), by list

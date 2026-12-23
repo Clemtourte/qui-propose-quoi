@@ -3,6 +3,7 @@ genre: m
 nom: Philippe
 parti: Horizons
 fiche: complete
+selection: elus_2024
 fonctions:
 - { intitule: Maire du Havre, verifie_le: 2026-12-23, sources: [franceinfo-horizons-fiche-parti] }
 - { intitule: fondateur d'Horizons, periode: { liste: direction, debut: '2021-10-09' }, verifie_le: 2026-12-23, sources: [franceinfo-horizons-fiche-parti] }

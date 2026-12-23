@@ -3,6 +3,7 @@ genre: m
 nom: Mélenchon
 parti: La France insoumise
 fiche: complete
+selection: elus_2024
 fonctions:
 - { intitule: Fondateur de La France insoumise, periode: { liste: direction, debut: '2016' }, verifie_le: 2026-12-23, sources: [franceinfo-2026-10-08-portraits-candidats] }
 candidature:

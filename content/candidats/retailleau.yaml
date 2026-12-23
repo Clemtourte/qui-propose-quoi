@@ -3,6 +3,7 @@ genre: m
 nom: Retailleau
 parti: Les Républicains
 fiche: complete
+selection: elus_2024
 fonctions:
 - { intitule: Président des Républicains, periode: { liste: direction, debut: '2025-05-18' }, verifie_le: 2026-12-20, sources: [publicsenat-2025-05-18-retailleau-president-lr] }
 - { intitule: sénateur de la Vendée, periode: { liste: mandats, debut: '2025-11-13' }, verifie_le: 2026-12-23, sources: [senat-senateur-retailleau] }

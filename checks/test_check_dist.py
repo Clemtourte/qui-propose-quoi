@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+import check_dist
 import pytest
 from check_dist import main
 
@@ -9,7 +10,11 @@ PARTAGE = """<link rel="canonical" href="https://x.fr/"><meta property="og:title
 <meta property="og:description" content="D"><meta property="og:url" content="https://x.fr/">
 <meta property="og:image" content="https://x.fr/partage.png">"""
 # Head common to every page: not indexed, with its sharing tags.
-ROBOTS = f'<meta name="robots" content="noindex, nofollow" />{PARTAGE}'
+LEGAL = (
+    "<p>a choisi de rester anonyme</p><p>Cloudflare, Inc., 101 Townsend St</p><p>l'insertion gratuite d'une réponse</p>"
+)
+MENTIONS = '<a href="/mentions-legales/">Mentions légales</a>'
+ROBOTS = f'<meta name="robots" content="noindex, nofollow" />{PARTAGE}{MENTIONS}'
 ENTETES = """/*
   X-Robots-Tag: noindex
   X-Content-Type-Options: nosniff
@@ -37,6 +42,7 @@ def site(tmp_path, monkeypatch):
     write(tmp_path, "dist/index.html", f'{ROBOTS}<a href="/themes/sante/#a">x</a><a href="https://x.fr/n">y</a>')
     write(tmp_path, "dist/themes/sante/index.html", f'{ROBOTS}<h2 id="a">A</h2><a href="#a">x</a>')
     write(tmp_path, "dist/candidats/dupont/index.html", ROBOTS)
+    write(tmp_path, "dist/mentions-legales/index.html", ROBOTS + LEGAL)
     return tmp_path
 
 
@@ -310,3 +316,47 @@ def test_coverage_is_read_whatever_the_attribute_order(site, capsys):
     write(site, "dist/themes/sante/index.html", survol("reponses"))
     code, out = run(site, capsys)
     assert code == 1 and "themes/sante annonce 2" in out
+
+
+@pytest.mark.parametrize(
+    ("fichier", "texte", "attendu"),
+    [
+        (
+            "mentions-legales/index.html",
+            ROBOTS + LEGAL.replace("Cloudflare", ""),
+            "sans « Cloudflare, Inc., 101 Townsend St »",
+        ),
+        ("mentions-legales/index.html", ROBOTS + LEGAL.replace("anonyme", ""), "sans « rester anonyme »"),
+        ("mentions-legales/index.html", ROBOTS + LEGAL.replace("gratuite", ""), "sans « insertion gratuite"),
+        ("index.html", f"{ROBOTS}<p>Appeler le 01 23 45 67 89</p>", "coordonnée non validée « 01 23 45 67 89 »"),
+        ("index.html", f"{ROBOTS}<p>+33 1 23 45 67 89</p>", "coordonnée non validée « +33 1 23 45 67 89 »"),
+        ("index.html", ROBOTS.replace(MENTIONS, ""), "index.html: lien vers les mentions légales manquant"),
+        ("index.html", f"{ROBOTS}<p>Écrire à a.b@x.fr</p>", "coordonnée non validée « a.b@x.fr »"),
+        ("index.html", f'{ROBOTS}<a href="mailto:a.b@x.fr">Écrire</a>', "coordonnée non validée « a.b@x.fr »"),
+        (
+            "index.html",
+            f'{ROBOTS}<a href="tel:+33100000000">Appeler</a>',
+            "coordonnée non validée « tel:+33100000000 »",
+        ),
+    ],
+)
+def test_legal_notice_and_contacts(site, capsys, fichier, texte, attendu):
+    write(site, f"dist/{fichier}", texte)
+    code, out = run(site, capsys)
+    assert code == 1 and attendu in out
+
+
+def test_approved_contacts_are_accepted(site, capsys, monkeypatch):
+    monkeypatch.setattr(check_dist, "CONTACTS_PUBLICS", frozenset({"tel:+33100000000", "a.b@x.fr"}))
+    write(site, "dist/index.html", f'{ROBOTS}<a href="tel:+33100000000">T</a><a href="mailto:a.b@x.fr">E</a>')
+    assert run(site, capsys)[0] == 0
+
+
+def test_source_of_the_criterion_is_linked_from_the_about_page(site, capsys):
+    ligne = '<li data-themes data-candidats data-texte="x"><a href="https://x.fr/r">R</a></li>'
+    write(site, "dist/sources/index.html", f"{ROBOTS}<p>1 source, chacune</p>{ligne}")
+    write(site, "dist/a-propos/index.html", f'{ROBOTS}<a href="https://x.fr/r">R</a>')
+    assert run(site, capsys)[0] == 0
+    write(site, "dist/a-propos/index.html", ROBOTS)
+    code, out = run(site, capsys)
+    assert code == 1 and "donnée comme citée dans À propos" in out

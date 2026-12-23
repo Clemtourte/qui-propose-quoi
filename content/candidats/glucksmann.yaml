@@ -3,6 +3,7 @@ genre: m
 nom: Glucksmann
 parti: Place publique
 fiche: complete
+selection: elus_2024
 fonctions:
 - { intitule: Député européen, verifie_le: 2026-12-23, sources: [lepetitjournal-afp-2026-11-19-glucksmann-ecologistes] }
 - { intitule: cofondateur de Place publique, periode: { liste: direction, debut: '2018-11' }, verifie_le: 2026-12-20, sources: [publicsenat-2018-11-05-place-publique] }

@@ -366,3 +366,10 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Partage des comparaisons (`?comparer=…`) : aperçu de la page thème, le site statique ne pouvant pas en produire un par combinaison.
 - Limite : une fonction absente du parcours (maire, président de parti sans date de début) n'est pas reconnue périmée ; un avertissement demande de la revérifier après 60 jours.
 - Contrôles ajoutés et testés : note d'atelier, fonction du parcours périmée ou sans période, date de vérification sans source consultée, date recopiée, correction sans page, compteurs de sources, couverture et tableau, texte interne, balises de partage, en-têtes.
+
+## 23 décembre 2026 (ticket 9, lot B : mentions légales et critère de sélection)
+- Page Mentions légales : éditeur anonyme, hébergeur, droit de réponse. Lien en pied de chaque page.
+- Critère de sélection des candidats écrit sur la page À propos : un parti qui soutient le candidat a obtenu des élus aux européennes de 2024 ; David Lisnard en exception éditoriale nommée ; retrait de candidature = fiche courte. Testé le 23 décembre sur les 37 candidats déclarés recensés par franceinfo et sur la proclamation officielle des résultats (sept listes au-dessus de 5 %, de 5,47 à 31,37 % ; liste du PCF : 2,36 %). Élus Horizons sur la liste « Besoin d'Europe » : Gilles Boyer et Nathalie Loiseau (Parlement européen).
+- Phrase retirée : « Les candidats qui ne sont pas suivis ont une fiche courte », inexacte (seule Marine Tondelier en a une). Page Candidats : « Fiches courtes » au lieu de « Autres candidats déclarés ».
+- Champ `selection` obligatoire sur chaque fiche complète : l'exception affichée en est tirée.
+- Contrôles ajoutés et testés : mentions légales présentes, complètes et liées depuis chaque page ; aucune adresse e-mail ni aucun numéro de téléphone publié sans validation.

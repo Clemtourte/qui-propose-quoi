@@ -23,6 +23,7 @@ def minimal_content(base: Path) -> Path:
         {
             "nom": "Dupont",
             "fiche": "complete",
+            "selection": "elus_2024",
             "candidature": {"sources": ["presse-1"]},
             "bilan_verifie_le": "2026-12-22",
         },
@@ -56,6 +57,14 @@ def test_full_page_without_date_of_past_record_search_is_an_error(tmp_path):
     assert any("bilan_verifie_le manquant" in e for e in errors_for(base))
     write(base, "candidats/dupont.yaml", dupont | {"fiche": "courte"})
     assert errors_for(base) == []
+
+
+def test_selection_goes_with_the_full_page(tmp_path):
+    base = minimal_content(tmp_path)
+    dupont = {"nom": "Dupont", "candidature": {"sources": ["presse-1"]}, "bilan_verifie_le": "2026-12-22"}
+    for fautif in ({"fiche": "complete"}, {"fiche": "courte", "selection": "elus_2024"}):
+        write(base, "candidats/dupont.yaml", dupont | fautif)
+        assert any("selection : obligatoire" in e for e in errors_for(base))
 
 
 def test_missing_source_is_an_error(tmp_path):
@@ -297,6 +306,7 @@ def test_quick_read_figures_must_come_from_main_proposals(tmp_path):
     candidat = {
         "nom": "Dupont",
         "fiche": "complete",
+        "selection": "elus_2024",
         "bilan_verifie_le": "2026-12-22",
         "candidature": {"sources": ["presse-1"]},
         "en_30_secondes": {

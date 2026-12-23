@@ -11,6 +11,9 @@ Errors (exit code 1):
 - a source count that is not the number of sources listed, or that the register does not confirm;
 - a coverage count that the overview table neither shows nor explains;
 - an internal note or path, or a source note marked internal, on a page;
+- the legal notice missing, without its publisher, host or right of reply, or not linked from every page;
+- a source the register says « À propos » cites, without a link there;
+- an email address or phone number the author has not approved for publication;
 - a page without its sharing tags, or security headers missing;
 - an absence or a repeated promise left in the search index.
 
@@ -182,6 +185,49 @@ def check_partage(dist: Path, pages: dict[Path, str]) -> list[str]:
     return errors + [f"_headers: « {e} » manquant" for e in ENTETES if e not in entetes]
 
 
+SOURCE_SEULE = re.compile(
+    r'<li\b[^>]*\sdata-themes(?:="")?\s+data-candidats(?:="")?(?=[\s>])[^>]*>\s*<a\b[^>]*\shref="([^"]+)"'
+)
+
+
+def check_source_critere(dist: Path, pages: dict[Path, str]) -> list[str]:
+    """A register line tied to no candidate and no theme says « À propos » cites it: the page must link to it."""
+    registre = pages.get((dist / "sources" / "index.html").resolve(), "")
+    a_propos = pages.get((dist / "a-propos" / "index.html").resolve(), "")
+    return [
+        f"sources: « {url} » donnée comme citée dans À propos, qui n'y renvoie pas"
+        for url in SOURCE_SEULE.findall(registre)
+        if f'href="{url}"' not in a_propos
+    ]
+
+
+# Contact details approved for publication by the author. Anything else on a page is an error.
+CONTACTS_PUBLICS: frozenset[str] = frozenset()
+CONTACT = re.compile(
+    r"\btel:\+?\d(?:[\d.-]*\d)?|(?<![\w+])(?:(?:\+|00)33[\s.-]?(?:\(0\)\s?)?|0)[1-9](?:[\s.-]?\d{2}){4}(?!\d)"
+    r"|[\w.+-]+@[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}",
+    re.IGNORECASE,
+)
+MENTIONS = ("rester anonyme", "Cloudflare, Inc., 101 Townsend St", "insertion gratuite d'une réponse")
+
+
+def check_mentions(dist: Path, pages: dict[Path, str]) -> list[str]:
+    errors = []
+    mentions = dist / "mentions-legales" / "index.html"
+    texte = texte_visible(pages.get(mentions.resolve(), ""))
+    errors += [f"mentions-legales: page absente, ou sans « {m} »" for m in MENTIONS if m not in texte]
+    for p, t in pages.items():
+        page = p.relative_to(dist).as_posix()
+        if 'href="/mentions-legales/"' not in t:
+            errors.append(f"{page}: lien vers les mentions légales manquant")
+        liens = " ".join(
+            unquote(html.unescape(a or b)) for a, b in LINK.findall(t) if (a or b).startswith(("mailto:", "tel:"))
+        )
+        contacts = set(CONTACT.findall(f"{texte_visible(t)} {liens}")) - CONTACTS_PUBLICS
+        errors += [f"{page}: coordonnée non validée « {c} »" for c in sorted(contacts)]
+    return errors
+
+
 def check_noindex(dist: Path, pages: dict[Path, str]) -> list[str]:
     errors = [f"{p.relative_to(dist).as_posix()}: noindex manquant" for p, t in pages.items() if not ROBOTS.search(t)]
     for name, needle in (("_headers", r"X-Robots-Tag:.*\bnoindex\b"), ("robots.txt", r"^Disallow: /\s*$")):
@@ -307,6 +353,8 @@ def main(argv: list[str]) -> int:
         + check_couverture(dist, pages)
         + check_interne(dist, content, pages)
         + check_partage(dist, pages)
+        + check_mentions(dist, pages)
+        + check_source_critere(dist, pages)
     )
     if not demo:
         errors += check_demo(dist, pages)
