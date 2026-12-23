@@ -233,8 +233,11 @@ const MAX = 3;
   .chip[aria-pressed='true']::before {
     content: '✓ ';
   }
+  /* Full contrast: the name stays readable once three candidates are picked. */
   .chip:disabled {
-    opacity: 0.45;
+    color: var(--muted);
+    background: none;
+    border-style: dashed;
     cursor: not-allowed;
   }
   .hint {

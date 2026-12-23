@@ -72,7 +72,11 @@ const nom = (id: string) => {
 
 <Base
   title={t.titre}
-  description={`${t.titre} : ce que propose chaque candidat à la présidentielle 2027, avec sources.`}
+  description={
+    couverture.positions === candidats.length
+      ? `${t.titre} : ce que proposent les ${candidats.length} candidats suivis à la présidentielle 2027, avec les sources.`
+      : `${t.titre} : les positions de ${couverture.positions} des ${candidats.length} candidats suivis à la présidentielle 2027, avec les sources.`
+  }
   indexType="Thème"
 >
   <div class="wrap">

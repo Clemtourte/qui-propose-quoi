@@ -4,4 +4,5 @@ media: Parlement européen
 date_publication: '2025-11-25'
 date_consultation: '2026-12-18'
 type: primaire
-note: Les votes nominaux par député sont dans les fichiers PDF ou Word liés depuis cette page ; ils ont été lus via HowTheyVote.eu, qui republie ces données.
+note: "Les votes nominaux par député sont dans les fichiers PDF ou Word liés depuis cette page."
+note_interne: "Les votes nominaux par député sont dans les fichiers PDF ou Word liés depuis cette page ; ils ont été lus via HowTheyVote.eu, qui republie ces données."

@@ -3,7 +3,10 @@ genre: m
 nom: Lisnard
 parti: Nouvelle Énergie
 fiche: complete
-fonction: Maire de Cannes, président de l'Association des maires de France (AMF)
+fonctions:
+- { intitule: Maire de Cannes, verifie_le: 2026-12-23, sources: [nouvelleenergie-2026-11-biographie-lisnard] }
+- { intitule: président de l'Association des maires de France (AMF), verifie_le: 2026-12-23, sources: [publicsenat-2026-11-25-lisnard-amf, nouvelleenergie-2026-11-biographie-lisnard] }
+- { intitule: président de Nouvelle Énergie, periode: { liste: direction, debut: '2013' }, verifie_le: 2026-12-23, sources: [nouvelleenergie-2026-11-biographie-lisnard] }
 candidature:
   texte: >-
     Candidat déclaré. Le 31 mars 2026, sur France 2, il quitte Les Républicains, dont il était vice-président, et
@@ -40,7 +43,7 @@ en_30_secondes:
   - nouvelleenergie-qr-dette
   - nouvelleenergie-2026-11-27-figaro-magazine
 programme_statut:
-  libelle: 'Programme en ligne sur le site de son parti, sans document unique daté : « Le programme de Nouvelle Énergie pour 2027 » (3 axes, 5 thématiques, 3 carnets), vérifié le 20 décembre 2026.'
+  libelle: 'Programme en ligne sur le site de son parti, sans document unique daté : « Le programme de Nouvelle Énergie pour 2027 » (3 axes, 5 thématiques, 3 carnets).'
   verifie_le: 2026-12-20
   lien: nouvelleenergie-notre-programme
 vision:

@@ -216,7 +216,7 @@ Les entrées « participation » des fiches candidat (déjà publiées) servent 
 
 ## Logement, 22 octobre 2026
 - **Glucksmann : non documenté.** Son programme est « encore en construction » (franceinfo, Euronews) ; Batiactu le dit centré sur la rénovation thermique lors d'un déplacement, article inaccessible (403). À reprendre à la publication de son projet.
-- **Attal** : seul le titre d'un article de Batiactu (« Une grande loi de programmation pluriannuelle pour le logement dès l'été 2027 », Batimat, fin septembre 2026) a été lu, l'article étant inaccessible (403). Date exacte et contenu à vérifier ; ses annonces de 2024 comme Premier ministre (logement intermédiaire dans le quota SRU, choc d'offre) n'ont pas été lues.
+- **Attal** : article de Batiactu (29 septembre 2026) lu dans sa partie gratuite le 23 décembre 2026 ; la suite est réservée aux abonnés. Ses annonces de 2024 comme Premier ministre (logement intermédiaire dans le quota SRU, choc d'offre) n'ont pas été lues.
 - **Retailleau** : article de Batiactu sur son « choc d'offre » (mai 2026) et entretien Europe 1 inaccessibles (403) ; seule la conférence de presse du 15 septembre (Public Sénat) est saisie. Les taux de déduction (75 % puis 100 %) sont ambigus dans l'article ; plafonds et coût non précisés.
 - **Mélenchon** : la source est une brochure du groupe parlementaire LFI (mars 2026), pas le programme de la campagne ; chercher le chapitre logement de « L'Avenir en commun » (nouvelle version attendue le 6 novembre 2026).
 - **Philippe** : une seule proposition (prêt à taux zéro à la naissance) sur les pages de son site ; une interview du 8 octobre 2026 (L'Heure de vérité) en précise peut-être les conditions, non lue.
@@ -580,7 +580,6 @@ Dossier préparé par un autre outil ; chaque libellé a été relu sur la page 
 - Dates d'une seule source de presse : élection de Bruno Retailleau à la présidence des Républicains (18 mai 2025, Public Sénat ; pas de communiqué du parti lu) ; lancement de Place publique (novembre 2018, Public Sénat, au mois près) ; fondation d'Horizons (9 octobre 2021, franceinfo). Début de la présidence de Nouvelle Énergie par David Lisnard non retrouvé (parti créé en 2013, présenté comme le sien par son site).
 - Écarts imprimés sur les pages officielles de l'Assemblée : scrutin 15/49 (contre : 49 par groupe, 50 au total) et 15/3778 (pour : 341 par groupe, 342 au total). Totaux officiels et groupes repris tels quels.
 - Sénat, appariements à motion de rejet : bioéthique (question préalable du 24 juin 2021, nouvelle lecture) et aide à mourir (question préalable du 7 juillet 2026) ; un vote « pour » y est un vote pour le rejet du texte. Le vote du Sénat sur l'ensemble de la bioéthique en première lecture (4 février 2020) n'est pas retenu.
-- Marine Le Pen : la fiche de l'Assemblée indique la fin de sa présidence du groupe RN le 27 octobre 2026 ; le parcours de « En 30 secondes » la présente encore comme présidente du groupe. À vérifier et corriger.
 - Gabriel Attal : date exacte de la nomination à l'Éducation nationale en juillet 2023 non saisie (communiqué de l'Élysée publié le 21 juillet ; mois retenu).
 
 ## Votes passés, censures et confiance (21 décembre 2026)
@@ -648,3 +647,11 @@ Recomptage, règles et liste fermée des recherches : `donnees/verifications/man
 - **Non rouverts** : AFP Factuel et Les Décodeurs (accès à autoriser dans le navigateur) ; leurs vérifications datent de la passe du 18 décembre. TF1 et 20 Minutes : non parcourus pour les huit (quelques pages ouvertes au repérage, avant arrêt, non utilisées ; l'une, de TF1 Info, porte sur Mélenchon et l'aide à l'Ukraine d'après Marine Tondelier, propos de tiers). 20 Minutes n'est donc utilisé que pour Lisnard et Quentin Deranque.
 - **Rubrique « Vrai ou faux » de franceinfo** : le site ne donne accès qu'aux articles depuis mai 2026 environ ; de janvier à avril, seule la recherche par nom a été faite.
 - **Zemmour et la laïcité** (Les Surligneurs, 27 mars 2025, « Exagéré ») : écarté pour ancienneté, faute de mesure sur le voile dans nos données. À reprendre si son entretien à BFMTV de septembre 2026 défend toujours l'interdiction du voile dans l'espace public.
+
+## Pistes retirées des fiches (23 décembre 2026)
+Repérées pendant les recherches, sources non ouvertes ; elles figuraient dans des notes affichées.
+- **Le Pen** : réaction aux propos de Roland Lescure sur les carburants (« dédain insupportable ») ; fuites présumées au profit du RN, perquisition et préfet Hugues Moutouh (novembre 2026).
+- **Philippe** : polémique de septembre 2026 sur des « vacances » une fois élu, qu'il dit montée « à partir de phrases tronquées » (franceinfo).
+- **Retailleau** : échange avec une lycéenne sur LCI (22 octobre 2026) ; soutiens possibles à vérifier : François Baroin, Gérard Larcher.
+- **Zemmour** : déprogrammation sur BFMTV et message sur une « censure » (24 octobre 2026) ; échange avec Karim Zéribi (28 octobre) ; saisine du procureur par Sabrina Sebaihi (article 40).
+- **Ukraine et Russie** : Les Décodeurs sur les votes de LFI au Parlement européen (18 novembre 2026, réservé aux abonnés).

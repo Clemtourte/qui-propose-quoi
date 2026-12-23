@@ -8,6 +8,10 @@ Errors (exit code 1):
 - a fact-checked statement missing from its candidate page or its theme page, or shown twice;
 - a past record or promise missing from its candidate page, its theme card or the comparator, or shown twice in one;
 - a theme card or comparator column with neither a record entry nor the dated absence, or with both;
+- a source count that is not the number of sources listed, or that the register does not confirm;
+- a coverage count that the overview table neither shows nor explains;
+- an internal note or path, or a source note marked internal, on a page;
+- a page without its sharing tags, or security headers missing;
 - an absence or a repeated promise left in the search index.
 
 Usage: uv run python checks/check_dist.py [dist_dir] [content_dir]
@@ -59,6 +63,123 @@ def check_links(dist: Path, pages: dict[Path, str]) -> tuple[list[str], int]:
             elif url.fragment and target in ids and unquote(url.fragment) not in ids[target]:
                 errors.add(f"{where}: ancre absente « {link} »")
     return sorted(errors), total
+
+
+COMPTE = re.compile(r"Voir (?:les (\d+) sources|la source)")
+SECTION_SOURCES = re.compile(r'<section class="sources".*?</section>', re.DOTALL)
+LIGNE_REGISTRE = re.compile(r'<li\b[^>]*\sdata-themes(?:="([^"]*)")?[^>]*\sdata-candidats(?:="([^"]*)")?')
+
+
+def check_compteurs(dist: Path, pages: dict[Path, str]) -> list[str]:
+    """The count a page announces, the sources it lists and the register filtered on that page are the same number."""
+    registre: Counter = Counter()
+    lignes = []
+    for p, t in pages.items():
+        if p.parent.relative_to(dist).as_posix() == "sources":
+            lignes = LIGNE_REGISTRE.findall(t)
+            annonce = re.search(r"(\d+) sources?, chacune", t)
+            if not annonce or int(annonce.group(1)) != len(lignes):
+                return [f"sources: {len(lignes)} sources listées, {annonce and annonce.group(1)} annoncées"]
+    for themes, candidats in lignes:
+        registre.update(f"themes/{i}" for i in themes.split())
+        registre.update(f"candidats/{i}" for i in candidats.split())
+    errors = []
+    for p, t in pages.items():
+        page = p.parent.relative_to(dist).as_posix()
+        section = SECTION_SOURCES.search(t)
+        if not section:
+            continue
+        annonce = COMPTE.search(section.group(0))
+        n = int(annonce.group(1) or 1) if annonce else 0
+        listees = len(re.findall(r"<li\b", section.group(0)))
+        attendues = registre[page.replace("candidats/autres/", "candidats/")]
+        if not n == listees == attendues:
+            errors.append(f"{page}: {n} sources annoncées, {listees} listées, {attendues} dans le registre")
+    return errors
+
+
+def check_couverture(dist: Path, pages: dict[Path, str]) -> list[str]:
+    """« 4 / 8 » on the home page and the theme list: as many rows of the overview table show or explain a position."""
+    lignes = {
+        p.parent.relative_to(dist).as_posix(): Counter(re.findall(r'\sdata-ligne="(\w+)"', t))
+        for p, t in pages.items()
+        if "data-ligne=" in t
+    }
+    errors, compares = [], 0
+    for p, t in pages.items():
+        for attributs, contenu in re.findall(r"<a\b([^>]*)>(.*?)</a>", t, re.DOTALL):
+            lien = re.search(r'\shref="/(themes/[\w-]+)/"', attributs)
+            compte = re.search(r'class="badge"[^>]*>\s*(\d+)', contenu)
+            if not lien or not compte:
+                continue
+            theme, badge = lien.group(1), compte.group(1)
+            compares += 1
+            vues = lignes.get(theme, Counter())
+            if vues["reponses"] + vues["hors_questions"] != int(badge):
+                errors.append(
+                    f"{p.relative_to(dist).as_posix()}: {theme} annonce {badge}, le tableau montre {dict(vues)}"
+                )
+    # Markup changed: the comparison above would find nothing and pass.
+    if bool(lignes) != bool(compares):
+        errors.append("couverture: tableau ou badge introuvable, comparaison impossible")
+    # A counted row without any answer must say why.
+    for p, t in pages.items():
+        for ligne in re.findall(r'<tr[^>]*\sdata-ligne="hors_questions"[^>]*>.*?</tr>', t, re.DOTALL):
+            if 'class="hors"' not in ligne:
+                errors.append(f"{p.relative_to(dist).as_posix()}: ligne comptée sans réponse ni explication")
+    return errors
+
+
+# Paths, files and working vocabulary of the project, never meant for readers.
+INTERNE = re.compile(
+    r"(?:donnees|content|checks|src)/\w|\.(?:ya?ml|astro|py)\b|\ba-verifier\b|note_interne|\bcontenu non lu\b|\bnon lue?s?\b"
+    r"|\bpistes? (?:non|repérée)|\bnos entrées\b|\bà re-?vérifier\b|\bsous-agents?\b|\bmanifeste fermé\b|\bcheckpoint\b"
+    r"|\bTODO\b|\bdes passes sur\b",
+    re.IGNORECASE,
+)
+
+
+def texte_visible(page: str) -> str:
+    page = re.sub(r"<(script|style)\b.*?</\1>", " ", page, flags=re.DOTALL)
+    attributs = " ".join(re.findall(r'\s(?:title|content|aria-label|alt)="([^"]*)"', page))
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", page) + " " + attributs))
+
+
+def check_interne(dist: Path, content: Path, pages: dict[Path, str]) -> list[str]:
+    """No working note reaches a page, whether by its wording or by its exact text."""
+    notes = {}
+    for p in (content / "sources").glob("*.yaml"):
+        s = yaml.load(p.read_text("utf-8"), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) or {}
+        if s.get("note_interne"):
+            notes[" ".join(str(s["note_interne"]).split())] = p.stem
+    errors = []
+    for p, t in pages.items():
+        page, texte = p.relative_to(dist).as_posix(), texte_visible(t)
+        errors += sorted({f"{page}: texte interne « {m.group(0)} »" for m in INTERNE.finditer(texte)})
+        errors += [f"{page}: note interne de sources/{s}" for note, s in notes.items() if note in texte]
+    return errors
+
+
+PARTAGE = ("og:title", "og:description", "og:image", "og:url")
+ENTETES = ("X-Content-Type-Options: nosniff", "Referrer-Policy:", "Permissions-Policy:", "frame-ancestors 'none'")
+
+
+def check_partage(dist: Path, pages: dict[Path, str]) -> list[str]:
+    errors = []
+    for p, t in pages.items():
+        page = p.relative_to(dist).as_posix()
+        if page == "404.html":
+            continue
+        metas = dict(re.findall(r'<meta property="([^"]+)" content="([^"]*)"', t))
+        errors += [f"{page}: balise {b} manquante" for b in PARTAGE if not metas.get(b)]
+        canonique = re.search(r'<link rel="canonical" href="([^"]+)"', t)
+        if not canonique or canonique.group(1) != metas.get("og:url"):
+            errors.append(f"{page}: adresse canonique absente ou différente de og:url")
+        image = urlsplit(metas.get("og:image", "")).path
+        if image and not (dist / image.lstrip("/")).is_file():
+            errors.append(f"{page}: image de partage absente ({image})")
+    entetes = (dist / "_headers").read_text("utf-8") if (dist / "_headers").is_file() else ""
+    return errors + [f"_headers: « {e} » manquant" for e in ENTETES if e not in entetes]
 
 
 def check_noindex(dist: Path, pages: dict[Path, str]) -> list[str]:
@@ -182,6 +303,10 @@ def main(argv: list[str]) -> int:
         + check_verifications(dist, content, demo, pages)
         + check_bilan(dist, content, demo, pages)
         + check_bilan_absent(dist, pages)
+        + check_compteurs(dist, pages)
+        + check_couverture(dist, pages)
+        + check_interne(dist, content, pages)
+        + check_partage(dist, pages)
     )
     if not demo:
         errors += check_demo(dist, pages)

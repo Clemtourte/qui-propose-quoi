@@ -101,7 +101,10 @@ const sources = defineCollection({
     // Short label for an outlet with a declared or widely described editorial line (community, movement or
     // national angle), shown next to the link like the orientation of think tanks. Our own wording: keep it factual.
     orientation: z.string().optional(),
+    // Shown to readers: language, nature of the document, date it was updated. Nothing about how it was read.
     note: z.string().optional(),
+    // Workshop remarks (what was read, what could not be opened). Never displayed.
+    note_interne: z.string().optional(),
   }),
 });
 
@@ -116,7 +119,19 @@ const candidats = defineCollection({
     fiche: z.enum(['complete', 'courte']),
     // Demo entries hold placeholder text to validate the design; hidden in production.
     demo: z.boolean().default(false),
-    fonction: z.string().optional(),
+    // Functions shown under the name, in display order. `periode` points to the dated career (content/parcours), by list
+    // and start date, for every function recorded there: an ended period may only be shown as « ancien… » (checked), so
+    // a header cannot outlive the function. Functions outside the career (mayor, MEP…) carry their own check date.
+    fonctions: z
+      .array(
+        z.strictObject({
+          intitule: z.string(),
+          periode: z.strictObject({ liste: z.enum(['mandats', 'gouvernement', 'direction']), debut: fuzzyDate }).optional(),
+          verifie_le: fuzzyDate,
+          sources: sourcesList,
+        }),
+      )
+      .default([]),
     candidature: z.strictObject({
       texte: z.string(),
       date: fuzzyDate,
@@ -586,7 +601,22 @@ const formations = defineCollection({
   }),
 });
 
+// Public log of corrections (/corrections/): something wrong or missing on the site, and what replaced it.
+const corrections = defineCollection({
+  loader: yaml('./content/corrections'),
+  schema: z.strictObject({
+    date: z.iso.date(),
+    titre: z.string(),
+    // What was wrong or missing, then what was corrected.
+    avant: z.string(),
+    apres: z.string(),
+    candidats: z.array(reference('candidats')).default([]),
+    themes: z.array(reference('themes')).default([]),
+  }),
+});
+
 export const collections = {
+  corrections,
   scrutins,
   parcours,
   formations,

@@ -147,7 +147,7 @@ raisonnements:
     candidats: [melenchon]
   - libelle: Une semaine par an obligatoire en zone sous-dotée, régulation si la négociation échoue
     candidats: [philippe]
-  - libelle: Pas de mesure détaillée relevée dans nos entrées
+  - libelle: Pas de mesure détaillée relevée
     candidats: [retailleau]
 - question: Les arrêts maladie coûtent-ils trop cher, et à cause de quoi ?
   lectures:
@@ -177,7 +177,7 @@ raisonnements:
     candidats: [attal]
   - libelle: Arrêts indemnisés à 100 % du salaire, sans jour de carence
     candidats: [melenchon]
-  - libelle: Pas de mesure relevée sur ce point dans nos entrées
+  - libelle: Pas de mesure relevée sur ce point
     candidats: [glucksmann, le-pen, tondelier, zemmour]
 - question: L'hôpital manque-t-il de lits, d'argent ou d'organisation ?
   lectures:
@@ -208,7 +208,7 @@ raisonnements:
     candidats: [retailleau]
   - libelle: Hôpitaux plus libres de recruter, rémunération au mérite, résultats publiés
     candidats: [philippe]
-  - libelle: Pas de mesure relevée sur ce point dans nos entrées
+  - libelle: Pas de mesure relevée sur ce point
     candidats: [attal]
 recherches:
   avis: 'Recherché le 22 octobre 2026 : aucun avis d''institution sur une mesure proposée par un candidat. L''avis de la

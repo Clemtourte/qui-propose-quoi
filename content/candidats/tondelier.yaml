@@ -3,7 +3,8 @@ genre: f
 nom: Tondelier
 parti: Les Écologistes
 fiche: courte
-fonction: Secrétaire nationale des Écologistes
+fonctions:
+- { intitule: Secrétaire nationale des Écologistes, verifie_le: 2026-12-14, sources: [publicsenat-2026-12-13-ecologistes-coalition-67] }
 candidature:
   texte: >-
     Candidature retirée le 13 décembre 2026. Ce jour-là, les adhérents des Écologistes approuvent « à 67 % des
@@ -17,7 +18,7 @@ candidature:
 en_30_secondes:
   parcours: >-
     Secrétaire nationale des Écologistes depuis 2022, conseillère régionale des Hauts-de-France et conseillère municipale
-    d'opposition à Hénin-Beaumont (Pas-de-Calais), ville dirigée par le RN. Candidate déclarée depuis octobre 2025.
+    d'opposition à Hénin-Beaumont (Pas-de-Calais), ville dirigée par le RN. Candidate déclarée d'octobre 2025 au 13 décembre 2026.
   sources:
   - franceinfo-2026-10-08-portraits-candidats
 vision:
@@ -73,10 +74,10 @@ recherches:
   vision: >-
     Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Le programme de 208 pages n'a pas pu être rouvert le 30 octobre 2026 (téléchargement bloqué) ; cette section s'appuie sur L'Opinion et sur les entrées lues le 21 octobre.
   avis: >-
-    Recherché le 19 octobre 2026 pour les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes : aucun avis d'institution sur son projet 2027 trouvé. Pas de recherche systématique, institution par institution.
+    Recherché le 19 octobre 2026 pour les retraites, la fiscalité et le budget, l'immigration, puis lors des recherches sur les autres thèmes : aucun avis d'institution sur son projet 2027 trouvé. Pas de recherche systématique, institution par institution.
   verifications: >-
     Recherché le 20 octobre 2026 en parcourant toutes les publications des rubriques « Vrai ou faux » et
-    « Le vrai du faux » de franceinfo depuis mai 2026, pour les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes ; le 28 novembre 2026, ajout des vérifications repérées en recherchant les déclarations du 1er septembre au 27 novembre.
+    « Le vrai du faux » de franceinfo depuis mai 2026, pour les retraites, la fiscalité et le budget, l'immigration, puis lors des recherches sur les autres thèmes ; le 28 novembre 2026, ajout des vérifications repérées en recherchant les déclarations du 1er septembre au 27 novembre.
     Retenues : les vérifications d'une affirmation du candidat ou d'une mesure de son programme. Autres vérificateurs (AFP Factuel, Les Décodeurs) pas recherchés de façon systématique.
   justice: >-
     Recherché le 20 octobre 2026, puis le 28 novembre 2026 pour les suites de novembre, dans la presse : procédures pénales visant personnellement le candidat, en
@@ -98,5 +99,5 @@ recherches:
     Immigration : recherché les 19 et 20 octobre 2026 ; aucune mesure de 2026 trouvée (voir la déclaration du
     1er mai 2026 dans « Déclarations et polémiques »).
   soutiens: >-
-    Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ». Aucune réaction attribuée trouvée.
+    Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des recherches sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ». Aucune réaction attribuée trouvée.
 derniere_verification: 2026-12-14

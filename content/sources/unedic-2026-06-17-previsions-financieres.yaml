@@ -4,4 +4,5 @@ media: Unédic
 date_publication: '2026-06-17'
 date_consultation: '2026-10-22'
 type: institution
-note: L'Unédic est l'association paritaire qui gère l'assurance chômage ; page lue via un outil d'extraction.
+note: "L'Unédic est l'association paritaire qui gère l'assurance chômage."
+note_interne: "L'Unédic est l'association paritaire qui gère l'assurance chômage ; page lue via un outil d'extraction."

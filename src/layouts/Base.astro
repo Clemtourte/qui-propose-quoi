@@ -20,7 +20,9 @@ const path = Astro.url.pathname;
 const fullTitle = title === SITE_NAME ? title : `${title} · ${SITE_NAME}`;
 // Absolute URL for link previews (site set in astro.config.mjs). Previews only show where the page is reachable
 // without signing in: behind Cloudflare Access, preview bots get the login page.
-const canonical = Astro.site ? new URL(path, Astro.site).href : undefined;
+// The canonical address has no query: a comparison (?comparer=…) previews as its theme page.
+const canonical = Astro.site && path !== '/404/' ? new URL(path, Astro.site).href : undefined;
+const image = Astro.site ? new URL('/partage.png', Astro.site).href : undefined;
 const nav = [
   { href: '/themes/', label: 'Thèmes' },
   { href: '/candidats/', label: 'Candidats' },
@@ -44,8 +46,13 @@ const nav = [
     <meta property="og:site_name" content="Qui propose quoi · 2027" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
+    {canonical && <link rel="canonical" href={canonical} />}
     {canonical && <meta property="og:url" content={canonical} />}
-    <meta name="twitter:card" content="summary" />
+    {image && <meta property="og:image" content={image} />}
+    {image && <meta property="og:image:width" content="1200" />}
+    {image && <meta property="og:image:height" content="630" />}
+    {image && <meta property="og:image:alt" content="Qui propose quoi · 2027" />}
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
   </head>
@@ -88,7 +95,7 @@ const nav = [
         <p>
           Premier tour le 18 avril 2027, second tour le 2 mai 2027. Chaque information renvoie à sa source.
         </p>
-        <p><a href="/a-propos/">Qui fait ce site, et comment</a> · <a href="/sources/">Toutes les sources</a></p>
+        <p><a href="/a-propos/">Qui fait ce site, et comment</a> · <a href="/sources/">Toutes les sources</a> · <a href="/corrections/">Corrections</a></p>
       </div>
     </footer>
   </body>

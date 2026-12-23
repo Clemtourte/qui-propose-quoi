@@ -3,7 +3,10 @@ genre: m
 nom: Attal
 parti: Renaissance
 fiche: complete
-fonction: Secrétaire général de Renaissance, chef de file des députés Ensemble pour la République, ancien Premier ministre
+fonctions:
+- { intitule: Secrétaire général de Renaissance, periode: { liste: direction, debut: '2024-12' }, verifie_le: 2026-12-23, sources: [franceinfo-2026-10-08-portraits-candidats] }
+- { intitule: président du groupe Ensemble pour la République à l'Assemblée nationale, periode: { liste: direction, debut: '2024-07-19' }, verifie_le: 2026-12-23, sources: [an-depute-pa722190-fonctions] }
+- { intitule: ancien Premier ministre, periode: { liste: gouvernement, debut: '2024-01-09' }, verifie_le: 2026-12-20, sources: [elysee-2024-09-21-gouvernement] }
 candidature:
   texte: >-
     Candidature annoncée le 22 mai 2026 à Mur-de-Barrez (Aveyron). Le 17 novembre 2026, ses représentants, ceux de Bruno Retailleau et de David Lisnard acceptent le principe d'une primaire
@@ -124,7 +127,7 @@ recherches:
   vision: >-
     Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Les 96 mesures listées sur son site n'ont pas été lues une à une.
   avis: >-
-    Recherché le 19 octobre 2026 pour les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes : aucun avis d'institution sur son projet 2027 trouvé. Pas de recherche systématique, institution par institution.
+    Recherché le 19 octobre 2026 pour les retraites, la fiscalité et le budget, l'immigration, puis lors des recherches sur les autres thèmes : aucun avis d'institution sur son projet 2027 trouvé. Pas de recherche systématique, institution par institution.
   verifications: >-
     Recherche identique pour les huit candidats, close le 23 décembre 2026 : franceinfo (« Le vrai du faux » depuis
     2025, « Vrai ou faux » depuis mai 2026, et une recherche par nom), Les Surligneurs (depuis septembre 2025),
@@ -150,10 +153,10 @@ recherches:
     institutions, et recours au 49.3 ou aux ordonnances comme chef du gouvernement. Votes passés sur ces
     sujets pas encore recherchés.
   declarations: >-
-    Recherché le 29 octobre puis le 28 novembre 2026 (moteur de recherche, pages des candidats sur franceinfo, puis lecture des articles) : déclarations du candidat du 1er septembre au 27 novembre 2026 ayant suscité au moins une réaction nommée dans la presse, avec ces réactions. Les positions déjà saisies dans les thèmes ne sont pas répétées. Les réactions anonymes (« entourage ») ne sont pas reprises. Non retenu, hors période : sa réaction à une campagne de désinformation prorusse (été 2026). Du 29 octobre au 27 novembre, aucune déclaration répondant à ce critère n'a été trouvée ; ses critiques de Marine Le Pen au débat du 16 novembre figurent sur la page de celle-ci. Piste non retenue : sa réaction aux propos de Teddy Riner sur l'Ukraine (25 novembre), connue par une seule source peu établie.
+    Recherché le 29 octobre puis le 28 novembre 2026 (moteur de recherche, pages des candidats sur franceinfo, puis lecture des articles) : déclarations du candidat du 1er septembre au 27 novembre 2026 ayant suscité au moins une réaction nommée dans la presse, avec ces réactions. Les positions déjà saisies dans les thèmes ne sont pas répétées. Les réactions anonymes (« entourage ») ne sont pas reprises. Non retenu, hors période : sa réaction à une campagne de désinformation prorusse (été 2026). Du 29 octobre au 27 novembre, aucune déclaration répondant à ce critère n'a été trouvée ; ses critiques de Marine Le Pen au débat du 16 novembre figurent sur la page de celle-ci. Non retenue : sa réaction aux propos de Teddy Riner sur l'Ukraine (25 novembre), connue par une seule source peu établie.
     Prolongé le 18 décembre 2026 (pages des candidats sur franceinfo, du 28 novembre au 18 décembre) : son appel à la démission du député LFI Raphaël Arnault (9 décembre) n'a pas suscité de réaction nommée trouvée.
   soutiens: >-
-    Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ».
+    Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des recherches sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ».
 derniere_verification: 2026-12-22
 absences:
   transparence-probite:

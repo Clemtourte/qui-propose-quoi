@@ -5,7 +5,8 @@ nom: Exemple
 parti: "[EXEMPLE] Parti fictif"
 fiche: complete
 demo: true
-fonction: "[EXEMPLE] Ancienne ministre fictive, présidente du Parti fictif"
+fonctions:
+- { intitule: "[EXEMPLE] Présidente du Parti fictif", verifie_le: 2026-10-19, sources: [exemple-source-primaire] }
 candidature:
   texte: "[EXEMPLE] Candidature annoncée le 1er septembre 2026 lors d'un meeting fictif."
   date: 2026-09-01

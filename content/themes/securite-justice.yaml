@@ -95,7 +95,7 @@ raisonnements:
         candidats: [attal]
       - libelle: Revenir à la primauté de l'action éducative (ordonnance de 1945)
         candidats: [melenchon]
-      - libelle: Pas de position relevée sur ce point dans nos entrées
+      - libelle: Pas de position relevée sur ce point
         candidats: [glucksmann, tondelier, zemmour]
   - question: Peine plus lourde, plus courte ou autre chose, qu'est-ce qui limite la récidive ?
     lectures:
@@ -133,7 +133,7 @@ raisonnements:
         candidats: [tondelier]
       - libelle: Mécanisme contraignant de régulation carcérale
         candidats: [melenchon]
-      - libelle: Pas de position relevée sur ce point dans nos entrées
+      - libelle: Pas de position relevée sur ce point
         candidats: [attal, glucksmann, retailleau]
   - question: Maintien de l'ordre et usage de la force, quel cadre ?
     lectures:
@@ -165,7 +165,7 @@ raisonnements:
         candidats: [glucksmann]
       - libelle: Contre les casseurs, les mesures de prévention utilisées contre le terrorisme
         candidats: [philippe]
-      - libelle: Pas de position relevée sur ce point dans nos entrées
+      - libelle: Pas de position relevée sur ce point
         candidats: [zemmour]
 recherches:
   avis: >-

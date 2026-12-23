@@ -9,7 +9,7 @@ import SourceList from '../../../components/SourceList.astro';
 import NatureTag from '../../../components/NatureTag.astro';
 import Initiales from '../../../components/Initiales.astro';
 import Legende from '../../../components/Legende.astro';
-import { getCandidatsCourts, getThemes, sourcesDuCandidat, typo, entryAnchor } from '../../../lib/data';
+import { getCandidatsCourts, getThemes, sourcesDuCandidat, typo, entryAnchor, fonctionsAffichees } from '../../../lib/data';
 
 export async function getStaticPaths() {
   const candidats = await getCandidatsCourts();
@@ -49,7 +49,7 @@ const sources = await sourcesDuCandidat(id);
           <h1>{c.prenom} {c.nom}</h1>
         </div>
       </div>
-      {c.fonction && <p class="fonction">{c.fonction}</p>}
+      {c.fonctions.length > 0 && <p class="fonction">{fonctionsAffichees(candidat)}</p>}
       <p class="courte" data-pagefind-ignore>
         {
           c.genre === 'f'

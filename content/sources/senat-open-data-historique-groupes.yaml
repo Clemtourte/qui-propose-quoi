@@ -4,4 +4,5 @@ media: Sénat
 date_publication: '2026-12-21'
 date_consultation: '2026-12-21'
 type: primaire
-note: "Fichier CSV officiel du Sénat (matricule 04033B pour Bruno Retailleau) : président du groupe du 7 octobre 2014 au 30 septembre 2024. Le fichier donne le nom actuel du groupe. Copie dans donnees/votes/dumps/senat/."
+note: "Fichier CSV officiel du Sénat (matricule 04033B pour Bruno Retailleau) : président du groupe du 7 octobre 2014 au 30 septembre 2024. Le fichier donne le nom actuel du groupe."
+note_interne: "Fichier CSV officiel du Sénat (matricule 04033B pour Bruno Retailleau) : président du groupe du 7 octobre 2014 au 30 septembre 2024. Le fichier donne le nom actuel du groupe. Copie dans donnees/votes/dumps/senat/."

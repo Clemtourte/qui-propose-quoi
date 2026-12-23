@@ -354,3 +354,15 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Recherche interne : l'absence n'est plus indexée, et sur une page thème, une promesse passée n'est indexée qu'une fois, dans la carte du candidat (la fiche l'indexe aussi, comme avant).
 - À propos : ce que le bilan dit et ne dit pas, et pourquoi l'absence est affichée plutôt que masquée.
 - Couverture des thèmes et nombre de sources inchangés. Contrôles ajoutés et testés : chaque carte et chaque colonne du comparateur montre un bilan ou une absence datée, jamais les deux ; l'ancienne mention fait échouer la vérification.
+
+## 23 décembre 2026 (ticket 9, lot A : socle publiable)
+- Inventaire et manifeste fermé : `checks/manifeste-socle-publiable.md`. Les nombres de sources concordaient déjà ; le contrôle du site construit compare désormais le nombre annoncé, la liste et le registre.
+- Fonctions sous le nom : tirées d'un champ daté et sourcé (`fonctions`), relié au parcours. Marine Le Pen n'est plus présentée comme présidente du groupe RN (fin le 27 octobre 2026), Édouard Philippe comme président d'Horizons (direction cédée à Christophe Béchu le 1er octobre 2026).
+- Dates de vérification du programme en tête de fiche : tirées du champ `verifie_le`. Dans « Vision » restent les dates des constats (citation relevée, nombre de mesures ou de livrets à un jour donné).
+- Transparence et probité : la ligne d'Édouard Philippe explique pourquoi sa position, comptée, ne répond à aucune question du tableau. Même règle sur tous les thèmes.
+- Notes de source : 157 notes de travail séparées (150 à la main, 7 par le script du bilan) entre `note` (affichée) et `note_interne` (jamais affichée). Pistes non lues retirées des textes affichés et reportées dans `a-verifier.md`.
+- Attal, logement : article de Batiactu rouvert, partie gratuite lue ; synthèse et date corrigées.
+- Page Corrections, balises de partage (image, adresse canonique, descriptions tirées des données), en-têtes de sécurité.
+- Partage des comparaisons (`?comparer=…`) : aperçu de la page thème, le site statique ne pouvant pas en produire un par combinaison.
+- Limite : une fonction absente du parcours (maire, président de parti sans date de début) n'est pas reconnue périmée ; un avertissement demande de la revérifier après 60 jours.
+- Contrôles ajoutés et testés : note d'atelier, fonction du parcours périmée ou sans période, date de vérification sans source consultée, date recopiée, correction sans page, compteurs de sources, couverture et tableau, texte interne, balises de partage, en-têtes.

@@ -163,7 +163,7 @@ raisonnements:
     candidats: [retailleau]
   - libelle: +3 % par an en 2022, rien d'annoncé pour 2027 au 3 septembre 2026
     candidats: [le-pen]
-  - libelle: Pas de position relevée dans nos entrées
+  - libelle: Pas de position relevée
     candidats: [zemmour]
 - question: Mon enfant apprendra-t-il mieux dans une classe plus petite ?
   lectures:
@@ -194,7 +194,7 @@ raisonnements:
     candidats: [glucksmann, philippe]
   - libelle: Dédoublement de tous les CP et grandes sections (2022)
     candidats: [le-pen]
-  - libelle: Pas de mesure relevée dans nos entrées
+  - libelle: Pas de mesure relevée
     candidats: [retailleau, zemmour]
 - question: Faut-il un examen pour entrer en 6e, le redoublement et des groupes de niveau ?
   lectures:
@@ -232,7 +232,7 @@ raisonnements:
     candidats: [tondelier]
   - libelle: Abroger le « choc des savoirs » et les réformes du collège
     candidats: [melenchon]
-  - libelle: Pas d'examen d'entrée ni de redoublement relevés dans nos entrées
+  - libelle: Pas d'examen d'entrée ni de redoublement relevés
     candidats: [glucksmann, le-pen, philippe]
 - question: Donner plus de liberté aux chefs d'établissement, est-ce utile ?
   lectures:
@@ -254,7 +254,7 @@ raisonnements:
     candidats: [attal]
   - libelle: Contre, un « marché de la concurrence »
     candidats: [melenchon]
-  - libelle: Pas de position relevée dans nos entrées
+  - libelle: Pas de position relevée
     candidats: [glucksmann, le-pen, tondelier]
 - question: 'Public, privé, collèges « ghettos » : que faire pour la mixité sociale ?'
   lectures:
@@ -282,7 +282,7 @@ raisonnements:
     candidats: [glucksmann]
   - libelle: Fermer 100 collèges et répartir leurs élèves
     candidats: [attal]
-  - libelle: Pas de position relevée dans nos entrées
+  - libelle: Pas de position relevée
     candidats: [le-pen, philippe, retailleau, zemmour]
 recherches:
   avis: >-
@@ -290,7 +290,6 @@ recherches:
     d'État, Haut Conseil de l'évaluation de l'école) trouvé sur une mesure proposée par un candidat pour 2027. Les
     évaluations des groupes de niveau mis en place par Gabriel Attal (Inspection générale, juin 2025 ; DEPP, septembre
     2026) sont connues par la vérification de franceinfo ci-dessous, les rapports eux-mêmes n'ayant pas été ouverts.
-    Institut Montaigne inaccessible.
   verifications: >-
     Recherché le 23 décembre 2026, avec la même recherche pour les huit candidats : franceinfo (« Le vrai du faux »
     depuis 2025, « Vrai ou faux » depuis mai 2026, et une recherche par nom), Les Surligneurs (depuis septembre 2025),

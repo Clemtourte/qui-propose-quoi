@@ -3,7 +3,7 @@
 // text (audit of 19 Dec. 2026). Sources cited nowhere visible (demo data, measures of a short profile) are left out.
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { formatDate, getRegistre, getThemes, notePublique, showDemo } from '../lib/data';
+import { formatDate, getRegistre, getThemes, showDemo } from '../lib/data';
 
 const candidats = await getCollection('candidats', ({ data }) => showDemo || !data.demo);
 const visibles = new Map(candidats.map((c) => [c.id, c]));
@@ -61,7 +61,7 @@ const norm = (s: string) =>
     <ol class="liste">
       {
         liste.map(({ source: s, cite }) => {
-          const note = notePublique(s.data.note);
+          const note = s.data.note;
           const th = [...cite.themes].sort((a, b) => (titreTheme.get(a) ?? '').localeCompare(titreTheme.get(b) ?? '', 'fr'));
           const ca = ordreCandidats.map((c) => c.id).filter((id) => cite.candidats.has(id));
           return (

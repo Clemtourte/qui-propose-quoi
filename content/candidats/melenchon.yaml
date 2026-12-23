@@ -3,7 +3,8 @@ genre: m
 nom: Mélenchon
 parti: La France insoumise
 fiche: complete
-fonction: Fondateur et chef de file de La France insoumise
+fonctions:
+- { intitule: Fondateur de La France insoumise, periode: { liste: direction, debut: '2016' }, verifie_le: 2026-12-23, sources: [franceinfo-2026-10-08-portraits-candidats] }
 candidature:
   texte: >-
     Candidature annoncée le 3 mai 2026 au journal de 20 heures de TF1. Le 30 novembre, La France insoumise et Les
@@ -173,7 +174,7 @@ recherches:
   vision: >-
     Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Le contre-budget n'a pas été lu dans son document d'origine. Reprise le 27 novembre 2026 après lecture du programme du 6 novembre (introduction et chapitres) et de la note de Terra Nova sur l'énergie, avec la réponse de la campagne.
   avis: >-
-    Recherché le 19 octobre 2026 pour les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes : aucun avis d'institution sur son projet 2027 trouvé. Pas de recherche systématique, institution par institution.
+    Recherché le 19 octobre 2026 pour les retraites, la fiscalité et le budget, l'immigration, puis lors des recherches sur les autres thèmes : aucun avis d'institution sur son projet 2027 trouvé. Pas de recherche systématique, institution par institution.
   verifications: >-
     Recherche identique pour les huit candidats, close le 23 décembre 2026 : franceinfo (« Le vrai du faux » depuis
     2025, « Vrai ou faux » depuis mai 2026, et une recherche par nom), Les Surligneurs (depuis septembre 2025),
@@ -202,8 +203,8 @@ recherches:
     institutions, et recours au 49.3 ou aux ordonnances comme chef du gouvernement. Votes passés sur ces
     sujets pas encore recherchés.
   declarations: >-
-    Recherché le 29 octobre puis le 28 novembre 2026 (moteur de recherche, pages des candidats sur franceinfo, puis lecture des articles) : déclarations du candidat du 1er septembre au 27 novembre 2026 ayant suscité au moins une réaction nommée dans la presse, avec ces réactions. Les positions déjà saisies dans les thèmes ne sont pas répétées. Les réactions anonymes (« entourage ») ne sont pas reprises. Les autres entrées de cette section viennent des passes sur les thèmes. Non retenu : la mise en garde de l'Arcom à France Culture pour un montage de ses propos (il y est visé, il n'en est pas l'auteur).
+    Recherché le 29 octobre puis le 28 novembre 2026 (moteur de recherche, pages des candidats sur franceinfo, puis lecture des articles) : déclarations du candidat du 1er septembre au 27 novembre 2026 ayant suscité au moins une réaction nommée dans la presse, avec ces réactions. Les positions déjà saisies dans les thèmes ne sont pas répétées. Les réactions anonymes (« entourage ») ne sont pas reprises. Les autres entrées de cette section viennent des recherches par thème. Non retenu : la mise en garde de l'Arcom à France Culture pour un montage de ses propos (il y est visé, il n'en est pas l'auteur).
     Prolongé le 18 décembre 2026 (pages des candidats sur franceinfo, du 28 novembre au 18 décembre) : l'enquête de Mediapart sur ses comptes Facebook et les réactions sont dans « Racisme et discriminations ». Ses attaques contre David Lisnard en meeting (Le Havre, Martinique) ne sont pas reprises : aucune réaction nommée trouvée.
   soutiens: >-
-    Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ».
+    Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des recherches sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ».
 derniere_verification: 2026-12-22

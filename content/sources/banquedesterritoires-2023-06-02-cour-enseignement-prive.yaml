@@ -4,4 +4,5 @@ media: "Banque des Territoires"
 date_publication: '2023-06-02'
 date_consultation: '2026-11-01'
 type: presse
-note: "Rapport de la Cour des comptes du 1er juin 2023, lu par ce compte rendu."
+note: "Rapport de la Cour des comptes du 1er juin 2023."
+note_interne: "Rapport de la Cour des comptes du 1er juin 2023, lu par ce compte rendu."

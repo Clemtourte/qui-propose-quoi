@@ -1,0 +1,95 @@
+---
+// Public log of corrections: what was wrong or missing, what replaced it (content/corrections/, one file per correction).
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { formatDate, getCandidats, getCandidatsCourts, getThemes, typo } from '../lib/data';
+
+const corrections = (await getCollection('corrections')).sort(
+  (a, b) => b.data.date.localeCompare(a.data.date) || a.id.localeCompare(b.id),
+);
+const jours = [...new Set(corrections.map((c) => c.data.date))];
+const pages = new Map<string, { href: string; nom: string }>([
+  ...(await getThemes()).map((t) => [`themes/${t.id}`, { href: `/themes/${t.id}/`, nom: t.data.titre }] as const),
+  ...(await getCandidats()).map(
+    (c) => [`candidats/${c.id}`, { href: `/candidats/${c.id}/`, nom: `${c.data.prenom} ${c.data.nom}` }] as const,
+  ),
+  ...(await getCandidatsCourts()).map(
+    (c) => [`candidats/${c.id}`, { href: `/candidats/autres/${c.id}/`, nom: `${c.data.prenom} ${c.data.nom}` }] as const,
+  ),
+]);
+const liens = (c: (typeof corrections)[number]) =>
+  [...c.data.candidats, ...c.data.themes].map((r) => pages.get(`${r.collection}/${r.id}`)!);
+---
+
+<Base title="Corrections" description="Les erreurs et les oublis corrigés sur le site, avec leur date.">
+  <div class="wrap prose">
+    <h1>Corrections</h1>
+    <p class="muted">
+      Erreurs et oublis qui changeaient ce qu'un lecteur comprenait. Les mises à jour liées à l'actualité et les
+      retouches de forme n'y figurent pas.
+    </p>
+    {
+      jours.map((jour) => (
+        <section aria-labelledby={`le-${jour}`}>
+          <h2 id={`le-${jour}`}>{formatDate(jour)}</h2>
+          {corrections
+            .filter((c) => c.data.date === jour)
+            .map((c) => (
+              <article id={c.id}>
+                <h3>{typo(c.data.titre)}</h3>
+                <dl>
+                  <dt>Avant</dt>
+                  <dd>{typo(c.data.avant)}</dd>
+                  <dt>Corrigé</dt>
+                  <dd>{typo(c.data.apres)}</dd>
+                </dl>
+                {liens(c).length > 0 && (
+                  <p class="pages">
+                    {liens(c).map((l, i) => (
+                      <>
+                        {i > 0 && ' · '}
+                        <a href={l.href}>{l.nom}</a>
+                      </>
+                    ))}
+                  </p>
+                )}
+              </article>
+            ))}
+        </section>
+      ))
+    }
+  </div>
+</Base>
+
+<style>
+  section {
+    margin-top: 2.25rem;
+  }
+  h2 {
+    font-size: 1.3rem;
+  }
+  article {
+    padding: 0.9rem 0;
+    border-top: 1px solid var(--line);
+  }
+  h3 {
+    margin-bottom: 0.4rem;
+  }
+  dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.3rem 0.9rem;
+    margin: 0;
+  }
+  dt {
+    font-weight: 600;
+    color: var(--muted);
+  }
+  dd {
+    margin: 0;
+  }
+  .pages {
+    margin: 0.5rem 0 0;
+    font-size: 0.9rem;
+  }
+</style>

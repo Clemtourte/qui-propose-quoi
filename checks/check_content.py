@@ -7,6 +7,9 @@ Errors (exit code 1):
 - a fictional "exemple-*" source or record is used by real content;
 - a synthesis answers a question its theme does not declare;
 - an item is backed only by aggregator sources;
+- a public source note holds a workshop remark or a broken sentence (those go to `note_interne`);
+- a function in a page header is not the one the dated career gives, or a check date is typed into a text;
+- a correction names an unknown candidate or theme;
 - an `absences` entry of a candidate names an unknown theme or source, or contradicts an existing synthesis.
 
 Warnings: unused sources.
@@ -21,6 +24,7 @@ from __future__ import annotations
 import re
 import sys
 from dataclasses import dataclass, field
+from datetime import date
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -45,6 +49,7 @@ COLLECTIONS = (
     "scrutins",
     "parcours",
     "formations",
+    "corrections",
 )
 
 
@@ -227,6 +232,84 @@ def check_propos_uniques(data: dict, report: Report) -> None:
         deja_vus.append((vid, date, texte))
 
 
+# Remarks about how a source was read: useful to us, not to a reader.
+NOTE_ATELIER = re.compile(
+    r"\b(re)?lue?s? (en entier|le \d|dans|par|directement|à la source)|\b(non|pas été|pu être|été) (re)?"
+    r"(lu|ouvert|consulté|regardé|recoupé|repris|vérifié)e?s?\b|inaccessible|introuvable|seul(ement|e)? (le titre|l'intitulé)"
+    r"|extraction|erreur \d{3}|recompté|relevée?s?\b|à (re-?)?(vérifier|ajouter|actualiser|recouper)|à ne pas|ne pas en tirer"
+    r"|gratuite|tronqué|donnees/|content/|\.ya?ml",
+    re.IGNORECASE,
+)
+
+
+def defaut_note(note: str) -> str | None:
+    """Why a source note cannot be shown to readers, or None."""
+    note = note.strip()
+    if m := NOTE_ATELIER.search(note):
+        return f"remarque de travail « {m.group(0)} »"
+    if note.count("«") != note.count("»") or note.count("(") != note.count(")") or not re.match(r"[«\dA-ZÀ-Ý]", note):
+        return "phrase coupée"
+    return None
+
+
+# Functions the dated career records: a header naming one must point to its period.
+FONCTION_DATEE = re.compile(r"\b(ministre|sénat(eur|rice)|présidente? du groupe|députée?(?! europ))\b", re.IGNORECASE)
+# A check date belongs to `verifie_le`: typed into the text, it would stay when the check is done again.
+DATE_RECOPIEE = re.compile(r"vérifiée? le \d|\bau \d{1,2}(er)? \w+ 20\d\d", re.IGNORECASE)
+
+
+# Days after which a current function absent from the dated career must be checked again.
+FONCTION_A_REVOIR = 60
+
+
+def age_jours(jour: str) -> int:
+    try:
+        return (date.today() - date.fromisoformat(jour)).days
+    except ValueError:
+        return 0
+
+
+# How a source was read belongs to the search notes, not to the text of an entry.
+PAS_LU = re.compile(r"\bpas (?:été|pu être) (?:lu|ouvert|consulté)e?s?\b|\bnon lue?s?\b", re.IGNORECASE)
+
+
+def check_entete(cid: str, c: dict, data: dict, report: Report, used: set[str], demo: bool) -> None:
+    """Header of a candidate page: functions follow the dated career, check dates come from their field."""
+    parcours = next((p for p in data["parcours"].values() if p.get("candidat") == cid), {})
+    for i, f in enumerate(c.get("fonctions") or []):
+        where, intitule = f"candidats/{cid} (fonctions[{i}])", str(f.get("intitule", ""))
+        check_sourced(f, where, data, report, used, demo)
+        ancien = bool(re.match(r"ancien(ne)?\b", intitule, re.IGNORECASE))
+        verifie = str(f.get("verifie_le") or "")
+        consultees = [str(data["sources"].get(s, {}).get("date_consultation") or "") for s in f.get("sources") or []]
+        if verifie > max(consultees, default="") and not demo:
+            report.error(where, f"vérifiée le {verifie}, mais aucune source citée n'a été consultée depuis")
+        # Nothing in the data can tell that such a function has ended: only a new look at the source can.
+        if not f.get("periode") and not ancien and not demo and age_jours(verifie) > FONCTION_A_REVOIR:
+            report.warn(where, f"« {intitule} », hors parcours, vérifiée le {verifie} : à revérifier")
+        ref = f.get("periode")
+        if not ref:
+            if FONCTION_DATEE.search(intitule) and not demo:
+                report.error(where, f"« {intitule} » doit renvoyer à une période du parcours")
+            continue
+        periodes = [p for p in parcours.get(ref.get("liste")) or [] if str(p.get("debut")) == str(ref.get("debut"))]
+        if not periodes:
+            report.error(where, f"période absente du parcours ({ref.get('liste')}, {ref.get('debut')})")
+        elif any(p.get("fin") for p in periodes) != ancien:
+            etat = "terminée, à présenter comme « ancien… »" if not ancien else "en cours, présentée comme ancienne"
+            report.error(where, f"« {intitule} » : période {etat}")
+    groupes = [p for p in parcours.get("direction") or [] if p.get("type") == "president_groupe"]
+    texte = str((c.get("en_30_secondes") or {}).get("parcours", ""))
+    if (
+        groupes
+        and all(p.get("fin") for p in groupes)
+        and re.search(r"(?<!ancien )(?<!ancienne )\bprésidente? du groupe\b", texte, re.IGNORECASE)
+    ):
+        report.error(f"candidats/{cid} (en_30_secondes)", "présidence de groupe terminée, présentée comme actuelle")
+    if DATE_RECOPIEE.search(str((c.get("programme_statut") or {}).get("libelle", ""))):
+        report.error(f"candidats/{cid} (programme_statut)", "date de vérification recopiée dans le texte")
+
+
 def run_checks(data: dict) -> Report:
     report = Report()
     used: set[str] = set()
@@ -238,6 +321,8 @@ def run_checks(data: dict) -> Report:
         if any(d in url for d in EXCLUDED_DOMAINS):
             report.error(f"sources/{sid}", f"domaine exclu ({url})")
         par_url.setdefault(url_normalisee(url), []).append(sid)
+        if src.get("note") and (defaut := defaut_note(str(src["note"]))):
+            report.error(f"sources/{sid}", f"note affichée : {defaut} (à mettre dans note_interne)")
     # One page, one source file: a second file for the same page splits its citations and its reading notes.
     for ids in par_url.values():
         premier, *autres = sorted(ids)
@@ -251,6 +336,7 @@ def run_checks(data: dict) -> Report:
             check_sourced(c["en_30_secondes"], f"{where} (en_30_secondes)", data, report, used, demo)
         for i, item in enumerate(c.get("vision") or []):
             check_sourced(item, f"{where} (vision[{i}])", data, report, used, demo)
+        check_entete(cid, c, data, report, used, demo)
         # Theme cards date the absence of a past record with it.
         if c.get("fiche") == "complete" and not c.get("bilan_verifie_le"):
             report.error(where, "bilan_verifie_le manquant (date de la dernière vérification du bilan)")
@@ -307,6 +393,8 @@ def run_checks(data: dict) -> Report:
             check_sourced(e, where, data, report, used, e.get("candidat") in demos)
             if name == "entrees":
                 check_bilan(e, where, data, report)
+                if m := PAS_LU.search(str(e.get("texte") or "")):
+                    report.error(where, f"remarque de travail dans le texte affiché : « {m.group(0)} »")
             if name == "verifications" and not e.get("theme"):
                 report.error(where, "affirmation vérifiée sans thème")
             # A supporter's record is shown on the page of the candidate they support, never on another's.
@@ -384,6 +472,11 @@ def run_checks(data: dict) -> Report:
         check_sourced(a, where, data, report, used, all_demo)
 
     check_votes(data, report, used)
+
+    for cid, c in data["corrections"].items():
+        for name in ("candidats", "themes"):
+            for ref in c.get(name) or []:
+                check_ref(name, ref, f"corrections/{cid}", data, report)
 
     for sid in sorted(set(data["sources"]) - used):
         report.warn(f"sources/{sid}", "source jamais citée")

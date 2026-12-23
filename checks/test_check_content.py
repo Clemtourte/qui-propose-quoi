@@ -1,7 +1,8 @@
 from pathlib import Path
 
+import pytest
 import yaml
-from check_content import coverage, load, main, run_checks
+from check_content import coverage, defaut_note, load, main, run_checks
 
 REPO_CONTENT = Path(__file__).resolve().parent.parent / "content"
 
@@ -526,3 +527,116 @@ def test_aggregator_alone_is_an_error(tmp_path):
     assert any("uniquement des sources de type agrégateur" in e for e in errors_for(base))
     write(base, "entrees/dupont/m1.yaml", {**entree, "sources": ["agregateur-1", "presse-1"]})
     assert errors_for(base) == []
+
+
+@pytest.mark.parametrize(
+    "note",
+    [
+        "Article lu en entier.",
+        "Page non lue.",
+        "PDF, pages 12 à 14, relu le 3 novembre.",
+        "Site inaccessible (403).",
+        "Vu dans donnees/bilan/pages.",
+        "Le candidat dit « oui.",
+        "» repris par l'AFP.",
+        "Chiffre à vérifier.",
+    ],
+)
+def test_workshop_note_is_an_error(tmp_path, note):
+    base = minimal_content(tmp_path)
+    source = {"url": "https://example.com/a", "type": "presse"}
+    write(base, "sources/presse-1.yaml", source | {"note": note})
+    assert any("sources/presse-1: note affichée" in e for e in errors_for(base))
+    write(base, "sources/presse-1.yaml", source | {"note_interne": note})
+    assert errors_for(base) == []
+
+
+def test_reader_note_is_valid():
+    assert defaut_note("Article en anglais (« The Guardian »), en partie réservé aux abonnés.") is None
+    assert defaut_note("Jour de publication non affiché.") is None
+
+
+GROUPE = {"liste": "direction", "debut": "2022-06"}
+
+
+@pytest.mark.parametrize(
+    ("fonction", "fin", "attendu"),
+    [
+        ({"intitule": "présidente du groupe X", "periode": GROUPE}, None, None),
+        ({"intitule": "présidente du groupe X", "periode": GROUPE}, "2026-10-27", "période terminée"),
+        ({"intitule": "ancienne présidente du groupe X", "periode": GROUPE}, "2026-10-27", None),
+        ({"intitule": "ancienne présidente du groupe X", "periode": GROUPE}, None, "présentée comme ancienne"),
+        ({"intitule": "présidente du groupe X"}, None, "doit renvoyer à une période"),
+        ({"intitule": "Députée du Nord"}, None, "doit renvoyer à une période"),
+        ({"intitule": "députée européenne"}, None, None),
+        ({"intitule": "Maire de Lille"}, None, None),
+        ({"intitule": "sénatrice", "periode": GROUPE | {"debut": "2020"}}, None, "période absente du parcours"),
+        ({"intitule": "Maire de Lille", "sources": ["absente"]}, None, "source inexistante"),
+    ],
+)
+def test_header_function_follows_the_career(tmp_path, fonction, fin, attendu):
+    base = minimal_content(tmp_path)
+    data = load(base)
+    periode = {"debut": "2022-06", "type": "president_groupe", "sources": ["presse-1"]} | ({"fin": fin} if fin else {})
+    data["parcours"]["dupont"] = {"candidat": "dupont", "direction": [periode]}
+    data["candidats"]["dupont"]["fonctions"] = [{"sources": ["presse-1"]} | fonction]
+    erreurs = [e for e in run_checks(data).errors if "fonctions" in e]
+    assert any(attendu in e for e in erreurs) if attendu else erreurs == []
+
+
+def test_ended_group_presidency_and_typed_check_date_are_errors(tmp_path):
+    data = load(minimal_content(tmp_path))
+    dupont = data["candidats"]["dupont"]
+    dupont["en_30_secondes"] = {"parcours": "Présidente du groupe X.", "sources": ["presse-1"]}
+    dupont["programme_statut"] = {"libelle": "Programme partiel, vérifié le 20 octobre 2026", "sources": ["presse-1"]}
+    data["parcours"]["dupont"] = {
+        "candidat": "dupont",
+        "direction": [{"debut": "2022-06", "fin": "2026-10-27", "type": "president_groupe", "sources": ["presse-1"]}],
+    }
+    erreurs = run_checks(data).errors
+    assert any("présidence de groupe terminée" in e for e in erreurs)
+    assert any("date de vérification recopiée" in e for e in erreurs)
+
+
+def test_correction_of_an_unknown_page_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    write(base, "corrections/a.yaml", {"date": "2026-12-23", "candidats": ["dupont"], "themes": ["absent"]})
+    assert [e for e in errors_for(base) if "corrections/a" in e and "absent" in e]
+
+
+def test_function_check_date_needs_a_source_consulted_since(tmp_path):
+    data = load(minimal_content(tmp_path))
+    fonction = {"intitule": "Maire de Lille", "verifie_le": "2026-12-23", "sources": ["presse-1"]}
+    data["candidats"]["dupont"]["fonctions"] = [fonction]
+    data["sources"]["presse-1"]["date_consultation"] = "2026-10-20"
+    assert any("aucune source citée n'a été consultée depuis" in e for e in run_checks(data).errors)
+    data["sources"]["presse-1"]["date_consultation"] = "2026-12-23"
+    assert run_checks(data).errors == []
+
+
+def test_old_function_outside_the_career_is_a_warning(tmp_path):
+    data = load(minimal_content(tmp_path))
+    data["sources"]["presse-1"]["date_consultation"] = "2020-01-01"
+    fonction = {"intitule": "Président du parti X", "verifie_le": "2020-01-01", "sources": ["presse-1"]}
+    data["candidats"]["dupont"]["fonctions"] = [fonction]
+    assert any("à revérifier" in w for w in run_checks(data).warnings)
+    fonction["intitule"] = "ancien président du parti X"
+    assert not any("à revérifier" in w for w in run_checks(data).warnings)
+
+
+def test_former_group_president_in_the_career_text_is_valid(tmp_path):
+    data = load(minimal_content(tmp_path))
+    data["candidats"]["dupont"]["en_30_secondes"] = {
+        "parcours": "Ancienne présidente du groupe X.",
+        "sources": ["presse-1"],
+    }
+    periode = {"debut": "2022-06", "fin": "2026-10-27", "type": "president_groupe", "sources": ["presse-1"]}
+    data["parcours"]["dupont"] = {"candidat": "dupont", "direction": [periode]}
+    assert run_checks(data).errors == []
+
+
+def test_reading_remark_in_an_entry_is_an_error(tmp_path):
+    data = load(minimal_content(tmp_path))
+    entree = {"candidat": "dupont", "theme": "retraites", "rubrique": "mesure", "nature": "position"}
+    data["entrees"]["dupont/m1"] = entree | {"texte": "L'entretien n'a pas été lu.", "sources": ["presse-1"]}
+    assert any("remarque de travail dans le texte" in e for e in run_checks(data).errors)

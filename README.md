@@ -60,7 +60,7 @@ npm run deploy
 
 - `content/` : le contenu, en YAML, une entrée par fichier (candidats, thèmes, entrées, synthèses, sources,
   scrutins, parcours, formations…). Les schémas sont dans `src/content.config.ts`. Journal des vérifications
-  dans `content/CHANGELOG.md`, points incertains dans `content/a-verifier.md`.
+  dans `content/CHANGELOG.md`, corrections publiées sur `/corrections/` dans `content/corrections/`, points incertains dans `content/a-verifier.md`.
 - `src/` : pages, composants et fonctions de lecture des données (`src/lib/`).
 - `checks/` : contrôles éditoriaux Python et leurs tests.
 - `tests/` : tests Node des votes passés.

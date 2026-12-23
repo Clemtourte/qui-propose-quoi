@@ -45,6 +45,8 @@ def declaration(annee: int, candidat: str, url: str, media: str, note: str) -> t
         "date_consultation": LU_LE,
         "type": "primaire",
         "note": note,
+        # Never displayed: what was read.
+        "note_interne": f"{note} Lue en entier.",
     }
 
 
@@ -61,8 +63,10 @@ def source(url, titre, media, publie, type_, **extra) -> dict:
 
 
 CNCCEP = "Commission nationale de contrôle de la campagne électorale"
-NOTE_2022 = "Version générale (non FALC) du document officiel envoyé aux électeurs, lue en entier."
-NOTE_2017 = "Copie du document officiel sur un site d'archives privé ; la commission de contrôle ne la garde pas en ligne. Lue en entier."
+NOTE_2022 = "Version générale (non FALC) du document officiel envoyé aux électeurs."
+NOTE_2017 = (
+    "Copie du document officiel sur un site d'archives privé ; la commission de contrôle ne la garde pas en ligne."
+)
 
 SOURCES = dict(
     [
@@ -127,7 +131,8 @@ SOURCES |= {
         "Assemblée nationale",
         datetime.date(2026, 10, 7),
         "primaire",
-        note="Amendement d'appel du groupe LFI ; le texte et l'exposé sommaire ont été lus.",
+        note="Amendement d'appel du groupe LFI.",
+        note_interne="Amendement d'appel du groupe LFI ; le texte et l'exposé sommaire ont été lus.",
     ),
     "ericzemmour-simulateur": source(
         "https://www.ericzemmour.fr/simulateur",
@@ -135,7 +140,8 @@ SOURCES |= {
         "Éric Zemmour (site de campagne)",
         "2026",
         "primaire",
-        note="Page non datée ; lue : « Comment c'est calculé ».",
+        note="Page non datée.",
+        note_interne="Page non datée ; lue : « Comment c'est calculé ».",
     ),
 }
 

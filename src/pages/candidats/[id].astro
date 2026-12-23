@@ -26,6 +26,8 @@ import {
   issueJustice,
   typo,
   entryAnchor,
+  fonctionsAffichees,
+  libelleProgramme,
   formatDate,
 } from '../../lib/data';
 // « depuis mai 2024 » or « février 2024 – septembre 2024 », from fuzzy dates.
@@ -144,7 +146,7 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
 
 <Base
   title={`${c.prenom} ${c.nom}`}
-  description={`${c.prenom} ${c.nom} (${c.parti}) : programme, bilan, sources.`}
+  description={`${c.prenom} ${c.nom} (${c.parti}) : ses positions sur ${nbPositions === themes.length ? `les ${nbPositions}` : `${nbPositions} des ${themes.length}`} thèmes du site, son bilan et les affirmations vérifiées, avec les sources.`}
   indexType="Candidat"
 >
   <div class="wrap">
@@ -156,7 +158,7 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
           <h1>{c.prenom} {c.nom}</h1>
         </div>
       </div>
-      {c.fonction && <p class="fonction">{c.fonction}</p>}
+      {c.fonctions.length > 0 && <p class="fonction">{fonctionsAffichees(candidat)}</p>}
       <Legende />
     </header>
 
@@ -165,7 +167,7 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
       {
         statut && (
           <p class="statut-programme">
-            <strong>Où en est le programme&nbsp;:</strong> {typo(statut.libelle)}
+            <strong>Où en est le programme&nbsp;:</strong> {typo(libelleProgramme(statut))}
             {statutLien && (
               <>
                 {' '}

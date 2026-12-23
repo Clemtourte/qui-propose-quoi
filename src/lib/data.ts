@@ -301,10 +301,10 @@ export async function getRegistre(): Promise<LigneRegistre[]> {
     const d = c.data;
     if (complet(c.id)) {
       // Full page: candidacy, quick read, programme state, vision. Empty-cell sources show on theme cards only.
-      noter([d.candidature, d.en_30_secondes, d.programme_statut, visible(d.vision), d.mouvements_soutiens], [c.id]);
+      noter([d.fonctions, d.candidature, d.en_30_secondes, d.programme_statut, visible(d.vision), d.mouvements_soutiens], [c.id]);
       for (const [themeId, a] of Object.entries(d.absences)) noter(a.sources, [], themeId);
     } else {
-      noter([d.candidature, d.en_30_secondes], [c.id]);
+      noter([d.fonctions, d.candidature, d.en_30_secondes], [c.id]);
     }
   }
   for (const t of themes) {
@@ -435,31 +435,22 @@ export async function getThemeData(theme: CollectionEntry<'themes'>) {
   return { candidats, parCandidat, etat, avis, verifications, promesses, sources };
 }
 
-// Workshop notes kept in the data (what was read, what could not be opened) but not shown to readers (audit of
-// 19 Dec. 2026). A clause is dropped when it talks about the reading itself; the rest of the note stays.
-const NOTE_ATELIER =
-  /(?<!\p{L})(re)?lu(e|s|es)?(?!\p{L})|été ouverte?|non ouverte?|pu être ouverte?|inaccessible|extraction|recouper|directement|maintenance|erreur \d{3}|retrouvée?|relevée?s?|premiers caractères|réservée? aux abonnés|payant|tronqué|à vérifier|à ajouter|à ne pas|ne pas en tirer|parcourue?s?|donnees\//iu;
+/** Functions shown under a candidate's name: « Maire de Cannes, président de… ». */
+export const fonctionsAffichees = (c: CollectionEntry<'candidats'>) => c.data.fonctions.map((f) => f.intitule).join(', ');
 
-/** Public part of a source note, without the clauses about how much of the source was read. */
-export function notePublique(note: string | undefined): string | undefined {
-  if (!note) return undefined;
-  const texte = note.replace(/\s+/g, ' ').trim();
-  if (!NOTE_ATELIER.test(texte)) return texte;
-  const clauses = texte
-    // A workshop remark in brackets goes, the sentence around it stays.
-    .replace(/\s*\([^()]*\)/g, (m) => (NOTE_ATELIER.test(m) ? '' : m))
-    .split(/(?<=\.)\s+|\s+;\s+/)
-    .map((c) => {
-      let clause = c.trim().replace(/\.$/, '');
-      // "Rapport de la Cour des comptes, lu par ce compte rendu" keeps its first part.
-      for (;;) {
-        const m = clause.match(/^(.*),\s([^,()]*)$/);
-        if (!m || !NOTE_ATELIER.test(m[2])) break;
-        clause = m[1];
-      }
-      return clause;
-    })
-    .filter((c) => c && !NOTE_ATELIER.test(c));
-  if (clauses.length === 0) return undefined;
-  return clauses.map((c) => c.charAt(0).toUpperCase() + c.slice(1)).join('. ') + '.';
+/** Programme state shown at the top of a candidate page; its check date comes from the data, never from the text. */
+export const libelleProgramme = (s: { libelle: string; verifie_le: string }) =>
+  `${s.libelle.replace(/\.$/, '')}. Vérifié le ${formatDate(s.verifie_le)}.`;
+
+/** The position counts in the coverage but answers none of the questions of the overview table. */
+export const HORS_QUESTIONS = 'Position sur un autre point du thème';
+
+/**
+ * State of a row of the overview table. `reponses` and `hors_questions` rows are the positions counted in the coverage:
+ * the built site is checked on it, so a filled count never differs from the rows without an explanation.
+ */
+export function etatLigne(s: CollectionEntry<'syntheses'> | undefined) {
+  if (!s) return 'vide';
+  if (!estPosition2027(s)) return 'sans_position_2027';
+  return Object.keys(s.data.reponses).length ? 'reponses' : 'hors_questions';
 }

@@ -4,4 +4,5 @@ media: Chambre régionale des comptes Provence-Alpes-Côte d'Azur
 date_publication: '2022-09-22'
 date_consultation: '2026-12-22'
 type: institution
-note: 'Date de délibération par la chambre. Lu : synthèse, présentation et situation financière.'
+note: "Date de délibération par la chambre."
+note_interne: "Date de délibération par la chambre. Lu : synthèse, présentation et situation financière."

@@ -3,7 +3,8 @@ genre: m
 nom: Zemmour
 parti: Reconquête
 fiche: complete
-fonction: Président de Reconquête
+fonctions:
+- { intitule: Président de Reconquête, verifie_le: 2026-12-23, sources: [publicsenat-2026-09-18-zemmour-candidature] }
 candidature:
   texte: >-
     Candidature officialisée le 10 novembre 2026 au journal de 20 heures de TF1. Le 17 septembre sur BFMTV, il avait dit
@@ -22,7 +23,7 @@ en_30_secondes:
   - franceinfo-2025-04-02-zemmour-petain
   - franceinfo-2025-12-02-zemmour-mineurs
 programme_statut:
-  libelle: 'Programme pas encore publié, vérifié le 20 décembre 2026 ; à la place, « Nos priorités pour les Français » (5 priorités, page non datée).'
+  libelle: 'Programme pas encore publié ; à la place, « Nos priorités pour les Français » (5 priorités, page non datée).'
   verifie_le: 2026-12-20
   lien: ericzemmour-priorites
 vision:
@@ -75,7 +76,7 @@ vision:
 - titre: Où en est le programme
   nature: fait
   texte: >-
-    Programme pas encore publié, vérifié le 20 décembre 2026. À la place : la page « Nos priorités pour les Français »
+    Programme pas encore publié. À la place : la page « Nos priorités pour les Français »
     de son site, non datée (cinq priorités : immigration, préférence nationale, ordre, dépenses et impôts, école), et la
     consultation « Le programme pour la France » lancée par Sarah Knafo, qui veut construire « le programme qui manque à
     la France » et en faire « la matière première du programme de 2027 ». Aucune date de publication annoncée trouvée,
@@ -108,7 +109,7 @@ recherches:
   vision: >-
     Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Aucun programme 2027 d'Éric Zemmour trouvé. Son programme de 2022 n'est pas repris ici ; les positions budgétaires citées sont celles de Sarah Knafo.
   avis: >-
-    Recherché le 19 octobre 2026 pour les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes : aucun avis d'institution sur son projet 2027 trouvé. Pas de recherche systématique, institution par institution.
+    Recherché le 19 octobre 2026 pour les retraites, la fiscalité et le budget, l'immigration, puis lors des recherches sur les autres thèmes : aucun avis d'institution sur son projet 2027 trouvé. Pas de recherche systématique, institution par institution.
   verifications: >-
     Recherche identique pour les huit candidats, close le 23 décembre 2026 : franceinfo (« Le vrai du faux » depuis
     2025, « Vrai ou faux » depuis mai 2026, et une recherche par nom), Les Surligneurs (depuis septembre 2025),
@@ -136,14 +137,14 @@ recherches:
     institutions, et recours au 49.3 ou aux ordonnances comme chef du gouvernement. Votes passés sur ces
     sujets pas encore recherchés.
   declarations: >-
-    Recherché le 29 octobre puis le 28 novembre 2026 (moteur de recherche, pages des candidats sur franceinfo, puis lecture des articles) : déclarations du candidat du 1er septembre au 27 novembre 2026 ayant suscité au moins une réaction nommée dans la presse, avec ces réactions. Les positions déjà saisies dans les thèmes ne sont pas répétées. Les réactions anonymes (« entourage ») ne sont pas reprises. Pistes repérées, non lues : déprogrammation de BFMTV et message sur la « censure » (24 octobre), échange avec Karim Zéribi (28 octobre), saisine du procureur par Sabrina Sebaihi (article 40). Ajouté le 28 novembre : ses propos sur Kylian Mbappé (BFMTV, 17 septembre). Non retenu : le chant d'une exposante devant lui au Salon des maires (novembre 2026), dont il n'est pas l'auteur.
+    Recherché le 29 octobre puis le 28 novembre 2026 (moteur de recherche, pages des candidats sur franceinfo, puis lecture des articles) : déclarations du candidat du 1er septembre au 27 novembre 2026 ayant suscité au moins une réaction nommée dans la presse, avec ces réactions. Les positions déjà saisies dans les thèmes ne sont pas répétées. Les réactions anonymes (« entourage ») ne sont pas reprises. Ajouté le 28 novembre : ses propos sur Kylian Mbappé (BFMTV, 17 septembre). Non retenu : le chant d'une exposante devant lui au Salon des maires (novembre 2026), dont il n'est pas l'auteur.
     Prolongé le 18 décembre 2026 (pages des candidats sur franceinfo, du 28 novembre au 18 décembre) : aucune déclaration ayant suscité une réaction nommée trouvée (annonce de sa « dernière campagne », déplacement à Amiens où il a été visé par des projectiles).
   bilan: >-
     Recherché le 19 octobre 2026 : aucun vote ni acte public sur les réformes des retraites de 2023 et 2025 trouvé.
     Recherché le 21 octobre 2026 : aucun mandat électif ni fonction gouvernementale, donc aucun vote ni acte public à
     documenter, quel que soit le thème (constat étendu le 18 décembre 2026 à la fiscalité et à l'immigration). Promesses, recherché le 22 décembre 2026 : déclarations de premier tour de la présidentielle de 2022, sur six thèmes communs (retraites, écologie et énergie, immigration, fiscalité et budget, social, institutions), une promesse par thème, choisie selon une règle fixée avant de chercher leur sort pour 2027. Aucune mesure sur les institutions dans cette déclaration. Sans mandat ni fonction gouvernementale, il n'y a pas non plus de décision prise en fonction à relever.
   soutiens: >-
-    Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des passes sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ». Aucune réaction attribuée trouvée.
+    Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des recherches sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ». Aucune réaction attribuée trouvée.
 derniere_verification: 2026-12-22
 absences:
   transparence-probite:

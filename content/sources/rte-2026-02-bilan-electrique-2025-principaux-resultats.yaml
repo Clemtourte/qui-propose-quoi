@@ -4,7 +4,5 @@ media: RTE
 date_publication: '2026-02-25'
 date_consultation: '2026-10-22'
 type: institution
-note: >-
-  Source primaire (gestionnaire du réseau de transport d'électricité). Chiffres relevés : consommation corrigée
-  451,2 TWh, production nucléaire 373,0 TWh, parc nucléaire 63,0 GW (Flamanville 3, 1,6 GW, inclus), éolien en
-  mer 1,9 GW, éolien terrestre 23,9 GW, solaire 30,4 GW à fin 2025.
+note: "Source primaire (gestionnaire du réseau de transport d'électricité)."
+note_interne: "Source primaire (gestionnaire du réseau de transport d'électricité). Chiffres relevés : consommation corrigée 451,2 TWh, production nucléaire 373,0 TWh, parc nucléaire 63,0 GW (Flamanville 3, 1,6 GW, inclus), éolien en mer 1,9 GW, éolien terrestre 23,9 GW, solaire 30,4 GW à fin 2025."
