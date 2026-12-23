@@ -338,3 +338,6 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Totaux réconciliés : thème désormais obligatoire (cinq affirmations rattachées), affirmations de soutiens signalées sur la fiche et sur le thème. 99 affirmations des deux côtés.
 - Contrôles ajoutés et testés : affirmation sans thème, même propos saisi deux fois, affirmation absente ou répétée d'un côté du site construit.
 - Notes de recherche réécrites sur les huit fiches et les quatorze thèmes : ce qui a été parcouru, ce qui est écarté et pourquoi, d'où vient l'écart de volume.
+
+## 23 décembre 2026 (texte superflu)
+- Phrases qui décrivaient l'écran retirées à la source : renvois « juste en dessous » et « plus bas », « Ordre alphabétique » (reste dit sur la page À propos), aide de la recherche, présentation des sources et des fiches courtes, renvoi vers Sources sur la page À propos, fin de la note de bilan de quatre fiches. Aucune mention de vide, d'étiquette, de méthode ou de périmètre retirée.

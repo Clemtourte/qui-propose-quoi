@@ -136,7 +136,7 @@ const nom = (id: string) => {
         <section class="survol" aria-labelledby="survol-titre" data-pagefind-ignore>
           <h2 id="survol-titre">En un coup d'œil</h2>
           <p class="muted note">
-            <NatureTag nature="position" /> Ce que déclarent les candidats. Détail et sources dans les cartes plus bas.
+            <NatureTag nature="position" /> Ce que déclarent les candidats.
           </p>
           <Survol questions={t.questions} parCandidat={parCandidat} themeId={theme.id} />
         </section>
@@ -147,9 +147,7 @@ const nom = (id: string) => {
 
     <section class="cartes" aria-labelledby="cartes-titre">
       <h2 id="cartes-titre">Candidat par candidat</h2>
-      <p class="muted note">
-        Ordre alphabétique.{couverture.documentees > 0 && ` ${libelleCouverture(couverture, candidats.length)}.`}
-      </p>
+      {couverture.documentees > 0 && <p class="muted note">{libelleCouverture(couverture, candidats.length)}.</p>}
       {
         parCandidat.map(({ candidat: c, synthese, mesures, passe }) => {
           const bilan = passe.filter((e) => e.data.rubrique === 'bilan');

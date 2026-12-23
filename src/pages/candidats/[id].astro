@@ -192,14 +192,10 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
                 <li>{typo(l)}</li>
               ))}
             </ul>
-            <p class="muted renvoi">Résumé de ses propositions principales ; le texte complet et les sources sont juste en dessous.</p>
           </div>
         ) : (
-          !programmePublie && (
-            <p class="muted renvoi sans-programme">
-              {statut ? 'Ses positions connues, thème par thème, sont juste en dessous.' : 'Programme complet pas encore publié : ses positions connues, thème par thème, sont juste en dessous.'}
-            </p>
-          )
+          // The programme state label above already says it when recorded.
+          !programmePublie && !statut && <p class="muted sans-programme">Programme complet pas encore publié.</p>
         )
       }
       {
@@ -594,11 +590,8 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
   .essentiel li {
     margin-bottom: 0.35rem;
   }
-  .renvoi {
-    margin: 0.5rem 0 0.25rem;
-    font-size: 0.85rem;
-  }
   .sans-programme {
+    margin: 0.5rem 0 0.25rem;
     font-size: 0.95rem;
   }
   .statut-programme {

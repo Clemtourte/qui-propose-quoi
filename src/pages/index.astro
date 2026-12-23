@@ -38,7 +38,6 @@ const couverture = await getCouverture(themes, candidats);
 
     <section aria-labelledby="candidats-titre" class="candidats">
       <h2 id="candidats-titre">Par candidat</h2>
-      <p class="muted small">Ordre alphabétique.</p>
       <CandidatGrid candidats={candidats} />
     </section>
   </div>
@@ -89,9 +88,5 @@ const couverture = await getCouverture(themes, candidats);
   }
   .candidats {
     margin-top: 3rem;
-  }
-  .small {
-    font-size: 0.85rem;
-    margin-top: -0.25rem;
   }
 </style>
