@@ -657,7 +657,7 @@ Repérées pendant les recherches, sources non ouvertes ; elles figuraient dans 
 - **Ukraine et Russie** : Les Décodeurs sur les votes de LFI au Parlement européen (18 novembre 2026, réservé aux abonnés).
 
 ## Réserves des tickets 4 à 9, lot A (23 décembre 2026)
-- **Dates de la présidentielle, hors lot, à corriger vite** : l'Élysée a annoncé que le scrutin est avancé aux 11 et 25 avril 2027 (LCP et franceinfo, vus dans les résultats de recherche ; titre de l'AFP sur Orange). Le site affiche encore le 18 avril et le 2 mai (accueil et pied de page).
+- **Dates de la présidentielle** : 11 et 25 avril 2027, selon le communiqué de l'Élysée du 23 décembre 2026 cité par LCP (article ouvert le 24 ; communiqué lui-même non ouvert). Décret de convocation des électeurs à vérifier : il doit être publié au plus tard le 31 janvier 2027.
 - **Samia Lakehal** : Entrevue date l'annonce de son départ du 21 décembre 2026, l'AFP et le JDD du 22 ; la fiche ne date que le ralliement, le 22. Page de Blick inaccessible.
 - **Amine Kessaci** : la supervision du plan contre le narcotrafic n'est connue que par Destimed, à qui elle est attribuée.
 - **Une seule source** : citation d'Éric Zemmour à Tel-Aviv (AFP, sur France 24) ; citation de Samia Lakehal (Destimed) ; citation de Christophe Naegelen (CNEWS) ; citation de Gérard Larcher (Entrevue, émission de France Inter non réécoutée).

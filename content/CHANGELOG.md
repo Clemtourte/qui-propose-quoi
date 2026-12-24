@@ -384,3 +384,8 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Zemmour, Proche-Orient : déclaration du 30 octobre 2023 à Tel-Aviv rétablie avec la dépêche de l'AFP (France 24). La phrase sur la trêve n'y figure pas et reste retirée.
 - Recherche : phrase redondante supprimée. Pages Thèmes et Candidats : description propre pour l'aperçu de partage.
 - Contrôles ajoutés et testés : source étrangère dans un dépliage de vote, comparateur sans la mention des votes, date de vérification antérieure à une recherche notée, remarque sur un fichier dans une note affichée.
+
+## 24 décembre 2026 (dates du scrutin)
+- Accueil et pied de page : premier tour le 11 avril 2027 et second tour le 25 avril 2027, au lieu du 18 avril et du 2 mai. L'Élysée a annoncé le changement le 23 décembre 2026 ([LCP](https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee)).
+- Retailleau, déclaration d'octobre 2026 : le 2 mai est présenté comme la date alors prévue du second tour.
+- Pas d'entrée sur la page Corrections : c'est une mise à jour liée à l'actualité, que cette page exclut.
