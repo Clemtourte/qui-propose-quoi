@@ -27,6 +27,7 @@ function versParcours(e: CollectionEntry<'parcours'>): Parcours {
     mandats: d.mandats.map(per),
     gouvernement: d.gouvernement.map(per),
     direction: d.direction.map((x) => ({ ...per(x), formation: x.formation.id })),
+    appartenances: d.appartenances.map((x) => ({ ...per(x), formation: x.formation.id })),
   };
 }
 
@@ -68,8 +69,7 @@ export function getVotes(): Promise<Map<string, VotesCandidat>> {
       const parcours = versParcours(p);
       const ligne = (e: CollectionEntry<'scrutins'>): LigneAffichee => {
         const l = ligneVote(scrutins.get(e.id)!, cid, parcours, formations, scrutins);
-        // The scrutin's own page is always cited: its result is shown on every line.
-        return { ...l, sources: [...new Set([...ids(e.data.sources), ...l.sources])], scrutin: e, voteScrutin: l.vote ? parId.get(l.vote.scrutin.id) : undefined };
+        return { ...l, sources: [...new Set(l.sources)], scrutin: e, voteScrutin: l.vote ? parId.get(l.vote.scrutin.id) : undefined };
       };
       const pourLui = (e: CollectionEntry<'scrutins'>) => !e.data.candidats || e.data.candidats.some((c) => c.id === cid);
       out.set(cid, { parcours: p, lignes: noyau.map(ligne), censures: censures.filter(pourLui).map(ligne) });
@@ -81,6 +81,6 @@ export function getVotes(): Promise<Map<string, VotesCandidat>> {
 
 /** Sources of the career summary: every dated role listed in the candidate's career file. */
 export const sourcesParcours = (p: CollectionEntry<'parcours'>) =>
-  [...new Set([...p.data.mandats, ...p.data.gouvernement, ...p.data.direction].flatMap((x) => ids(x.sources)))];
+  [...new Set([...p.data.mandats, ...p.data.gouvernement, ...p.data.direction, ...p.data.appartenances].flatMap((x) => ids(x.sources)))];
 
 export const versRefs = (sources: string[]) => sources.map((id) => ({ collection: 'sources' as const, id }));

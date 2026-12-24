@@ -52,7 +52,12 @@ const norm = (s: string) =>
         <label for="f-candidat">Candidat</label>
         <select id="f-candidat">
           <option value="">Tous les candidats</option>
-          {ordreCandidats.map((c) => <option value={c.id}>{c.data.prenom} {c.data.nom}</option>)}
+          {ordreCandidats.map((c) => (
+            // A short profile is a withdrawn candidacy (src/pages/a-propos.astro): its sources stay filterable.
+            <option value={c.id}>
+              {c.data.prenom} {c.data.nom}{courte(c.id) ? ' (candidature retirée)' : ''}
+            </option>
+          ))}
         </select>
       </div>
     </form>

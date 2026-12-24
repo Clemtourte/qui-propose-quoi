@@ -8,6 +8,8 @@ Errors (exit code 1):
 - a fact-checked statement missing from its candidate page or its theme page, or shown twice;
 - a past record or promise missing from its candidate page, its theme card or the comparator, or shown twice in one;
 - a theme card or comparator column with neither a record entry nor the dated absence, or with both;
+- an unfolded vote citing a source other than the scrutin's page or the career period behind its label;
+- a comparator whose record row does not say that votes are shown apart;
 - a source count that is not the number of sources listed, or that the register does not confirm;
 - a coverage count that the overview table neither shows nor explains;
 - an internal note or path, or a source note marked internal, on a page;
@@ -332,6 +334,76 @@ def check_bilan_absent(dist: Path, pages: dict[Path, str]) -> list[str]:
     return errors
 
 
+VOTE = re.compile(r'<details\b[^>]*\sdata-vote="([^":]+):([^":]+):([^"]+)"[^>]*>(.*?)</details>', re.DOTALL)
+
+
+# Career periods that may back each label; the Senate's vote on the same text only backs a senator's own line.
+PERIODES = {
+    "personnel": (),
+    "absent": (),
+    "gouvernement": ("gouvernement",),
+    "formation": ("direction",),
+    "sans_groupe": ("direction", "appartenances"),
+    "sans_role": ("mandats", "appartenances"),
+}
+
+
+def check_sources_votes(content: Path, dist: Path, pages: dict[Path, str]) -> list[str]:
+    """An unfolded vote cites the scrutin's own page, then only the running career periods behind its label."""
+    loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
+    def lire(dossier: str) -> dict[str, dict]:
+        return {
+            p.stem: yaml.load(p.read_text("utf-8"), Loader=loader) or {} for p in (content / dossier).glob("*.yaml")
+        }
+
+    votes = [(p.relative_to(dist).as_posix(), *v) for p, t in pages.items() for v in VOTE.findall(t)]
+    scrutins, parcours = lire("scrutins"), lire("parcours")
+    if not votes:
+        return ["aucun vote déplié sur le site"] if scrutins and parcours else []
+    urls = {i: str(s.get("url")) for i, s in lire("sources").items()}
+    errors = []
+    for page, cid, sid, etiquette, corps in votes:
+        s, p = scrutins.get(sid), parcours.get(cid)
+        if not s or not p or etiquette not in PERIODES:
+            errors.append(f"{page}: vote {cid}:{sid} sans scrutin, sans parcours ou sans étiquette connue")
+            continue
+        jour = str(s["date"])
+        officielle = urls[s["sources"][0]]
+        permises = {officielle}
+        senateur = any(
+            x.get("assemblee") == "senat" and str(x["debut"]) <= jour and (not x.get("fin") or jour <= str(x["fin"]))
+            for x in p.get("mandats") or []
+        )
+        if s.get("equivalent_senat") and senateur and etiquette in ("personnel", "absent"):
+            permises.add(urls[scrutins[s["equivalent_senat"]]["sources"][0]])
+        justificatifs = {
+            urls[i]
+            for champ in PERIODES[etiquette]
+            for x in p.get(champ) or []
+            if str(x["debut"]) <= jour and (not x.get("fin") or jour <= str(x["fin"]))
+            for i in x["sources"]
+        }
+        permises |= justificatifs
+        cites = {html.unescape(a or b) for a, b in LINK.findall(corps)}
+        errors += [f"{page}: vote {cid}:{sid}, source étrangère {u}" for u in sorted(cites - permises)]
+        if officielle not in cites:
+            errors.append(f"{page}: vote {cid}:{sid}, page du scrutin non citée")
+        if (justificatifs or etiquette in ("gouvernement", "formation", "sans_groupe")) and not cites & justificatifs:
+            errors.append(f"{page}: vote {cid}:{sid}, étiquette sans source de parcours")
+    return errors
+
+
+def check_comparateur(dist: Path, pages: dict[Path, str]) -> list[str]:
+    """The record row of the comparator leaves votes out: its heading must say so."""
+    return [
+        f"{p.relative_to(dist).as_posix()}: comparateur sans la mention « hors votes sur les grands textes »"
+        for p, t in pages.items()
+        if "data-comparateur" in t
+        and "Bilan et promesses passées, hors votes sur les grands textes" not in html.unescape(t)
+    ]
+
+
 def main(argv: list[str]) -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     root = Path(__file__).resolve().parent.parent
@@ -349,6 +421,8 @@ def main(argv: list[str]) -> int:
         + check_verifications(dist, content, demo, pages)
         + check_bilan(dist, content, demo, pages)
         + check_bilan_absent(dist, pages)
+        + check_sources_votes(content, dist, pages)
+        + check_comparateur(dist, pages)
         + check_compteurs(dist, pages)
         + check_couverture(dist, pages)
         + check_interne(dist, content, pages)

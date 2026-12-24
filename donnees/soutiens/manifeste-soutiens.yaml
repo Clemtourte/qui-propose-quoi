@@ -79,4 +79,18 @@ cites_sans_fiche_detaillee: # plafond atteint ou priorité aux noms du ticket
   philippe: [Marie Guévenoux, Mathieu Lefèvre, Maël de Calan, Nathalie Loiseau]
   retailleau: [Othman Nasrou, François-Xavier Bellamy]
 
-amendements: []
+amendements:
+  - date: 2026-12-23
+    motif: >-
+      ralliements d'Amine Kessaci et de Samia Lakehal à Raphaël Glucksmann, annoncés le 22 décembre 2026 à Marseille
+      (demande de l'utilisateur)
+    ajouts: {glucksmann: [kessaci, lakehal]}
+    plafond: 5 soutiens détaillés par fiche, au lieu de 4, pour les 8 candidats
+    eligibilite: >-
+      ajout, pour les 8 candidats : « ou qui vient de quitter la direction nationale d'un autre parti pour rejoindre le
+      candidat ». Sans cela, un porte-parole et une trésorière de parti seraient hors règle.
+    recherche: >-
+      ralliements du 18 au 23 décembre 2026, une recherche par candidat : aucun autre de premier plan trouvé
+    cites_sans_fiche_detaillee: # annoncés avant la période ; sourcés dans « soutiens et adversaires », grille non cherchée
+      {lisnard: [Christophe Naegelen], retailleau: [Gérard Larcher]}
+

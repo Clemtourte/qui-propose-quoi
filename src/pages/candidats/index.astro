@@ -7,7 +7,7 @@ const candidats = await getCandidats();
 const courts = await getCandidatsCourts();
 ---
 
-<Base title="Candidats">
+<Base title="Candidats" description={`Les ${candidats.length} candidats suivis pour la présidentielle 2027 : projet, bilan, votes, affirmations vérifiées, avec les sources.`}>
   <div class="wrap">
     <h1>Candidats</h1>
     <CandidatGrid candidats={candidats} />

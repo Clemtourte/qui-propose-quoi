@@ -30,7 +30,7 @@ for (const f of formations.values()) f.groupes ??= [];
 const parcours = new Map(
   [...lire('parcours')].map(([k, p]: [string, any]) => {
     const str = (x: any) => ({ ...x, debut: String(x.debut), fin: x.fin === undefined ? undefined : String(x.fin) });
-    return [k, { mandats: (p.mandats ?? []).map(str), gouvernement: (p.gouvernement ?? []).map((x: any) => ({ premier_ministre: false, ...str(x) })), direction: (p.direction ?? []).map(str) } as Parcours];
+    return [k, { mandats: (p.mandats ?? []).map(str), gouvernement: (p.gouvernement ?? []).map((x: any) => ({ premier_ministre: false, ...str(x) })), direction: (p.direction ?? []).map(str), appartenances: (p.appartenances ?? []).map(str) } as Parcours];
   }),
 );
 
@@ -88,7 +88,41 @@ test('Zemmour, Glucksmann, Lisnard: party without a group', () => {
   assert.deepEqual(etiquettes('zemmour').slice(11), Array(11).fill('sans_groupe'));
   assert.deepEqual(etiquettes('glucksmann').slice(0, 4), Array(4).fill('sans_role'));
   assert.deepEqual(etiquettes('glucksmann').slice(4), Array(18).fill('sans_groupe'));
-  assert.deepEqual(etiquettes('lisnard'), Array(22).fill('sans_groupe'));
+});
+
+test('Lisnard: plain LR member, then also head of Nouvelle Énergie, then Nouvelle Énergie alone; never the LR votes', () => {
+  const lignes = [...noyau, ...rang('censure').filter((s: any) => !s.candidats)].map((s) => ({
+    date: s.date,
+    l: ligneVote(s, 'lisnard', parcours.get('lisnard')!, formations, scrutins),
+  }));
+  assert.equal(lignes.length, 32);
+  for (const { date, l } of lignes) {
+    assert.equal(l.groupe, undefined, date);
+    assert.equal(l.vote, undefined, date);
+    assert.equal(l.etiquette, date < '2021-06-09' ? 'sans_role' : 'sans_groupe', date);
+    assert.equal(l.appartenance?.formation, date <= '2026-03-31' ? 'lr' : undefined, date);
+  }
+});
+
+test('sources of a line: the scrutin page, its Senate equivalent, the career period, nothing else', () => {
+  for (const s of [...noyau, ...rang('censure')]) {
+    for (const [c, p] of parcours) {
+      if ((s as any).candidats && !(s as any).candidats.includes(c)) continue;
+      const l = ligneVote(s, c, p, formations, scrutins);
+      const parEtiquette = {
+        personnel: [], absent: [], gouvernement: p.gouvernement, formation: p.direction,
+        sans_groupe: [...p.direction, ...(p.appartenances ?? [])], sans_role: [...p.mandats, ...(p.appartenances ?? [])],
+      };
+      const periodes = parEtiquette[l.etiquette];
+      const permises = new Set([
+        s.sources[0],
+        ...(l.vote ? [l.vote.scrutin.sources[0]] : []),
+        ...periodes.filter((x) => x.debut <= s.date && (!x.fin || s.date <= x.fin)).flatMap((x) => x.sources),
+      ]);
+      assert.deepEqual(l.sources.filter((x) => !permises.has(x)), [], `${s.id} ${c}`);
+      assert.equal(l.sources[0], s.sources[0]);
+    }
+  }
 });
 
 test('censures: 10 common votes, 7 more for Le Pen and for Mélenchon', () => {
@@ -106,7 +140,7 @@ test('censures: labels by career', () => {
   assert.deepEqual(censures('retailleau'), [F, F, F, F, F, G, G, G, G, F]);
   assert.deepEqual(censures('zemmour'), ['sans_role', ...Array(9).fill(S)]);
   assert.deepEqual(censures('glucksmann'), ['sans_role', ...Array(9).fill(S)]);
-  assert.deepEqual(censures('lisnard'), Array(10).fill(S));
+  assert.deepEqual(censures('lisnard'), ['sans_role', ...Array(9).fill(S)]);
   assert.deepEqual(censures('melenchon'), [P, P, P, P, ...Array(13).fill(F)]);
   const lp = censures('le-pen');
   assert.equal(lp.filter((x) => x === A).length, 4);

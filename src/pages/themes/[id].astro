@@ -43,6 +43,10 @@ const verifsSoutiens = verifications.filter((v) => v.data.soutien).length;
 // Same count as the home page badge: campaign positions, plus cards documenting earlier statements only.
 const couverture = (await getCouverture([theme], candidats))[theme.id];
 const votes = await getVotes();
+// Scrutins on the major texts (whether or not the candidate had a seat) filed under this theme, per candidate: shown on the card, announced in the comparator.
+const nbVotes: Record<string, number> = Object.fromEntries(
+  [...votes].map(([cid, v]) => [cid, [...v.lignes, ...v.censures].filter((l) => l.scrutin.data.theme?.id === theme.id).length]),
+);
 // Key figures from the overview, each linked to the first source of its statement.
 const chiffres = await Promise.all(
   etat.flatMap((e) =>
@@ -149,7 +153,7 @@ const nom = (id: string) => {
       )
     }
 
-    <Comparateur questions={t.questions} parCandidat={parCandidat} themeId={theme.id} />
+    <Comparateur questions={t.questions} parCandidat={parCandidat} themeId={theme.id} nbVotes={nbVotes} />
 
     <section class="cartes" aria-labelledby="cartes-titre">
       <h2 id="cartes-titre">Candidat par candidat</h2>
@@ -157,7 +161,7 @@ const nom = (id: string) => {
       {
         parCandidat.map(({ candidat: c, synthese, mesures, passe }) => {
           const vc = votes.get(c.id);
-          const nVotes = vc ? [...vc.lignes, ...vc.censures].filter((l) => l.scrutin.data.theme?.id === theme.id).length : 0;
+          const nVotes = nbVotes[c.id];
           // Why the card is empty when the candidate has no summary on this theme.
           const abs = synthese ? null : absenceSur(c, theme.id);
           return (

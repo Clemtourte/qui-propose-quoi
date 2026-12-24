@@ -78,6 +78,16 @@ test('Le Pen, 15e législature : non inscrite, vote personnel ; absente sans lig
   assert.throws(() => ligneVote(scrutin({ id: '15-x', date: '2018-01-01', legislature: 15 }), 'le-pen', p, formations, aucun), /siégeait/);
 });
 
+test('Simple membre de LR : son appartenance, jamais les votes du groupe', () => {
+  const p: Parcours = { ...vide, appartenances: [{ intitule: 'Membre des Républicains', formation: 'lr', debut: '2016-08-13', fin: '2026-03-31', sources: ['adhesion'] }] };
+  const l = ligneVote(scrutin({ id: '17-1', date: '2025-01-01', legislature: 17, sources: ['page', 'article'] }), 'x', p, formations, aucun);
+  assert.equal(l.etiquette, 'sans_role');
+  assert.equal(l.groupe, undefined);
+  assert.equal(l.appartenance?.intitule, 'Membre des Républicains');
+  assert.deepEqual(l.sources, ['page', 'adhesion']);
+  assert.equal(ligneVote(scrutin({ id: '17-2', date: '2026-04-01', legislature: 17 }), 'x', p, formations, aucun).appartenance, undefined);
+});
+
 test('Zemmour : parti sans groupe ; surcharge justifiée', () => {
   const p: Parcours = { ...vide, direction: [{ type: 'chef_de_parti', intitule: 'Président de Reconquête', formation: 'reconquete', debut: '2021-12-05', sources: src }] };
   assert.equal(ligneVote(scrutin({ id: '16-1', date: '2023-01-01', legislature: 16 }), 'zemmour', p, formations, aucun).etiquette, 'sans_groupe');

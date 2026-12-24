@@ -30,6 +30,15 @@ const ETIQUETTES: Record<LigneAffichee['etiquette'], string> = {
   sans_groupe: 'Pas de groupe',
   sans_role: 'Aucun de ces rôles',
 };
+// Someone who belonged to a party without leading it: the tag says so rather than « no group » or « no role ».
+const etiquette = (l: LigneAffichee) =>
+  !l.appartenance
+    ? ETIQUETTES[l.etiquette]
+    : l.etiquette === 'sans_groupe'
+      ? `${l.appartenance.intitule} · ${l.formation!.nom} sans groupe`
+      : l.appartenance.intitule;
+const membre = (l: LigneAffichee) =>
+  l.appartenance ? ` ${l.appartenance.intitule}, sans diriger ce parti ni l’un de ses groupes : leurs votes ne lui sont pas attribués.` : '';
 const POSITIONS = { pour: 'pour', contre: 'contre', abstention: 'abstention', non_votant: 'non-votant', absent: 'absent' };
 const ASSEMBLEES = { an: 'Assemblée nationale', senat: 'Sénat', congres: 'Congrès du Parlement' };
 
@@ -103,8 +112,9 @@ function phrase(l: LigneAffichee): string {
         censure ? `${nombre(l.groupe!.pour, 'voix pour la motion', 'voix pour la motion')} (${nombre(l.groupe!.membres, 'membre', 'membres')})` : decompte(l.groupe!)
       }. Ce n’est pas son vote personnel.`;
     case 'sans_groupe':
-      return `Sans mandat à l’Assemblée ni au Sénat à cette date. ${l.direction!.intitule} ; ce parti n’a pas de groupe dans cette assemblée.`;
+      return `Sans mandat à l’Assemblée ni au Sénat à cette date.${membre(l)} ${l.direction!.intitule} ; ce parti n’a pas de groupe dans cette assemblée.`;
     default:
+      if (l.appartenance && !l.mandat) return `Ni parlementaire, ni membre du gouvernement à cette date.${membre(l)}`;
       return l.mandat
         ? `${l.mandat.intitule} : le Sénat ne vote pas sur ce scrutin. Ni membre du gouvernement, ni à la tête d’un parti ou d’un groupe à cette date.`
         : 'Ni parlementaire, ni membre du gouvernement, ni à la tête d’un parti ou d’un groupe à cette date.';
@@ -121,7 +131,8 @@ const parcours = votes.parcours;
         <strong>Votes sur les grands textes depuis 2017.</strong> La même liste de {votes.lignes.length} votes pour les
         huit candidats. Pour chacun : son vote s’il siégeait (pour un sénateur, son vote au Sénat sur le même texte) ;
         s’il était ministre, son poste, car un ministre ne vote pas ; s’il dirigeait un parti, le vote du groupe de ce
-        parti, qui n’est pas son vote ; sinon, la mention qu’il n’avait aucun de ces rôles. Les analyses officielles ne
+        parti, qui n’est pas son vote ; s’il en était simple membre, son appartenance seule ; sinon, la mention qu’il
+        n’avait aucun de ces rôles. Les analyses officielles ne
         disent pas si un vote a été émis par délégation.
       </p>
       {
@@ -162,12 +173,13 @@ const parcours = votes.parcours;
           <span class="titre">{typo(l.scrutin.data.titre)}</span>
         </p>
         <p class="ligne">
-          <span class="tag">{ETIQUETTES[l.etiquette]}</span> {typo(phrase(l))}
+          <span class="tag">{etiquette(l)}</span> {typo(phrase(l))}
           {l.surchargee && <span class="surcharge"> Étiquette fixée au cas par cas : {typo(l.justification ?? '')}</span>}
         </p>
+        {l.sourcesRole.length > 0 && <SourceRefs sources={versRefs(l.sourcesRole)} />}
         <p class="resultat">{resultat(l.scrutin)}</p>
         {l.voteScrutin && l.voteScrutin.id !== l.scrutin.id && <p class="resultat">{resultat(l.voteScrutin)}</p>}
-        <details class="detail">
+        <details class="detail" data-vote={`${votes.parcours?.data.candidat.id}:${l.scrutin.id}:${l.etiquette}`}>
           <summary>Intitulé officiel et sources</summary>
           <p>
             {typo(l.scrutin.data.intitule)}

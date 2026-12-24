@@ -1,0 +1,24 @@
+prenom: Amine
+nom: Kessaci
+candidat: glucksmann
+role: adjoint au maire de Marseille, co-porte-parole national des Écologistes jusqu'au 21 décembre 2026
+ralliement:
+  texte: >-
+    Le 22 décembre 2026 à Marseille, quelques heures après avoir annoncé son départ des Écologistes, en désaccord avec
+    l'alliance conclue avec Jean-Luc Mélenchon : « Je suis très fier aujourd'hui de rejoindre Raphaël Glucksmann dans
+    l'élection présidentielle, parce que je crois qu'il est celui qui incarne le projet républicain ». Selon Destimed,
+    il doit superviser l'élaboration d'un plan de lutte contre le narcotrafic, attendu en janvier.
+  date: 2026-12-22
+  sources: [orange-afp-2026-12-22-kessaci-glucksmann, destimed-2026-12-22-kessaci-lakehal-glucksmann]
+  type: ralliement
+fonctions:
+  - intitule: Co-porte-parole des Écologistes, élu avec 79 % des suffrages exprimés
+    debut: 2026-10-26
+    fin: 2026-12-21
+    sources: [lesecologistes-2026-10-26-kessaci-porte-parole, france3-2026-12-21-kessaci-porte-parole]
+recherche: >-
+  Même grille que pour les autres soutiens : fonctions nationales depuis 2012, textes portés, propos, polémiques avec
+  réaction nommée, affirmations vérifiées depuis le 1er janvier 2026, décisions de justice (23 décembre 2026, par le moteur
+  de recherche et les articles ouverts ; AFP Factuel et Les Décodeurs n'ont pas été rouverts). Aucun mandat parlementaire ni poste au gouvernement, donc aucun texte
+  national à présenter ; son mandat municipal est hors du périmètre. Aucune polémique avec une réaction nommée, aucune
+  affirmation vérifiée ni procédure le visant trouvée.

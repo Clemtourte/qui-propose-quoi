@@ -59,6 +59,19 @@ def test_full_page_without_date_of_past_record_search_is_an_error(tmp_path):
     assert errors_for(base) == []
 
 
+def test_check_date_older_than_a_noted_search_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    dupont = yaml.safe_load((base / "candidats/dupont.yaml").read_text("utf-8"))
+    notes = {"verifications": "Recherche identique pour tous, close le 23 décembre 2026."}
+    write(base, "candidats/dupont.yaml", dupont | {"recherches": notes, "derniere_verification": "2026-12-22"})
+    assert any("antérieure à une recherche notée (2026-12-23)" in e for e in errors_for(base))
+    write(base, "candidats/dupont.yaml", dupont | {"recherches": notes, "derniere_verification": "2026-12-23"})
+    assert errors_for(base) == []
+    theme = {"titre": "Retraites", "ordre": 1, "questions": [{"id": "age"}], "derniere_verification": "2026-11-01"}
+    write(base, "themes/retraites.yaml", theme | {"recherches": {"avis": "Recherché le 1er décembre 2026 : rien."}})
+    assert any("themes/retraites" in e and "2026-12-01" in e for e in errors_for(base))
+
+
 def test_selection_goes_with_the_full_page(tmp_path):
     base = minimal_content(tmp_path)
     dupont = {"nom": "Dupont", "candidature": {"sources": ["presse-1"]}, "bilan_verifie_le": "2026-12-22"}
@@ -395,11 +408,11 @@ def test_supporter_without_rally_type_is_an_error(tmp_path):
 def test_supporters_and_movements_are_capped_and_sourced(tmp_path):
     base = minimal_content(tmp_path)
     ralliement = {"texte": "t", "date": "2026-12-01", "sources": ["presse-1"], "type": "officiel"}
-    for i in range(4):
+    for i in range(5):
         write(base, f"soutiens/s{i}.yaml", {"nom": f"S{i}", "candidat": "dupont", "ralliement": ralliement})
     assert not any("soutiens détaillés" in e for e in errors_for(base))
-    write(base, "soutiens/s4.yaml", {"nom": "S4", "candidat": "dupont", "ralliement": ralliement})
-    assert any("5 soutiens détaillés, 4 au plus" in e for e in errors_for(base))
+    write(base, "soutiens/s5.yaml", {"nom": "S5", "candidat": "dupont", "ralliement": ralliement})
+    assert any("6 soutiens détaillés, 5 au plus" in e for e in errors_for(base))
 
     path = base / "candidats/dupont.yaml"
     candidat = yaml.safe_load(path.read_text(encoding="utf-8"))
@@ -550,6 +563,9 @@ def test_aggregator_alone_is_an_error(tmp_path):
         "Le candidat dit « oui.",
         "» repris par l'AFP.",
         "Chiffre à vérifier.",
+        "Date tirée du nom du fichier.",
+        "Page publiée le 21 mai 2026, selon ses métadonnées.",
+        "Fichier CSV officiel (matricule 04033B).",
     ],
 )
 def test_workshop_note_is_an_error(tmp_path, note):

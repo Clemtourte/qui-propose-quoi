@@ -1,6 +1,11 @@
 candidat: lisnard
 direction:
-  - { type: chef_de_parti, formation: nouvelle-energie, intitule: "Président de Nouvelle Énergie (date de début non retrouvée ; le parti, créé en 2013, est présenté comme le sien)", debut: '2013', sources: [nouvelleenergie-2026-11-biographie-lisnard] }
+  - { type: chef_de_parti, formation: nouvelle-energie, intitule: "À la tête de Nouvelle Énergie, son parti, déployé au plan national le 9 juin 2021 (date de début de sa présidence non retrouvée)", debut: '2021-06-09', sources: [yahoo-parismatch-2021-06-09-lisnard-nouvelle-energie, nouvelleenergie-2026-11-biographie-lisnard] }
+appartenances:
+  - { formation: lr, intitule: Membre des Républicains, debut: '2016-08-13', fin: '2026-03-31', sources: [publicsenat-2016-08-13-arretes-burkini, yahoo-parismatch-2021-06-09-lisnard-nouvelle-energie, publicsenat-2026-04-01-lisnard-candidature] }
 resume: >-
-  Aucun mandat parlementaire ni poste au gouvernement : maire de Cannes depuis 2014. Nouvelle Énergie, qu'il
-  préside, n'a pas de groupe à l'Assemblée ni au Sénat.
+  Aucun mandat parlementaire ni poste au gouvernement : maire de Cannes depuis 2014. Déjà maire LR en août 2016, il reste
+  membre des Républicains jusqu'au 31 mars 2026 ; il en est alors vice-président, sans diriger le parti ni l'un de ses
+  groupes, dont les votes ne lui sont donc pas attribués. Nouvelle Énergie, créé en 2013, devient un parti national le
+  9 juin 2021 : il n'est mentionné ici qu'à partir de cette date. Celle où il en prend la présidence n'a pas été
+  retrouvée. Ce parti n'a pas de groupe à l'Assemblée ni au Sénat.

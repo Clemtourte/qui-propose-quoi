@@ -246,8 +246,8 @@ const institutions = defineCollection({
 });
 
 // A leading supporter of a candidate. Rule, same for all: has been minister, party leader, president of a parliamentary
-// group or presidential candidate, or holds an official role in the campaign (spokesperson, campaign director...).
-// Four detailed supporters per candidate at most (donnees/soutiens/manifeste-soutiens.yaml). Their own
+// group or presidential candidate, holds an official role in the campaign (spokesperson, campaign director...), or has
+// just left the national leadership of another party to join the candidate (rule widened on 23 Dec. 2026). Five detailed supporters per candidate at most (donnees/soutiens/manifeste-soutiens.yaml). Their own
 // record, statements and checked claims are entries carrying `soutien`, shown in a block of their own on the candidate
 // page, never mixed with the candidate's. Someone who changes camp gets a new dated record, not an overwrite.
 const soutiens = defineCollection({
@@ -578,6 +578,9 @@ const parcours = defineCollection({
         }),
       )
       .default([]),
+    // Plain membership of a party the candidate does not lead: named on the lines without a seat or a post, and that
+    // party's group votes are never shown as theirs. `intitule` reads as a label (« Membre des Républicains »).
+    appartenances: z.array(z.strictObject({ formation: reference('formations'), ...periode })).default([]),
     // Period covered, written for the top of the « Bilan » section.
     resume: z.string(),
   }),

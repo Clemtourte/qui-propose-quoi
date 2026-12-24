@@ -1,7 +1,7 @@
 titre: "Fiscalité et budget"
 ordre: 2
 accroche: "Impôts, dépense publique, déficit et dette."
-derniere_verification: 2026-11-01
+derniere_verification: '2026-12-23'
 questions:
   - id: deficit
     libelle: Objectif de déficit

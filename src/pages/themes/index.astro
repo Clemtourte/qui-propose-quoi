@@ -8,7 +8,7 @@ const candidats = await getCandidats();
 const couverture = await getCouverture(themes, candidats);
 ---
 
-<Base title="Thèmes">
+<Base title="Thèmes" description={`${themes.length} thèmes de la présidentielle 2027 : sur chacun, ce que propose chaque candidat, avec les sources.`}>
   <div class="wrap">
     <h1>Thèmes</h1>
     <ThemeGrid themes={themes} couverture={couverture} total={candidats.length} />

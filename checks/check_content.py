@@ -197,7 +197,7 @@ def check_bilan(e: dict, where: str, data: dict, report: Report) -> None:
 
 
 # Leading supporters detailed per candidate, and dated absences, refusals or defections (ticket 6).
-MAX_SOUTIENS = 4
+MAX_SOUTIENS = 5
 MAX_MOUVEMENTS = 3
 
 
@@ -240,7 +240,7 @@ NOTE_ATELIER = re.compile(
     r"\b(re)?lue?s? (en entier|le \d|dans|par|directement|à la source)|\b(non|pas été|pu être|été) (re)?"
     r"(lu|ouvert|consulté|regardé|recoupé|repris|vérifié)e?s?\b|inaccessible|introuvable|seul(ement|e)? (le titre|l'intitulé)"
     r"|extraction|erreur \d{3}|recompté|relevée?s?\b|à (re-?)?(vérifier|ajouter|actualiser|recouper)|à ne pas|ne pas en tirer"
-    r"|gratuite|tronqué|donnees/|content/|\.ya?ml",
+    r"|gratuite|tronqué|donnees/|content/|\.ya?ml|métadonnée|matricule|nom du fichier|fichiers? (CSV|daté|de 20)|\bdéduite?s? d",
     re.IGNORECASE,
 )
 
@@ -259,6 +259,41 @@ def defaut_note(note: str) -> str | None:
 FONCTION_DATEE = re.compile(r"\b(ministre|sénat(eur|rice)|présidente? du groupe|députée?(?! europ))\b", re.IGNORECASE)
 # A check date belongs to `verifie_le`: typed into the text, it would stay when the check is done again.
 DATE_RECOPIEE = re.compile(r"vérifiée? le \d|\bau \d{1,2}(er)? \w+ 20\d\d", re.IGNORECASE)
+
+
+MOIS = [
+    "janvier",
+    "février",
+    "mars",
+    "avril",
+    "mai",
+    "juin",
+    "juillet",
+    "août",
+    "septembre",
+    "octobre",
+    "novembre",
+    "décembre",
+]
+RECHERCHE_DATEE = re.compile(
+    rf"\b(?:recherchée?s?|close|prolongée?|reprise|complétée?|vérifiée?)(?: jusqu'au| le)? (\d{{1,2}})(?:er)? ({'|'.join(MOIS)}) (20\d\d)",
+    re.IGNORECASE,
+)
+
+
+def derniere_recherche(notes: dict | None) -> str:
+    """Latest search date written in the research notes of a page (ISO), or an empty string."""
+    texte = " ".join(" ".join(str(n) for n in (notes or {}).values()).split())
+    dates = [f"{a}-{MOIS.index(m.lower()) + 1:02d}-{int(j):02d}" for j, m, a in RECHERCHE_DATEE.findall(texte)]
+    return max(dates, default="")
+
+
+def check_dates(where: str, page: dict, report: Report) -> None:
+    """The check date of a page is never older than the last search its own notes describe."""
+    affichee = str(page.get("derniere_verification") or "")
+    derniere = max(derniere_recherche(page.get("recherches")), str(page.get("bilan_verifie_le") or ""))
+    if affichee and affichee < derniere:
+        report.error(where, f"derniere_verification ({affichee}) antérieure à une recherche notée ({derniere})")
 
 
 # Days after which a current function absent from the dated career must be checked again.
@@ -340,6 +375,8 @@ def run_checks(data: dict) -> Report:
         for i, item in enumerate(c.get("vision") or []):
             check_sourced(item, f"{where} (vision[{i}])", data, report, used, demo)
         check_entete(cid, c, data, report, used, demo)
+        if not demo:
+            check_dates(where, c, report)
         # Theme cards date the absence of a past record with it.
         if c.get("fiche") == "complete" and not c.get("bilan_verifie_le"):
             report.error(where, "bilan_verifie_le manquant (date de la dernière vérification du bilan)")
@@ -453,6 +490,7 @@ def run_checks(data: dict) -> Report:
 
     for tid, t in data["themes"].items():
         where = f"themes/{tid}"
+        check_dates(where, t, report)
         eg = t.get("etat_graphique")
         if eg:
             check_sourced(eg, f"{where} (etat_graphique)", data, report, used, False)
@@ -507,10 +545,10 @@ def check_votes(data: dict, report: Report, used: set[str]) -> None:
     for pid, p in data["parcours"].items():
         where = f"parcours/{pid}"
         check_ref("candidats", p.get("candidat"), where, data, report)
-        for champ in ("mandats", "gouvernement", "direction"):
+        for champ in ("mandats", "gouvernement", "direction", "appartenances"):
             for i, periode in enumerate(p.get(champ) or []):
                 check_sourced(periode, f"{where} ({champ}[{i}])", data, report, used, False)
-                if champ == "direction":
+                if champ in ("direction", "appartenances"):
                     check_ref("formations", periode.get("formation"), f"{where} ({champ}[{i}])", data, report)
     for fid, f in data["formations"].items():
         where = f"formations/{fid}"

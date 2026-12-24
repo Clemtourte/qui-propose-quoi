@@ -1,7 +1,7 @@
 titre: "Immigration"
 ordre: 3
 accroche: "Entrées, titres de séjour, asile, intégration, éloignements."
-derniere_verification: 2026-11-01
+derniere_verification: '2026-12-23'
 questions:
   - id: niveau
     libelle: Niveau d'immigration visé

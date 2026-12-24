@@ -8,7 +8,9 @@ export type Periode = { intitule: string; debut: string; fin?: string; sources: 
 export type Mandat = Periode & { assemblee: 'an' | 'senat' | 'pe' };
 export type Poste = Periode & { gouvernement: string; premier_ministre: boolean };
 export type Direction = Periode & { type: 'chef_de_parti' | 'president_groupe' | 'fondateur'; formation: string };
-export type Parcours = { mandats: Mandat[]; gouvernement: Poste[]; direction: Direction[] };
+// Plain membership of a party the candidate does not lead: never gives that party's group votes.
+export type Appartenance = Periode & { formation: string };
+export type Parcours = { mandats: Mandat[]; gouvernement: Poste[]; direction: Direction[]; appartenances?: Appartenance[] };
 
 export type GroupeFormation = { assemblee: 'an' | 'senat'; legislature: number; nom: string; sources: string[] };
 export type Formation = { id: string; nom: string; groupes: GroupeFormation[]; sources: string[] };
@@ -63,7 +65,12 @@ export type Ligne = {
   porteur?: VoteRecord['porteur'];
   // Seat held in another assembly, which did not vote on this (a senator on a censure motion, with no other role).
   mandat?: Mandat;
+  // Party the candidate belonged to without leading it, on a line without a seat or a post.
+  appartenance?: Appartenance;
+  // The scrutin's own page, its Senate equivalent's, and the career period behind the label. Nothing else.
   sources: string[];
+  // What backs the author or presenter role written on the line, when it is not the scrutin's page itself.
+  sourcesRole: string[];
 };
 
 /** Was this period running on that date? Both ends included: a role ending on the day of the vote still counts. */
@@ -74,6 +81,9 @@ const VOTES_EXPRIMES: Position[] = ['pour', 'contre', 'abstention'];
 
 // Order of the direction types when a candidate held several at once: party head first.
 const ORDRE_DIRECTION: Direction['type'][] = ['chef_de_parti', 'president_groupe', 'fondateur'];
+
+/** The scrutin's own page comes first in its record; press articles and official lists that follow are not shown. */
+const page = (s: Scrutin) => s.sources.slice(0, 1);
 
 /** Group of a formation in the analysis of this scrutin (Assemblée side for the Congrès), or undefined. */
 export function groupeDeFormation(s: Scrutin, f: Formation): Groupe | undefined {
@@ -97,13 +107,16 @@ export function ligneVote(
   scrutins: Map<string, Scrutin>,
 ): Ligne {
   const r = s.votes[candidat];
-  const base = { surchargee: false, porteur: r?.porteur, sources: [...(r?.sources ?? [])] } as const;
+  const sourcesRole = (v: VoteRecord | undefined, x: Scrutin) => (v?.porteur ? v.sources.filter((i) => !x.sources.includes(i)) : []);
+  const base = { surchargee: false, porteur: r?.porteur, sources: page(s), sourcesRole: sourcesRole(r, s) };
   const date = s.date;
   const siege = (assemblee: Mandat['assemblee']) => parcours.mandats.find((m) => m.assemblee === assemblee && enCours(m, date));
   const poste = parcours.gouvernement.find((p) => enCours(p, date));
   const directions = parcours.direction
     .filter((d) => enCours(d, date))
     .sort((a, b) => ORDRE_DIRECTION.indexOf(a.type) - ORDRE_DIRECTION.indexOf(b.type));
+
+  const appartenance = parcours.appartenances?.find((a) => enCours(a, date));
 
   const ligneFormation = (): Ligne | undefined => {
     if (r?.direction === false) return undefined;
@@ -119,11 +132,8 @@ export function ligneVote(
       g = groupeDeFormation(s, f);
     }
     const sources = [...base.sources, ...d.sources];
-    if (g) {
-      const gf = f.groupes.find((x) => x.nom === g.nom);
-      return { ...base, etiquette: 'formation', direction: d, formation: f, groupe: g, sources: [...sources, ...s.sources, ...(gf?.sources ?? [])] };
-    }
-    return { ...base, etiquette: 'sans_groupe', direction: d, formation: f, sources: [...sources, ...f.sources, ...s.sources] };
+    if (g) return { ...base, etiquette: 'formation', direction: d, formation: f, groupe: g, sources };
+    return { ...base, etiquette: 'sans_groupe', direction: d, formation: f, appartenance, sources: [...sources, ...(appartenance?.sources ?? [])] };
   };
 
   // 1. A label written in the record wins, with its justification.
@@ -136,7 +146,6 @@ export function ligneVote(
       justification: r.justification,
       vote: r.position ? { scrutin: s, position: r.position, groupe: r.groupe, delegation: r.delegation } : undefined,
       poste: r.etiquette === 'gouvernement' ? poste : undefined,
-      sources: [...(derivee?.sources ?? base.sources), ...s.sources],
     };
   }
 
@@ -146,7 +155,6 @@ export function ligneVote(
       ...base,
       etiquette: VOTES_EXPRIMES.includes(r.position) ? 'personnel' : 'absent',
       vote: { scrutin: s, position: r.position, groupe: r.groupe, delegation: r.delegation },
-      sources: [...base.sources, ...s.sources],
     };
   }
   const chambre = s.assemblee === 'senat' ? 'senat' : 'an';
@@ -170,7 +178,8 @@ export function ligneVote(
         etiquette: VOTES_EXPRIMES.includes(re.position) ? 'personnel' : 'absent',
         vote: { scrutin: eq, position: re.position, groupe: re.groupe, delegation: re.delegation },
         porteur: re.porteur ?? base.porteur,
-        sources: [...base.sources, ...re.sources, ...eq.sources],
+        sources: [...base.sources, ...page(eq)],
+        sourcesRole: re.porteur ? sourcesRole(re, eq) : base.sourcesRole,
       };
     }
   }
@@ -180,5 +189,13 @@ export function ligneVote(
 
   // 5. Lead role in a party or group: that group's vote, or no group of the party in this assembly.
   const autre = siege('senat');
-  return ligneFormation() ?? { ...base, etiquette: 'sans_role', mandat: autre, sources: [...base.sources, ...(autre?.sources ?? [])] };
+  return (
+    ligneFormation() ?? {
+      ...base,
+      etiquette: 'sans_role',
+      mandat: autre,
+      appartenance,
+      sources: [...base.sources, ...(autre?.sources ?? []), ...(appartenance?.sources ?? [])],
+    }
+  );
 }

@@ -373,3 +373,14 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Phrase retirée : « Les candidats qui ne sont pas suivis ont une fiche courte », inexacte (seule Marine Tondelier en a une). Page Candidats : « Fiches courtes » au lieu de « Autres candidats déclarés ».
 - Champ `selection` obligatoire sur chaque fiche complète : l'exception affichée en est tirée.
 - Contrôles ajoutés et testés : mentions légales présentes, complètes et liées depuis chaque page ; aucune adresse e-mail ni aucun numéro de téléphone publié sans validation.
+
+## 23 décembre 2026 (réserves des tickets 4 à 9, lot A)
+- Soutiens : Amine Kessaci et Samia Lakehal ajoutés chez Raphaël Glucksmann (ralliements du 22 décembre à Marseille ; AFP, Destimed, JDD). Plafond porté de quatre à cinq et règle élargie aux personnes qui viennent de quitter la direction nationale d'un autre parti pour rejoindre un candidat, pour les huit fiches. Une recherche par candidat du 18 au 23 décembre : aucun autre ralliement de premier plan trouvé. Christophe Naegelen (Lisnard) et Gérard Larcher (Retailleau), soutiens plus anciens, ajoutés avec leur source dans « Ce qu'en disent soutiens et adversaires », sans fiche détaillée.
+- Votes de David Lisnard : membre des Républicains (attesté en août 2016) jusqu'au 31 mars 2026, à la tête de Nouvelle Énergie à partir du 9 juin 2021 seulement ; date de début de sa présidence non retrouvée, écrite comme telle. Aucun vote LR ne lui est attribué (testé).
+- Dépliages de vote et de censure : page du scrutin (et de son équivalent au Sénat), puis source de la période de parcours qui justifie l'étiquette, rien d'autre. Les deux sources qui établissent le rôle de Gabriel Attal (déclaration sur l'Ukraine, proposition de loi sur la justice des mineurs) sont affichées à côté de ce rôle, hors du dépliage. Les articles de presse et la liste officielle des motions restent dans les données.
+- Registre : neuf notes débarrassées des remarques sur les fichiers et leurs métadonnées. Marine Tondelier reste dans le filtre Candidat, avec la mention « candidature retirée ».
+- Comparateur : la ligne du bilan dit « hors votes sur les grands textes » et renvoie aux votes de la carte quand il y en a.
+- Dates : fiches et thèmes au 23 décembre 2026, jour de la dernière recherche décrite dans leurs notes. L'absence de bilan reste datée du 22 décembre : c'est le jour où ce bilan a été vérifié ; le ticket 8, le 23, a seulement recompté les entrées.
+- Zemmour, Proche-Orient : déclaration du 30 octobre 2023 à Tel-Aviv rétablie avec la dépêche de l'AFP (France 24). La phrase sur la trêve n'y figure pas et reste retirée.
+- Recherche : phrase redondante supprimée. Pages Thèmes et Candidats : description propre pour l'aperçu de partage.
+- Contrôles ajoutés et testés : source étrangère dans un dépliage de vote, comparateur sans la mention des votes, date de vérification antérieure à une recherche notée, remarque sur un fichier dans une note affichée.

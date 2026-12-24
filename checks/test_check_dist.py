@@ -360,3 +360,78 @@ def test_source_of_the_criterion_is_linked_from_the_about_page(site, capsys):
     write(site, "dist/a-propos/index.html", ROBOTS)
     code, out = run(site, capsys)
     assert code == 1 and "donnée comme citée dans À propos" in out
+
+
+@pytest.fixture
+def avec_votes(site):
+    write(site, "content/sources/page.yaml", "url: https://an.fr/scrutins/1\n")
+    write(site, "content/sources/article.yaml", "url: https://presse.fr/a\n")
+    write(site, "content/sources/mandat.yaml", "url: https://an.fr/depute\n")
+    write(site, "content/sources/poste.yaml", "url: https://elysee.fr/poste\n")
+    write(site, "content/sources/futur.yaml", "url: https://elysee.fr/futur\n")
+    write(site, "content/scrutins/an-1.yaml", "date: 2023-03-20\nsources: [page, article]\n")
+    write(
+        site,
+        "content/parcours/dupont.yaml",
+        "mandats: [{debut: 2022-06-22, sources: [mandat]}]\n"
+        "gouvernement: [{debut: 2022-07-04, sources: [poste]}, {debut: 2024-01-09, sources: [futur]}]\n",
+    )
+    return site
+
+
+def vote(*urls: str, etiquette: str = "gouvernement") -> str:
+    liens = "".join(f'<a href="{u}">s</a>' for u in urls)
+    return f'{ROBOTS}<details class="detail" data-vote="dupont:an-1:{etiquette}"><summary>x</summary>{liens}</details>'
+
+
+def test_vote_sources(avec_votes, capsys):
+    write(avec_votes, "dist/candidats/dupont/index.html", vote("https://an.fr/scrutins/1", "https://elysee.fr/poste"))
+    code, out = run(avec_votes, capsys)
+    assert code == 0, out
+
+
+@pytest.mark.parametrize(
+    ("page", "attendu"),
+    [
+        (vote("https://an.fr/scrutins/1", "https://presse.fr/a"), "source étrangère https://presse.fr/a"),
+        # A career period not running on the day of the vote does not back the label.
+        (vote("https://an.fr/scrutins/1", "https://elysee.fr/futur"), "source étrangère https://elysee.fr/futur"),
+        # A running period that is not the one behind the label is stray too, and the right one must be there.
+        (vote("https://an.fr/scrutins/1", "https://an.fr/depute"), "source étrangère https://an.fr/depute"),
+        (
+            vote("https://an.fr/scrutins/1", "https://elysee.fr/poste", etiquette="personnel"),
+            "source étrangère https://elysee.fr/poste",
+        ),
+        (vote("https://an.fr/scrutins/1"), "étiquette sans source de parcours"),
+        (vote("https://an.fr/depute"), "page du scrutin non citée"),
+        (ROBOTS, "aucun vote déplié"),
+    ],
+)
+def test_vote_with_a_stray_or_missing_source(avec_votes, capsys, page, attendu):
+    write(avec_votes, "dist/candidats/dupont/index.html", page)
+    code, out = run(avec_votes, capsys)
+    assert code == 1 and attendu in out
+
+
+@pytest.mark.parametrize(("assemblee", "code"), [("senat", 0), ("an", 1)])
+def test_senate_page_only_backs_a_senator(avec_votes, capsys, assemblee, code):
+    write(avec_votes, "content/sources/senat.yaml", "url: https://senat.fr/s/2\n")
+    write(avec_votes, "content/scrutins/senat-2.yaml", "date: 2023-03-20\nsources: [senat]\n")
+    scrutin = "date: 2023-03-20\nsources: [page]\nequivalent_senat: senat-2\n"
+    write(avec_votes, "content/scrutins/an-1.yaml", scrutin)
+    mandat = f"mandats: [{{assemblee: {assemblee}, debut: 2022-06-22, sources: [mandat]}}]\n"
+    write(avec_votes, "content/parcours/dupont.yaml", mandat)
+    page = vote("https://an.fr/scrutins/1", "https://senat.fr/s/2", etiquette="personnel")
+    write(avec_votes, "dist/candidats/dupont/index.html", page)
+    obtenu, out = run(avec_votes, capsys)
+    assert obtenu == code, out
+    assert ("source étrangère https://senat.fr/s/2" in out) == bool(code)
+
+
+def test_comparator_says_votes_are_apart(site, capsys):
+    page = f'{ROBOTS}<h2 id="a">A</h2><section data-comparateur><th>Bilan et promesses passées</th></section>'
+    write(site, "dist/themes/sante/index.html", page)
+    code, out = run(site, capsys)
+    assert code == 1 and "comparateur sans la mention" in out
+    write(site, "dist/themes/sante/index.html", page.replace("passées", "passées, hors votes sur les grands textes"))
+    assert run(site, capsys)[0] == 0

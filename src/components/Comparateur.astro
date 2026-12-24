@@ -10,9 +10,11 @@ interface Props {
   questions: Array<{ id: string; libelle: string }>;
   parCandidat: CandidatTheme[];
   themeId: string;
+  // Number of scrutins on the major texts shown on each candidate's card for this theme.
+  nbVotes: Record<string, number>;
 }
 
-const { questions, parCandidat, themeId } = Astro.props;
+const { questions, parCandidat, themeId, nbVotes } = Astro.props;
 const MAX = 3;
 ---
 
@@ -106,7 +108,7 @@ const MAX = 3;
           }
         </tr>
         <tr class="row-label">
-          <th scope="colgroup" data-label>Bilan et promesses passées</th>
+          <th scope="colgroup" data-label>Bilan et promesses passées, hors votes sur les grands textes</th>
         </tr>
         <tr>
           {
@@ -118,6 +120,14 @@ const MAX = 3;
                   </div>
                 ) : (
                   <p class="nd" data-bilan-absent={`comparateur:${c.id}`}>{absenceBilan(c)}</p>
+                )}
+                {nbVotes[c.id] > 0 && (
+                  <p class="votes-cmp">
+                    <a href={`#carte-${c.id}`}>
+                      {/* Scrutins, not votes: some candidates had no seat, and the card says so. */}
+                      Grands textes et motions de censure : {nbVotes[c.id]} scrutin{nbVotes[c.id] > 1 ? 's' : ''}, avec son vote ou sa situation
+                    </a>
+                  </p>
                 )}
               </td>
             ))

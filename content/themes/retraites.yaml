@@ -1,7 +1,7 @@
 titre: "Retraites"
 ordre: 1
 accroche: "Âge de départ, durée de cotisation, financement du système."
-derniere_verification: 2026-11-01
+derniere_verification: '2026-12-23'
 questions:
   - id: age-legal
     libelle: Âge légal de départ
