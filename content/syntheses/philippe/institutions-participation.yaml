@@ -9,6 +9,12 @@ reponses:
 courtes:
   referendum: "Règle d'or ; immigration non exclue"
   institutions: "Une vingtaine d'ordonnances en juillet 2027"
+releves:
+  referendum:
+    etiquette: programme_2027
+    date: '2026-11-18'
+    recherche_le: '2026-12-25'
+    piste: 'Programme, page « Finances publiques », mise à jour le 18 novembre 2026.'
 date: '2026-11-18'
 sources:
 - edouardphilippe-2026-11-programme-comptes-publics

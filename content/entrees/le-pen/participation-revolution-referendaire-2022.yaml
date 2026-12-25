@@ -2,12 +2,14 @@ candidat: le-pen
 theme: institutions-participation
 rubrique: participation
 nature: position
+etiquette: position_ancienne
 titre: « Révolution référendaire » (programme de 2022)
 texte: >-
   Programme de 2022 : abaisser à 500 000 électeurs le seuil de déclenchement d'un référendum d'initiative citoyenne
   (RIC) permettant d'abroger ou de proposer une loi ; soumettre obligatoirement à référendum les traités « portant
   limitation de souveraineté » ; passer à un septennat non renouvelable ; interdire pendant quinze ans l'adoption
   d'un texte rejeté par référendum, sauf nouveau référendum. Pour 2027, voir la promesse « Référendum d'initiative citoyenne et proportionnelle » dans son bilan.
+questions: [referendum, initiative, institutions]
 date: '2022-04-12'
 sources:
 - publicsenat-2022-04-12-le-pen-referendum

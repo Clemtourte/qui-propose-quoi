@@ -13,6 +13,12 @@ courtes:
   initiative: "RIC révocatoire, législatif, abrogatoire, constitutionnel"
   conventions: "Propositions présentées à l'Assemblée"
   institutions: "Constituante, proportionnelle, fin du 49.3"
+releves:
+  referendum:
+    etiquette: programme_2027
+    date: '2026-11-06'
+    recherche_le: '2026-12-25'
+    piste: 'L''Avenir en commun, programme publié le 6 novembre 2026.'
 date: '2026-11-06'
 sources:
 - aec-2026-11-06-6e-ch1

@@ -2,6 +2,7 @@ candidat: zemmour
 theme: institutions-participation
 rubrique: participation
 nature: position
+etiquette: position_ancienne
 titre: Référendums sur l'immigration et les traités européens (programme de 2022)
 citation:
   texte: >-
@@ -13,6 +14,7 @@ texte: >-
   Programme de 2022 : un référendum sur l'immigration, la sécurité et la justice après les législatives, puis une
   réforme rendant le référendum obligatoire pour « toutes ratification de traités européens, toute révision de la
   Constitution ou tout élargissement de l'Union européenne ». Leur reprise dans le projet de 2027 n'est pas documentée.
+questions: [referendum]
 date: '2022-03-23'
 sources:
 - publicsenat-2022-03-23-zemmour-programme

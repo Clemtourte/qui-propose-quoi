@@ -12,6 +12,12 @@ reponses:
 courtes:
   referendum: "Sur « la politique migratoire globalement »"
   institutions: "« Dernier mot » au Parlement face au Conseil constitutionnel"
+releves:
+  referendum:
+    etiquette: declaration_campagne
+    date: '2026-11-10'
+    recherche_le: '2026-12-25'
+    piste: 'La page « Priorités » de son site de campagne ne parle pas de référendum. La promesse a été faite sur TF1, rapportée par l''AFP.'
 date: '2026-11-10'
 sources:
 - sudradio-afp-2026-11-10-zemmour-candidature

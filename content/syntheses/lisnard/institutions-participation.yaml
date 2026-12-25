@@ -13,5 +13,11 @@ reponses:
 courtes:
   referendum: "Article 11 élargi, référendum sur l'immigration"
   institutions: "Pouvoir réglementaire aux collectivités, environ quinze ministres"
+releves:
+  referendum:
+    etiquette: programme_2027
+    date: '2026-12-10'
+    recherche_le: '2026-12-25'
+    piste: 'Site de Nouvelle Énergie : questions-réponses sur les référendums et compte rendu de l''émission du 10 décembre 2026.'
 date: 2026-12-10
 sources: [nouvelleenergie-qr-referendums, nouvelleenergie-qr-referendum-immigration, nouvelleenergie-programme-maitre-de-notre-destin, nouvelleenergie-programme-renouveau-civique, nouvelleenergie-2026-11-23-grand-oral, nouvelleenergie-2026-12-11-heure-de-verite, nouvelleenergie-2026-11-27-france2-20h]

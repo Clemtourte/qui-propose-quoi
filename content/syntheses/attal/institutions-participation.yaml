@@ -4,12 +4,20 @@ phrase: >-
   Un référendum chaque année lors d'une « journée référendaire », une Constitution révisée pour « faciliter massivement
   » le référendum, 350 députés et 200 sénateurs.
 reponses:
-  referendum: Une « journée référendaire » par an, à questions multiples ; référendums locaux facilités
+  referendum: Une « journée référendaire » par an, à questions multiples ; réforme institutionnelle soumise au vote ; référendums locaux facilités
   institutions: 350 députés et 200 sénateurs ; nominations politiques à la tête des grandes administrations
 courtes:
   referendum: "Une « journée référendaire » par an"
   institutions: "350 députés et 200 sénateurs"
-date: '2026-08-01'
+releves:
+  referendum:
+    etiquette: programme_2027
+    date: '2026-08-02'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne : mesures sur la journée référendaire, les référendums locaux et la réforme institutionnelle.'
+date: '2026-08-02'
 sources:
+- attalpresident-2026-08-02-journee-referendaire
+- attalpresident-2026-08-02-reforme-institutionnelle
 - lejdd-2026-08-01-attal-institutions
 - journaldunet-2026-08-03-attal-institutions

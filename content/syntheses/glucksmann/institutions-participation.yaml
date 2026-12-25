@@ -1,18 +1,30 @@
 candidat: glucksmann
 theme: institutions-participation
 phrase: >-
-  La proportionnelle aux législatives, l'investiture du Premier ministre par l'Assemblée et une convention citoyenne
-  sur l'immigration.
+  Un « référendum d'initiative citoyenne et délibératif » généralisé, la proportionnelle aux législatives, l'investiture
+  du Premier ministre par l'Assemblée et une convention citoyenne sur l'immigration.
 reponses:
+  referendum: Référendums locaux ou nationaux déclenchés par les citoyens (6 décembre 2026) ; sujets non précisés
+  initiative: « Référendum d'initiative citoyenne et délibératif » généralisé ; nombre de signatures non précisé
   conventions: Convention citoyenne sur l'immigration, propositions soumises au vote du Parlement
   institutions: >-
     Proportionnelle ; investiture du Premier ministre par un vote de confiance ; financement des partis par un «
     fléchage » choisi par les citoyens
 courtes:
+  referendum: "Locaux ou nationaux, à l'initiative des citoyens"
+  initiative: "« Référendum d'initiative citoyenne et délibératif »"
   conventions: "Convention sur l'immigration, vote du Parlement"
   institutions: "Proportionnelle, Premier ministre investi par un vote"
-date: '2026-05-28'
+releves:
+  referendum:
+    etiquette: declaration_campagne
+    date: '2026-12-06'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne, livret « Révolution écologique » et Cahier de Noël parcourus : rien sur le référendum. La proposition vient de son meeting du 6 décembre, rapporté par LCP et Acteurs publics.'
+date: '2026-12-06'
 sources:
+- lcp-2026-12-07-glucksmann-proportionnelle
+- acteurspublics-2026-12-glucksmann-reforme-etat
 - franceinfo-2025-06-23-glucksmann-vision
 - franceinfo-2026-02-08-tribune-proportionnelle
 - lcp-2026-05-26-glucksmann-programme

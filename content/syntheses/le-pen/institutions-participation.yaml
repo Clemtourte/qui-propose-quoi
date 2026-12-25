@@ -5,14 +5,21 @@ phrase: >-
   d'initiative populaire à partir de deux millions de signatures et un retour au septennat.
 reponses:
   referendum: >-
-    Référendum (article 11) sur l'immigration ; référendum sur la lutte contre les « idéologies islamistes » (Euronews) ;
+    Référendum sur l'immigration après la formation du gouvernement (13 décembre 2026), par l'article 11 ; référendum sur la lutte contre les « idéologies islamistes » (Euronews) ;
     référendum sur les retraites si elle n'obtient pas de majorité absolue (17 novembre 2026)
   initiative: Référendum d'initiative populaire à partir de 2 millions de signatures, sans révision de la Constitution (500 000 en 2022)
   institutions: Retour au septennat, unique ou renouvelable encore en débat ; proportionnelle avec prime majoritaire
 courtes:
   referendum: "Immigration, « idéologies islamistes » ; retraites sous condition"
-date: '2026-12-09'
+releves:
+  referendum:
+    etiquette: programme_2027
+    date: '2026-12-13'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne : discours de Bouéni, 13 décembre 2026.'
+date: '2026-12-13'
 sources:
+- marinelepen-2026-12-13-discours-boueni
 - franceinfo-2026-11-17-reforme-retraites-rn
 - franceinfo-2026-10-13-ferrand-referendum
 - euronews-2026-09-17-le-pen-referendum

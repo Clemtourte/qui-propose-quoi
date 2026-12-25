@@ -436,3 +436,8 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Thème « Éducation », élèves par classe : les huit candidats cherchés à nouveau le même jour. Position officielle 2027 (4 / 8) : Attal, Glucksmann, Mélenchon, Philippe. Affiché sans être compté : Le Pen (programme de 2022).
 - Lisnard, Retailleau et Zemmour : rien trouvé, avec la date et la piste sur leur carte. Pour Retailleau, la piste cite la phrase de son projet qui raisonne « à taux d'encadrement constant ».
 - Glucksmann : Cahier de Noël de sa campagne ajouté (« zéro poste supprimé », classes allégées d'abord en primaire).
+
+## 25 décembre 2026 (colonne Référendum)
+- Thème « Institutions », référendum : les huit candidats cherchés à nouveau le même jour. Position officielle 2027 (6 / 8) : Attal, Le Pen, Lisnard, Mélenchon, Philippe, Retailleau. Affichés sans être comptés : Glucksmann (meeting du 6 décembre 2026, case vide jusqu'ici) et Zemmour (TF1, 10 novembre).
+- Le Pen et Retailleau : la source est désormais leur site de campagne, et non plus seulement la presse. Philippe : la règle d'or par référendum a sa carte dans ce thème.
+- Les cartes déjà publiées sur le référendum sont reliées à la colonne ; elles ne l'étaient pas.

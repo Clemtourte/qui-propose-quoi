@@ -511,3 +511,15 @@ amendements:
       philippe: programme_2027 (2026-11-18, sans chiffre)
       retailleau: absence (raisonne à taux d'encadrement constant, écrit dans la piste)
       zemmour: absence
+  - date: 2026-12-25
+    objet: Référendum, huit cases traitées.
+    compteur: { avant: 7 cases remplies sans origine et 1 vide, officielles_2027: 6, etiquetees: 2, absences: 0 }
+    cases:
+      attal: programme_2027 (2026-08-02)
+      glucksmann: declaration_campagne (2026-12-06, meeting ; case vide jusqu'ici)
+      le-pen: programme_2027 (2026-12-13, discours publié sur son site)
+      lisnard: programme_2027 (2026-12-10)
+      melenchon: programme_2027 (2026-11-06)
+      philippe: programme_2027 (2026-11-18)
+      retailleau: programme_2027 (2026, page non datée)
+      zemmour: declaration_campagne (2026-11-10)
