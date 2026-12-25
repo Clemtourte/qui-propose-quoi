@@ -435,3 +435,11 @@ def test_comparator_says_votes_are_apart(site, capsys):
     assert code == 1 and "comparateur sans la mention" in out
     write(site, "dist/themes/sante/index.html", page.replace("passées", "passées, hors votes sur les grands textes"))
     assert run(site, capsys)[0] == 0
+
+
+def test_empty_section_without_a_search_date_is_an_error(tmp_path):
+    page = tmp_path / "candidats" / "dupont" / "index.html"
+    vide = "<details><summary><h2>Justice</h2> <span>Rien trouvé</span></summary></details>"
+    assert "sans date" in check_dist.check_vides_dates(tmp_path, {page: vide})[0]
+    datee = vide.replace("trouvé", "trouvé au 24 décembre 2026")
+    assert check_dist.check_vides_dates(tmp_path, {page: datee}) == []

@@ -665,3 +665,15 @@ Repérées pendant les recherches, sources non ouvertes ; elles figuraient dans 
 - **Soutiens possibles, non ouverts** : Karim Bouamrane pour Raphaël Glucksmann (3 décembre 2026) ; François Baroin pour Bruno Retailleau (8 octobre 2026).
 - **Répondent à la règle, sans fiche détaillée** : Christophe Naegelen, président du groupe LIOT, pour David Lisnard (CNEWS, 25 novembre 2026) ; Stéphane Peu, président du groupe communiste, pour Jean-Luc Mélenchon (déjà cité dans « Absences, refus et défections ») ; Gérard Larcher pour Bruno Retailleau (Entrevue, 16 décembre 2026).
 - **David Lisnard** : date d'adhésion aux Républicains et date de début de sa présidence de Nouvelle Énergie non retrouvées. Première attestation « maire LR » ouverte : Public Sénat, 13 août 2016.
+
+## Propos publics, lot A (24 décembre 2026)
+- **Vidéos primaires** : Le Pen (LCI, 2025), Lisnard (LCI, 2026), Philippe (LCI, 2025) et Retailleau (Dôme, 2025) lus dans la transcription automatique, non réécoutés. Les mots entre guillemets viennent d'une source écrite.
+- **Lisnard** : « rien à foutre, rien à cirer » n'apparaît pas dans la transcription automatique ; France 3 et Puremédias le citent. Vidéo de mise au point : description lue, paroles non transcrites.
+- **Retailleau, RTL, 4 juin 2025** (LFI « pour draguer le vote musulman, tisonnent les braises de l'antisémitisme ») : cité par TSA seul, non publié. À recouper.
+- **Retailleau, Mayotte** : la décision de la Cour de justice de la République n'est connue que par la LDH, plaignante. Issue de la plainte de Khadija Aoudia : El Moudjahid parle d'une saisine de la Cour européenne des droits de l'homme (page inaccessible).
+- **Une seule source** : excuses de Jean-Luc Mélenchon après Perpignan (AFP) ; mots de Victorin Lurel « négationniste, racialiste et suprémaciste » (Algérie360) ; réponse de Bruno Retailleau sur RMC (Le JDD).
+- **Mélenchon** : son blog refuse l'accès automatique ; les notes de 2019 et 2024 sont citées d'après la presse.
+- **Attal** : interdiction du voile avant 15 ans (mai 2025), proposition de Renaissance ; chercher ses propres mots.
+- **Mélenchon, réponse à intégrer** : selon les titres de France 24 (AFP, 26 août 2025) et du Times of Israel, il a reconnu « une montée de l'antisémitisme » en France depuis le 7 octobre 2023. Les deux pages refusent l'accès automatique (403). À lire, puis à ajouter à l'entrée « résiduel » : https://www.france24.com/fr/info-en-continu/20250826-m%C3%A9lenchon-reconna%C3%AEt-une-mont%C3%A9e-de-l-antis%C3%A9mitisme-en-france
+- **Philippe, voile (LCI, 2025)** : citation reprise par TSA et Yeni Şafak ; passage non repéré dans la vidéo de LCI, qui n'est donc pas citée en source.
+- **Le Pen, LCI 2025** : TSA parle de « révisionnisme historique » pour résumer Jean-Michel Aphatie ; ses mots exacts n'ont pas été retrouvés, donc pas de renvoi dans Racisme et discriminations.

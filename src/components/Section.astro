@@ -1,20 +1,23 @@
 ---
 // A collapsible page section. An empty section stays visible with "Non documenté"
 // and, when available, what was searched.
+import { formatDate } from '../lib/data';
+
 interface Props {
   id: string;
   numero?: number;
   titre: string;
   count: number;
   recherche?: string;
+  derniere?: { date: string; piste: string };
   open?: boolean;
 }
 
-const { id, numero, titre, count, recherche, open = false } = Astro.props;
+const { id, numero, titre, count, recherche, derniere, open = false } = Astro.props;
 const empty = count === 0;
 // A section is "searched" when a note says what was looked for; notes that start with "Pas encore" say the opposite.
 const cherche = !!recherche && !/^pas encore/i.test(recherche.trim());
-const etat = cherche ? 'Rien trouvé' : 'Pas encore cherché';
+const etat = !cherche ? 'Pas encore cherché' : derniere ? `Rien trouvé au ${formatDate(derniere.date)}` : 'Rien trouvé';
 ---
 
 <details class:list={['section', { vide: empty }]} id={id} open={open}>
@@ -26,9 +29,12 @@ const etat = cherche ? 'Rien trouvé' : 'Pas encore cherché';
   <div class="body">
     {
       empty ? (
-        <p class="nd">
-          <strong>{etat}.</strong> {cherche ? recherche : 'Section pas encore recherchée.'}
-        </p>
+        <div class="nd">
+          <p>
+            <strong>{etat}{cherche && derniere && `, recherche : ${derniere.piste}`}.</strong>
+          </p>
+          <p>{cherche ? recherche : 'Section pas encore recherchée.'}</p>
+        </div>
       ) : (
         <>
           <slot />
@@ -105,6 +111,7 @@ const etat = cherche ? 'Rien trouvé' : 'Pas encore cherché';
   /* A real heading (outline, search results), styled like the rest of the summary line. */
   .titre {
     flex: 1;
+    min-width: 0;
     margin: 0;
     font-family: var(--font-serif);
     font-size: 1.3rem;
@@ -121,8 +128,17 @@ const etat = cherche ? 'Rien trouvé' : 'Pas encore cherché';
     padding: 0 0.5rem;
     white-space: nowrap;
   }
+  /* The dated label is long: it wraps on a phone instead of widening the page. */
   .count.empty {
     font-style: italic;
+    white-space: normal;
+    text-align: center;
+  }
+  @media (max-width: 40rem) {
+    .count.empty {
+      max-width: 7.5rem;
+      border-radius: 0.75rem;
+    }
   }
   .body {
     display: grid;
@@ -140,5 +156,11 @@ const etat = cherche ? 'Rien trouvé' : 'Pas encore cherché';
     padding: 0.75rem 1rem;
     margin: 0;
     color: var(--muted);
+  }
+  .nd p {
+    margin: 0;
+  }
+  .nd p + p {
+    margin-top: 0.5rem;
   }
 </style>

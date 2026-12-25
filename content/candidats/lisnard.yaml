@@ -144,6 +144,7 @@ recherches:
     Recherché le 11 décembre 2026 dans la presse : procédures pénales visant personnellement le candidat, en cours ou ayant
     donné lieu à une décision depuis 2017. Aucune trouvée. Ne sont pas retenues les plaintes sans ouverture d'enquête connue,
     les procédures où le candidat est plaignant ou victime, ni les procédures civiles.
+    Recherche reprise le 24 décembre 2026 sur les plaintes et procédures visant ses propos publics : aucune trouvée.
   participation: >-
     Recherché le 11 décembre 2026 dans le programme et les déclarations publiées par son parti : référendum, initiative
     populaire, réforme des institutions. Rien trouvé sur les conventions citoyennes, le 49.3 ou les ordonnances.
@@ -151,6 +152,8 @@ recherches:
     Recherché le 28 novembre puis le 11 décembre 2026 (presse, site du parti) : déclarations sur la primaire, les alliances,
     Marine Le Pen, et propos ayant suscité des réactions depuis le 1er septembre 2026 (17 octobre 1961).
     Prolongé le 18 décembre 2026 (pages des candidats sur franceinfo, du 28 novembre au 18 décembre) : ajout de ses propos sur Quentin Deranque au meeting de Lyon (13 décembre) et de la réaction de Manuel Bompard. Non retenus : les accusations de Renaissance visant son porte-parole (propos d'un tiers), sa défense des banquets du Canon français et de la décision du maire de Béziers (aucune réaction nommée trouvée).
+    Complété le 24 décembre 2026, même grille pour les 8 candidats, par les propos sur l'histoire coloniale depuis
+    2017 ayant suscité une réaction nommée. L'entrée sur le 17 octobre 1961 s'appuie aussi sur la vidéo de LCI, lue dans sa transcription automatique, et comprend sa mise au point du 28 octobre.
   discriminations: >-
     Recherché le 11 décembre 2026, avec le périmètre appliqué aux 8 autres candidats (moteur de recherche et articles lus) :
     le candidat, les dirigeants nationaux et les parlementaires de son parti, ses proches collaborateurs. Retenus :
@@ -159,6 +162,13 @@ recherches:
     condamnation de ce type trouvée dans ce périmètre. Ses propos du 19 octobre 2026 sur le 17 octobre 1961 sont présentés
     dans « Déclarations et polémiques ». Des messages de 2010 et 2011 qui lui sont attribués, ressortis par des députés LFI
     selon la presse, n'ont pas été lus. Une absence ne prouve rien.
+    Recherché le 24 décembre 2026, même grille pour les 8 candidats : propos publics du candidat lui-même depuis
+    2017, cités mot pour mot, ayant suscité au moins une réaction nommée. Sont rangés ici ceux qui visent un groupe
+    défini par son origine ou sa religion, ou que des tiers nommés qualifient de racistes,
+    d'antisémites, d'islamophobes ou de négationnistes. Les propos sur l'histoire coloniale sont dans « Déclarations et
+    polémiques » pour tous, avec un renvoi ici quand un tiers nommé emploie l'un de ces mots. Ces
+    qualifications sont celles de leurs auteurs. Moteur de recherche, articles et vidéos lus : la liste n'est pas exhaustive et ne couvre pas les autres membres du parti.
+    Renvoi ajouté vers ses propos sur le 17 octobre 1961, qu'Olivier Faure a commentés en ces termes.
   soutiens: >-
     Recherché le 28 novembre puis le 11 décembre 2026 : réactions d'adversaires politiques nommés (Édouard Philippe, Bruno
     Retailleau) et d'un juriste (Nicolas Hervieu). Pas d'économiste ni de syndicat trouvé sur son programme.
@@ -178,4 +188,9 @@ absences:
       prendraient effet « qu'approuvées par l'Assemblée à une majorité qualifiée ». Aucune réponse publiée aux 10
       propositions d'Anticor du 9 décembre 2026.
     sources: [nouvelleenergie-programme-maitre-de-notre-destin, nouvelleenergie-programme-ambition-francaise, transparency-2026-03-03-municipales-engagements, ambitionfrance-2026-06-17-lisnard-bayeux, anticor-2026-12-09-10-propositions-2027]
-derniere_verification: 2026-12-23
+# Last search and trail of the sections a reader may find empty; shown when they are.
+derniere_recherche:
+  justice: { date: 2026-12-24, piste: "presse, plaintes et procédures liées à ses propos publics ; ensemble des procédures pénales depuis 2017, au 11 décembre 2026" }
+  discriminations: { date: 2026-12-24, piste: "presse et vidéos, propos publics du candidat depuis 2017 ayant suscité une réaction nommée" }
+  declarations: { date: 2026-12-24, piste: "presse et vidéos, propos sur l'histoire coloniale depuis 2017 ; autres propos, dates dans le détail" }
+derniere_verification: 2026-12-24

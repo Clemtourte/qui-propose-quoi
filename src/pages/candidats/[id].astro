@@ -133,6 +133,7 @@ const statutLien = statut?.lien ? await getEntry(statut.lien) : undefined;
 const sources = await sourcesDuCandidat(id);
 
 const r = c.recherches;
+const derniere = c.derniere_recherche;
 const itemProps = (e: (typeof toutesEntrees)[number]) => ({
   ...e.data,
   id: entryAnchor(e.id),
@@ -300,7 +301,7 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
         }
       </Section>
 
-      <Section id="justice" numero={numero('justice')} titre="Décisions de justice" count={justice.length} recherche={r.justice}>
+      <Section id="justice" numero={numero('justice')} titre="Décisions de justice" count={justice.length} recherche={r.justice} derniere={derniere.justice}>
         {
           resumeJustice.length > 0 && (
             <p class="resume-justice">
@@ -336,6 +337,7 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
         titre="Racisme et discriminations"
         count={discriminations.length + discriminationsAilleurs.length}
         recherche={r.discriminations}
+        derniere={derniere.discriminations}
       >
         {discriminations.map((e) => <Item {...itemProps(e)} />)}
         {
@@ -390,7 +392,7 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
         }
       </Section>
 
-      <Section id="declarations" numero={numero('declarations')} titre="Déclarations et polémiques" count={declarations.length} recherche={r.declarations}>
+      <Section id="declarations" numero={numero('declarations')} titre="Déclarations et polémiques" count={declarations.length} recherche={r.declarations} derniere={derniere.declarations}>
         {declarations.map((e) => <Item {...itemProps(e)} />)}
       </Section>
 
@@ -447,7 +449,7 @@ const numero = (s: string) => ordreSections.indexOf(s) + 2;
         )}
       </Section>
 
-      <Section id="soutiens" numero={numero('soutiens')} titre="Ce qu'en disent soutiens et adversaires" count={soutiens.length} recherche={r.soutiens}>
+      <Section id="soutiens" numero={numero('soutiens')} titre="Ce qu'en disent soutiens et adversaires" count={soutiens.length} recherche={r.soutiens} derniere={derniere.soutiens}>
         {soutiens.map((e) => <Item {...itemProps(e)} />)}
       </Section>
     </div>

@@ -1,5 +1,6 @@
 candidat: lisnard
 rubrique: declaration
+aussi_discriminations: true
 nature: position
 titre: "Sur le 17 octobre 1961 : « je m'en fous », puis le refus d'une « utilisation mémorielle »"
 citation:
@@ -7,11 +8,12 @@ citation:
   date: 2026-10-19
   contexte: LCI, en réponse à une étudiante qui l'interrogeait sur la répression du 17 octobre 1961, au lendemain de violences et de pillages en marge des manifestations du 17 octobre 2026
 texte: >-
-  Interrogé sur LCI le 19 octobre 2026, il répond : « Non, mais je m'en fous, madame. Je n'en ai rien à foutre, rien à
-  cirer. Je n'étais pas né, depuis il y a eu l'indépendance de l'Algérie » (L'Express), puis ajoute que ce n'est « pas
-  (son) problème aujourd'hui » (BFMTV, avec AFP). Le 21 octobre, à l'AFP : « j'assume de ne pas accepter l'utilisation
-  mémorielle d'un drame pour justifier des actes de criminalité contemporains », et « évidemment on ne peut être
-  qu'affecté sur toute violence qu'il y a dans l'histoire du pays ». Selon lui, la militante LFI qui l'a interrogé
-  « insulte la mémoire des morts ».
-date: 2026-10-21
-sources: [orange-lexpress-2026-10-22-lisnard-17-octobre, bfmtv-2026-10-22-lisnard-17-octobre]
+  Interrogé sur LCI le 19 octobre 2026, il répond : « Non mais je m'en fous madame, j'en ai rien à foutre, j'en ai
+  rien à cirer, j'étais pas né, depuis il y a eu l'indépendance de l'Algérie » (France 3), puis ajoute que ce n'est
+  « pas (son) problème aujourd'hui » (BFMTV, avec AFP). Le 21 octobre, à l'AFP : « j'assume de ne pas accepter
+  l'utilisation mémorielle d'un drame pour justifier des actes de criminalité contemporains », et « évidemment on ne
+  peut être qu'affecté sur toute violence qu'il y a dans l'histoire du pays ». Selon lui, la militante LFI qui l'a
+  interrogé « insulte la mémoire des morts ». Le 28 octobre, il publie une vidéo de « mise au point » : « Utiliser
+  des événements passés pour justifier des exactions présentes qui n'ont rien à voir est une abjection ».
+date: 2026-10-28
+sources: [lci-2026-10-19-lisnard, france3-2026-10-20-lisnard-17-octobre, lisnard-2026-10-28-mise-au-point, orange-lexpress-2026-10-22-lisnard-17-octobre, bfmtv-2026-10-22-lisnard-17-octobre]

@@ -296,6 +296,25 @@ def check_dates(where: str, page: dict, report: Report) -> None:
         report.error(where, f"derniere_verification ({affichee}) antérieure à une recherche notée ({derniere})")
 
 
+# Sections of a candidate page whose emptiness would read as a clean record.
+SECTIONS_DATEES = ("justice", "discriminations", "declarations")
+
+
+def check_derniere_recherche(where: str, page: dict, report: Report) -> None:
+    """An empty sensitive section says when and where one searched, in line with the check date of the page."""
+    faites = page.get("derniere_recherche") or {}
+    if page.get("fiche") == "complete":
+        for section in SECTIONS_DATEES:
+            if section not in faites:
+                report.error(where, f"derniere_recherche.{section} manquante (date et piste de la dernière recherche)")
+    for section, r in faites.items():
+        note = (page.get("recherches") or {}).get(section)
+        if not note or note.startswith("Pas encore"):
+            report.error(where, f"derniere_recherche.{section} sans note de recherche faite")
+        if str(r.get("date")) > str(page.get("derniere_verification") or ""):
+            report.error(where, f"derniere_recherche.{section} postérieure à derniere_verification")
+
+
 # Days after which a current function absent from the dated career must be checked again.
 FONCTION_A_REVOIR = 60
 
@@ -377,6 +396,7 @@ def run_checks(data: dict) -> Report:
         check_entete(cid, c, data, report, used, demo)
         if not demo:
             check_dates(where, c, report)
+            check_derniere_recherche(where, c, report)
         # Theme cards date the absence of a past record with it.
         if c.get("fiche") == "complete" and not c.get("bilan_verifie_le"):
             report.error(where, "bilan_verifie_le manquant (date de la dernière vérification du bilan)")

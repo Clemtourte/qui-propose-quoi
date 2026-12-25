@@ -230,6 +230,20 @@ def check_mentions(dist: Path, pages: dict[Path, str]) -> list[str]:
     return errors
 
 
+def check_vides_dates(dist: Path, pages: dict[Path, str]) -> list[str]:
+    """An empty section of a candidate page never says « Rien trouvé » alone: it carries the date of the search."""
+    errors = []
+    for p, t in pages.items():
+        page = p.parent.relative_to(dist).as_posix()
+        if not page.startswith("candidats/") or page == "candidats/exemple":
+            continue
+        for resume in re.findall(r"<summary[^>]*>(.*?)</summary>", t, re.DOTALL):
+            texte = " ".join(texte_visible(resume).split())
+            if re.search(r"Rien trouvé(?! au \d)", texte):
+                errors.append(f"{page}: « {texte} » sans date (champ derniere_recherche)")
+    return errors
+
+
 def check_noindex(dist: Path, pages: dict[Path, str]) -> list[str]:
     errors = [f"{p.relative_to(dist).as_posix()}: noindex manquant" for p, t in pages.items() if not ROBOTS.search(t)]
     for name, needle in (("_headers", r"X-Robots-Tag:.*\bnoindex\b"), ("robots.txt", r"^Disallow: /\s*$")):
@@ -428,6 +442,7 @@ def main(argv: list[str]) -> int:
         + check_interne(dist, content, pages)
         + check_partage(dist, pages)
         + check_mentions(dist, pages)
+        + check_vides_dates(dist, pages)
         + check_source_critere(dist, pages)
     )
     if not demo:

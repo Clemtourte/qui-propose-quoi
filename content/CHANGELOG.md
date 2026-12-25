@@ -389,3 +389,9 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Accueil et pied de page : premier tour le 11 avril 2027 et second tour le 25 avril 2027, au lieu du 18 avril et du 2 mai. L'Élysée a annoncé le changement le 23 décembre 2026 ([LCP](https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee)).
 - Retailleau, déclaration d'octobre 2026 : le 2 mai est présenté comme la date alors prévue du second tour.
 - Pas d'entrée sur la page Corrections : c'est une mise à jour liée à l'actualité, que cette page exclut.
+
+## 24 décembre 2026 (propos publics, lot A)
+- Sections Justice, Racisme et discriminations, Déclarations : même recherche pour les 8 candidats ; pour la Justice, elle a porté sur les plaintes et procédures liées aux propos publics. Critère commun : propos du candidat lui-même depuis 2017, cités mot pour mot, avec au moins une réaction nommée. Les propos sur l'histoire coloniale vont dans Déclarations et polémiques pour tous, avec un renvoi dans Racisme et discriminations quand un tiers nommé emploie le mot raciste, antisémite, islamophobe ou négationniste (Lisnard, Philippe, Zemmour).
+- 12 entrées ajoutées : Attal (abaya) ; Le Pen (Vel d'Hiv, Algérie) ; Mélenchon (Crif, « résiduel », nom de Raphaël Glucksmann) ; Philippe (voile, colonisation) ; Retailleau (voile, Mayotte, colonisation) ; Zemmour (colonisation). Rien trouvé pour Glucksmann.
+- Lisnard, 17 octobre 1961 : vidéo de LCI consultée (transcription automatique), citation reprise de France 3, mise au point du 28 octobre ajoutée.
+- Sections vides : « Rien trouvé au [date], recherche : [piste] ». Champ `derniere_recherche`, contrôlé et testé sur les fiches complètes.

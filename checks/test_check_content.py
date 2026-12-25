@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pytest
 import yaml
-from check_content import coverage, defaut_note, load, main, run_checks
+from check_content import SECTIONS_DATEES, coverage, defaut_note, load, main, run_checks
 
 REPO_CONTENT = Path(__file__).resolve().parent.parent / "content"
 
@@ -26,6 +26,9 @@ def minimal_content(base: Path) -> Path:
             "selection": "elus_2024",
             "candidature": {"sources": ["presse-1"]},
             "bilan_verifie_le": "2026-12-22",
+            "derniere_verification": "2026-12-22",
+            "recherches": {s: "Presse." for s in SECTIONS_DATEES},
+            "derniere_recherche": {s: {"date": "2026-12-22", "piste": "presse"} for s in SECTIONS_DATEES},
         },
     )
     write(
@@ -62,7 +65,7 @@ def test_full_page_without_date_of_past_record_search_is_an_error(tmp_path):
 def test_check_date_older_than_a_noted_search_is_an_error(tmp_path):
     base = minimal_content(tmp_path)
     dupont = yaml.safe_load((base / "candidats/dupont.yaml").read_text("utf-8"))
-    notes = {"verifications": "Recherche identique pour tous, close le 23 décembre 2026."}
+    notes = dupont["recherches"] | {"verifications": "Recherche identique pour tous, close le 23 décembre 2026."}
     write(base, "candidats/dupont.yaml", dupont | {"recherches": notes, "derniere_verification": "2026-12-22"})
     assert any("antérieure à une recherche notée (2026-12-23)" in e for e in errors_for(base))
     write(base, "candidats/dupont.yaml", dupont | {"recherches": notes, "derniere_verification": "2026-12-23"})
@@ -70,6 +73,34 @@ def test_check_date_older_than_a_noted_search_is_an_error(tmp_path):
     theme = {"titre": "Retraites", "ordre": 1, "questions": [{"id": "age"}], "derniere_verification": "2026-11-01"}
     write(base, "themes/retraites.yaml", theme | {"recherches": {"avis": "Recherché le 1er décembre 2026 : rien."}})
     assert any("themes/retraites" in e and "2026-12-01" in e for e in errors_for(base))
+
+
+def test_sensitive_sections_say_when_and_where_one_searched(tmp_path):
+    base = minimal_content(tmp_path)
+    sections = SECTIONS_DATEES
+    dupont = {
+        "nom": "Dupont",
+        "fiche": "complete",
+        "selection": "elus_2024",
+        "candidature": {"sources": ["presse-1"]},
+        "bilan_verifie_le": "2026-12-22",
+        "derniere_verification": "2026-12-24",
+        "recherches": {s: "Presse." for s in sections},
+    }
+    faites = {s: {"date": "2026-12-24", "piste": "presse"} for s in sections}
+    write(base, "candidats/dupont.yaml", dupont | {"derniere_recherche": faites})
+    assert not [e for e in errors_for(base) if "derniere_recherche" in e]
+    write(base, "candidats/dupont.yaml", dupont | {"derniere_recherche": {k: faites[k] for k in sections[:2]}})
+    assert any("derniere_recherche.declarations manquante" in e for e in errors_for(base))
+    tard = faites | {"justice": {"date": "2026-12-25", "piste": "presse"}}
+    write(base, "candidats/dupont.yaml", dupont | {"derniere_recherche": tard})
+    assert any("derniere_recherche.justice postérieure" in e for e in errors_for(base))
+    sans_note = faites | {"soutiens": {"date": "2026-12-24", "piste": "presse"}}
+    write(base, "candidats/dupont.yaml", dupont | {"derniere_recherche": sans_note})
+    assert any("derniere_recherche.soutiens sans note" in e for e in errors_for(base))
+    pas_encore = dupont["recherches"] | {"justice": "Pas encore cherché."}
+    write(base, "candidats/dupont.yaml", dupont | {"recherches": pas_encore, "derniere_recherche": faites})
+    assert any("derniere_recherche.justice sans note" in e for e in errors_for(base))
 
 
 def test_selection_goes_with_the_full_page(tmp_path):
@@ -321,6 +352,9 @@ def test_quick_read_figures_must_come_from_main_proposals(tmp_path):
         "fiche": "complete",
         "selection": "elus_2024",
         "bilan_verifie_le": "2026-12-22",
+        "derniere_verification": "2026-12-22",
+        "recherches": {s: "Presse." for s in SECTIONS_DATEES},
+        "derniere_recherche": {s: {"date": "2026-12-22", "piste": "presse"} for s in SECTIONS_DATEES},
         "candidature": {"sources": ["presse-1"]},
         "en_30_secondes": {
             "sources": ["presse-1"],

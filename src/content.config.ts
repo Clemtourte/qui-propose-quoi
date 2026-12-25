@@ -173,6 +173,9 @@ const candidats = defineCollection({
       .default([]),
     // What was searched for each section, shown when the section is empty.
     recherches: z.record(z.string(), z.string()).default({}),
+    // Date and trail of the last search of a section, shown when it is empty: « Rien trouvé au…, recherche : … ».
+    // A field of its own: a date is never guessed from the prose above. Required on a full page (checked).
+    derniere_recherche: z.record(z.string(), z.strictObject({ date: fuzzyDate, piste: z.string().min(1) })).default({}),
     // Why a theme has no summary for this candidate, by theme id. Without an entry the cell reads
     // "pas encore cherché"; an entry says what was looked for, or that the programme is not published.
     absences: z
