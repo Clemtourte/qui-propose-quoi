@@ -399,3 +399,11 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 ## 25 décembre 2026 (deux sources lues, lot B)
 - Retailleau : livret « Rétablir l'ordre dans les comptes publics » lu en entier. Les 197 Md€ sont le montant de la seule année 2032, pas un total sur cinq ans : titre, équivalents (2 850 € par habitant au lieu de 570 €), synthèse et vision corrigés. Même correction pour les retraites (42 Md€ en 2032). Périodicité précisée pour les arrêts maladie et l'immigration. Allègements : 51 Md€. Une correction publiée.
 - Lisnard : anciens messages lus dans la presse, une entrée ajoutée dans Déclarations et polémiques (quatre messages de 2010 et 2011). Deux ont été ressortis par des élus du RN ; l'origine LFI indiquée jusqu'ici n'est confirmée par aucune source : correction publiée.
+
+## 25 décembre 2026 (mobile et accessibilité, lot C)
+- Pages testées en mobile émulé (320 et 375 px), au clavier et en contraste, thèmes clair et sombre : accueil, fiche, thème, comparateur, recherche, sources.
+- Corrigé : bordures et texte d'exemple des champs trop pâles, cadre de focus peu visible sur les tableaux et les champs, zoom automatique de l'iPhone sur la page Sources, cellules du comparateur non rattachées à leur critère (contrôlé et testé).
+- Mentions légales : « Pas de contact, signalement par message pour l'instant. »
+
+## 25 décembre 2026 (Attal, montant des économies)
+- Attal : les 120 à 150 Md€ ne sont plus divisés par dix ans, mais traités en montant annuel, avec le doute affiché, comme ceux de Philippe (1 740 à 2 170 € par habitant au lieu de 170 à 220 €). Correction publiée.

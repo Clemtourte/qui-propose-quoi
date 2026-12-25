@@ -14,25 +14,34 @@ texte: >-
   Il prévoit des réformes des retraites, des arrêts maladie et de l'assurance chômage, et la suppression de 100 000
   postes de fonctionnaires d'État (non-remplacement de départs à la retraite, départs volontaires), en préservant
   l'Éducation nationale, les Armées, la Justice et l'Intérieur. Public Sénat cite une économie de 7 milliards d'euros
-  pour ces postes (chiffre non recoupé).
+  pour ces postes (chiffre non recoupé). Selon ses estimations, rapportées par Public Sénat
+  en juillet, « l'effacement total du déficit » demande cet effort « sur dix ans » ; en octobre, le même média parle de
+  150 milliards en cinq ans. Le 23 septembre, son site retient 150 milliards, avec un retour à l'équilibre en 2037. Aucun de ces textes
+  ne précise si le montant est annuel ou cumulé.
 chiffres:
-  - libelle: Économies prévues sur dix ans, selon le candidat
+  - libelle: Économies annoncées
     valeur: 120 à 150 Md€
     nature: position
 questions: [budget]
 reperes:
 - question: budget
   mesure: >-
-    120 à 150 Md€ d'économies sur dix ans, soit 12 à 15 Md€ par an en moyenne
+    120 à 150 Md€ d'économies (annuel ou cumulé : non précisé, compté ici comme annuel)
   equivalent: >-
-    environ 170 à 220 € par habitant, soit 0,40 à 0,50 % du PIB de 2025 ; 0,70 à 0,88 % des dépenses publiques de 2025
+    environ 1 740 à 2 170 € par habitant, soit 4,0 à 5,0 % du PIB de 2025 ; 7,0 à 8,8 % des dépenses publiques de 2025
   calcul: >-
-    12 Md€ / 69,082 millions d'habitants = 170 € ; 12 / 2990 Md€ de PIB = 0,40 % ; 12 / 1 714,2 Md€ de dépenses publiques = 0,70 % ; puis 15 Md€ / 69,082 millions d'habitants = 220 € ; 15 / 2990 Md€ de PIB = 0,50 % ; 15 / 1 714,2 Md€ de dépenses publiques = 0,88 %. Bases : population au 1er janvier 2026 (69,1 millions, provisoire) ; PIB 2025 d'environ 2 990 Md€, déduit des chiffres de l'Insee (dette publique de 3 460,5 Md€ = 115,7 % du PIB) ; dépenses des administrations publiques 2025 : 1 714,2 Md€ (Insee). Rapporté aux niveaux de 2025, sans actualisation. 120 / 10 = 12 et 150 / 10 = 15 Md€ par an. Montant cumulé sur la période annoncée : la moyenne annuelle suppose un étalement régulier.
+    120 Md€ / 69,082 millions d'habitants = 1 737 € ; 120 / 2 990 Md€ de PIB = 4,01 % ; 120 / 1 714,2 Md€ de dépenses
+    publiques = 7,00 % ; puis 150 Md€ / 69,082 millions d'habitants = 2 171 € ; 150 / 2 990 Md€ de PIB = 5,02 % ;
+    150 / 1 714,2 Md€ de dépenses publiques = 8,75 %. Bases : population au 1er janvier 2026 (69,1 millions,
+    provisoire) ; PIB 2025 d'environ 2 990 Md€, déduit des chiffres de l'Insee (dette publique de 3 460,5 Md€ = 115,7 %
+    du PIB) ; dépenses des administrations publiques 2025 : 1 714,2 Md€ (Insee). Rapporté aux niveaux de 2025, sans
+    actualisation. Les sources ne disent pas si le montant est annuel ou cumulé : le calcul le traite comme un montant
+    annuel, car il doit effacer un déficit qui était de 152,5 Md€ en 2025 (Insee).
   sources:
   - insee-2026-05-29-comptes-apu-2025
   - insee-2026-01-13-bilan-demographique-2025
 date: 2026-07-02
-sources: [publicsenat-2026-07-03-attal-fonctionnaires, moneyvox-2026-07-03-attal-fonctionnaires, acteurspublics-2026-07-03-attal-fonctionnaires]
+sources: [attalpresident-2026-09-23-plan-desendettement, publicsenat-2026-07-03-attal-fonctionnaires, moneyvox-2026-07-03-attal-fonctionnaires, acteurspublics-2026-07-03-attal-fonctionnaires, publicsenat-2026-10-12-retailleau-economies]
 appui:
   faits: >-
     Sur son site, sans source citée : « sur 100 € d'argent public dépensé, 57 € financent le modèle social et seulement
