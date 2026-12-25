@@ -2,14 +2,14 @@ candidat: lisnard
 theme: logement
 rubrique: mesure
 nature: position
+etiquette: position_ancienne
 titre: Supprimer l'article 55 de la loi SRU (programme de son parti, antérieur à 2026)
 texte: >-
   Le programme en ligne de Nouvelle Énergie, non daté et rédigé avant la campagne de 2027 (date estimée : 2021), juge la loi
   SRU « idéologique et dirigiste » et prévoit « la suppression de l'article 55 de la loi SRU », qui oblige les communes à
   disposer de 20 % ou 25 % de logements sociaux. Il veut ne plus pénaliser les maires qui, en zone de pénurie, autorisent
-  aussi des résidences principales du secteur marchand. Aucune proposition récente du candidat sur le logement n'a été lue
-  dans une source primaire ; le 10 décembre, il défend une libération des transmissions de patrimoine du vivant pour aider
-  les jeunes à accéder à la propriété.
-questions: [offre, social]
-date: 2026-12-10
-sources: [nouvelleenergie-programme-ambition-francaise, nouvelleenergie-2026-12-11-heure-de-verite]
+  aussi des résidences principales du secteur marchand. La tribune qu'il cosigne en mai 2025 critique aussi « un quota rigide
+  de 25 % de logements sociaux ».
+questions: [social]
+date: '2021'
+sources: [nouvelleenergie-programme-ambition-francaise, nouvelleenergie-2025-05-09-tribune-batiment]

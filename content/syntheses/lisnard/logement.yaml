@@ -1,16 +1,19 @@
 candidat: lisnard
 theme: logement
-phrase: Supprimer l'obligation de 20 à 25 % de logements sociaux par commune (article 55 de la loi SRU), selon le programme de son parti, rédigé avant 2026.
+phrase: Supprimer l'obligation de 20 à 25 % de logements sociaux par commune (article 55 de la loi SRU), selon le programme de son parti, rédigé avant 2026 ; libérer les transmissions du vivant pour aider les jeunes à acheter.
 reponses:
-  offre: >-
-    Ne plus pénaliser les maires qui autorisent des résidences principales du secteur marchand en zone de pénurie
-    (programme antérieur à 2026) ; transmissions de patrimoine du vivant libérées pour faciliter l'accès des jeunes à la
-    propriété (10 décembre)
+  offre: Transmissions de patrimoine du vivant libérées pour faciliter l'accès des jeunes à la propriété (10 décembre 2026) ; taux et plafonds non précisés
   social: >-
     Suppression de l'article 55 de la loi SRU (programme antérieur à 2026), qui juge que l'éligibilité de plus des deux
     tiers des Français au logement social « n'a évidemment aucun sens »
 courtes:
   offre: "Transmissions du vivant libérées pour les jeunes"
   social: "Article 55 de la loi SRU supprimé (avant 2026)"
+releves:
+  offre:
+    etiquette: programme_2027
+    date: '2026-12-10'
+    recherche_le: '2026-12-25'
+    piste: 'Site de Nouvelle Énergie : compte rendu de l''émission du 10 décembre 2026.'
 date: 2026-12-10
 sources: [nouvelleenergie-programme-ambition-francaise, nouvelleenergie-2026-12-11-heure-de-verite]

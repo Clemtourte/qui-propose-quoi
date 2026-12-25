@@ -15,6 +15,12 @@ courtes:
   social: "Bailleurs regroupés, surloyers systématiques"
   loyers: "Encadrement laissé aux maires"
   renovation: "Moratoire sur l'interdiction de louer les passoires"
+releves:
+  offre:
+    etiquette: programme_2027
+    date: '2026-11-20'
+    recherche_le: '2026-12-25'
+    piste: 'Programme, page « Logement », mise à jour le 20 novembre 2026.'
 date: '2026-11-20'
 sources:
 - edouardphilippe-2026-11-programme-logement

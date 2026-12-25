@@ -1,16 +1,24 @@
 candidat: melenchon
 theme: logement
-phrase: 200 000 logements publics, encadrement des loyers sur tout le territoire, garantie universelle des loyers et fin
-  des expulsions sans relogement (brochure du groupe LFI, mars 2026).
+phrase: >-
+  200 000 logements publics par an pendant cinq ans, gel puis encadrement des loyers sur tout le territoire, garantie
+  universelle des loyers et 30 % de logements sociaux par commune.
 reponses:
-  offre: Construction de 200 000 logements publics
-  social: Hausse des quotas de logements sociaux obligatoires (jeunes, handicap) ; réquisition des logements vacants par
-    les maires
-  loyers: Encadrement des loyers sur tout le territoire et à la baisse en zones tendues ; garantie universelle des loyers
-    ; fin des expulsions sans relogement
+  offre: 200 000 logements publics et 30 000 logements jeunes par an pendant 5 ans
+  social: Seuil de la loi SRU relevé à 30 % ; réquisition des logements vides ; taxe progressive sur les logements vacants
+  loyers: Gel des loyers, puis encadrement partout et à la baisse dans les grandes villes ; garantie universelle des loyers ; fin des expulsions sans relogement public ; abrogation de la loi Kasbarian
+  renovation: Au moins 700 000 logements isolés par an ; interdiction réelle de louer les passoires thermiques
 courtes:
-  social: "Quotas relevés, réquisition des logements vacants"
-  loyers: "Encadrement partout, baisse en zones tendues"
-date: 2026-03
+  social: "Loi SRU à 30 %, réquisition des logements vides"
+  loyers: "Gel, puis encadrement partout"
+  renovation: "700 000 logements isolés par an"
+releves:
+  offre:
+    etiquette: programme_2027
+    date: '2026-11-06'
+    recherche_le: '2026-12-25'
+    piste: 'L''Avenir en commun, programme publié le 6 novembre 2026.'
+date: 2026-11-06
 sources:
-- lfi-2026-03-groupe-mal-logement
+- aec-2026-11-06-6e-ch3
+- aec-2026-11-06-bifurcation-ch3

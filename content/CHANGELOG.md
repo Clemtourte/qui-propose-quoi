@@ -425,3 +425,9 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Glucksmann, service civique : reste « Position ancienne », avec sa raison écrite dans la carte. La mesure vient d'un livre de mai 2026, avant sa candidature du 23 août, et ses documents de campagne ne la reprennent pas. La carte donnait à tort le 11 octobre comme repère ; sa fiche ne laisse plus entendre que son site détaille la mesure.
 - Thème « Santé », accès aux soins et déserts médicaux : les huit candidats cherchés à nouveau le même jour. Position officielle 2027 (5 / 8) : Attal, Lisnard, Mélenchon, Philippe, Retailleau. Affichés sans être comptés : Glucksmann (texte du parti, 2025), Le Pen et Zemmour (programmes de 2022).
 - Retailleau : la case était vide ; son site répond à la question, sans modalités ni chiffre. Attal : mesure des 48 heures ajoutée, ses annonces de 2024 quittent le tableau et restent sur sa carte. Lisnard : livret Santé de mai 2026 ajouté.
+
+## 25 décembre 2026 (colonne Construction de logements)
+- Thème « Logement », construire et accéder à la propriété : les huit candidats cherchés à nouveau le même jour. Position officielle 2027 (6 / 8) : Attal, Le Pen, Lisnard, Mélenchon, Philippe, Retailleau. Affichés sans être comptés : Glucksmann (déclaration du 19 novembre 2026), Zemmour (programme de 2022, case vide jusqu'ici).
+- Mélenchon : la synthèse reposait encore sur une brochure de mars 2026 ; elle suit désormais le programme du 6 novembre (200 000 logements publics par an pendant cinq ans) et couvre la rénovation.
+- Lisnard : la suppression de l'article 55 de la loi SRU, tirée d'un texte estimé de 2021, porte l'étiquette « Position ancienne » et sa date estimée, au lieu du 10 décembre 2026.
+- Retailleau : objectif d'un million de logements en cinq ans ajouté depuis son site. Glucksmann : objectif de 420 000 logements par an ajouté.

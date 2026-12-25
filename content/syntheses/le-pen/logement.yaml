@@ -3,16 +3,23 @@ theme: logement
 phrase: Priorité d'accès au logement social et APL réservées aux Français, abrogation de la loi SRU, foncier public gratuit
   pour construire, fin du ZAN et du DPE.
 reponses:
-  offre: Foncier public gratuit contre des loyers modérés ; fin du ZAN ; bureaux vacants convertis en logements
-  social: Priorité d'accès pour les Français ; abrogation de la loi SRU ; vente de HLM aux Français
+  offre: Normes ramenées au minimum européen ; fin du ZAN ; foncier public contre des loyers modérés ; bureaux vides convertis en logements
+  social: Priorité d'accès pour les Français ; abrogation de la loi SRU ; vente de HLM aux Français ; 100 000 logements sociaux par an
   loyers: APL réservées aux Français ; expulsion des « familles délinquantes » du parc social
   renovation: MaPrimeRénov' remplacée par « 100 % rénov » (prêt à taux zéro) ; fin des diagnostics de performance énergétique
 courtes:
-  offre: "Foncier public gratuit, fin du ZAN"
+  offre: "Normes au minimum européen, fin du ZAN"
   social: "Priorité aux Français, loi SRU abrogée"
   loyers: "APL réservées aux Français"
   renovation: "« 100 % rénov », fin des DPE"
-date: '2026-09-13'
+releves:
+  offre:
+    etiquette: programme_2027
+    date: '2026-11-19'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne : plan pour le logement présenté le 19 novembre 2026.'
+date: '2026-11-19'
 sources:
+- marinelepen-2026-11-19-liberer-construction
 - batiweb-2026-09-14-le-pen-logement
 - lcp-2026-09-14-le-pen-hlm-reactions

@@ -487,3 +487,15 @@ amendements:
       philippe: programme_2027 (2026-11-26)
       retailleau: programme_2027 (2026, page non datée ; case vide jusqu'ici)
       zemmour: position_ancienne (2022-03-25 ; intention sans mesure sur son site, non comptée)
+  - date: 2026-12-25
+    objet: Construction de logements, huit cases traitées.
+    compteur: { avant: 7 cases remplies sans origine et 1 vide, officielles_2027: 6, etiquetees: 2, absences: 0 }
+    cases:
+      attal: programme_2027 (2026-12-02)
+      glucksmann: declaration_campagne (2026-11-19, audition de la Fédération française du bâtiment)
+      le-pen: programme_2027 (2026-11-19)
+      lisnard: programme_2027 (2026-12-10, accession seulement ; sur la construction, tribune de mai 2025)
+      melenchon: programme_2027 (2026-11-06 ; la synthèse citait encore la brochure de mars)
+      philippe: programme_2027 (2026-11-20)
+      retailleau: programme_2027 (2026, page non datée)
+      zemmour: position_ancienne (2022-03 ; case vide jusqu'ici)

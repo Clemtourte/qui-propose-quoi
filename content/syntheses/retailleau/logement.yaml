@@ -1,12 +1,19 @@
 candidat: retailleau
 theme: logement
-phrase: Déduction des intérêts d'emprunt selon le nombre d'enfants, prêt à taux zéro relancé, fin du ZAN et du DPE, conversion
+phrase: « 1 million de logements supplémentaires en 5 ans » ; déduction des intérêts d'emprunt selon le nombre d'enfants, prêt à taux zéro relancé, fin du ZAN et du DPE, conversion
   de bureaux vacants.
 reponses:
-  offre: Intérêts d'emprunt déductibles selon le nombre d'enfants ; PTZ pour les primo-accédants ; fin du ZAN
+  offre: 1 million de logements supplémentaires en 5 ans ; délais divisés par deux ; normes gelées dix ans ; fin du ZAN ; PTZ pour tous les primo-accédants ; intérêts d'emprunt déductibles selon le nombre d'enfants
   renovation: Suppression du diagnostic de performance énergétique (DPE)
 courtes:
-  offre: "PTZ pour les primo-accédants, fin du ZAN"
+  offre: "1 million de logements supplémentaires en 5 ans"
+releves:
+  offre:
+    etiquette: programme_2027
+    date: '2026'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne, thème « Logement » de son projet, page non datée.'
 date: '2026-09-15'
 sources:
+- avecretailleau-2026-theme-logement
 - publicsenat-2026-09-15-retailleau-logement

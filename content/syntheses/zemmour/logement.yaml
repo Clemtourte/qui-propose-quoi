@@ -1,13 +1,22 @@
 candidat: zemmour
 theme: logement
-phrase: 'Pas de programme logement trouvé pour 2027. En 2022 : supprimer la loi SRU ; en septembre 2026, il reproche au
+phrase: 'Pas de programme logement trouvé pour 2027. En 2022 : moins de normes, droits de mutation supprimés jusqu''à 250 000 euros pour un premier achat et loi SRU abrogée ; en septembre 2026, il reproche au
   RN de ne pas exclure les étrangers du logement social.'
 reponses:
+  offre: 'En 2022 : fin de « l''inflation des normes » ; droits de mutation supprimés jusqu''à 250 000 euros pour les primo-accédants ; 50 % des intérêts d''emprunt déductibles pendant cinq ans'
   social: Supprimer la loi SRU (2022) ; exclure les étrangers du logement social (position rapportée par Europe 1, septembre
     2026)
 courtes:
+  offre: "En 2022 : moins de normes, aides au premier achat"
   social: "Loi SRU supprimée (2022) ; étrangers exclus, selon Europe 1"
+releves:
+  offre:
+    etiquette: position_ancienne
+    date: '2022-03'
+    recherche_le: '2026-12-25'
+    piste: 'La page « Priorités » de son site de campagne ne parle que de l''accès au logement social ; aucune déclaration de 2026 trouvée sur la construction ou l''accession.'
 date: '2026-09-14'
 sources:
+- programme-2022-zemmour
 - europe1-2022-01-06-zemmour-sru
 - europe1-2026-09-14-le-pen-logement-reactions

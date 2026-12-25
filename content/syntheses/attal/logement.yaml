@@ -1,12 +1,21 @@
 candidat: attal
 theme: logement
 phrase: >-
-  Une « grande loi de programmation pluriannuelle pour le logement dès l'été 2027 », promise le 28 septembre 2026 au
-  salon Batimat pour donner de la visibilité sur cinq ans.
+  Trier les normes de construction, supprimer pendant deux ans l'impôt sur la plus-value des ventes de logements et voter
+  une loi de programmation « dès l'été 2027 ».
 reponses:
-  offre: Loi de programmation pluriannuelle du logement dès l'été 2027, pour donner de la visibilité sur cinq ans
+  offre: Normes de construction triées ; deux ans sans impôt sur la plus-value des ventes de logements ; loi de programmation sur cinq ans, dès l'été 2027
 courtes:
-  offre: "Loi de programmation dès l'été 2027"
-date: '2026-09-28'
+  offre: "Normes triées, deux ans sans impôt sur la plus-value"
+releves:
+  offre:
+    etiquette: programme_2027
+    date: '2026-12-02'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne : mesures sur les normes et la plus-value (2 décembre 2026), loi de programmation (28 septembre).'
+date: '2026-12-02'
 sources:
+- attalpresident-2026-12-02-normes-construction
+- attalpresident-2026-12-02-plus-value-immobiliere
+- attalpresident-2026-09-28-loi-programmation-logement
 - batiactu-2026-09-attal-loi-programmation-logement

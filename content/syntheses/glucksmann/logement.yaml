@@ -1,17 +1,26 @@
 candidat: glucksmann
 theme: logement
-phrase: '« Plan Marshall pour le logement » : fonds foncier, Bail Réel Solidaire, encadrement des loyers en zone tendue,
-  abrogation de la loi Kasbarian (« Acte I », 2025) ; aucun montant.'
+phrase: >-
+  420 000 logements construits par an et une loi de programmation sur cinq ans (novembre 2026) ; en 2025, son parti
+  proposait un fonds foncier, l'encadrement des loyers en zone tendue et l'abrogation de la loi Kasbarian.
 reponses:
-  offre: Fonds national pour acquérir du foncier, Bail Réel Solidaire « en offre de masse », lutte contre la vacance (2025)
+  offre: 420 000 logements construits par an ; loi de programmation sur cinq ans, avec tri des normes (novembre 2026)
   social: Relever les objectifs nationaux annuels de logements sociaux, par contrats territoriaux (2025)
   loyers: Encadrer les loyers en zone très tendue, étendre Visale, abroger la loi Kasbarian, « logement d'abord » (2025)
   renovation: Accélérer la rénovation des passoires thermiques, simplifier les normes, matériaux biosourcés (2025)
 courtes:
-  offre: "Fonds foncier, Bail Réel Solidaire (2025)"
+  offre: "420 000 logements par an"
   social: "Objectifs annuels relevés (2025)"
   loyers: "Encadrement en zone très tendue (2025)"
   renovation: "Rénovation des passoires accélérée (2025)"
-date: '2025'
+releves:
+  offre:
+    etiquette: declaration_campagne
+    date: '2026-11-19'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne, livret « Révolution écologique » et Cahier de Noël parcourus : rien sur la construction. L''objectif vient de son audition par la Fédération française du bâtiment, rapportée par Batiweb et L''Info durable.'
+date: '2026-11-19'
 sources:
+- batiweb-2026-11-20-sept-candidats-btp
+- linfodurable-2026-11-19-candidats-logement
 - placepublique-2025-acte-1

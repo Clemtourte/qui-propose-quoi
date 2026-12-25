@@ -1,0 +1,18 @@
+candidat: retailleau
+theme: logement
+rubrique: mesure
+nature: position
+titre: « 1 million de logements supplémentaires en 5 ans »
+citation:
+  texte: 1 million de logements supplémentaires en 5 ans !
+  date: '2026'
+  contexte: Thème « Logement » de son site de campagne, page non datée
+texte: >-
+  Son projet compte seize mesures sur le logement. Pour construire : une loi d'urgence « dès les premiers mois » pour diviser
+  les délais par deux, où « le silence vaut accord », des recours limités aux personnes directement touchées, les normes de
+  construction gelées pendant dix ans, l'abrogation du ZAN, des bureaux vides transformés en logements et 9 000 euros versés
+  à la commune par logement neuf. Pour acheter : un prêt à taux zéro pour tous les primo-accédants, dans le neuf comme dans
+  l'ancien, et des intérêts d'emprunt déductibles selon le nombre d'enfants, jusqu'à 100 % à partir de trois.
+questions: [offre]
+date: '2026'
+sources: [avecretailleau-2026-theme-logement, avecretailleau-2026-construire-plus-vite]
