@@ -13,41 +13,40 @@ texte: >-
   longues complètes pourraient partir à taux plein à 63 ans, avec une incitation à travailler jusqu'à 65 ans. Une
   part de capitalisation « pour les jeunes » représenterait 25 à 30 % de leur retraite ; une piste de financement est
   une cotisation de 1 % du salaire brut, répartie entre salarié et employeur. Son plan budgétaire du 12 octobre prévoit
-  d'améliorer les comptes du système d'environ 42 milliards d'euros, dont 12 milliards issus de la réforme
+  d'améliorer les comptes du système de 42 milliards d'euros en 2032, dont 12 milliards issus de la réforme
   paramétrique (départ entre 63 et 65 ans avec décote), le reste venant de la capitalisation, du placement des
-  réserves, de la convergence sur l'Agirc-Arrco et de la fin des derniers régimes spéciaux (Public Sénat). Ce montant
-  diffère des 40 milliards d'économies cumulées sur cinq ans qu'il avait annoncés sur LCI le 22 septembre ; les
-  articles lus n'indiquent pas si les deux chiffres portent sur le même périmètre.
+  réserves, de la convergence sur l'Agirc-Arrco et de la fin des derniers régimes spéciaux (Public Sénat). Ce montant annuel, précisé par le livret, diffère des « 40 milliards d'économies en cumulé sur cinq ans » annoncés
+  sur LCI le 22 septembre (LCP) ; aucune explication de l'écart n'a été trouvée.
 chiffres:
   - libelle: Économies cumulées sur cinq ans, selon le candidat (LCI, 22 septembre 2026)
     valeur: 40 Md€
     nature: position
-  - libelle: Amélioration des comptes du système de retraite, selon son plan budgétaire (12 octobre 2026)
-    valeur: environ 42 Md€
+  - libelle: Amélioration des comptes du système de retraite en 2032, selon son plan budgétaire (12 octobre 2026)
+    valeur: 42 Md€
     nature: position
 questions: [financement]
 reperes:
 - question: financement
   mesure: >-
-    40 Md€ d'économies cumulées sur cinq ans, soit 8 Md€ par an en moyenne
+    42 Md€ d'amélioration des comptes par an, niveau atteint en 2032
   equivalent: >-
-    environ 120 € par habitant, soit 0,27 % du PIB de 2025 ; 0,47 % des dépenses publiques de 2025
+    environ 610 € par habitant, soit 1,4 % du PIB de 2025 ; 2,5 % des dépenses publiques de 2025
   calcul: >-
-    8 Md€ / 69,082 millions d'habitants = 120 € ; 8 / 2990 Md€ de PIB = 0,27 % ; 8 / 1 714,2 Md€ de dépenses publiques = 0,47 %. Bases : population au 1er janvier 2026 (69,1 millions, provisoire) ; PIB 2025 d'environ 2 990 Md€, déduit des chiffres de l'Insee (dette publique de 3 460,5 Md€ = 115,7 % du PIB) ; dépenses des administrations publiques 2025 : 1 714,2 Md€ (Insee). Rapporté aux niveaux de 2025, sans actualisation. 40 / 5 = 8 Md€ par an. Montant cumulé sur la période annoncée : la moyenne annuelle suppose un étalement régulier.
+    42 Md€ / 69,082 millions d'habitants = 608 € ; 42 / 2 990 Md€ de PIB = 1,40 % ; 42 / 1 714,2 Md€ de dépenses publiques = 2,45 %. Bases : population au 1er janvier 2026 (69,1 millions, provisoire) ; PIB 2025 d'environ 2 990 Md€, déduit des chiffres de l'Insee (dette publique de 3 460,5 Md€ = 115,7 % du PIB) ; dépenses des administrations publiques 2025 : 1 714,2 Md€ (Insee). Rapporté aux niveaux de 2025, sans actualisation. Montant annuel de 2032, d'après le livret du candidat (fiche 6).
   sources:
   - insee-2026-05-29-comptes-apu-2025
   - insee-2026-01-13-bilan-demographique-2025
 date: 2026-09-22
-sources: [lcp-2026-09-23-retailleau-retraites, publicsenat-2026-10-12-retailleau-economies, franceinfo-2026-10-12-retraites-candidats]
+sources: [lcp-2026-09-23-retailleau-retraites, avecretailleau-2026-10-12-comptes-publics, publicsenat-2026-10-12-retailleau-economies, franceinfo-2026-10-12-retraites-candidats]
 appui:
   faits: >-
-    Il retient pour la capitalisation un rendement « fixé à au moins 4 % » selon LCP. Le calcul des 40 milliards n'est
-    pas détaillé dans les articles lus.
+    Il retient pour la capitalisation un rendement « fixé à au moins 4 % » selon LCP. Son livret détaille les 42 milliards en sept postes, dont
+    12 pour l'âge de départ, 7,5 pour les produits financiers des réserves et 6 pour la cotisation de 1 %.
   raisonnement: >-
     « Si on ne travaille pas un peu plus, tout va s'effondrer. » Il lie l'âge du taux plein à l'espérance de vie
     « pour qu'on s'évite des psychodrames tous les 10 ans ou 15 ans ». Il justifie la capitalisation par le fait
     d'éviter que « des fonds américains ou étrangers » rachètent les entreprises.
-  sources: [franceinfo-2026-10-12-retraites-candidats, lcp-2026-09-16-retraites-candidats, lcp-2026-09-23-retailleau-retraites]
+  sources: [franceinfo-2026-10-12-retraites-candidats, lcp-2026-09-16-retraites-candidats, lcp-2026-09-23-retailleau-retraites, avecretailleau-2026-10-12-comptes-publics]
   donnees:
     - texte: >-
         COR (juin 2026, à réglementation inchangée) : déficit de 0,2 point de PIB en 2030, de 0,9 en 2045 et de 2,4 en

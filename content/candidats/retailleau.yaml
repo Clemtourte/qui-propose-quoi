@@ -44,15 +44,16 @@ vision:
   - publicsenat-2026-10-09-politique-familiale
 - titre: Financement et arbitrages
   nature: position
-  texte: 'Présenté le 12 octobre 2026 : 197 milliards d''euros d''effort sur cinq ans (96 sur l''État, 91 sur la sphère
-    sociale, 10 sur les collectivités), un excédent primaire en 2030, un déficit sous 3 % du PIB en 2031 et à 2,2 % en 2032.
-    146 milliards iraient à la réduction de la dépense et de la dette ; il veut « rendre aux Français » les 51 autres :
-    30 aux entreprises, 21 aux ménages (LCP ; Public Sénat écrit 56 au total). Il prévoit 400 000 agents publics non remplacés
+  texte: 'Présenté le 12 octobre 2026 : des économies qui montent de 12 milliards d''euros
+    en 2027 à 197 milliards en 2032 (96 sur l''État, 91 sur la sphère sociale, 10 sur les collectivités), un excédent primaire en 2030, un déficit sous 3 % du PIB en 2031 et à 2,2 % en 2032.
+    En 2032, 146 milliards iraient à la réduction du déficit ; il veut « rendre aux Français » les 51 autres :
+    30 aux entreprises, 21 aux ménages (livret du candidat ; Public Sénat écrit 56 au total). Il prévoit 400 000 agents publics non remplacés
     (25 milliards), 42 milliards sur les retraites et « pas d''impôt nouveau ». Son « revenu familial » de 240 euros par
     mois dès le premier enfant coûterait 40,3 milliards, compensés par 41 milliards d''économies, dont la suppression des
     allocations familiales (Public Sénat). Sur son plan : « c''est documenté, c''est sérieux ! »'
   date: 2026-10-12
   sources:
+  - avecretailleau-2026-10-12-comptes-publics
   - lcp-2026-10-12-retailleau-plan-economies
   - publicsenat-2026-10-12-retailleau-economies
   - publicsenat-2026-10-09-politique-familiale
@@ -122,7 +123,7 @@ recherches:
   en_30_secondes: >-
     Parcours recherché le 20 octobre 2026. Propositions principales : non reprises tant que le programme n'est pas complet (état du programme au 20 décembre 2026 en tête de fiche) ; la fiche reprend ses positions sur les thèmes déjà couverts.
   vision: >-
-    Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Le document du plan n'a pas été lu ; les chiffres viennent de LCP et de Public Sénat, qui divergent sur un montant.
+    Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Complété le 25 décembre 2026 par le livret « Rétablir l'ordre dans les comptes publics » (12 octobre 2026), lu en entier : il donne le calendrier des économies et 51 milliards rendus.
   avis: >-
     Recherché le 19 octobre 2026 pour les retraites, la fiscalité et le budget, l'immigration, puis lors des recherches sur les autres thèmes : aucun avis d'institution sur son projet 2027 trouvé. Pas de recherche systématique, institution par institution.
   verifications: >-
@@ -163,7 +164,7 @@ derniere_recherche:
   justice: { date: 2026-12-24, piste: "presse, plaintes et procédures liées à ses propos publics ; ensemble des procédures pénales depuis 2017, au 28 novembre 2026" }
   discriminations: { date: 2026-12-24, piste: "presse et vidéos, propos publics du candidat depuis 2017 ayant suscité une réaction nommée" }
   declarations: { date: 2026-12-24, piste: "presse et vidéos, propos sur l'histoire coloniale depuis 2017 ; autres propos, dates dans le détail" }
-derniere_verification: 2026-12-24
+derniere_verification: 2026-12-25
 absences:
   transparence-probite:
     statut: non_trouve

@@ -154,14 +154,15 @@ recherches:
     Prolongé le 18 décembre 2026 (pages des candidats sur franceinfo, du 28 novembre au 18 décembre) : ajout de ses propos sur Quentin Deranque au meeting de Lyon (13 décembre) et de la réaction de Manuel Bompard. Non retenus : les accusations de Renaissance visant son porte-parole (propos d'un tiers), sa défense des banquets du Canon français et de la décision du maire de Béziers (aucune réaction nommée trouvée).
     Complété le 24 décembre 2026, même grille pour les 8 candidats, par les propos sur l'histoire coloniale depuis
     2017 ayant suscité une réaction nommée. L'entrée sur le 17 octobre 1961 s'appuie aussi sur la vidéo de LCI, lue dans sa transcription automatique, et comprend sa mise au point du 28 octobre.
+    Complété le 25 décembre 2026 par d'anciens messages de 2010 et 2011, d'après franceinfo, L'Express, Le Temps, Le JDD et Parlons Politique.
   discriminations: >-
     Recherché le 11 décembre 2026, avec le périmètre appliqué aux 8 autres candidats (moteur de recherche et articles lus) :
     le candidat, les dirigeants nationaux et les parlementaires de son parti, ses proches collaborateurs. Retenus :
     condamnations pour racisme, antisémitisme ou discrimination, avec leur stade ; sanctions parlementaires ; propos cités
     mot pour mot ; parcours établi par la presse, avec la réponse de la personne. Pour Nouvelle Énergie : aucune
     condamnation de ce type trouvée dans ce périmètre. Ses propos du 19 octobre 2026 sur le 17 octobre 1961 sont présentés
-    dans « Déclarations et polémiques ». Des messages de 2010 et 2011 qui lui sont attribués, ressortis par des députés LFI
-    selon la presse, n'ont pas été lus. Une absence ne prouve rien.
+    dans « Déclarations et polémiques ». D'anciens messages de 2010 et 2011, ressortis fin 2026 par des élus du RN et par la presse, sont présentés dans
+    « Déclarations et polémiques » : ils sont antérieurs à 2017, date de départ de la recherche commune aux 8 candidats. Une absence ne prouve rien.
     Recherché le 24 décembre 2026, même grille pour les 8 candidats : propos publics du candidat lui-même depuis
     2017, cités mot pour mot, ayant suscité au moins une réaction nommée. Sont rangés ici ceux qui visent un groupe
     défini par son origine ou sa religion, ou que des tiers nommés qualifient de racistes,
@@ -193,4 +194,4 @@ derniere_recherche:
   justice: { date: 2026-12-24, piste: "presse, plaintes et procédures liées à ses propos publics ; ensemble des procédures pénales depuis 2017, au 11 décembre 2026" }
   discriminations: { date: 2026-12-24, piste: "presse et vidéos, propos publics du candidat depuis 2017 ayant suscité une réaction nommée" }
   declarations: { date: 2026-12-24, piste: "presse et vidéos, propos sur l'histoire coloniale depuis 2017 ; autres propos, dates dans le détail" }
-derniere_verification: 2026-12-24
+derniere_verification: 2026-12-25

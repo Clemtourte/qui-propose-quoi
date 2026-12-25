@@ -192,7 +192,7 @@ Les entrées « participation » des fiches candidat (déjà publiées) servent 
 - À étendre aux autres thèmes (retraites, fiscalité, immigration, sécurité, éducation, institutions) : montants en Md€ ramenés à une base parlante (par habitant, part du PIB ou du budget) avec sources Insee.
 - Revérification indépendante non faite (pas de sous-agent, conformément à la méthode).
 - **PIB 2025** : l'Insee ne le donne pas en milliards d'euros dans les publications lues ; le site utilise environ 2 990 Md€, déduit de la dette (3 460,5 Md€ = 115,7 % du PIB) et recoupé avec le déficit (152,5 Md€ = 5,1 %). À remplacer par le chiffre publié des comptes annuels.
-- **Horizons des montants** : la périodicité de plusieurs chiffres n'est pas précisée dans les sources (Philippe 50 Md€, Glucksmann 15 Md€ et 6 Md€, Attal 2,5 Md€, LFI 9 Md€, Retailleau 4,5 Md€). Le calcul l'indique ; à préciser dans les programmes quand ils paraîtront.
+- **Horizons des montants** : la périodicité de plusieurs chiffres n'est pas précisée dans les sources (Philippe 50 Md€, Glucksmann 15 Md€ et 6 Md€, Attal 2,5 Md€, LFI 9 Md€). Le calcul l'indique ; à préciser dans les programmes quand ils paraîtront.
 - **Pas de repère** sur les montants cités seulement dans le texte (par exemple les détails de la taxe sur les héritages de LFI) ni sur les projections à 2035 de la Cour des comptes (comparer à un PIB de 2025 serait trompeur).
 
 ## Avis d'institutions, 22 octobre 2026
@@ -326,7 +326,7 @@ Les entrées « participation » des fiches candidat (déjà publiées) servent 
 - **Mathieu Plane** : présenté comme directeur adjoint de l'IFE par franceinfo (8 octobre), comme économiste de l'OFCE par l'AFP (14 octobre). Chaque source est suivie ; à clarifier.
 - **Mélenchon** : section à reprendre après le 6-7 novembre. Document du contre-budget non lu.
 - **Philippe** : coût et financement de l'allocation unique de 350 € et de la réduction d'impôt non trouvés. Trois de ses pages de priorités citées ont été lues lors des passes sur les thèmes, pas relues le 30 octobre.
-- **Retailleau** : 51 Md€ (LCP) ou 56 Md€ (Public Sénat, dont le détail fait 51) rendus aux ménages et aux entreprises. Document du plan non lu.
+- **Retailleau** : 51 Md€ (LCP et livret du candidat) ou 56 Md€ (Public Sénat, dont le détail fait 51) rendus aux ménages et aux entreprises. Livret lu le 24 décembre 2026 : 51 confirmé. Il contient aussi un total de 56 Md€, sur le fonctionnement de l'État (fiche 3) ; rien ne prouve que l'écart vienne de là.
 - **Tondelier** : le programme de 208 pages n'a pas pu être rouvert (téléchargement) ; la question d'un coût total ou d'une trajectoire de déficit dans le document reste à vérifier. Seul l'article de L'Opinion a été relu.
 - **Zemmour** : déclaration officielle annoncée « probablement en octobre » ; rien trouvé à ce sujet au 30 octobre. Le livre de Sarah Knafo n'a pas été lu ; les 140 Md€ sont le chiffre du journaliste, non démenti dans l'entretien.
 
@@ -341,7 +341,7 @@ Les entrées « participation » des fiches candidat (déjà publiées) servent 
 
 ## Fondements de la fiscalité et du budget, 1er novembre 2026
 
-- **Documents de plan non trouvés** : budget rectificatif de LFI, plan de Bruno Retailleau. Le dossier du contre-budget du RN a été trouvé le 1er novembre 2026 sur le site du député Nicolas Dragon : chercher une version sur un site du RN. Les blocs reposent sur la presse et l'AFP, et le plan chiffré de Sarah Knafo (son livre) n'a pas été lu. Note de l'Institut de l'Entreprise non relue le 1er novembre : URL à confirmer si elle sert à nouveau.
+- **Documents de plan non trouvés** : budget rectificatif de LFI. (Plan de Bruno Retailleau : trouvé et lu le 24 décembre 2026.) Le dossier du contre-budget du RN a été trouvé le 1er novembre 2026 sur le site du député Nicolas Dragon : chercher une version sur un site du RN. Les blocs reposent sur la presse et l'AFP, et le plan chiffré de Sarah Knafo (son livre) n'a pas été lu. Note de l'Institut de l'Entreprise non relue le 1er novembre : URL à confirmer si elle sert à nouveau.
 - **Mélenchon** : bloc provisoire, à reprendre après le 6-7 novembre. Seule l'entrée sur les patrimoines a un bloc ; le budget rectificatif et la dette auprès de la BCE n'en ont pas (cette dernière a déjà une vérification de franceinfo).
 - **Mesure qui diffère** : IPP sur des données de 2016, et sur le haut de la distribution, pas sur « les 1 % » cités par Marine Tondelier ; HCFP sur 2027, pas sur 2028-2030 du RN ; Sénat sur les agences (environ 500 M€, relayé par Public Sénat, rapport non lu) face aux 3,4 Md€ du RN et aux 7,5 Md€ de Bruno Retailleau, dont les périmètres ne sont pas forcément identiques.
 - **Définition de « Donnée officielle »** : IPP et notes du CAE (sous la responsabilité de leurs auteurs) ne sont pas des statistiques publiques au sens strict. Décision du 1er novembre 2026 : ils restent sous cette mention, avec l'organisme ou l'auteur nommé dans le texte, sans mention « Étude » distincte. Eurostat sur les droits de succession et le Sénat sur les aides sont lus via la presse.
@@ -501,7 +501,7 @@ Les entrées « participation » des fiches candidat (déjà publiées) servent 
 - **Lisnard, bilan à Cannes** : chiffres donnés par lui seul (dette, fiscalité, effectifs). Chercher un rapport de la chambre régionale des comptes ou les données de la DGFiP.
 - **Lisnard, vérifications et avis** : aucune vérification de fact-checkeur ni aucun avis d'institution trouvé. Refaire la passe franceinfo et AFP Factuel à la prochaine veille.
 - **Retraites de Lisnard** : réforme détaillée annoncée pour décembre ou janvier ; meeting à Lyon le 13 décembre.
-- **Lisnard, 17 octobre 1961** : la citation complète (« Je n'en ai rien à foutre, rien à cirer. Je n'étais pas né… ») vient de L'Express seul ; BFMTV confirme « je m'en fous », « rien à cirer » et « c'était en 61 ». L'émission n'a pas été regardée. Des messages de 2010 et 2011 qui lui sont attribués, ressortis par des députés LFI, n'ont pas été lus.
+- **Lisnard, 17 octobre 1961** : la citation complète (« Je n'en ai rien à foutre, rien à cirer. Je n'étais pas né… ») vient de L'Express seul ; BFMTV confirme « je m'en fous », « rien à cirer » et « c'était en 61 ». Mise à jour : France 3 et Puremédias la donnent aussi, et l'émission a été lue en transcription le 24 décembre 2026. Anciens messages : lus dans la presse et publiés le 25 décembre.
 
 ## Polémiques, vérifications et votes européens (18 décembre 2026)
 
@@ -677,3 +677,9 @@ Repérées pendant les recherches, sources non ouvertes ; elles figuraient dans 
 - **Mélenchon, réponse à intégrer** : selon les titres de France 24 (AFP, 26 août 2025) et du Times of Israel, il a reconnu « une montée de l'antisémitisme » en France depuis le 7 octobre 2023. Les deux pages refusent l'accès automatique (403). À lire, puis à ajouter à l'entrée « résiduel » : https://www.france24.com/fr/info-en-continu/20250826-m%C3%A9lenchon-reconna%C3%AEt-une-mont%C3%A9e-de-l-antis%C3%A9mitisme-en-france
 - **Philippe, voile (LCI, 2025)** : citation reprise par TSA et Yeni Şafak ; passage non repéré dans la vidéo de LCI, qui n'est donc pas citée en source.
 - **Le Pen, LCI 2025** : TSA parle de « révisionnisme historique » pour résumer Jean-Michel Aphatie ; ses mots exacts n'ont pas été retrouvés, donc pas de renvoi dans Racisme et discriminations.
+
+## Sources lues, lot B (25 décembre 2026)
+- **Attal, même question que Retailleau** : les 120 à 150 Md€ « sur dix ans » sont divisés par dix (12 à 15 Md€ par an). Or Public Sénat écrit que cet effort sert à « l'effacement total du déficit », de l'ordre de 150 Md€ par an en 2025 : c'est plutôt un niveau annuel à atteindre. Les trois articles relus ne le disent pas explicitement. À trancher : le calcul de Philippe, dans le même doute, est traité en montant annuel.
+- **Retailleau, retraites** : 40 Md€ « en cumulé sur cinq ans » (LCI, 22 septembre) puis 42 Md€ pour la seule année 2032 (livret) ; écart non expliqué. LCP écrit « sur cinq ans » pour les 197 Md€, contre le livret (série annuelle).
+- **Lisnard, messages de 2010 à 2013** : messages d'origine non ouverts (service de X sans réponse). « Lampedusa » : franceinfo écrit « sur l'île de », L'Express et Le Temps « sur l'île italienne de » ; seule la fin, identique, est citée. L'automobiliste voilée : Le Temps seul. Viande halal : Le JDD seul pour la date (Jean-Marc Morandini donne le même texte, sans date). Refus d'effacer : Parlons Politique seul, publié comme non recoupé ; sa réplique ironique, même source, n'est pas publiée. « Inadmissible » (Sébastien Chenu) : franceinfo le place après le message de 2010, L'Express l'attribue à celui de 2011. Messages de 2012 et 2013 (François Hollande, « chômage gay ») lus, non repris.
+- **Lisnard, origine des messages** : la fiche disait « députés LFI » ; aucune des deux sources citées alors ne le dit, celles de décembre désignent le RN.

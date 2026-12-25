@@ -12,16 +12,16 @@ texte: 'Dans son plan budgétaire du 12 octobre 2026, il espère 4 Md€ d''éco
   ».'
 chiffres:
 - libelle: Économies attendues sur les arrêts maladie, selon le candidat
-  valeur: 4 Md€
+  valeur: 4 Md€ en 2032
   nature: position
 reperes:
 - question: assurance
-  mesure: 4 Md€ d'économies sur les arrêts maladie
+  mesure: 4 Md€ d'économies par an sur les arrêts maladie, niveau atteint en 2032
   equivalent: environ 58 € par habitant, soit 0,13 % du PIB de 2025 ; 0,23 % des dépenses publiques de 2025
   calcul: '4 Md€ / 69,082 millions d''habitants = 58 € ; 4 / 2 990 Md€ de PIB = 0,13 % ; 4 / 1 714,2 Md€ de dépenses publiques
     = 0,23 %. Bases : population au 1er janvier 2026 (69,1 millions, provisoire) ; PIB 2025 d''environ 2 990 Md€, déduit
     des chiffres de l''Insee (dette publique de 3 460,5 Md€ = 115,7 % du PIB) ; dépenses des administrations publiques 2025
-    : 1 714,2 Md€ (Insee). Rapporté aux niveaux de 2025, sans actualisation. Périodicité non précisée dans la source.'
+    : 1 714,2 Md€ (Insee). Rapporté aux niveaux de 2025, sans actualisation. Montant annuel de 2032, d''après le livret du candidat (fiche 7).'
   sources:
   - insee-2026-05-29-comptes-apu-2025
   - insee-2026-01-13-bilan-demographique-2025
@@ -29,16 +29,17 @@ questions:
 - assurance
 date: '2026-10-12'
 sources:
+- avecretailleau-2026-10-12-comptes-publics
 - publicsenat-2026-10-12-retailleau-economies
 - lcp-2026-10-12-retailleau-plan-economies
 appui:
   faits: >-
-    Son plan vise des médecins à « un niveau de prescription préoccupant », selon Public Sénat, sans chiffre sur leur nombre. Le document du plan n'a pas
-    été trouvé.
+    Son plan vise des médecins à « un niveau de prescription préoccupant », selon Public Sénat, sans chiffre sur leur nombre. Son livret prévoit 17 Md€ d'indemnités en 2032 sans réforme, 13 Md€
+    avec.
   raisonnement: >-
     Réexamens périodiques, surveillance des prescripteurs et jour de carence « que personne ne pourra racheter » ; les gains d'efficience seraient
     réinvestis dans les soins.
-  sources: [publicsenat-2026-10-12-retailleau-economies]
+  sources: [publicsenat-2026-10-12-retailleau-economies, avecretailleau-2026-10-12-comptes-publics]
   donnees:
     - texte: >-
         Caisse nationale d'assurance maladie, citée par Public Sénat : le coût des arrêts atteint 12 Md€ en 2022, hors accidents du travail et maternité ; de

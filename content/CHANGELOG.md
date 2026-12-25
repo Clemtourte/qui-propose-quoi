@@ -395,3 +395,7 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - 12 entrées ajoutées : Attal (abaya) ; Le Pen (Vel d'Hiv, Algérie) ; Mélenchon (Crif, « résiduel », nom de Raphaël Glucksmann) ; Philippe (voile, colonisation) ; Retailleau (voile, Mayotte, colonisation) ; Zemmour (colonisation). Rien trouvé pour Glucksmann.
 - Lisnard, 17 octobre 1961 : vidéo de LCI consultée (transcription automatique), citation reprise de France 3, mise au point du 28 octobre ajoutée.
 - Sections vides : « Rien trouvé au [date], recherche : [piste] ». Champ `derniere_recherche`, contrôlé et testé sur les fiches complètes.
+
+## 25 décembre 2026 (deux sources lues, lot B)
+- Retailleau : livret « Rétablir l'ordre dans les comptes publics » lu en entier. Les 197 Md€ sont le montant de la seule année 2032, pas un total sur cinq ans : titre, équivalents (2 850 € par habitant au lieu de 570 €), synthèse et vision corrigés. Même correction pour les retraites (42 Md€ en 2032). Périodicité précisée pour les arrêts maladie et l'immigration. Allègements : 51 Md€. Une correction publiée.
+- Lisnard : anciens messages lus dans la presse, une entrée ajoutée dans Déclarations et polémiques (quatre messages de 2010 et 2011). Deux ont été ressortis par des élus du RN ; l'origine LFI indiquée jusqu'ici n'est confirmée par aucune source : correction publiée.
