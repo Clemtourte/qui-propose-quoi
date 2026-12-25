@@ -52,8 +52,14 @@ const memeTexte = (a: string, b: string) => normaliser(a) === normaliser(b);
                 // Without any summary the cell says why: searched and not found, programme awaited, not searched yet.
                 const a = synthese ? null : absenceSur(c, themeId);
                 return (
-                  <td class="nd" title={a?.note} data-q={q.id}>
-                    {a ? a.label : SANS_REPONSE}
+                  <td class="nd" data-q={q.id}>
+                    {a ? a.label : SANS_REPONSE}{' '}
+                    {/* The reason is in the card: a link works by touch and keyboard, a tooltip does not. */}
+                    {a?.note && (
+                      <a class="vers" href={`#carte-${c.id}`} aria-label={`Pourquoi cette case est vide : ${c.data.prenom} ${c.data.nom}`}>
+                        Pourquoi ? ↓
+                      </a>
+                    )}
                   </td>
                 );
               }

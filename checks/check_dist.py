@@ -17,6 +17,7 @@ Errors (exit code 1):
 - a source the register says « À propos » cites, without a link there;
 - an email address or phone number the author has not approved for publication;
 - a page without its sharing tags, or security headers missing;
+- an empty cell whose reason is only in a tooltip;
 - an absence or a repeated promise left in the search index.
 
 Usage: uv run python checks/check_dist.py [dist_dir] [content_dir]
@@ -257,6 +258,16 @@ def check_tableaux(dist: Path, pages: dict[Path, str]) -> list[str]:
     return errors
 
 
+def check_infobulles(dist: Path, pages: dict[Path, str]) -> list[str]:
+    """The reason of an empty cell is never only in a tooltip, which neither touch nor the keyboard can open."""
+    vide = re.compile(r'<(?:td|p)\b(?=[^>]*\sclass="nd[\s"])(?=[^>]*\stitle=)[^>]*>')
+    return [
+        f"{p.relative_to(dist).as_posix()}: {n} case(s) vide(s) dont la raison n'est que dans une infobulle"
+        for p, t in pages.items()
+        if (n := len(vide.findall(t)))
+    ]
+
+
 def check_vides_dates(dist: Path, pages: dict[Path, str]) -> list[str]:
     """An empty section of a candidate page never says « Rien trouvé » alone: it carries the date of the search."""
     errors = []
@@ -470,6 +481,7 @@ def main(argv: list[str]) -> int:
         + check_partage(dist, pages)
         + check_mentions(dist, pages)
         + check_tableaux(dist, pages)
+        + check_infobulles(dist, pages)
         + check_vides_dates(dist, pages)
         + check_source_critere(dist, pages)
     )

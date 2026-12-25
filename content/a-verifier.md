@@ -673,8 +673,7 @@ Repérées pendant les recherches, sources non ouvertes ; elles figuraient dans 
 - **Retailleau, Mayotte** : la décision de la Cour de justice de la République n'est connue que par la LDH, plaignante. Issue de la plainte de Khadija Aoudia : El Moudjahid parle d'une saisine de la Cour européenne des droits de l'homme (page inaccessible).
 - **Une seule source** : excuses de Jean-Luc Mélenchon après Perpignan (AFP) ; mots de Victorin Lurel « négationniste, racialiste et suprémaciste » (Algérie360) ; réponse de Bruno Retailleau sur RMC (Le JDD).
 - **Mélenchon** : son blog refuse l'accès automatique ; les notes de 2019 et 2024 sont citées d'après la presse.
-- **Attal** : interdiction du voile avant 15 ans (mai 2025), proposition de Renaissance ; chercher ses propres mots.
-- **Mélenchon, réponse à intégrer** : selon les titres de France 24 (AFP, 26 août 2025) et du Times of Israel, il a reconnu « une montée de l'antisémitisme » en France depuis le 7 octobre 2023. Les deux pages refusent l'accès automatique (403). À lire, puis à ajouter à l'entrée « résiduel » : https://www.france24.com/fr/info-en-continu/20250826-m%C3%A9lenchon-reconna%C3%AEt-une-mont%C3%A9e-de-l-antis%C3%A9mitisme-en-france
+- **Mélenchon, « résiduel »** : sa déclaration du 26 août 2025 est intégrée le 25 décembre 2026 d'après une reprise de l'AFP en paraphrase (Le Singulier), donc sans citation. Une seule source lue ; France 24 et le Times of Israel refusent l'accès automatique. Lieu de la déclaration non établi.
 - **Philippe, voile (LCI, 2025)** : citation reprise par TSA et Yeni Şafak ; passage non repéré dans la vidéo de LCI, qui n'est donc pas citée en source.
 - **Le Pen, LCI 2025** : TSA parle de « révisionnisme historique » pour résumer Jean-Michel Aphatie ; ses mots exacts n'ont pas été retrouvés, donc pas de renvoi dans Racisme et discriminations.
 

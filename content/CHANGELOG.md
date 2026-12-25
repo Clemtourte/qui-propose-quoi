@@ -407,3 +407,8 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 
 ## 25 décembre 2026 (Attal, montant des économies)
 - Attal : les 120 à 150 Md€ ne sont plus divisés par dix ans, mais traités en montant annuel, avec le doute affiché, comme ceux de Philippe (1 740 à 2 170 € par habitant au lieu de 170 à 220 €). Correction publiée.
+
+## 25 décembre 2026 (points restés ouverts avant le ticket 10)
+- Mélenchon, « résiduel » (2024) : ajout de sa déclaration du 26 août 2025, où il admet une hausse de l'antisémitisme depuis l'automne 2023. La fiche ne montrait que les critiques.
+- Attal : proposition d'interdire le voile avant 15 ans (mai 2025) ajoutée dans Racisme et discriminations, avec ses propres mots, quatre réactions nommées et sa réponse.
+- Tableau et comparateur : la raison d'une case vide était dans une infobulle, invisible au doigt et au clavier. Un lien « Pourquoi ? » mène désormais à la carte, où elle est écrite. Contrôlé et testé.

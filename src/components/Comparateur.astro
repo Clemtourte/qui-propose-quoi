@@ -64,8 +64,13 @@ const entetes = (critere: string, candidat: string) => `cmp-q-${critere} cmp-c-$
                     <p class="phrase">{typo(synthese.data.phrase)}</p>
                   </>
                 ) : (
-                  <p class="nd" title={absenceSur(c, themeId).note}>
-                    {absenceSur(c, themeId).label}
+                  <p class="nd">
+                    {absenceSur(c, themeId).label}{' '}
+                    {absenceSur(c, themeId).note && (
+                      <a href={`#carte-${c.id}`} aria-label={`Pourquoi cette case est vide : ${c.data.prenom} ${c.data.nom}`}>
+                        Pourquoi ? ↓
+                      </a>
+                    )}
                   </p>
                 )}
               </td>

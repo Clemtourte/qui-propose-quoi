@@ -36,8 +36,7 @@ regle:
     - carte étiquetée et datée, non comptée
     - rien trouvé, daté du jour réel de la recherche, avec la piste suivie
   perimetre: Quarante cases, dans cet ordre. Tout ajout passe par un amendement daté en fin de fichier.
-etat: "Recherche non commencée : arrêt demandé tant que des points des passes précédentes restent ouverts (voir
-  points_ouverts)."
+etat: Points ouverts réglés le 25 décembre 2026 (voir amendements) ; recherche commencée par Conscription.
 points_ouverts:
   - "Mélenchon, « résiduel » (declaration-antisemitisme-residuel-2024) : la réponse notée « à intégrer » le 24 décembre
     2026 n'est pas dans l'entrée publiée."
@@ -446,4 +445,6 @@ colonnes:
           - lejdd-2025-02-15-zemmour-conseil-constitutionnel
           - publicsenat-2022-03-23-zemmour-programme
         entrees_liees: []
-amendements: []
+amendements:
+  - date: 2026-12-25
+    texte: Les trois points ouverts sont réglés avant toute recherche sur les colonnes. Aucun changement des quarante cases.

@@ -447,6 +447,15 @@ def test_empty_section_without_a_search_date_is_an_error(tmp_path):
     assert check_dist.check_vides_dates(tmp_path, {page: datee}) == []
 
 
+@pytest.mark.parametrize("balise", ["td", "p"])
+def test_reason_of_an_empty_cell_only_in_a_tooltip_is_an_error(tmp_path, balise):
+    page = tmp_path / "themes" / "sante" / "index.html"
+    vide = f'<{balise} class="nd" title="Recherché le 19 décembre">Rien</{balise}>'
+    assert "infobulle" in check_dist.check_infobulles(tmp_path, {page: vide})[0]
+    lien = f'<{balise} class="nd">Rien <a href="#carte-dupont">Pourquoi ?</a></{balise}>'
+    assert check_dist.check_infobulles(tmp_path, {page: lien}) == []
+
+
 TABLEAU = '<table><tr><th scope="col" id="c-a">A</th></tr><tr><th id="q-1">Q</th></tr><tr><td headers="q-1 c-a">x</td></tr></table>'
 
 

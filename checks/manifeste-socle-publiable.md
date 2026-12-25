@@ -53,7 +53,7 @@ Livré sans contact, à la demande de l'utilisateur. Reste ouvert avant une diff
 
 ## Accessibilité : constaté, non traité
 
-- Tableau « En un coup d'œil » : la raison d'une case vide n'est donnée qu'au survol de la souris (`title`), donc ni au doigt ni au clavier.
+- Tableau « En un coup d'œil » : la raison d'une case vide n'est donnée qu'au survol de la souris (`title`), donc ni au doigt ni au clavier. Corrigé le 25 décembre 2026 (lien vers la carte).
 - Comparateur sur téléphone : affiché en liste, il n'est plus annoncé comme un tableau par un lecteur d'écran.
 - Aucun essai avec un lecteur d'écran.
 - `Content-Security-Policy` ne limite pas encore les scripts (`script-src`).
