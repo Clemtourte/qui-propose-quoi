@@ -5,11 +5,18 @@ phrase: >-
   milieu de carrière dans le primaire, moins d'élèves par classe en primaire et rénovation des écoles.
 reponses:
   salaires: +10 % pour tous, jusqu'à +25 % en milieu de carrière dans le primaire (« 6 milliards en tout » selon lui)
-  classes: Moins d'élèves par classe en primaire ; la baisse démographique sert à mieux encadrer, pas à fermer des classes
+  classes: Classes allégées, d'abord en primaire, grâce à la baisse du nombre d'élèves ; « zéro poste supprimé » ; pas de nombre d'élèves fixé
 courtes:
   salaires: "+10 % pour tous, jusqu'à +25 % en primaire"
-  classes: "Moins d'élèves en primaire, sans fermer de classes"
-date: '2026-08-30'
+  classes: "Classes allégées, d'abord en primaire"
+releves:
+  classes:
+    etiquette: programme_2027
+    date: '2026-12'
+    recherche_le: '2026-12-25'
+    piste: 'Cahier de Noël, document de son site de campagne (décembre 2026).'
+date: '2026-12'
 sources:
+- glucks2027-2026-12-cahier-noel
 - franceinfo-2026-08-30-glucksmann-enseignants
 - publicsenat-2026-08-24-glucksmann-propositions

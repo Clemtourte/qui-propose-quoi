@@ -696,3 +696,4 @@ Repérées pendant les recherches, sources non ouvertes ; elles figuraient dans 
 - **Retailleau, service militaire** : date de l'entretien sur BFMTV non trouvée ; la carte retient celle de l'article (12 septembre 2026).
 - **Lisnard, 500 000 logements par an** : FranceTransactions en fait un objectif de campagne, sans source ; l'origine trouvée est une tribune cosignée publiée le 9 mai 2025. À reprendre s'il le redit comme candidat.
 - **Glucksmann, 420 000 logements par an** : presse seule ; vidéo de l'audition du 19 novembre 2026 non regardée.
+- **Le Pen, élèves par classe** : plafonds de 20 et 30 élèves donnés par 75 Secondes (6 décembre 2026) sans source ; non publiés comme position. À reprendre à la parution de son programme.

@@ -5,7 +5,7 @@ phrase: >-
   d'études à l'entrée en 6e et 200 à 500 euros net de plus par mois pour les enseignants.
 reponses:
   salaires: +200 € net par mois, jusqu'à +500 € en milieu de carrière (2,5 Md€ selon son équipe)
-  classes: Moins de 20 élèves par classe en primaire, grâce à la baisse démographique
+  classes: Moins de 20 élèves par classe en primaire d'ici cinq ans, grâce à la baisse démographique, en commençant par l'éducation prioritaire et le CP-CE1-CE2
   college: >-
     Certificat d'études en fin de CM2 (année passerelle sinon), redoublement rétabli, brevet obligatoire pour entrer en
     2de, groupes de niveau en français et en mathématiques
@@ -17,8 +17,15 @@ courtes:
   classes: "Moins de 20 élèves en primaire"
   college: "Certificat en fin de CM2, redoublement rétabli"
   autorite: "Conseil de discipline dès le primaire"
+releves:
+  classes:
+    etiquette: programme_2027
+    date: '2026-08-25'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne : mesure « Moins de 20 élèves par classe en primaire ».'
 date: '2026-09-09'
 sources:
+- attalpresident-2026-08-25-vingt-eleves
 - franceinfo-2026-08-25-attal-ecole
 - lcp-2026-08-25-attal-ecole
 - publicsenat-2026-08-31-candidats-ecole

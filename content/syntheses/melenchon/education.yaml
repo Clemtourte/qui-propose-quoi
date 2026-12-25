@@ -13,6 +13,12 @@ courtes:
   classes: "Moins de 19 élèves par classe"
   college: "« Choc des savoirs » abrogé, bac national"
   autorite: "Liberté pédagogique, malus pour le privé qui contribue à la ségrégation"
+releves:
+  classes:
+    etiquette: programme_2027
+    date: '2026-11-06'
+    recherche_le: '2026-12-25'
+    piste: 'L''Avenir en commun, programme publié le 6 novembre 2026.'
 date: '2026-11-06'
 sources:
 - aec-2026-11-06-futur-ch2

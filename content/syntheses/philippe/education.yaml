@@ -12,6 +12,12 @@ reponses:
 courtes:
   college: "Primaire centré sur lire, écrire, compter"
   autorite: "« École publique autonome », portable interdit"
+releves:
+  classes:
+    etiquette: programme_2027
+    date: '2026-11-18'
+    recherche_le: '2026-12-25'
+    piste: 'Programme, page sur l''école, mise à jour le 18 novembre 2026 ; sans chiffre.'
 date: '2026-11-18'
 sources:
 - edouardphilippe-2026-11-programme-ecole

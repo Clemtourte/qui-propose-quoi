@@ -431,3 +431,8 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Mélenchon : la synthèse reposait encore sur une brochure de mars 2026 ; elle suit désormais le programme du 6 novembre (200 000 logements publics par an pendant cinq ans) et couvre la rénovation.
 - Lisnard : la suppression de l'article 55 de la loi SRU, tirée d'un texte estimé de 2021, porte l'étiquette « Position ancienne » et sa date estimée, au lieu du 10 décembre 2026.
 - Retailleau : objectif d'un million de logements en cinq ans ajouté depuis son site. Glucksmann : objectif de 420 000 logements par an ajouté.
+
+## 25 décembre 2026 (colonne Élèves par classe)
+- Thème « Éducation », élèves par classe : les huit candidats cherchés à nouveau le même jour. Position officielle 2027 (4 / 8) : Attal, Glucksmann, Mélenchon, Philippe. Affiché sans être compté : Le Pen (programme de 2022).
+- Lisnard, Retailleau et Zemmour : rien trouvé, avec la date et la piste sur leur carte. Pour Retailleau, la piste cite la phrase de son projet qui raisonne « à taux d'encadrement constant ».
+- Glucksmann : Cahier de Noël de sa campagne ajouté (« zéro poste supprimé », classes allégées d'abord en primaire).

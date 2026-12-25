@@ -16,6 +16,11 @@ courtes:
   salaires: "Vers la moyenne européenne"
   college: "Examen d'entrée en 6e, groupes de niveau"
   autorite: "Chefs d'établissement renforcés, « internats disciplinaires »"
+releves:
+  classes:
+    etiquette: absence
+    recherche_le: '2026-12-25'
+    piste: 'Les mesures du thème « Éducation » de son projet ne fixent pas d''objectif d''effectifs. La mesure sur la paie des professeurs raisonne « à taux d''encadrement constant » et consacre les moyens libérés par la baisse du nombre d''élèves « aux rémunérations et aux conditions de travail ».'
 date: '2026-08-31'
 sources:
 - publicsenat-2026-08-31-retailleau-ecole

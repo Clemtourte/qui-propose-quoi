@@ -499,3 +499,15 @@ amendements:
       philippe: programme_2027 (2026-11-20)
       retailleau: programme_2027 (2026, page non datée)
       zemmour: position_ancienne (2022-03 ; case vide jusqu'ici)
+  - date: 2026-12-25
+    objet: Élèves par classe, huit cases traitées.
+    compteur: { avant: 5 cases remplies sans origine et 3 vides, officielles_2027: 4, etiquetees: 1, absences: 3 }
+    cases:
+      attal: programme_2027 (2026-08-25)
+      glucksmann: programme_2027 (2026-12, Cahier de Noël du site de campagne)
+      le-pen: position_ancienne (2022-04-18)
+      lisnard: absence
+      melenchon: programme_2027 (2026-11-06)
+      philippe: programme_2027 (2026-11-18, sans chiffre)
+      retailleau: absence (raisonne à taux d'encadrement constant, écrit dans la piste)
+      zemmour: absence

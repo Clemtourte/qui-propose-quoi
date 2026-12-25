@@ -13,5 +13,10 @@ reponses:
 courtes:
   salaires: "+20 % en cinq ans, contre une réorganisation"
   autorite: "Autonomie des chefs d'établissement, crédit éducation"
+releves:
+  classes:
+    etiquette: absence
+    recherche_le: '2026-12-25'
+    piste: 'Page éducation du programme et questions-réponses de Nouvelle Énergie sur l''école : salaires, carte scolaire et autonomie des établissements, rien sur le nombre d''élèves par classe. Rien non plus dans la presse.'
 date: 2026-12-10
 sources: [nouvelleenergie-2026-12-11-heure-de-verite, nouvelleenergie-2026-11-23-grand-oral, nouvelleenergie-programme-education, nouvelleenergie-2026-11-27-figaro-magazine]

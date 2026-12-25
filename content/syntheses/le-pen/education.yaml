@@ -15,6 +15,12 @@ courtes:
   classes: "En 2022 : dédoublement en CP et grande section"
   college: "En 2024 : retour des séries au bac"
   autorite: "En 2024 : élèves exclus orientés ailleurs ; en 2022 : uniforme"
+releves:
+  classes:
+    etiquette: position_ancienne
+    date: '2022-04-18'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne parcouru, sans mesure sur les effectifs. 75 Secondes (6 décembre 2026) lui attribue 20 élèves au plus en grande section et en CP et 30 dans le secondaire, sans citer de texte ni de déclaration ; ces chiffres sont proches de son programme de 2022.'
 date: '2026-08-31'
 sources:
 - publicsenat-2026-08-31-candidats-ecole

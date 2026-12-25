@@ -11,6 +11,11 @@ reponses:
 courtes:
   college: "Examens d'entrée en 6e et en 2de"
   autorite: "Expulser les élèves violents"
+releves:
+  classes:
+    etiquette: absence
+    recherche_le: '2026-12-25'
+    piste: 'Page « Priorités » de son site de campagne, programme de 2022 et déclaration du 13 octobre 2026 sur l''école : rien sur le nombre d''élèves par classe.'
 date: '2026-10-13'
 sources:
 - cnews-2026-10-13-zemmour-ecole
