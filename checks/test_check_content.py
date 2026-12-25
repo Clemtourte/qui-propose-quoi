@@ -607,7 +607,7 @@ def test_workshop_note_is_an_error(tmp_path, note):
     source = {"url": "https://example.com/a", "type": "presse"}
     write(base, "sources/presse-1.yaml", source | {"note": note})
     assert any("sources/presse-1: note affichée" in e for e in errors_for(base))
-    write(base, "sources/presse-1.yaml", source | {"note_interne": note})
+    write(base, "sources/presse-1.yaml", source | {"note_interne": f"{note} Écarté le 26 décembre 2026 : sans objet."})
     assert errors_for(base) == []
 
 
@@ -702,6 +702,35 @@ def test_reading_remark_in_an_entry_is_an_error(tmp_path):
     assert any("remarque de travail dans le texte" in e for e in run_checks(data).errors)
 
 
+@pytest.mark.parametrize(
+    "note",
+    [
+        "Le rapport n'a pas été ouvert.",
+        "Le PDF n'a pas pu être rouvert.",
+        "Chiffres cités sans avoir été consultés directement.",
+        "Article repéré sans pouvoir être lu.",
+        "Seul le début a été lu.",
+        "Note non lue.",
+        "Article réservé aux abonnés.",
+    ],
+)
+def test_unread_document_needs_a_dated_reason(tmp_path, note):
+    data = load(minimal_content(tmp_path))
+    data["sources"]["presse-1"]["note_interne"] = note
+    assert any("écarté le" in e for e in run_checks(data).errors)
+    data["sources"]["presse-1"]["note_interne"] = f"{note} Écarté le 26 décembre 2026 : seul l'article sert."
+    assert not any("écarté le" in e for e in run_checks(data).errors)
+
+
+def test_a_reason_given_far_away_does_not_cover_an_unread_document(tmp_path):
+    data = load(minimal_content(tmp_path))
+    raison = "Écarté le 26 décembre 2026 : un autre article."
+    data["themes"]["retraites"]["recherches"] = {"avis": f"Rapport non lu. {'Autre recherche. ' * 30}{raison}"}
+    assert any("« non lu »" in e for e in run_checks(data).errors)
+    data["themes"]["retraites"]["recherches"] = {"avis": f"Rapport non lu. {raison}"}
+    assert not any("« non lu »" in e for e in run_checks(data).errors)
+
+
 def releve(base: Path, etiquette: str, **extra) -> None:
     fiche = {"etiquette": etiquette, "recherche_le": "2026-12-25", "piste": "Programme."}
     if etiquette != "absence":
@@ -720,6 +749,15 @@ def carte(base: Path, **extra) -> None:
         "sources": ["presse-1"],
     }
     write(base, "entrees/dupont/age.yaml", data | extra)
+
+
+def test_press_card_of_a_labelled_column_needs_a_label(tmp_path):
+    base = minimal_content(tmp_path)
+    releve(base, "programme_2027")
+    carte(base)
+    assert any("carte sans étiquette" in e for e in errors_for(base))
+    carte(base, etiquette="declaration_campagne")
+    assert not any("carte sans étiquette" in e for e in errors_for(base))
 
 
 def test_labelled_answer_with_its_card_is_valid(tmp_path):

@@ -30,12 +30,12 @@ programme_statut:
 vision:
 - titre: Priorités annoncées
   nature: position
-  texte: 'Discours d''Orléans, 25 octobre 2026 : thème de « la Renaissance pour la France », « une méthode, pas une rupture
-    brutale ». Elle annonce un gouvernement « d''union nationale » dirigé par Jordan Bardella, l''inscription de la « communauté
+  texte: 'Discours d''Orléans, 25 octobre 2026 : thème de « la Renaissance pour la France », « d''abord une méthode », et non « une rupture brutale ». Elle annonce un gouvernement « d''union nationale » dirigé par Jordan Bardella, l''inscription de la « communauté
     nationale » dans la Constitution, une « nation de paix » et la sécurité. Elle propose aussi des référendums sur l''immigration
     et sur une règle d''or budgétaire.'
   date: 2026-10-25
   sources:
+  - marinelepen-2026-10-25-discours-orleans
   - europe1-2026-10-25-le-pen-orleans
   - euronews-2026-09-17-le-pen-referendum
   - publicsenat-2026-10-06-contre-budget-rn
@@ -117,7 +117,7 @@ recherches:
   entourage: >-
     Recherché jusqu'au 23 décembre 2026 pour les ralliements, jusqu'au 22 décembre pour le bilan et les propos des personnes détaillées. Règle commune aux 8 candidats : soutien public d'une personne qui a été ministre, chef de parti, président de groupe parlementaire ou candidate à une présidentielle, qui a un rôle officiel dans la campagne, ou qui vient de quitter la direction nationale d'un autre parti pour rejoindre le candidat. Cinq personnes au plus sont détaillées par candidat ; les autres sont citées avec leur rôle. Les autres parlementaires apparaissent par les votes de leur groupe. Pour chaque personne : fonctions, textes portés (deux au plus par fonction nationale exercée depuis 2012), un propos, une polémique ayant suscité une réaction nommée, affirmations vérifiées, décisions de justice. Détaillés : Jordan Bardella, Laure Lavalette, Andréa Kotarac, Charles Alloncle. Absences, refus et défections : une recherche le 22 décembre 2026, aucun refus ni défection de premier plan trouvé ; la présence de Marion Maréchal au meeting d'Orléans du 25 octobre 2026 n'a pas pu être établie.
   discriminations: >-
-    Même recherche pour les 8 candidats, le 1er novembre 2026, en un passage : moteur de recherche et articles lus. Complété le 28 novembre 2026 par ce qu'a apporté la recherche des déclarations du 1er septembre au 27 novembre, menée pour les 8. Périmètre : le candidat, les dirigeants nationaux et les parlementaires de son parti, ses proches collaborateurs. Retenus : condamnations pour racisme, antisémitisme ou discrimination, avec leur stade ; sanctions parlementaires ; propos cités mot pour mot ; parcours établi par la presse, avec la réponse de la personne. Les élus locaux sont hors périmètre : une tête de liste de Carpentras, désinvestie par le RN, a été repérée, non retenue. L'enquête du Monde sur les investitures de 2024 n'a pas été lue à la source. Liste non exhaustive.
+    Même recherche pour les 8 candidats, le 1er novembre 2026, en un passage : moteur de recherche et articles lus. Complété le 28 novembre 2026 par ce qu'a apporté la recherche des déclarations du 1er septembre au 27 novembre, menée pour les 8. Périmètre : le candidat, les dirigeants nationaux et les parlementaires de son parti, ses proches collaborateurs. Retenus : condamnations pour racisme, antisémitisme ou discrimination, avec leur stade ; sanctions parlementaires ; propos cités mot pour mot ; parcours établi par la presse, avec la réponse de la personne. Les élus locaux sont hors périmètre : une tête de liste de Carpentras, désinvestie par le RN, a été repérée, non retenue. L'enquête du Monde sur les investitures de 2024 est écartée le 26 décembre 2026 : connue seulement par d'autres médias. Liste non exhaustive.
     Recherché le 24 décembre 2026, même grille pour les 8 candidats : propos publics du candidat lui-même depuis
     2017, cités mot pour mot, ayant suscité au moins une réaction nommée. Sont rangés ici ceux qui visent un groupe
     défini par son origine ou sa religion, ou que des tiers nommés qualifient de racistes,
@@ -133,15 +133,14 @@ recherches:
   en_30_secondes: >-
     Parcours recherché le 20 octobre 2026. Propositions principales : non reprises tant que le programme n'est pas complet (état du programme au 20 décembre 2026 en tête de fiche) ; la fiche reprend ses positions sur les thèmes déjà couverts.
   vision: >-
-    Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Le document du contre-budget et le texte du discours d'Orléans n'ont pas été lus ; les chiffres viennent de la presse.
+    Recherché le 30 octobre 2026 (site de campagne quand il existe, articles lus en entier) : priorités annoncées, financement d'ensemble et arbitrages, critiques nommées portant sur la cohérence ou le financement du projet. Même grille pour les huit candidats. Le détail et les sources de chaque mesure sont dans les thèmes. Le texte du discours d'Orléans publié par sa campagne a été lu en entier le 26 décembre 2026. Le dossier de presse du contre-budget est écarté le 26 décembre 2026, faute de version en ligne trouvée ; les chiffres viennent de la presse et d'une note qui l'analyse.
   avis: >-
     Recherché le 19 octobre 2026 pour les retraites, la fiscalité et le budget, l'immigration, puis lors des recherches sur les autres thèmes. Pas de recherche systématique, institution par institution.
   verifications: >-
     Recherche identique pour les huit candidats, close le 23 décembre 2026 : franceinfo (« Le vrai du faux » depuis
     2025, « Vrai ou faux » depuis mai 2026, et une recherche par nom), Les Surligneurs (depuis septembre 2025),
-    Euronews (par nom), CheckNews (titres du 3 novembre au 22 décembre, partie gratuite des articles) ; AFP Factuel
-    (par nom) et Les Décodeurs (toutes leurs lignes) ont été parcourus le 18 décembre et n'ont pas été rouverts. TF1
-    n'a pas été parcouru. Retenus, quel que soit le verdict : les mots exacts du candidat, prononcés depuis le 1er
+    Euronews (par nom), CheckNews (titres du 3 novembre au 22 décembre, partie gratuite des articles, suites payantes écartées le 26 décembre 2026) ; AFP Factuel
+    (par nom) et Les Décodeurs (toutes leurs lignes) ont été parcourus jusqu'au 18 décembre ; leur liste n'était plus accessible le 26. TF1 est écarté le 26 décembre 2026 pour les huit candidats : la liste de ses vérifications n'a pas été trouvée. Retenus, quel que soit le verdict : les mots exacts du candidat, prononcés depuis le 1er
     janvier 2026, ou plus anciens s'ils appuient une mesure qu'il défend encore. Écartés : les propos de tiers et les
     phrases connues seulement par fragments ou par un résumé. Pour elle, 23 affirmations, dont trois contrôlées par
     plusieurs vérificateurs et comptées une seule fois. Écartés : chez CheckNews, l'exonération d'impôt des moins de
@@ -163,8 +162,7 @@ recherches:
   participation: >-
     Recherché le 20 octobre 2026 dans la presse et les documents de campagne, puis complété jusqu'au 27 novembre 2026 lors de la lecture des programmes et des déclarations : positions déclarées depuis 2025
     sur le référendum, le RIC, les conventions citoyennes, le 49.3, les ordonnances et la réforme des
-    institutions, et recours au 49.3 ou aux ordonnances comme chef du gouvernement. Votes passés sur ces
-    sujets pas encore recherchés.
+    institutions, et recours au 49.3 ou aux ordonnances comme chef du gouvernement. Votes passés sur ces sujets : recherche non faite au 26 décembre 2026, hors de la liste des grands textes présentés. Piste : scrutins de l'Assemblée nationale sur les institutions.
   soutiens: >-
     Recherché le 20 octobre 2026 sur les retraites, la fiscalité et le budget, l'immigration, puis lors des recherches sur les autres thèmes (adversaires politiques nommés, économistes, syndicats et organisations). Les réactions à ses déclarations sont dans « Déclarations et polémiques ».
 # Last search and trail of the sections a reader may find empty; shown when they are.

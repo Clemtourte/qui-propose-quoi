@@ -64,6 +64,7 @@ def test_valid_site(site, capsys):
         ("index.html", f'{ROBOTS}<img src="/absent.png">', "lien cassé « /absent.png »"),
         ("index.html", "<p>noindex</p>", "index.html: noindex manquant"),
         ("index.html", f"{ROBOTS}<p>[EXEMPLE] x</p>", "contenu fictif [EXEMPLE]"),
+        ("index.html", f"{ROBOTS}<p>Pas encore cherché</p>", "« Pas encore cherché » affichée"),
         ("_headers", "/*\n", "_headers: absent, ou"),
         ("robots.txt", "User-agent: *\nDisallow: /recherche/\n", "robots.txt: absent, ou"),
         ("themes/fantome/index.html", ROBOTS, "themes/fantome: page sans fiche"),

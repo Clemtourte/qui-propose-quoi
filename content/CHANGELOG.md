@@ -441,3 +441,13 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Thème « Institutions », référendum : les huit candidats cherchés à nouveau le même jour. Position officielle 2027 (6 / 8) : Attal, Le Pen, Lisnard, Mélenchon, Philippe, Retailleau. Affichés sans être comptés : Glucksmann (meeting du 6 décembre 2026, case vide jusqu'ici) et Zemmour (TF1, 10 novembre).
 - Le Pen et Retailleau : la source est désormais leur site de campagne, et non plus seulement la presse. Philippe : la règle d'or par référendum a sa carte dans ce thème.
 - Les cartes déjà publiées sur le référendum sont reliées à la colonne ; elles ne l'étaient pas.
+
+## 26 décembre 2026 (sources non lues)
+- Chaque mention « non lu » des données a été reprise : document lu, ou écarté avec sa raison et sa date. Un contrôle testé refuse désormais une telle mention sans « écarté le … ».
+- Lus : discours de Marine Le Pen à Orléans, budget rectificatif de Jean-Luc Mélenchon, accord entre La France insoumise et Les Écologistes, note du Conseil d'analyse économique sur le cannabis, deux rapports de la Cour des comptes, titre et résumé des 224 mesures du site de Gabriel Attal. Les chiffres déjà publiés sont confirmés.
+- Le Pen : « basculer dans la mexicanisation », selon le texte de sa campagne, au lieu de « tomber », tiré d'une reprise de presse ; la citation sur la « méthode » suit aussi ce texte.
+- Mélenchon : son document ajoute 100 milliards d'euros d'investissements par an par un pôle public bancaire et précise qu'il ne chiffre pas tout le programme.
+- « Aucune donnée n'a été lue » devient « n'a été relevée » : il s'agit d'une absence de donnée, pas d'une source laissée de côté.
+- « Pas encore recherché » : plus aucune mention dans les données. Avis d'institutions sur la fiscalité et l'immigration cherchés pour les autres candidats, rien trouvé. Promesses passées : les cinq déclarations de premier tour relues pour huit thèmes de plus ; rien sur deux d'entre eux, mesures relevées sans carte pour les six autres. Votes passés sur les institutions : recherche non faite, écrit comme tel.
+- Accessibilité, vérifiée en mobile émulé (320 et 375 px), clair et sombre : la page « Sources » ne déborde plus à 320 px, et deux intitulés à déplier ont une zone de toucher d'au moins 24 px.
+- Colonnes : six cartes connues par la seule presse portent désormais « Déclaration de campagne » (Le Pen, Retailleau, Glucksmann) ; un contrôle le vérifie. Retailleau : le référendum sur l'immigration, retiré par erreur du tableau, y revient. Mélenchon : les 30 000 logements jeunes sont cités tels quels, le programme ne disant pas s'il s'agit d'un nombre annuel.

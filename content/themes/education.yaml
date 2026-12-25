@@ -1,7 +1,7 @@
 titre: Éducation
 ordre: 6
 accroche: École, enseignants, université, formation.
-derniere_verification: '2026-12-23'
+derniere_verification: '2026-12-26'
 questions:
 - id: salaires
   libelle: Salaires des enseignants
@@ -289,12 +289,13 @@ recherches:
     Recherché le 22 octobre 2026 : aucun avis d'institution (Cour des comptes, Conseil supérieur des programmes, Conseil
     d'État, Haut Conseil de l'évaluation de l'école) trouvé sur une mesure proposée par un candidat pour 2027. Les
     évaluations des groupes de niveau mis en place par Gabriel Attal (Inspection générale, juin 2025 ; DEPP, septembre
-    2026) sont connues par la vérification de franceinfo ci-dessous, les rapports eux-mêmes n'ayant pas été ouverts.
+    2026) sont connues par la vérification de franceinfo ci-dessous, les rapports eux-mêmes sont écartés le 26 décembre 2026 : la fiche ne reprend que ce que franceinfo en dit.
   verifications: >-
     Recherché le 23 décembre 2026, avec la même recherche pour les huit candidats : franceinfo (« Le vrai du faux »
     depuis 2025, « Vrai ou faux » depuis mai 2026, et une recherche par nom), Les Surligneurs (depuis septembre 2025),
-    Euronews (par nom) et CheckNews (titres du 3 novembre au 22 décembre, partie gratuite des articles) ; AFP Factuel
+    Euronews (par nom) et CheckNews (titres du 3 novembre au 22 décembre, partie gratuite des articles, suites payantes écartées le 26 décembre 2026) ; AFP Factuel
     et Les Décodeurs parcourus le 18 décembre. Rien trouvé sur ce thème pour Le Pen, Lisnard et Zemmour. Écarté, car
     propos d'un tiers : Manuel Bompard (LFI) sur le budget 2027 ; l'avis de l'économiste cité figure dans l'état des
     lieux.
-  promesses: Pas encore recherché.
+  promesses: >-
+    Recherché le 26 décembre 2026 dans les déclarations de premier tour de Marine Le Pen et Jean-Luc Mélenchon (2017 et 2022) et d'Éric Zemmour (2022). Relevé en 2022 : Le Pen, « revaloriserai le salaire des enseignants » ; Mélenchon, « les moyens et la paie des enseignants augmentés » ; Zemmour, « mettre un terme au collège unique ». Pas encore de carte.

@@ -1,7 +1,7 @@
 titre: Logement
 ordre: 12
 accroche: Construction, loyers, accès à la propriété, logement social.
-derniere_verification: '2026-12-23'
+derniere_verification: '2026-12-26'
 questions:
 - id: offre
   libelle: Construire et accéder à la propriété
@@ -78,7 +78,8 @@ recherches:
   verifications: >-
     Recherché le 23 décembre 2026, avec la même recherche pour les huit candidats : franceinfo (« Le vrai du faux »
     depuis 2025, « Vrai ou faux » depuis mai 2026, et une recherche par nom), Les Surligneurs (depuis septembre 2025),
-    Euronews (par nom) et CheckNews (titres du 3 novembre au 22 décembre, partie gratuite des articles) ; AFP Factuel
+    Euronews (par nom) et CheckNews (titres du 3 novembre au 22 décembre, partie gratuite des articles, suites payantes écartées le 26 décembre 2026) ; AFP Factuel
     et Les Décodeurs parcourus le 18 décembre. Rien trouvé sur ce thème pour Attal, Glucksmann, Lisnard, Mélenchon,
     Philippe, Retailleau et Zemmour.
-  promesses: Pas encore recherché.
+  promesses: >-
+    Recherché le 26 décembre 2026 dans les déclarations de premier tour de Marine Le Pen et Jean-Luc Mélenchon (2017 et 2022) et d'Éric Zemmour (2022). Relevé en 2022 : Le Pen, priorité nationale pour l'accès au logement ; Mélenchon, « rénover totalement 700 000 logements par an » ; Zemmour, rien sur ce thème. Pas encore de carte.

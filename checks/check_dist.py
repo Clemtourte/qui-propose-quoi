@@ -18,6 +18,7 @@ Errors (exit code 1):
 - an email address or phone number the author has not approved for publication;
 - a page without its sharing tags, or security headers missing;
 - an empty cell whose reason is only in a tooltip;
+- a gap shown as not searched yet;
 - a column's count of official 2027 positions, or a label on one of its answers, that the data do not confirm;
 - an absence or a repeated promise left in the search index.
 
@@ -479,6 +480,15 @@ def check_sources_votes(content: Path, dist: Path, pages: dict[Path, str]) -> li
     return errors
 
 
+def check_pas_cherche(dist: Path, pages: dict[Path, str]) -> list[str]:
+    """Every gap was searched: the « not searched yet » fallback never reaches a page."""
+    return [
+        f"{p.relative_to(dist).as_posix()}: mention « Pas encore cherché » affichée"
+        for p, t in pages.items()
+        if re.search(r"pas encore (?:re)?cherch", t, re.IGNORECASE)
+    ]
+
+
 def check_comparateur(dist: Path, pages: dict[Path, str]) -> list[str]:
     """The record row of the comparator leaves votes out: its heading must say so."""
     return [
@@ -508,6 +518,7 @@ def main(argv: list[str]) -> int:
         + check_bilan_absent(dist, pages)
         + check_sources_votes(content, dist, pages)
         + check_comparateur(dist, pages)
+        + check_pas_cherche(dist, pages)
         + check_compteurs(dist, pages)
         + check_couverture(dist, pages)
         + check_interne(dist, content, pages)

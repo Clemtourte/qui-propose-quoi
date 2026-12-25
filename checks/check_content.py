@@ -297,6 +297,41 @@ def check_dates(where: str, page: dict, report: Report) -> None:
         report.error(where, f"derniere_verification ({affichee}) antérieure à une recherche notée ({derniere})")
 
 
+# A document left aside is read, or dropped with its reason and its date.
+LU = r"(?:(?:re)?lu|r?ouvert|consulté|parcouru|regardé|(?:ré)?écouté)e?s?"
+NON_LU = re.compile(
+    rf"\bnon {LU}\b|\b(?:pas|sans) (?:(?:pu|pouvoir) être |(?:avoir )?été )?{LU}\b|n'ayant pas été {LU}\b"
+    rf"|\bseule?s? (?:le|la|les|l') ?\w+ (?:a été|ont été|est|sont) {LU}\b"
+    r"|\bpas encore (?:re)?cherch|réservée?s? aux abonnés|\bpartie gratuite\b",
+    re.IGNORECASE,
+)
+ECARTE_DATE = re.compile(rf"\bécartée?s? le \d{{1,2}}(?:er)? (?:{'|'.join(MOIS)}) 20\d\d", re.IGNORECASE)
+COLLECTIONS_LUES = ("sources", "candidats", "themes", "entrees", "syntheses", "verifications", "justice", "soutiens")
+
+
+def textes(o: object) -> list[str]:
+    """Every string of a record."""
+    if isinstance(o, dict):
+        return [s for v in o.values() for s in textes(v)]
+    if isinstance(o, list):
+        return [s for v in o for s in textes(v)]
+    return [o] if isinstance(o, str) else []
+
+
+def check_non_lu(data: dict, report: Report) -> None:
+    """No unread document without a dated reason, in the same text (in the same record for a source)."""
+    for name in COLLECTIONS_LUES:
+        for eid, e in data[name].items():
+            blocs = [" ".join(textes(e))] if name == "sources" else textes(e)
+            for bloc in blocs:
+                bloc = " ".join(bloc.split())
+                # Elsewhere than in a source, a reason given far away belongs to another document.
+                marge = len(bloc) if name == "sources" else 250
+                for m in NON_LU.finditer(bloc):
+                    if not ECARTE_DATE.search(bloc[max(0, m.start() - marge) : m.end() + marge]):
+                        report.error(f"{name}/{eid}", f"« {m.group(0)} » sans « écarté le … » daté")
+
+
 # Sections of a candidate page whose emptiness would read as a clean record.
 SECTIONS_DATEES = ("justice", "discriminations", "declarations")
 
@@ -448,6 +483,7 @@ def run_checks(data: dict) -> Report:
 
     check_plafonds(data, report)
     check_propos_uniques(data, report)
+    check_non_lu(data, report)
 
     for name in ("entrees", "syntheses", "verifications", "justice"):
         for eid, e in data[name].items():
@@ -498,6 +534,14 @@ def run_checks(data: dict) -> Report:
             report.error(
                 f"entrees/{eid}", f"étiquette « {etiquette} » contraire à la date : candidature depuis le {depuis}"
             )
+
+    # In a labelled column, a card known through the press alone is a campaign statement or an old position.
+    colonnes = {(s.get("candidat"), s.get("theme")): set(s.get("releves") or {}) for s in data["syntheses"].values()}
+    for eid, e in data["entrees"].items():
+        colonne = colonnes.get((e.get("candidat"), e.get("theme")), set()) & set(e.get("questions") or [])
+        types = {(data["sources"].get(i) or {}).get("type") for i in e.get("sources") or []}
+        if colonne and not e.get("etiquette") and "primaire" not in types:
+            report.error(f"entrees/{eid}", f"carte sans étiquette ni source primaire, reliée à {sorted(colonne)}")
 
     for eid, s in data["syntheses"].items():
         theme = data["themes"].get(s.get("theme"), {})

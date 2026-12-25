@@ -151,6 +151,9 @@ const norm = (s: string) =>
   .champ {
     display: grid;
     gap: 0.25rem;
+    /* A long option must not push the field past a narrow screen. */
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 100%;
   }
   .champ.texte {
     flex: 1 1 14rem;
