@@ -1,0 +1,449 @@
+# Ticket 10, colonnes les plus vides. Recomptage et manifeste fermé, écrits le 25 décembre 2026 AVANT toute recherche.
+# Provenances lues dans les données du dépôt ; aucune source n'a été rouverte à ce stade.
+
+recomptage:
+  date: 2026-12-25
+  commit: c549382
+  cases: 40
+  vides:
+    conscription: 7
+    deserts-medicaux: 1
+    construction-logements: 1
+    taille-classes: 3
+    referendum: 1
+  depuis_le_24_decembre:
+    - "Aucun changement dans les cinq colonnes : le dernier commit qui touche ces fichiers est e557577 (24 décembre,
+      dates de vérification)."
+    - "Conscription : toujours sans colonne, mais la position officielle d'Édouard Philippe est déjà publiée sous «
+      Budget et format des armées ». Sept cases sont vides, pas huit ; les huit candidats restent à rechercher à effort
+      égal."
+  constats:
+    - "Aucune des quarante cases n'a de date de recherche ni de piste : le schéma des synthèses ne prévoit ni l'une ni
+      l'autre pour une question. Une absence datée demande donc un champ nouveau et son contrôle."
+    - La couverture x / 8 est calculée par thème, jamais par colonne. Les cinq thèmes affichent 8 / 8, y compris Santé,
+      où la carte d'Éric Zemmour ne repose que sur 2022, et où celle de Raphaël Glucksmann (2025) est comptée aussi.
+    - Une réponse de 2022 ou de 2025 porte la même étiquette « Position » qu'un programme 2027 ; seule la date dans le
+      texte la distingue.
+regle:
+  ordre_de_recherche:
+    - programme 2027 ou livret officiel
+    - site de campagne
+    - déclaration de campagne datée
+    - "adjacent : position ancienne, parti ou formation"
+  timebox_minutes_par_case: 10
+  issues:
+    - position officielle 2027 sourcée (seule comptée dans x / 8)
+    - carte étiquetée et datée, non comptée
+    - rien trouvé, daté du jour réel de la recherche, avec la piste suivie
+  perimetre: Quarante cases, dans cet ordre. Tout ajout passe par un amendement daté en fin de fichier.
+etat: "Recherche non commencée : arrêt demandé tant que des points des passes précédentes restent ouverts (voir
+  points_ouverts)."
+points_ouverts:
+  - "Mélenchon, « résiduel » (declaration-antisemitisme-residuel-2024) : la réponse notée « à intégrer » le 24 décembre
+    2026 n'est pas dans l'entrée publiée."
+  - "Attal, voile avant 15 ans (mai 2025) : ses propres mots restent à chercher ; aucune entrée."
+  - "Tableau « En un coup d'œil » : la raison d'une case vide n'est donnée qu'au survol de la souris
+    (src/components/Survol.astro), constat du ticket 9 non traité."
+colonnes:
+  conscription:
+    theme: europe-defense
+    question: à créer
+    vides: 7
+    cases:
+      attal:
+        affiche: rien (pas de colonne)
+        date_recherche: aucune dans les données
+        sources: []
+      glucksmann:
+        affiche: rien (pas de colonne)
+        date_recherche: aucune dans les données
+        sources: []
+      le-pen:
+        affiche: rien (pas de colonne)
+        date_recherche: aucune dans les données
+        sources: []
+      lisnard:
+        affiche: rien (pas de colonne)
+        date_recherche: aucune dans les données
+        sources: []
+      melenchon:
+        affiche: rien (pas de colonne)
+        date_recherche: aucune dans les données
+        sources: []
+      philippe:
+        affiche: 250 000 réservistes, service national obligatoire et universel (option militaire ou civile), drones et
+          munitions massifiés, nouvelle LPM (pas de budget)
+        provenance: programme 2027 (18 novembre 2026), affiché dans la colonne « Budget et format des armées »
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-11-18
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - edouardphilippe-2026-11-programme-defense
+          - edouardphilippe-2026-11-programme-entreprises
+          - edouardphilippe-2026-france-plus-sure
+          - edouardphilippe-2026-france-plus-prospere
+          - edouardphilippe-2026-france-plus-conquerante
+        entrees_liees:
+          - europe-armees-massification
+      retailleau:
+        affiche: rien (pas de colonne)
+        date_recherche: aucune dans les données
+        sources: []
+      zemmour:
+        affiche: rien (pas de colonne)
+        date_recherche: aucune dans les données
+        sources: []
+  deserts-medicaux:
+    theme: sante
+    question: acces
+    vides: 1
+    cases:
+      attal:
+        affiche: Assistant médical IA pour chaque Français (site de campagne) ; en 2024, accès direct à des spécialistes à
+          l'essai et 16 000 places en 2e année de médecine en 2027
+        provenance: site de campagne pour l'assistant IA, sans mesure sur les déserts ; le reste date de 2024
+        etiquette: Position (libellé commun)
+        date_synthese: "2026"
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - attalpresident-2026-assistant-medical-ia
+          - attalpresident-2026-equilibre-securite-sociale
+          - europe1-2024-04-06-attal-acces-soins
+        entrees_liees:
+          - sante-assistant-ia
+      glucksmann:
+        affiche: Projet territorial de santé, maisons de santé, dispensaires, permanences mobiles, centres pour les « petites
+          urgences » (2025)
+        provenance: Place publique, « Acte I », 2025
+        etiquette: Position (libellé commun)
+        date_synthese: "2025"
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - placepublique-2025-acte-1
+        entrees_liees:
+          - sante-acte-1
+      le-pen:
+        affiche: "En 2022 : rémunération des consultations modulée selon le lieu d'installation des médecins"
+        provenance: programme de 2022
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-10-06
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - idep-2026-10-06-contre-budget-rn
+          - lcp-2022-03-25-candidats-sante
+          - lequotidiendumedecin-2026-02-02-le-pen-sante
+        entrees_liees:
+          - sante-programme-2022
+      lisnard:
+        affiche: Actes mieux remboursés dans les zones sous-dotées ; communautés de soins dans les anciens chefs-lieux de canton
+          ; accès direct aux infirmiers, kinésithérapeutes et pharmaciens ; deux fois plus d'étudiants en médecine d'ici
+          2030
+        provenance: pages du programme et déclaration du 10 décembre 2026
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-12-10
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - nouvelleenergie-2026-12-11-heure-de-verite
+          - nouvelleenergie-programme-sante
+          - nouvelleenergie-qr-hopital
+        entrees_liees:
+          - sante-ars-assurance
+      melenchon:
+        affiche: Régulation de l'installation des médecins, centres de santé publics et médecins salariés, permanence des soins
+          obligatoire, services à moins de 30 minutes
+        provenance: programme 2027 (6 novembre 2026)
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-11-06
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - aec-2026-11-06-securite-sociale-ch1
+          - aec-2026-11-06-futur-ch4
+        entrees_liees:
+          - sante-hopital-deserts-2027
+      philippe:
+        affiche: « Obligation de solidarité » d'une semaine par an ; installation conditionnée au départ d'un confrère dans les
+          zones denses si la négociation échoue ; 14 000 médecins formés par an
+        provenance: programme 2027 (26 novembre 2026)
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-11-26
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - edouardphilippe-2026-11-programme-sante
+        entrees_liees:
+          - sante-medecins-hopital
+      retailleau:
+        affiche: Pas de position publique trouvée sur ce point
+        date_recherche: aucune dans les données
+        sources: []
+      zemmour:
+        affiche: "En 2022 : 1 000 médecins salariés par l'État envoyés dans les territoires sous-dotés"
+        provenance: programme de 2022
+        etiquette: Position (libellé commun)
+        date_synthese: 2022-03-25
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - lcp-2022-03-25-candidats-sante
+          - egora-2022-04-08-programmes-sante-douze-candidats
+        entrees_liees:
+          - sante-programme-2022
+  construction-logements:
+    theme: logement
+    question: offre
+    vides: 1
+    cases:
+      attal:
+        affiche: Loi de programmation pluriannuelle du logement dès l'été 2027, pour donner de la visibilité sur cinq ans
+        provenance: déclaration de campagne (septembre 2026)
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-09-28
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - batiactu-2026-09-attal-loi-programmation-logement
+        entrees_liees: []
+      glucksmann:
+        affiche: Fonds national pour acquérir du foncier, Bail Réel Solidaire « en offre de masse », lutte contre la vacance
+          (2025)
+        provenance: Place publique, « Acte I », 2025
+        etiquette: Position (libellé commun)
+        date_synthese: "2025"
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - placepublique-2025-acte-1
+        entrees_liees:
+          - logement-acte-1
+      le-pen:
+        affiche: Foncier public gratuit contre des loyers modérés ; fin du ZAN ; bureaux vacants convertis en logements
+        provenance: discours du 13 septembre 2026
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-09-13
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - batiweb-2026-09-14-le-pen-logement
+          - lcp-2026-09-14-le-pen-hlm-reactions
+        entrees_liees:
+          - logement-priorite-nationale-sru
+      lisnard:
+        affiche: Ne plus pénaliser les maires qui autorisent des résidences principales du secteur marchand en zone de pénurie
+          (programme antérieur à 2026) ; transmissions de patrimoine du vivant libérées pour faciliter l'accès des
+          jeunes à la propriété (10 décembre)
+        provenance: programme antérieur à 2026 et déclaration du 10 décembre 2026
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-12-10
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - nouvelleenergie-programme-ambition-francaise
+          - nouvelleenergie-2026-12-11-heure-de-verite
+        entrees_liees:
+          - logement-sru
+      melenchon:
+        affiche: Construction de 200 000 logements publics
+        provenance: synthèse sourcée sur la brochure du groupe LFI (mars 2026), alors que l'entrée cite le programme du 6
+          novembre 2026
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-03
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - lfi-2026-03-groupe-mal-logement
+        entrees_liees:
+          - logement-groupe-lfi
+      philippe:
+        affiche: 400 000 logements par an ; frais de notaire supprimés pour les moins de 35 ans ; prêt à taux zéro à chaque
+          naissance ; TVA des logements neufs affectée aux maires
+        provenance: programme 2027 (20 novembre 2026)
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-11-20
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - edouardphilippe-2026-11-programme-logement
+        entrees_liees:
+          - logement-pret-naissance
+      retailleau:
+        affiche: Intérêts d'emprunt déductibles selon le nombre d'enfants ; PTZ pour les primo-accédants ; fin du ZAN
+        provenance: conférence de presse du 15 septembre 2026
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-09-15
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - publicsenat-2026-09-15-retailleau-logement
+        entrees_liees:
+          - logement-interets-emprunt
+      zemmour:
+        affiche: Pas de position publique trouvée sur ce point
+        date_recherche: aucune dans les données
+        sources: []
+  taille-classes:
+    theme: education
+    question: classes
+    vides: 3
+    cases:
+      attal:
+        affiche: Moins de 20 élèves par classe en primaire, grâce à la baisse démographique
+        provenance: déclarations de campagne (août et septembre 2026)
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-09-09
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - franceinfo-2026-08-25-attal-ecole
+          - lcp-2026-08-25-attal-ecole
+          - publicsenat-2026-08-31-candidats-ecole
+          - attalpresident-2026-09-09-certificat-etudes
+          - attalpresident-2026-05-23-redoublement
+          - attalpresident-2026-06-01-bareme-sanctions
+        entrees_liees:
+          - education-loi-programmation
+      glucksmann:
+        affiche: Moins d'élèves par classe en primaire ; la baisse démographique sert à mieux encadrer, pas à fermer des classes
+        provenance: déclaration de campagne (30 août 2026)
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-08-30
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - franceinfo-2026-08-30-glucksmann-enseignants
+          - publicsenat-2026-08-24-glucksmann-propositions
+        entrees_liees:
+          - education-plan-sauvetage
+      le-pen:
+        affiche: "En 2022 : dédoublement étendu à tous les CP et à toutes les grandes sections"
+        provenance: programme de 2022
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-08-31
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - publicsenat-2026-08-31-candidats-ecole
+          - europe1-2022-04-18-le-pen-education
+        entrees_liees:
+          - education-programme-2022
+      lisnard:
+        affiche: Pas de position publique trouvée sur ce point
+        date_recherche: aucune dans les données
+        sources: []
+      melenchon:
+        affiche: Moins de 19 élèves par classe, priorité aux maternelles et à l'éducation prioritaire ; plan de recrutement sans
+          effectif chiffré dans le programme
+        provenance: programme 2027 (6 novembre 2026)
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-11-06
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - aec-2026-11-06-futur-ch2
+          - melenchon2027-2025-06-30-comparateur-ecole
+        entrees_liees:
+          - education-avenir-en-commun
+      philippe:
+        affiche: Moins d'élèves par classe en maternelle et en primaire (sans chiffre)
+        provenance: programme 2027 (18 novembre 2026), sans chiffre
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-11-18
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - edouardphilippe-2026-11-programme-ecole
+          - edouardphilippe-2026-france-attentive-enfants
+        entrees_liees:
+          - education-liberte-exigence
+      retailleau:
+        affiche: Pas de position publique trouvée sur ce point
+        date_recherche: aucune dans les données
+        sources: []
+      zemmour:
+        affiche: Pas de position publique trouvée sur ce point
+        date_recherche: aucune dans les données
+        sources: []
+  referendum:
+    theme: institutions-participation
+    question: referendum
+    vides: 1
+    cases:
+      attal:
+        affiche: Une « journée référendaire » par an, à questions multiples ; référendums locaux facilités
+        provenance: déclaration de campagne (1er août 2026)
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-08-01
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - lejdd-2026-08-01-attal-institutions
+          - journaldunet-2026-08-03-attal-institutions
+        entrees_liees: []
+      glucksmann:
+        affiche: Pas de position publique trouvée sur ce point
+        date_recherche: aucune dans les données
+        sources: []
+      le-pen:
+        affiche: Référendum (article 11) sur l'immigration ; référendum sur la lutte contre les « idéologies islamistes »
+          (Euronews) ; référendum sur les retraites si elle n'obtient pas de majorité absolue (17 novembre 2026)
+        provenance: déclarations de campagne (septembre à décembre 2026)
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-12-09
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - franceinfo-2026-11-17-reforme-retraites-rn
+          - franceinfo-2026-10-13-ferrand-referendum
+          - euronews-2026-09-17-le-pen-referendum
+          - publicsenat-2022-04-12-le-pen-referendum
+          - grandcontinent-2026-12-09-le-pen
+          - lagazettefrance-2026-12-09-le-pen-rip
+        entrees_liees: []
+      lisnard:
+        affiche: Élargir l'article 11 par référendum ; référendums pour lever des blocages juridiques, sur l'immigration
+          notamment ; fin de vie éventuellement soumise à référendum (10 décembre)
+        provenance: pages du programme et déclaration du 10 décembre 2026
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-12-10
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - nouvelleenergie-qr-referendums
+          - nouvelleenergie-qr-referendum-immigration
+          - nouvelleenergie-programme-maitre-de-notre-destin
+          - nouvelleenergie-programme-renouveau-civique
+          - nouvelleenergie-2026-11-23-grand-oral
+          - nouvelleenergie-2026-12-11-heure-de-verite
+          - nouvelleenergie-2026-11-27-france2-20h
+        entrees_liees:
+          - participation-referendums
+      melenchon:
+        affiche: Référendum (article 11) pour lancer la Constituante, puis sur la nouvelle Constitution ; référendum obligatoire
+          pour toute révision ou nouveau traité européen
+        provenance: programme 2027 (6 novembre 2026)
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-11-06
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - aec-2026-11-06-6e-ch1
+          - lcp-2026-11-06-programme-melenchon
+        entrees_liees:
+          - participation-sixieme-republique
+      philippe:
+        affiche: Règle d'or budgétaire inscrite dans la Constitution par référendum ; non exclu sur l'immigration si la
+          Constitution doit être révisée
+        provenance: programme 2027 (18 novembre 2026) et déclaration du 8 octobre 2026
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-11-18
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - edouardphilippe-2026-11-programme-comptes-publics
+          - edouardphilippe-2026-11-programme-entreprises
+          - franceinfo-2026-10-08-philippe-heure-de-verite
+          - euronews-2026-10-09-philippe-travail-depenses
+        entrees_liees: []
+      retailleau:
+        affiche: Article 11 étendu à tout le domaine de la loi ; référendums sur l'immigration
+        provenance: déclaration de campagne (3 septembre 2026)
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-09-03
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - publicsenat-2026-09-03-retailleau-constitution
+          - publicsenat-2026-02-13-retailleau-referendum
+        entrees_liees: []
+      zemmour:
+        affiche: Référendum sur « la politique migratoire globalement » (10 novembre 2026) ; en 2022, référendum sur
+          l'immigration, la sécurité et la justice et référendum obligatoire pour toute révision de la Constitution
+        provenance: déclaration de campagne (10 novembre 2026) et programme de 2022
+        etiquette: Position (libellé commun)
+        date_synthese: 2026-11-10
+        date_recherche: aucune dans les données
+        sources_synthese:
+          - sudradio-afp-2026-11-10-zemmour-candidature
+          - lejdd-2025-02-15-zemmour-conseil-constitutionnel
+          - publicsenat-2022-03-23-zemmour-programme
+        entrees_liees: []
+amendements: []
