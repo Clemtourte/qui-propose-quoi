@@ -1,12 +1,21 @@
 candidat: retailleau
 theme: sante
-phrase: Environ 4 Md€ d'économies sur les arrêts maladie et un jour de carence « d'ordre public » dans le privé ; l'évolution
+phrase: Régulation de l'installation des médecins là où l'offre manque, sans modalités ; environ 4 Md€ d'économies sur les arrêts maladie et un jour de carence « d'ordre public » dans le privé ; l'évolution
   des dépenses de santé n'est pas chiffrée.
 reponses:
+  acces: Régulation de l'installation des médecins « là où l'offre manque », soutien aux maisons de santé pluriprofessionnelles ; ni modalités ni chiffre
   assurance: 4 Md€ d'économies sur les arrêts maladie (réexamens périodiques) ; jour de carence dans le privé
 courtes:
+  acces: "Installation régulée « là où l'offre manque »"
   assurance: "4 Md€ d'économies sur les arrêts maladie"
+releves:
+  acces:
+    etiquette: programme_2027
+    date: '2026'
+    recherche_le: '2026-12-25'
+    piste: 'Questions fréquentes de son site de campagne, page non datée. Le thème « Santé » de son projet n''est pas encore publié.'
 date: '2026-10-12'
 sources:
+- avecretailleau-2026-projet-faq
 - publicsenat-2026-10-12-retailleau-economies
 - lcp-2026-10-12-retailleau-plan-economies

@@ -3,16 +3,22 @@ theme: sante
 phrase: Supprimer les agences régionales de santé, rendre aux maires la présidence des hôpitaux et laisser choisir entre l'Assurance maladie et un assureur qui rembourse « dès le premier euro ».
 reponses:
   acces: >-
-    Actes mieux remboursés dans les zones sous-dotées ; communautés de soins dans les anciens chefs-lieux de canton ;
-    accès direct aux infirmiers, kinésithérapeutes et pharmaciens ; deux fois plus d'étudiants en médecine d'ici 2030
+    Liberté d'installation garantie ; conventionnement différencié, actes mieux remboursés dans les zones sous-dotées ; libre
+    accès aux infirmiers en pratique avancée et kinésithérapeutes ; deux fois plus d'étudiants en médecine d'ici 2030
   hopital: Suppression des ARS, missions confiées aux préfets et aux élus ; les maires président les conseils d'administration des hôpitaux
   assurance: >-
     Choix entre l'Assurance maladie et un assureur couvrant dès le premier euro, avec un panier de soins garanti, sans
     franchise ; moins de frais de gestion entre Sécurité sociale et complémentaires
   medicaments: Un consortium pharmaceutique européen sur le modèle d'Airbus
 courtes:
-  acces: "Deux fois plus d'étudiants en médecine d'ici 2030"
+  acces: "Installation libre, actes mieux remboursés en zone sous-dotée"
   hopital: "ARS supprimées"
   assurance: "Choix entre l'Assurance maladie et un assureur"
+releves:
+  acces:
+    etiquette: programme_2027
+    date: '2026-05-06'
+    recherche_le: '2026-12-25'
+    piste: 'Livret Santé de Nouvelle Énergie, annoncé le 6 mai 2026, et page santé du programme.'
 date: 2026-12-10
-sources: [nouvelleenergie-2026-12-11-heure-de-verite, nouvelleenergie-programme-sante, nouvelleenergie-qr-hopital]
+sources: [nouvelleenergie-2026-12-11-heure-de-verite, nouvelleenergie-programme-sante, nouvelleenergie-2026-05-06-livret-sante, nouvelleenergie-qr-hopital]

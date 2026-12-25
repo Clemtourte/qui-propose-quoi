@@ -36,7 +36,7 @@ regle:
     - carte étiquetée et datée, non comptée
     - rien trouvé, daté du jour réel de la recherche, avec la piste suivie
   perimetre: Quarante cases, dans cet ordre. Tout ajout passe par un amendement daté en fin de fichier.
-etat: Points ouverts réglés et colonne Conscription traitée le 25 décembre 2026 (voir amendements) ; point d'étape avant les quatre autres.
+etat: Points ouverts réglés et colonne Conscription traitée le 25 décembre 2026 (voir amendements) ; les quatre autres sont traitées le même jour.
 points_ouverts:
   - "Mélenchon, « résiduel » (declaration-antisemitisme-residuel-2024) : la réponse notée « à intégrer » le 24 décembre
     2026 n'est pas dans l'entrée publiée."
@@ -461,3 +461,29 @@ amendements:
       philippe: programme_2027 (2026-11-18, déplacé depuis la colonne armées)
       retailleau: declaration (rapportée le 2026-09-12, date de l'entretien non trouvée)
       zemmour: position_ancienne (2022-03)
+  - date: 2026-12-25
+    objet: Étiquettes ramenées à une par nature, colonne Conscription comprise. Remplace la règle précédente.
+    regle:
+      - "programme_2027 : publié dans le programme ou sur le site de campagne, avec au moins une mesure ou une orientation
+        sur la question. Une intention sans mesure va dans la piste et ne compte pas."
+      - "declaration_campagne : propos tenu depuis l'annonce de la candidature (candidature.depuis, contrôlé)."
+      - "position_ancienne : tout ce qui précède (propos, livre, texte du parti, programme passé) ; la carte dit lequel."
+      - "absence : rien trouvé, datée, avec la piste."
+      - "Page non datée : année seule. La date de consultation ne sert jamais de date de position."
+    conscription:
+      glucksmann: position_ancienne (livre de mai 2026, candidature annoncée le 23 août ; non repris dans ses documents de campagne)
+      le-pen: position_ancienne
+      lisnard: position_ancienne
+      retailleau: declaration_campagne (candidat depuis le 19 avril 2026 ; date de l'entretien écrite comme inconnue dans la carte)
+  - date: 2026-12-25
+    objet: Déserts médicaux, huit cases traitées.
+    compteur: { avant: 7 cases remplies sans origine et 1 vide, officielles_2027: 5, etiquetees: 3, absences: 0 }
+    cases:
+      attal: programme_2027 (2026-11-24)
+      glucksmann: position_ancienne (2025, Acte I de Place publique)
+      le-pen: position_ancienne (2022-03-25)
+      lisnard: programme_2027 (2026-05-06)
+      melenchon: programme_2027 (2026-11-06)
+      philippe: programme_2027 (2026-11-26)
+      retailleau: programme_2027 (2026, page non datée ; case vide jusqu'ici)
+      zemmour: position_ancienne (2022-03-25 ; intention sans mesure sur son site, non comptée)

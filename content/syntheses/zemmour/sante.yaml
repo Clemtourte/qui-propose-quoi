@@ -9,6 +9,12 @@ reponses:
 courtes:
   acces: "En 2022 : 1 000 médecins salariés par l'État"
   hopital: "En 2022 : 40 000 recrutements"
+releves:
+  acces:
+    etiquette: position_ancienne
+    date: '2022-03-25'
+    recherche_le: '2026-12-25'
+    piste: 'La page « Priorités » de son site de campagne écrit « Agir contre les déserts médicaux pour faciliter l''accès aux soins », sans mesure : cette intention n''est pas comptée. Aucune déclaration de 2026 trouvée sur les moyens.'
 date: '2022-03-25'
 sources:
 - lcp-2022-03-25-candidats-sante

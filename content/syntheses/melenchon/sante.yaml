@@ -11,5 +11,11 @@ courtes:
   hopital: "Fin de la tarification à l'acte, réouvertures"
   assurance: "« 100 % Sécu », franchises supprimées"
   medicaments: "Pôle public du médicament"
+releves:
+  acces:
+    etiquette: programme_2027
+    date: '2026-11-06'
+    recherche_le: '2026-12-25'
+    piste: 'L''Avenir en commun, programme publié le 6 novembre 2026.'
 date: 2026-11-06
 sources: [aec-2026-11-06-securite-sociale-ch1, aec-2026-11-06-futur-ch4]

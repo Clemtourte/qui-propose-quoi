@@ -9,10 +9,11 @@ fonctions:
 - { intitule: cofondateur de Place publique, periode: { liste: direction, debut: '2018-11' }, verifie_le: 2026-12-20, sources: [publicsenat-2018-11-05-place-publique] }
 candidature:
   texte: >-
-    Désigné le 11 octobre 2026 candidat de la primaire organisée par le Parti socialiste, Place publique
+    Candidature annoncée le 23 août 2026 sur TF1. Désigné le 11 octobre 2026 candidat de la primaire organisée par le Parti socialiste, Place publique
     et la Gauche républicaine et socialiste, élu dès le premier tour avec 66,13 % des voix (79 613 voix).
+  depuis: 2026-08-23
   date: 2026-10-11
-  sources: [touteleurope-2026-10-11-primaire-glucksmann]
+  sources: [touteleurope-2026-10-11-primaire-glucksmann, publicsenat-2026-08-24-glucksmann-propositions]
 en_30_secondes:
   parcours: >-
     Ancien journaliste et essayiste, il fonde en 2018 Place publique, parti de centre gauche. Il conduit la liste
@@ -29,9 +30,10 @@ vision:
 - titre: Priorités annoncées
   nature: position
   texte: 'Désigné le 11 octobre 2026 à l''issue de la primaire, il écrit sur son site : « Je serai le candidat de la rupture
-    avec le macronisme », en citant le fait de « vivre dignement » de son travail et l''école. Il détaille la hausse du
-    salaire net financée par les plus gros héritages, un « plan de sauvetage de l''école publique » sur cinq ans, un service
-    civique obligatoire de dix mois et une convention citoyenne sur l''immigration. L''Acte I de Place publique (2025) a
+    avec le macronisme », en citant le fait de « vivre dignement » de son travail et l''école. Public Sénat
+    (24 août) énumère ses propositions : hausse du salaire net financée par les plus gros héritages, « plan de sauvetage
+    de l''école publique » sur cinq ans, service civique obligatoire de dix mois, tiré de son livre de mai 2026, et
+    convention citoyenne sur l''immigration. L''Acte I de Place publique (2025) a
     deux parties : « Une France puissante grâce à une Europe souveraine » et « Un nouveau contrat social et démocratique
     pour une France plus juste ».'
   date: 2026-10-12

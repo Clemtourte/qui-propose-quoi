@@ -487,6 +487,18 @@ def run_checks(data: dict) -> Report:
         else:
             vues[cle] = eid
 
+    # One label per nature: « de campagne » since the candidacy, « ancienne » before it.
+    for eid, e in data["entrees"].items():
+        etiquette, depuis = e.get("etiquette"), None
+        if etiquette:
+            depuis = ((data["candidats"].get(e.get("candidat")) or {}).get("candidature") or {}).get("depuis")
+            if not depuis:
+                report.error(f"entrees/{eid}", "carte étiquetée : candidature.depuis manque sur la fiche du candidat")
+        if depuis and (str(e.get("date")) >= str(depuis)) != (etiquette == "declaration_campagne"):
+            report.error(
+                f"entrees/{eid}", f"étiquette « {etiquette} » contraire à la date : candidature depuis le {depuis}"
+            )
+
     for eid, s in data["syntheses"].items():
         theme = data["themes"].get(s.get("theme"), {})
         questions = {q["id"] for q in theme.get("questions") or []}

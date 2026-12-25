@@ -138,8 +138,6 @@ export const NATURE_LABELS = {
 
 /** Finer labels for declared positions that are statements, not programme measures (entry field `etiquette`). */
 export const ETIQUETTE_LABELS = {
-  declaration: 'Déclaration',
-  declaration_ancienne: 'Déclaration ancienne',
   declaration_campagne: 'Déclaration de campagne',
   position_ancienne: 'Position ancienne',
 } as const;
@@ -149,11 +147,11 @@ const RELEVE_LABELS = { programme_2027: 'Position officielle 2027', ...ETIQUETTE
 
 type Releve = CollectionEntry<'syntheses'>['data']['releves'][string];
 
-/** « Déclaration ancienne · 27 juin 2018 », or « Rien trouvé au 25 décembre 2026 » for a dated absence. */
+/** « Position ancienne · 27 juin 2018 », or « Rien trouvé au 25 décembre 2026 » for a dated absence. */
 export const libelleReleve = (r: Releve) =>
   r.etiquette === 'absence'
     ? `Rien trouvé au ${formatDate(r.recherche_le)}`
-    : `${RELEVE_LABELS[r.etiquette]} · ${r.rapportee ? 'rapportée le ' : ''}${formatDate(r.date!)}`;
+    : `${RELEVE_LABELS[r.etiquette]} · ${formatDate(r.date!)}`;
 
 /** Official 2027 positions on one question; null when the question has not been through the dated search. */
 export function compteOfficiel(parCandidat: CandidatTheme[], question: string): number | null {

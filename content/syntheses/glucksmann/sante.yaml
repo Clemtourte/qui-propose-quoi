@@ -13,6 +13,12 @@ courtes:
   acces: "Maisons de santé, dispensaires (2025)"
   hopital: "Fin de la tarification à l'acte (2025)"
   assurance: "Systèmes d'information mutualisés (2025)"
+releves:
+  acces:
+    etiquette: position_ancienne
+    date: '2025'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne, livret « Révolution écologique » et Cahier de Noël parcourus : rien sur l''accès aux soins. Le 3 décembre 2026, la députée PS Céline Thiébault-Martinez l''a représenté dans un débat sur la santé (Le Quotidien du médecin), sans mesure attribuée au candidat. La réponse affichée vient de l''Acte I de son parti.'
 date: '2025'
 sources:
 - placepublique-2025-acte-1

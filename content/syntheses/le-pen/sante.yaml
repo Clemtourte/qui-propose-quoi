@@ -11,6 +11,12 @@ courtes:
   acces: "En 2022 : consultations modulées selon le lieu"
   hopital: "En 2022 : fin des fermetures de lits"
   assurance: "AME remplacée par l'AMU (contre-budget 2026)"
+releves:
+  acces:
+    etiquette: position_ancienne
+    date: '2022-03-25'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne parcouru, sans mesure nationale sur l''accès aux soins. Le discours de Bouéni (13 décembre 2026) annonce un plan pour l''offre de soins à Mayotte seulement. Un article du Quotidien du médecin du 2 février 2026 sur ses propositions est réservé aux abonnés.'
 date: '2026-10-06'
 sources:
 - idep-2026-10-06-contre-budget-rn

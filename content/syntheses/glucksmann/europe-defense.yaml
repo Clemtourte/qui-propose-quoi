@@ -16,10 +16,10 @@ courtes:
   otan: "Fonds de défense de 500 Md€, dissuasion étendue (2025)"
 releves:
   conscription:
-    etiquette: declaration_ancienne
+    etiquette: position_ancienne
     date: '2026-05-28'
     recherche_le: '2026-12-25'
-    piste: 'Site de campagne parcouru, pages du livret « Révolution écologique » comprises : le sujet n''y est pas. La mesure vient de son livre, cité par Public Sénat et LCP.'
+    piste: 'Site de campagne, livret « Révolution écologique » et Cahier de Noël parcourus : le sujet n''y est pas. La mesure vient de son livre de mai 2026, antérieur à sa candidature, cité par Public Sénat et LCP.'
 date: '2026-05-28'
 sources:
 - publicsenat-2026-08-24-glucksmann-propositions

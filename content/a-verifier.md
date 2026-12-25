@@ -689,3 +689,8 @@ Repérées pendant les recherches, sources non ouvertes ; elles figuraient dans 
 - **Retailleau, retraites** : 40 Md€ « en cumulé sur cinq ans » (LCI, 22 septembre) puis 42 Md€ pour la seule année 2032 (livret) ; écart non expliqué. LCP écrit « sur cinq ans » pour les 197 Md€, contre le livret (série annuelle).
 - **Lisnard, messages de 2010 à 2013** : messages d'origine non ouverts (service de X sans réponse). « Lampedusa » : franceinfo écrit « sur l'île de », L'Express et Le Temps « sur l'île italienne de » ; seule la fin, identique, est citée. L'automobiliste voilée : Le Temps seul. Viande halal : Le JDD seul pour la date (Jean-Marc Morandini donne le même texte, sans date). Refus d'effacer : Parlons Politique seul, publié comme non recoupé ; sa réplique ironique, même source, n'est pas publiée. « Inadmissible » (Sébastien Chenu) : franceinfo le place après le message de 2010, L'Express l'attribue à celui de 2011. Messages de 2012 et 2013 (François Hollande, « chômage gay ») lus, non repris.
 - **Lisnard, origine des messages** : la fiche disait « députés LFI » ; aucune des deux sources citées alors ne le dit, celles de décembre désignent le RN.
+
+## Colonnes du ticket 10 (25 décembre 2026)
+- **Retailleau, déserts médicaux** : une seule phrase de sa foire aux questions, non datée ; à reprendre à la parution du thème « Santé » de son projet.
+- **Le Pen, déserts médicaux** : propositions du 2 février 2026 (Le Quotidien du médecin) réservées aux abonnés ; non utilisées.
+- **Retailleau, service militaire** : date de l'entretien sur BFMTV non trouvée ; la carte retient celle de l'article (12 septembre 2026).

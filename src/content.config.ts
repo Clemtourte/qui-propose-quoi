@@ -137,6 +137,8 @@ const candidats = defineCollection({
       .default([]),
     candidature: z.strictObject({
       texte: z.string(),
+      // First day a statement counts as a campaign statement: candidacy announced (or, for want of it, designation).
+      depuis: fuzzyDate.optional(),
       date: fuzzyDate,
       sources: sourcesList,
     }),
@@ -299,11 +301,10 @@ const entrees = defineCollection({
       // Also listed (as a link) under "Racisme et discriminations" on the candidate page.
       aussi_discriminations: z.boolean().default(false),
       nature,
-      // Finer label for a declared position that is a statement rather than a programme measure: dated statement,
-      // statement made before the candidacy, campaign statement, or position of an earlier election. Shown instead of « Position »; `nature` stays.
-      etiquette: z.enum(['declaration', 'declaration_ancienne', 'declaration_campagne', 'position_ancienne']).optional(),
-      // `date` is that of the article reporting the statement; the day it was made was not found.
-      rapportee: z.boolean().default(false),
+      // One label per nature, shown instead of « Position » (`nature` stays): statement made since the candidacy, or
+      // anything earlier (statement, book, party text, past programme). The card says which. `candidature.depuis`
+      // draws the line, checked by check_content.py. No label: programme or campaign site.
+      etiquette: z.enum(['declaration_campagne', 'position_ancienne']).optional(),
       auteur: z.string().optional(),
       titre: z.string(),
       // For rubrique "promesse": `promesse` is what was promised, `texte` what was actually done.
@@ -364,18 +365,9 @@ const syntheses = defineCollection({
         z.string(),
         z
           .strictObject({
-            etiquette: z.enum([
-              'programme_2027',
-              'declaration_campagne',
-              'declaration',
-              'declaration_ancienne',
-              'position_ancienne',
-              'absence',
-            ]),
+            etiquette: z.enum(['programme_2027', 'declaration_campagne', 'position_ancienne', 'absence']),
             // Date of the position; none for an absence.
             date: fuzzyDate.optional(),
-            // The date is that of the article reporting the statement; the day it was made was not found.
-            rapportee: z.boolean().default(false),
             recherche_le: fuzzyDate,
             piste: z.string(),
           })

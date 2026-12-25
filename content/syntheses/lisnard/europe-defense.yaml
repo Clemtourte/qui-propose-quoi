@@ -18,7 +18,7 @@ courtes:
   armees: "Budget en hausse, sans chiffre trouvé"
 releves:
   conscription:
-    etiquette: declaration_ancienne
+    etiquette: position_ancienne
     date: '2025-12-12'
     recherche_le: '2026-12-25'
     piste: 'Pages du programme et questions-réponses de Nouvelle Énergie parcourues (124 pages) : aucune ne parle de service national, militaire ou civique.'

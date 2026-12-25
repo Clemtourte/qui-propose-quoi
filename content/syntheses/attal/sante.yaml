@@ -1,14 +1,21 @@
 candidat: attal
 theme: sante
-phrase: Un assistant médical d'intelligence artificielle pour chaque Français. Comme Premier ministre en 2024, il annonçait une sanction de 5 euros pour les rendez-vous non honorés et plus d'étudiants en médecine.
+phrase: Une réponse médicale en 48 heures pour les soins non urgents et un assistant médical d'intelligence artificielle pour chaque Français. Comme Premier ministre en 2024, il annonçait une sanction de 5 euros pour les rendez-vous non honorés et plus d'étudiants en médecine.
 reponses:
-  acces: Assistant médical IA pour chaque Français (site de campagne) ; en 2024, accès direct à des spécialistes à l'essai et 16 000 places en 2e année de médecine en 2027
+  acces: Réponse en 48 heures pour les soins non urgents, par une équipe de premier recours ; 3 000 docteurs juniors dans les territoires qui manquent de médecins ; plus de 20 000 assistants médicaux ; assistant médical IA
   assurance: Plan contre la « dérive des arrêts maladie », non détaillé ; en 2024, sanction de 5 euros pour un rendez-vous non honoré
 courtes:
-  acces: "Assistant médical IA pour chaque Français"
+  acces: "Réponse en 48 heures, 3 000 docteurs juniors"
   assurance: "Plan contre la « dérive des arrêts maladie »"
-date: '2026'
+releves:
+  acces:
+    etiquette: programme_2027
+    date: '2026-11-24'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne : mesure « Une réponse médicale en 48 h pour tous », publiée le 24 novembre 2026.'
+date: '2026-11-24'
 sources:
+- attalpresident-2026-11-24-reponse-medicale-48h
 - attalpresident-2026-assistant-medical-ia
 - attalpresident-2026-equilibre-securite-sociale
 - europe1-2024-04-06-attal-acces-soins

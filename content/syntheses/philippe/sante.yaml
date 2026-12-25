@@ -15,6 +15,12 @@ courtes:
   hopital: "Recrutement plus libre, rémunération au mérite"
   assurance: "Trois jours de carence pour tous"
   medicaments: "Prime aux médicaments fabriqués dans l'UE"
+releves:
+  acces:
+    etiquette: programme_2027
+    date: '2026-11-26'
+    recherche_le: '2026-12-25'
+    piste: 'Programme, page « Santé », mise à jour le 26 novembre 2026.'
 date: '2026-11-26'
 sources:
 - edouardphilippe-2026-11-programme-sante

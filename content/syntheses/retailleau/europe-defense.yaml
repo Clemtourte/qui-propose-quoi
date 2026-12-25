@@ -11,9 +11,8 @@ courtes:
   armees: "Financer la nouvelle LPM par des économies (juin 2026)"
 releves:
   conscription:
-    etiquette: declaration
+    etiquette: declaration_campagne
     date: '2026-09-12'
-    rapportee: true
     recherche_le: '2026-12-25'
     piste: 'Les quatorze thèmes publiés de son projet et ses questions-réponses n''en parlent pas ; aucun thème sur la défense n''est encore publié.'
 date: '2026-09-12'

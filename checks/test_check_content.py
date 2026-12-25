@@ -24,7 +24,7 @@ def minimal_content(base: Path) -> Path:
             "nom": "Dupont",
             "fiche": "complete",
             "selection": "elus_2024",
-            "candidature": {"sources": ["presse-1"]},
+            "candidature": {"sources": ["presse-1"], "depuis": "2026-06-01"},
             "bilan_verifie_le": "2026-12-22",
             "derniere_verification": "2026-12-22",
             "recherches": {s: "Presse." for s in SECTIONS_DATEES},
@@ -724,8 +724,8 @@ def carte(base: Path, **extra) -> None:
 
 def test_labelled_answer_with_its_card_is_valid(tmp_path):
     base = minimal_content(tmp_path)
-    releve(base, "declaration")
-    carte(base, etiquette="declaration")
+    releve(base, "declaration_campagne")
+    carte(base, etiquette="declaration_campagne")
     assert errors_for(base) == []
 
 
@@ -741,16 +741,38 @@ def test_dated_absence_is_valid_without_answer(tmp_path):
     [
         ("absence", {}, "une absence n'a pas de réponse"),
         ("programme_2027", {}, "aucune carte étiquetée « position »"),
-        ("declaration_ancienne", {}, "aucune carte étiquetée « declaration_ancienne »"),
-        ("declaration", {"date": "2026-12-26"}, "position postérieure à la recherche"),
-        ("declaration", {"date": "2020-01-01"}, "et datée du 2020-01-01"),
+        ("position_ancienne", {}, "aucune carte étiquetée « position_ancienne »"),
+        ("declaration_campagne", {"date": "2026-12-26"}, "position postérieure à la recherche"),
+        ("declaration_campagne", {"date": "2020-01-01"}, "et datée du 2020-01-01"),
     ],
 )
 def test_wrong_search_record_is_an_error(tmp_path, etiquette, extra, attendu):
     base = minimal_content(tmp_path)
     releve(base, etiquette, **extra)
-    carte(base, etiquette="declaration")
+    carte(base, etiquette="declaration_campagne")
     assert any(attendu in e for e in errors_for(base))
+
+
+@pytest.mark.parametrize(
+    ("etiquette", "date", "valide"),
+    [
+        ("declaration_campagne", "2026-06-01", True),
+        ("declaration_campagne", "2026-05-28", False),
+        ("position_ancienne", "2025", True),
+        ("position_ancienne", "2026-10-10", False),
+    ],
+)
+def test_label_must_agree_with_the_start_of_the_candidacy(tmp_path, etiquette, date, valide):
+    base = minimal_content(tmp_path)
+    carte(base, etiquette=etiquette, date=date)
+    assert any("contraire à la date" in e for e in errors_for(base)) is not valide
+
+
+def test_labelled_card_needs_the_start_of_the_candidacy(tmp_path):
+    base = minimal_content(tmp_path)
+    write(base, "candidats/durand.yaml", {"nom": "Durand", "fiche": "courte", "candidature": {"sources": ["presse-1"]}})
+    carte(base, etiquette="position_ancienne", candidat="durand")
+    assert any("candidature.depuis manque" in e for e in errors_for(base))
 
 
 def test_question_searched_for_some_candidates_only_is_an_error(tmp_path):
@@ -758,6 +780,6 @@ def test_question_searched_for_some_candidates_only_is_an_error(tmp_path):
     write(
         base, "candidats/durand.yaml", {"nom": "Durand", "fiche": "complete", "candidature": {"sources": ["presse-1"]}}
     )
-    releve(base, "declaration")
-    carte(base, etiquette="declaration")
+    releve(base, "declaration_campagne")
+    carte(base, etiquette="declaration_campagne")
     assert any("relevé manquant pour durand" in e for e in errors_for(base))
