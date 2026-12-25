@@ -10,6 +10,7 @@ interface Props {
   nature: Nature;
   // Statement rather than programme measure: shown instead of « Position ».
   etiquette?: keyof typeof ETIQUETTE_LABELS;
+  rapportee?: boolean;
   auteur?: string;
   titre?: string;
   texte: string;
@@ -44,6 +45,7 @@ interface Props {
 const {
   nature,
   etiquette,
+  rapportee,
   auteur,
   titre,
   texte,
@@ -70,7 +72,7 @@ const {
 <article class:list={['item', nature, { compact }]} id={titre ? undefined : id} data-bilan={bilan}>
   <div class="meta">
     <NatureTag nature={nature} auteur={auteur} libelle={etiquette ? ETIQUETTE_LABELS[etiquette] : undefined} />
-    <time datetime={date}>{formatDate(date)}</time>
+    <span>{rapportee && 'rapportée le '}<time datetime={date}>{formatDate(date)}</time></span>
     {theme && <a class="theme" href={`/themes/${theme.id}/`}>{theme.titre}</a>}
   </div>
   {

@@ -2,6 +2,7 @@ candidat: lisnard
 theme: europe-defense
 phrase: Ni sortie de l'Union ni fédéralisme, une Europe de projets avec moins de normes, une dérogation sur l'asile comme le Danemark et un budget de la défense en hausse.
 reponses:
+  conscription: 'Retour d''un service militaire universel et court, en caserne et en uniforme ; il avance trois mois (décembre 2025)'
   institutions: >-
     Il rejette l'idée de « souveraineté européenne », un « oxymore » ; dérogation aux règles communes d'asile et
     d'immigration sur le modèle danois ; renforcer le Conseil européen et le Parlement face à la Commission, à la CJUE et
@@ -11,8 +12,15 @@ reponses:
     Augmenter le budget de la défense, sans chiffre trouvé ; il relève que 8 milliards d'euros de crédits manquaient pour
     acheter des armes (20 janvier 2026)
 courtes:
+  conscription: 'Service militaire universel et court (décembre 2025)'
   institutions: "Rejette la « souveraineté européenne »"
   marche: "Un « Buy American Act » européen"
   armees: "Budget en hausse, sans chiffre trouvé"
+releves:
+  conscription:
+    etiquette: declaration_ancienne
+    date: '2025-12-12'
+    recherche_le: '2026-12-25'
+    piste: 'Pages du programme et questions-réponses de Nouvelle Énergie parcourues (124 pages) : aucune ne parle de service national, militaire ou civique.'
 date: 2026-12-02
-sources: [nouvelleenergie-qr-union-europeenne, nouvelleenergie-qr-armee, nouvelleenergie-2026-12-04-france-industrie, nouvelleenergie-programme-maitre-de-notre-destin]
+sources: [nouvelleenergie-2025-12-12-service-militaire, nouvelleenergie-qr-union-europeenne, nouvelleenergie-qr-armee, nouvelleenergie-2026-12-04-france-industrie, nouvelleenergie-programme-maitre-de-notre-destin]

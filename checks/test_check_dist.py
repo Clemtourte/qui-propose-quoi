@@ -473,3 +473,31 @@ def test_table_cells_are_tied_to_their_headers(site, capsys, avant, apres, atten
     code, out = run(site, capsys)
     assert code == (1 if attendu else 0), out
     assert attendu is None or attendu in out
+
+
+COLONNE = (
+    '<details id="carte-a"></details><details id="carte-b"></details>'
+    '<th scope="col" data-q="age">Âge <span class="compte" data-compte="1">1 / 2 position officielle 2027</span></th>'
+    '<td data-q="age" data-releve="programme_2027">x</td><td class="nd" data-q="age" data-releve="absence">y</td>'
+    '<td headers="cmp-q-age cmp-c-a" data-col="a" data-releve="programme_2027">x</td>'
+    '<td headers="cmp-q-age cmp-c-b" data-col="b" data-releve="absence">y</td>'
+)
+
+
+@pytest.mark.parametrize(
+    ("avant", "apres", "attendu"),
+    [
+        ("", "", None),
+        ('data-compte="1">1 /', 'data-compte="2">2 /', "compteur de « age »"),
+        ("1 / 2", "1 / 8", "compteur de « age »"),
+        ('data-q="age" data-releve="absence"', 'data-q="age"', "tableau, « age »"),
+        ('data-col="b" data-releve="absence"', 'data-col="b"', "comparateur, « age »"),
+    ],
+)
+def test_column_count_must_match_the_data(tmp_path, avant, apres, attendu):
+    for cid, etiquette in (("a", "programme_2027"), ("b", "absence"), ("sans-carte", "programme_2027")):
+        fiche = f"candidat: {cid}\ntheme: sante\nreleves: {{age: {{etiquette: {etiquette}}}}}\n"
+        write(tmp_path, f"content/syntheses/{cid}/sante.yaml", fiche)
+    page = (tmp_path / "dist/themes/sante/index.html").resolve()
+    errors = check_dist.check_releves(tmp_path / "dist", tmp_path / "content", {page: COLONNE.replace(avant, apres)})
+    assert errors == [] if attendu is None else any(attendu in e for e in errors)

@@ -3,14 +3,24 @@ theme: europe-defense
 phrase: Opposée au partage de la dissuasion nucléaire et à une « chimérique défense européenne » (mars 2025) ; économies
   sur la contribution à l'UE dans le contre-budget (voir fiscalité et budget).
 reponses:
+  conscription: 'En 2018, un service national d''« au moins 3 mois » ; en novembre 2026, franceinfo lui attribue « un service militaire obligatoire de trois mois », sans citer de texte'
   otan: 'En 2025 : contre l''extension de la dissuasion à l''Europe (« Partager la dissuasion, c''est l''abolir ») et contre
     une « chimérique défense européenne »'
   budget: 'Baisse de la contribution à l''UE dans le contre-budget : 11,1 Md€ dès 2027 selon franceinfo, 9 Md€ selon Jordan
     Bardella (voir fiscalité et budget)'
 courtes:
+  conscription: 'Service national d''« au moins 3 mois » (2018)'
   otan: "Contre le partage de la dissuasion (2025)"
   budget: "Contribution baissée : 11,1 Md€ (franceinfo) ou 9 Md€ (Bardella)"
+releves:
+  conscription:
+    etiquette: declaration_ancienne
+    date: '2018-06-27'
+    recherche_le: '2026-12-25'
+    piste: 'Les douze derniers discours et communiqués de son site de campagne et le livret « Les jeunes » de 2022 n''en parlent pas ; le RN n''a pas de livret sur la défense.'
 date: '2025-03-03'
 sources:
+- publicsenat-2018-06-27-le-pen-service-national
+- franceinfo-2026-11-19-service-national
 - touteleurope-2025-03-04-parapluie-nucleaire
 - franceinfo-2026-10-08-critiques-budget-rn

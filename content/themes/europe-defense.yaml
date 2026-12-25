@@ -11,6 +11,8 @@ questions:
   libelle: Marché unique et protection commerciale
 - id: armees
   libelle: Budget et format des armées
+- id: conscription
+  libelle: Service national, militaire ou civique
 - id: otan
   libelle: OTAN, défense européenne et dissuasion
 etat_des_lieux:

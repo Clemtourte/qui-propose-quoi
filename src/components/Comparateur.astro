@@ -4,7 +4,7 @@
 // (?comparer=a,b) shareable. Without JavaScript the section stays hidden.
 import Item from './Item.astro';
 import BilanEntrees from './BilanEntrees.astro';
-import { typo, absenceSur, absenceBilan, SANS_REPONSE, estPosition2027, SANS_POSITION_2027, type CandidatTheme } from '../lib/data';
+import { typo, absenceSur, absenceBilan, SANS_REPONSE, estPosition2027, SANS_POSITION_2027, libelleReleve, type CandidatTheme } from '../lib/data';
 
 interface Props {
   questions: Array<{ id: string; libelle: string }>;
@@ -88,7 +88,13 @@ const entetes = (critere: string, candidat: string) => `cmp-q-${critere} cmp-c-$
               <tr>
                 {parCandidat.map(({ candidat: c, synthese }) => {
                   const r = synthese?.data.reponses[q.id];
-                  return <td headers={entetes(q.id, c.id)} data-col={c.id} data-name={`${c.data.prenom} ${c.data.nom}`}>{r ? <p>{typo(r)}</p> : <p class="nd">{synthese ? SANS_REPONSE : absenceSur(c, themeId).label}</p>}</td>;
+                  const releve = synthese?.data.releves[q.id];
+                  return (
+                    <td headers={entetes(q.id, c.id)} data-col={c.id} data-name={`${c.data.prenom} ${c.data.nom}`} data-releve={releve?.etiquette}>
+                      {releve && <p class:list={['releve', { nd: !r }]}>{libelleReleve(releve)}</p>}
+                      {r ? <p>{typo(r)}</p> : !releve && <p class="nd">{synthese ? SANS_REPONSE : absenceSur(c, themeId).label}</p>}
+                    </td>
+                  );
                 })}
               </tr>
             </>
@@ -219,6 +225,11 @@ const entetes = (critere: string, candidat: string) => `cmp-q-${critere} cmp-c-$
     padding: 0.05rem 0.45rem;
     border: 1px solid var(--line);
     border-radius: 999px;
+    color: var(--muted);
+  }
+  .releve {
+    margin: 0 0 0.2rem;
+    font-size: 0.75rem;
     color: var(--muted);
   }
   .cmp {

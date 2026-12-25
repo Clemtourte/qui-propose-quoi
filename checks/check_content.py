@@ -6,6 +6,7 @@ Errors (exit code 1):
 - an excluded source domain is cited (elyseescope.com);
 - a fictional "exemple-*" source or record is used by real content;
 - a synthesis answers a question its theme does not declare;
+- a dated search (`releves`) misses a candidate, or its label or date differs from the card that details the answer;
 - an item is backed only by aggregator sources;
 - a public source note holds a workshop remark or a broken sentence (those go to `note_interne`);
 - a function in a page header is not the one the dated career gives, or a check date is typed into a text;
@@ -493,6 +494,30 @@ def run_checks(data: dict) -> Report:
         for q in reponses:
             if q not in questions:
                 report.error(f"syntheses/{eid}", f"question « {q} » absente du thème")
+        for q, r in (s.get("releves") or {}).items():
+            where = f"syntheses/{eid} (relevé « {q} »)"
+            if q not in questions:
+                report.error(where, "question absente du thème")
+            if (r.get("etiquette") == "absence") == (q in reponses):
+                report.error(where, "une absence n'a pas de réponse, toute autre étiquette en demande une")
+            if str(r.get("date") or "") > str(r.get("recherche_le")):
+                report.error(where, "position postérieure à la recherche")
+            if r.get("etiquette") == "absence":
+                continue
+            # The card that details the answer carries the same label as the table.
+            attendue = None if r.get("etiquette") == "programme_2027" else r.get("etiquette")
+            cartes = [
+                (e.get("etiquette"), str(e.get("date")))
+                for e in data["entrees"].values()
+                if (e.get("candidat"), e.get("theme")) == (s.get("candidat"), s.get("theme"))
+                and e.get("rubrique") in ("mesure", "participation")
+                and q in (e.get("questions") or [])
+            ]
+            if (attendue, str(r.get("date"))) not in cartes:
+                report.error(
+                    where,
+                    f"aucune carte étiquetée « {attendue or 'position'} » et datée du {r.get('date')} pour cette réponse",
+                )
         # The short layer only condenses a full answer: never a value without its text.
         for q, courte in (s.get("courtes") or {}).items():
             if q not in reponses:
@@ -507,6 +532,16 @@ def run_checks(data: dict) -> Report:
                 report.error(
                     f"syntheses/{eid}", f"chiffre « {nombre} » de la valeur courte « {q} » absent de la réponse"
                 )
+
+    # Same effort for all: a question searched for one candidate has a dated record for every candidate shown.
+    suivis = {cid for cid, c in data["candidats"].items() if c.get("fiche") == "complete" and cid not in demos}
+    releves: dict[tuple, set[str]] = {}
+    for s in data["syntheses"].values():
+        for q in s.get("releves") or {}:
+            releves.setdefault((s.get("theme"), q), set()).add(s.get("candidat"))
+    for (tid, q), faits in sorted(releves.items()):
+        if manquants := sorted(suivis - faits):
+            report.error(f"themes/{tid}", f"question « {q} » : relevé manquant pour {', '.join(manquants)}")
 
     for tid, t in data["themes"].items():
         where = f"themes/{tid}"

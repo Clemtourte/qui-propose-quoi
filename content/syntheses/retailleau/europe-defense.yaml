@@ -3,10 +3,22 @@ theme: europe-defense
 phrase: Rejet de la rallonge de 36 Md€ de la loi de programmation militaire par le Sénat, sans position trouvée sur l'OTAN,
   la défense européenne ou l'Union européenne.
 reponses:
+  conscription: '« Plutôt oui » au rétablissement d''un service militaire obligatoire, mais « on en discutera » (rapporté en septembre 2026)'
   armees: 'Juin 2026 : « Nous ferons des économies, nous créerons de la richesse et nous financerons la nouvelle LPM » (sénateurs
     LR contre la rallonge de 36 Md€)'
 courtes:
+  conscription: '« Plutôt oui » à un service militaire obligatoire (rapporté en septembre 2026)'
   armees: "Financer la nouvelle LPM par des économies (juin 2026)"
-date: '2026-06-03'
+releves:
+  conscription:
+    etiquette: declaration
+    date: '2026-09-12'
+    rapportee: true
+    recherche_le: '2026-12-25'
+    piste: 'Les quatorze thèmes publiés de son projet et ses questions-réponses n''en parlent pas ; aucun thème sur la défense n''est encore publié.'
+date: '2026-09-12'
 sources:
+- entrevue-2026-09-12-jeunes-lr-service-militaire
+- franceinfo-2026-09-12-retailleau-service-militaire
+- franceinfo-2025-11-26-retailleau-service-volontaire
 - publicsenat-2026-06-03-lpm-senat-rejette-rallonge

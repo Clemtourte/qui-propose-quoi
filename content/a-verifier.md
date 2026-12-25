@@ -15,6 +15,13 @@ Points incertains ou non documentés. Mettre à jour à chaque passe de recherch
 - **Mélenchon** : Clémentine Autain appelle les militants de L'Après à soutenir sa candidature (LCP, avec AFP) ; vote des militants annoncé jusqu'au 15 décembre, résultat non trouvé.
 - **Lisnard** : meeting à Lyon le 14 décembre (Public Sénat), propositions annoncées à comparer avec sa fiche.
 
+## Service national (25 décembre 2026)
+- **Retailleau** : date de l'entretien sur BFMTV non trouvée ; un article de LCI du 25 mai 2026 lui prêterait une durée précise, page non lue, rien n'est publié à ce sujet.
+- **Le Pen** : franceinfo (19 novembre 2026) lui attribue un service de trois mois sans citer de texte ; chercher une déclaration de 2026.
+- **Attal** : le livret PDF du 2 décembre 2026 (`doc.attal.app/programme.pdf`) n'a pas été lu ; la liste des mesures annonce un Livre blanc de la défense dès 2027, absent de sa synthèse « Europe et défense ».
+- **Lisnard** : « Gaza : un plan de paix » (novembre 2025) porte l'étiquette « Déclaration » alors qu'il précède sa candidature.
+- **Glucksmann** : le livre lui-même n'a pas été lu ; la source Sud Radio du 12 octobre 2026 (`sudradio-2026-10-12-glucksmann-primaire`) répond désormais « page non trouvée ».
+
 ## Format de lecture (18 décembre 2026)
 - **Réponses courtes** : relues par le rédacteur seul ; une relecture indépendante des 250 valeurs n'a pas été faite.
 
@@ -253,7 +260,7 @@ Les entrées « participation » des fiches candidat (déjà publiées) servent 
 - **Le Pen** : la position sur la dissuasion date du débat du 3 mars 2025 (Toute l'Europe) ; les positions de 2027 sur l'OTAN, le budget des armées et la défense européenne n'ont pas été trouvées. Le dossier de presse du contre-budget du 6 octobre 2026 n'a pas été lu sur ces points ; la baisse de la contribution à l'UE (11,1 Md€ ou 9 Md€) est saisie dans fiscalité et budget.
 - **Retailleau** : seul le débat sur la LPM au Sénat (juin 2026) est documenté ; son vote personnel sur l'article 2 n'est pas rapporté. Sa position sur l'OTAN, l'Europe de la défense, la dissuasion et l'UE reste à chercher (un article sur le programme Astrid, nucléaire civil, hors sujet).
 - **Glucksmann** : positions de mars 2025 comme eurodéputé. Un « fonds de défense de 100 Md€ financé par un emprunt commun » (européennes 2024) et un soutien à l'extension de la dissuasion nucléaire française à l'Union ressortent de résultats de recherche non lus : à confirmer sur le projet de Place publique avant de les saisir.
-- **Attal** : l'article de franceinfo sur les « États-Unis d'Europe » ne mentionne ni défense ni budget ; ses déclarations sur l'OTAN, le budget des armées et le service national (annonce de 2024) n'ont pas été lues.
+- **Attal** : l'article de franceinfo sur les « États-Unis d'Europe » ne mentionne ni défense ni budget ; ses déclarations sur l'OTAN et le budget des armées n'ont pas été lues.
 - **Mélenchon** : pages de synthèse des contributions, sans détail ni chiffres ; le programme (livre « L'Avenir en commun », chapitres 16 et 17) était inaccessible (erreur 404). Nouvelle version attendue le 6 novembre 2026.
 - **Philippe** : pas de position sur l'OTAN, l'Europe de la défense, le budget européen ni la dissuasion sur les pages de son site ; aucun budget des armées chiffré.
 - **Tondelier** : programme du parti (chapitres 60 et 61), pas un programme propre à la candidate.

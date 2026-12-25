@@ -1,0 +1,21 @@
+candidat: le-pen
+theme: europe-defense
+rubrique: mesure
+nature: position
+etiquette: declaration_ancienne
+titre: Un service national d'« au moins 3 mois » (2018)
+citation:
+  texte: L'idée d'un service national est une bonne idée, mais il faut au moins 3 mois
+  date: 2018-06-27
+  contexte: À l'Assemblée nationale, citée par Public Sénat
+texte: >-
+  Elle réagit au service national universel d'un mois annoncé par le gouvernement, qui selon elle « ne rime à rien ». Trois
+  mois permettraient d'apprendre aux jeunes « l'amour de la nation, le mélange des classes sociales, le patriotisme,
+  éventuellement la maîtrise des armes ». Le 19 novembre 2026, franceinfo écrit que « Marine Le Pen veut un service
+  militaire obligatoire de trois mois », sans citer de texte ni de déclaration.
+questions:
+- conscription
+date: 2018-06-27
+sources:
+- publicsenat-2018-06-27-le-pen-service-national
+- franceinfo-2026-11-19-service-national

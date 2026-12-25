@@ -18,6 +18,7 @@ Errors (exit code 1):
 - an email address or phone number the author has not approved for publication;
 - a page without its sharing tags, or security headers missing;
 - an empty cell whose reason is only in a tooltip;
+- a column's count of official 2027 positions, or a label on one of its answers, that the data do not confirm;
 - an absence or a repeated promise left in the search index.
 
 Usage: uv run python checks/check_dist.py [dist_dir] [content_dir]
@@ -268,6 +269,38 @@ def check_infobulles(dist: Path, pages: dict[Path, str]) -> list[str]:
     ]
 
 
+def check_releves(dist: Path, content: Path, pages: dict[Path, str]) -> list[str]:
+    """« 3 / 8 positions officielles 2027 » above a column: recounted from the data, in the table and the comparator."""
+    loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+    attendus: dict[tuple[str, str], Counter] = {}
+    for p in (content / "syntheses").rglob("*.yaml"):
+        s = yaml.load(p.read_text("utf-8"), Loader=loader) or {}
+        page = dist / "themes" / str(s.get("theme")) / "index.html"
+        # Candidates without a card on the page (short profile, demo) are not in the tables.
+        if f'id="carte-{s.get("candidat")}"' not in pages.get(page.resolve(), ""):
+            continue
+        for q, r in (s.get("releves") or {}).items():
+            attendus.setdefault((s["theme"], q), Counter())[r["etiquette"]] += 1
+    errors = []
+    for (theme, q), attendu in sorted(attendus.items()):
+        t = pages[(dist / "themes" / theme / "index.html").resolve()]
+        entete = re.search(rf'<th\b[^>]*\sdata-q="{re.escape(q)}"[^>]*>(.*?)</th>', t, re.DOTALL)
+        compte = re.search(r'\sdata-compte="(\d+)"[^>]*>\s*(\d+) / (\d+)', entete.group(1)) if entete else None
+        if (
+            not compte
+            or {compte[1], compte[2]} != {str(attendu["programme_2027"])}
+            or int(compte[3]) != attendu.total()
+        ):
+            errors.append(f"themes/{theme}: compteur de « {q} » différent des données ({dict(attendu)})")
+        for nom, motif in (
+            ("tableau", rf'<td\b(?=[^>]*\sdata-q="{re.escape(q)}")[^>]*\sdata-releve="(\w+)"'),
+            ("comparateur", rf'<td\b(?=[^>]*\sheaders="cmp-q-{re.escape(q)} )[^>]*\sdata-releve="(\w+)"'),
+        ):
+            if (vus := Counter(re.findall(motif, t))) != attendu:
+                errors.append(f"themes/{theme}: {nom}, « {q} » montre {dict(vus)}, les données {dict(attendu)}")
+    return errors
+
+
 def check_vides_dates(dist: Path, pages: dict[Path, str]) -> list[str]:
     """An empty section of a candidate page never says « Rien trouvé » alone: it carries the date of the search."""
     errors = []
@@ -482,6 +515,7 @@ def main(argv: list[str]) -> int:
         + check_mentions(dist, pages)
         + check_tableaux(dist, pages)
         + check_infobulles(dist, pages)
+        + check_releves(dist, content, pages)
         + check_vides_dates(dist, pages)
         + check_source_critere(dist, pages)
     )

@@ -1,12 +1,20 @@
 candidat: attal
 theme: europe-defense
 phrase: '« États-Unis d''Europe » : un noyau dur de pays, un référendum européen simultané, les compétences régaliennes
-  laissées aux États ; défense et budget non précisés.'
+  laissées aux États ; un mois de service civique obligatoire ; défense et budget non précisés.'
 reponses:
+  conscription: 'Un mois de service civique obligatoire avant 25 ans'
   institutions: États-Unis d'Europe autour d'un noyau dur de pays, ratifiés par un référendum européen simultané ; compétences
     régaliennes aux États
 courtes:
   institutions: "États-Unis d'Europe autour d'un noyau dur"
-date: '2026-09-17'
+releves:
+  conscription:
+    etiquette: programme_2027
+    date: '2026-10-10'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne : mesure publiée le 10 octobre 2026, reprise dans la liste des mesures du programme.'
+date: '2026-10-10'
 sources:
+- attalpresident-2026-10-10-service-civique
 - franceinfo-2026-09-17-attal-etats-unis-europe

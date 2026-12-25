@@ -1,7 +1,7 @@
 ---
 // Overview table: one row per candidate, one column per key question of the theme.
 // It summarises declared positions; the detail and sources are in the cards below.
-import { typo, entryAnchor, absenceSur, etatLigne, HORS_QUESTIONS, SANS_REPONSE, estPosition2027, SANS_POSITION_2027, type CandidatTheme } from '../lib/data';
+import { typo, entryAnchor, absenceSur, etatLigne, HORS_QUESTIONS, SANS_REPONSE, estPosition2027, SANS_POSITION_2027, libelleReleve, compteOfficiel, type CandidatTheme } from '../lib/data';
 
 interface Props {
   questions: Array<{ id: string; libelle: string }>;
@@ -32,7 +32,19 @@ const memeTexte = (a: string, b: string) => normaliser(a) === normaliser(b);
     <thead>
       <tr>
         <th scope="col">Candidat</th>
-        {questions.map((q) => <th scope="col" data-q={q.id}>{q.libelle}</th>)}
+        {questions.map((q) => {
+          const n = compteOfficiel(parCandidat, q.id);
+          return (
+            <th scope="col" data-q={q.id}>
+              {q.libelle}
+              {n !== null && (
+                <span class="compte" data-compte={n}>
+                  {n} / {parCandidat.length} {n > 1 ? 'positions officielles' : 'position officielle'} 2027
+                </span>
+              )}
+            </th>
+          );
+        })}
       </tr>
     </thead>
     <tbody>
@@ -48,6 +60,17 @@ const memeTexte = (a: string, b: string) => normaliser(a) === normaliser(b);
             </th>
             {questions.map((q) => {
               const r = synthese?.data.reponses[q.id];
+              const releve = synthese?.data.releves[q.id];
+              if (!r && releve) {
+                return (
+                  <td class="nd" data-q={q.id} data-releve={releve.etiquette}>
+                    {libelleReleve(releve)}{' '}
+                    <a class="vers" href={`#carte-${c.id}`} aria-label={`Piste suivie : ${c.data.prenom} ${c.data.nom}, ${q.libelle}`}>
+                      Piste suivie ↓
+                    </a>
+                  </td>
+                );
+              }
               if (!r) {
                 // Without any summary the cell says why: searched and not found, programme awaited, not searched yet.
                 const a = synthese ? null : absenceSur(c, themeId);
@@ -73,7 +96,8 @@ const memeTexte = (a: string, b: string) => normaliser(a) === normaliser(b);
               // When the short value says the same as the full answer, there is nothing to unfold: plain cell.
               if (courte && !memeTexte(courte, r)) {
                 return (
-                  <td data-q={q.id}>
+                  <td data-q={q.id} data-releve={releve?.etiquette}>
+                    {releve && <span class="releve">{libelleReleve(releve)}</span>}
                     <details class="court">
                       <summary>{typo(courte)}</summary>
                       <p>{typo(r)}</p>
@@ -88,7 +112,8 @@ const memeTexte = (a: string, b: string) => normaliser(a) === normaliser(b);
                 );
               }
               return (
-                <td data-q={q.id}>
+                <td data-q={q.id} data-releve={releve?.etiquette}>
+                  {releve && <span class="releve">{libelleReleve(releve)}</span>}
                   <a class="cellule" href={lien}>
                     {typo(r)}
                   </a>
@@ -233,6 +258,20 @@ const memeTexte = (a: string, b: string) => normaliser(a) === normaliser(b);
     margin-top: 0.3rem;
     font-size: 0.8rem;
     color: var(--muted);
+  }
+  /* What the answer is worth (official 2027 position, statement, earlier position) and its date. */
+  .releve {
+    display: block;
+    margin-bottom: 0.2rem;
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+  .compte {
+    display: block;
+    margin-top: 0.2rem;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0;
   }
   .scroll {
     overflow-x: auto;

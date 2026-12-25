@@ -300,8 +300,10 @@ const entrees = defineCollection({
       aussi_discriminations: z.boolean().default(false),
       nature,
       // Finer label for a declared position that is a statement rather than a programme measure: dated statement,
-      // statement made before the candidacy, or campaign statement. Shown instead of « Position »; `nature` stays.
-      etiquette: z.enum(['declaration', 'declaration_ancienne', 'declaration_campagne']).optional(),
+      // statement made before the candidacy, campaign statement, or position of an earlier election. Shown instead of « Position »; `nature` stays.
+      etiquette: z.enum(['declaration', 'declaration_ancienne', 'declaration_campagne', 'position_ancienne']).optional(),
+      // `date` is that of the article reporting the statement; the day it was made was not found.
+      rapportee: z.boolean().default(false),
       auteur: z.string().optional(),
       titre: z.string(),
       // For rubrique "promesse": `promesse` is what was promised, `texte` what was actually done.
@@ -354,6 +356,35 @@ const syntheses = defineCollection({
     // separate figures stay separate; hedges and conditions kept (« à terme », « voire », « dans un premier temps »);
     // no word or figure absent from the full answer; no short value when the full answer is already short (70 characters or less, checked).
     courtes: z.record(z.string(), z.string()).default({}),
+    // What was looked for on a key question and what the answer is worth. Only « programme_2027 » (official programme
+    // or campaign site) counts in the column's « x / 8 ». « absence »: nothing found, so no answer, but the date and
+    // the trail of the search. A question has a record for every candidate or for none (`npm run check`).
+    releves: z
+      .record(
+        z.string(),
+        z
+          .strictObject({
+            etiquette: z.enum([
+              'programme_2027',
+              'declaration_campagne',
+              'declaration',
+              'declaration_ancienne',
+              'position_ancienne',
+              'absence',
+            ]),
+            // Date of the position; none for an absence.
+            date: fuzzyDate.optional(),
+            // The date is that of the article reporting the statement; the day it was made was not found.
+            rapportee: z.boolean().default(false),
+            recherche_le: fuzzyDate,
+            piste: z.string(),
+          })
+          .refine((r) => (r.etiquette === 'absence') === !r.date, {
+            message: 'date : obligatoire pour une position, interdite pour une absence',
+            path: ['date'],
+          }),
+      )
+      .default({}),
     date: fuzzyDate,
     sources: sourcesList,
   }),

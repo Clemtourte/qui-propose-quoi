@@ -186,6 +186,21 @@ const nom = (id: string) => {
               </summary>
               <div class="detail">
                 {synthese && <SourceRefs sources={synthese.data.sources} />}
+                {
+                  // Why an answer does not count as an official 2027 position, or why there is none: date and trail.
+                  t.questions
+                    .map((q) => ({ q, r: synthese?.data.releves[q.id] }))
+                    .filter(({ r }) => r && r.etiquette !== 'programme_2027')
+                    .map(({ q, r }) => (
+                      <p class="nd" data-piste={q.id}>
+                        <strong>
+                          {q.libelle}&nbsp;: {r!.etiquette === 'absence' ? 'rien trouvé' : 'pas de position officielle 2027 trouvée'} au{' '}
+                          {formatDate(r!.recherche_le)}.
+                        </strong>{' '}
+                        {typo(r!.piste)}
+                      </p>
+                    ))
+                }
                 <h3>Mesures</h3>
                 {mesures.length ? (
                   mesures.map((e) => (

@@ -3,6 +3,7 @@ theme: europe-defense
 phrase: Supprimer la Commission européenne, refuser l'armée européenne et plafonner la contribution à 20 Md€ (programme
   européen de 2024) ; pas de sortie de l'UE (mai 2026) ; programme 2027 non publié.
 reponses:
+  conscription: 'Service militaire volontaire ouvert à 10 000 jeunes par an (programme de 2022)'
   institutions: Supprimer la Commission, primauté du droit national (article 55), refuser tout nouvel élargissement (programme
     de 2024)
   budget: Baisser de 20 % la contribution française, plafond de 20 Md€ par an, aucun impôt européen (programme de 2024)
@@ -11,11 +12,19 @@ reponses:
   otan: Refuser l'armée européenne et tout partage de la dissuasion nucléaire ; aucun fonds européen pour des équipements
     militaires non européens (programme de 2024)
 courtes:
+  conscription: 'Service militaire volontaire (2022)'
   institutions: "Supprimer la Commission (2024)"
   budget: "Contribution baissée de 20 % (2024)"
   marche: "Moratoire sur le libre-échange (2024)"
   otan: "Ni armée européenne ni partage de la dissuasion (2024)"
+releves:
+  conscription:
+    etiquette: position_ancienne
+    date: '2022-03'
+    recherche_le: '2026-12-25'
+    piste: 'La page « Priorités » de son site de campagne ne parle pas de service national ; aucune déclaration de 2026 trouvée.'
 date: 2026-05
 sources:
+- programme-2022-zemmour
 - reconquete-2024-programme-europeennes
 - frontpopulaire-2026-05-25-zemmour-ue

@@ -3,16 +3,26 @@ theme: europe-defense
 phrase: Fonds européen de défense de 500 Md€ par emprunt commun, dissuasion nucléaire française étendue aux partenaires,
   traité de refondation d'ici 2030 (« Acte I », 2025).
 reponses:
+  conscription: 'Service civique obligatoire de dix mois pour tous les jeunes ; dimension militaire sur la base du volontariat (livre de mai 2026)'
   institutions: 'Traité de refondation d''ici 2030 : majorité qualifiée au Conseil européen, initiative législative au Parlement
     européen (2025) ; en 2025 (eurodéputé), majorité qualifiée pour la défense'
   budget: « Augmenter massivement le budget de l'Union » et créer des ressources propres nouvelles (2025)
   otan: Fonds européen de défense de 500 Md€ par emprunt commun ; proposer d'étendre la dissuasion nucléaire française aux
     autres pays de l'UE (2025)
 courtes:
+  conscription: 'Service civique obligatoire de dix mois (mai 2026)'
   institutions: "Traité de refondation d'ici 2030 (2025)"
   budget: "« Augmenter massivement le budget » (2025)"
   otan: "Fonds de défense de 500 Md€, dissuasion étendue (2025)"
-date: '2025'
+releves:
+  conscription:
+    etiquette: declaration_ancienne
+    date: '2026-05-28'
+    recherche_le: '2026-12-25'
+    piste: 'Site de campagne parcouru, pages du livret « Révolution écologique » comprises : le sujet n''y est pas. La mesure vient de son livre, cité par Public Sénat et LCP.'
+date: '2026-05-28'
 sources:
+- publicsenat-2026-08-24-glucksmann-propositions
+- lcp-2026-05-26-glucksmann-programme
 - placepublique-2025-acte-1
 - franceinfo-2025-03-07-glucksmann-defense-europe

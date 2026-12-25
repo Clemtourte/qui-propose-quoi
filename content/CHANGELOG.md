@@ -412,3 +412,10 @@ Décisions de justice : suites de novembre recherchées pour les huit candidats 
 - Mélenchon, « résiduel » (2024) : ajout de sa déclaration du 26 août 2025, où il admet une hausse de l'antisémitisme depuis l'automne 2023. La fiche ne montrait que les critiques.
 - Attal : proposition d'interdire le voile avant 15 ans (mai 2025) ajoutée dans Racisme et discriminations, avec ses propres mots, quatre réactions nommées et sa réponse.
 - Tableau et comparateur : la raison d'une case vide était dans une infobulle, invisible au doigt et au clavier. Un lien « Pourquoi ? » mène désormais à la carte, où elle est écrite. Contrôlé et testé.
+
+## 25 décembre 2026 (colonne Service national, ticket 10)
+- Thème « Europe et défense » : nouvelle question « Service national, militaire ou civique », cherchée le même jour pour les huit candidats, dans le même ordre (programme, site de campagne, déclaration datée, position plus ancienne).
+- Position officielle 2027 (3 / 8) : Attal (un mois de service civique), Mélenchon (conscription citoyenne de neuf mois), Philippe (service national universel, option militaire ou civile ; la mesure quitte la colonne « Budget et format des armées »).
+- Affichés sans être comptés : Glucksmann (livre de mai 2026), Lisnard (décembre 2025), Retailleau (septembre 2026), Le Pen (2018), Zemmour (programme de 2022).
+- Chaque réponse de la colonne porte son origine et sa date, dans le tableau et le comparateur ; la carte donne la date et la piste de la recherche quand aucune position officielle n'est trouvée. Le compteur de la colonne est recompté depuis les données par `check_dist.py`.
+- La couverture du thème ne change pas (8 / 8) : elle compte aussi les déclarations de campagne.

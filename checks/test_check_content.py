@@ -700,3 +700,64 @@ def test_reading_remark_in_an_entry_is_an_error(tmp_path):
     entree = {"candidat": "dupont", "theme": "retraites", "rubrique": "mesure", "nature": "position"}
     data["entrees"]["dupont/m1"] = entree | {"texte": "L'entretien n'a pas été lu.", "sources": ["presse-1"]}
     assert any("remarque de travail dans le texte" in e for e in run_checks(data).errors)
+
+
+def releve(base: Path, etiquette: str, **extra) -> None:
+    fiche = {"etiquette": etiquette, "recherche_le": "2026-12-25", "piste": "Programme."}
+    if etiquette != "absence":
+        fiche["date"] = "2026-10-10"
+    synthesis(base, releves={"age": fiche | extra})
+
+
+def carte(base: Path, **extra) -> None:
+    data = {
+        "candidat": "dupont",
+        "theme": "retraites",
+        "rubrique": "mesure",
+        "nature": "position",
+        "date": "2026-10-10",
+        "questions": ["age"],
+        "sources": ["presse-1"],
+    }
+    write(base, "entrees/dupont/age.yaml", data | extra)
+
+
+def test_labelled_answer_with_its_card_is_valid(tmp_path):
+    base = minimal_content(tmp_path)
+    releve(base, "declaration")
+    carte(base, etiquette="declaration")
+    assert errors_for(base) == []
+
+
+def test_dated_absence_is_valid_without_answer(tmp_path):
+    base = minimal_content(tmp_path)
+    fiche = {"etiquette": "absence", "recherche_le": "2026-12-25", "piste": "Programme."}
+    synthesis(base, reponses={}, releves={"age": fiche})
+    assert errors_for(base) == []
+
+
+@pytest.mark.parametrize(
+    ("etiquette", "extra", "attendu"),
+    [
+        ("absence", {}, "une absence n'a pas de réponse"),
+        ("programme_2027", {}, "aucune carte étiquetée « position »"),
+        ("declaration_ancienne", {}, "aucune carte étiquetée « declaration_ancienne »"),
+        ("declaration", {"date": "2026-12-26"}, "position postérieure à la recherche"),
+        ("declaration", {"date": "2020-01-01"}, "et datée du 2020-01-01"),
+    ],
+)
+def test_wrong_search_record_is_an_error(tmp_path, etiquette, extra, attendu):
+    base = minimal_content(tmp_path)
+    releve(base, etiquette, **extra)
+    carte(base, etiquette="declaration")
+    assert any(attendu in e for e in errors_for(base))
+
+
+def test_question_searched_for_some_candidates_only_is_an_error(tmp_path):
+    base = minimal_content(tmp_path)
+    write(
+        base, "candidats/durand.yaml", {"nom": "Durand", "fiche": "complete", "candidature": {"sources": ["presse-1"]}}
+    )
+    releve(base, "declaration")
+    carte(base, etiquette="declaration")
+    assert any("relevé manquant pour durand" in e for e in errors_for(base))

@@ -2,13 +2,21 @@ candidat: philippe
 theme: europe-defense
 phrase: "« Massifier nos armées » (250 000 réservistes, service national obligatoire et universel, nouvelle LPM), au moins 1 % du PIB des pays de l'UE pour des armements fabriqués en Europe, marché unique achevé."
 reponses:
-  armees: 250 000 réservistes, service national obligatoire et universel (option militaire ou civile), drones et munitions massifiés, nouvelle LPM (pas de budget)
+  conscription: 'Service national obligatoire et universel, avec le choix entre une option militaire et plusieurs options civiles ; pas de durée sur la page du programme'
+  armees: 250 000 réservistes, drones et munitions massifiés, nouvelle LPM (pas de budget)
   marche: Achever le marché unique, union des marchés de capitaux, protéger le marché européen face à la Chine, prix du carbone aux frontières
   otan: Préférence européenne pour les armements (au moins 1 % du PIB des pays de l'UE) ; « dissuasion nucléaire modernisée » ; l'Ukraine « a vocation à intégrer l'OTAN »
 courtes:
-  armees: "250 000 réservistes, service national obligatoire"
+  conscription: 'Service national obligatoire, option militaire ou civile'
+  armees: "250 000 réservistes, nouvelle LPM (pas de budget)"
   marche: "Achever le marché unique, protéger face à la Chine"
   otan: "Préférence européenne, « dissuasion modernisée »"
+releves:
+  conscription:
+    etiquette: programme_2027
+    date: '2026-11-18'
+    recherche_le: '2026-12-25'
+    piste: 'Programme, page « Défense ».'
 date: '2026-11-18'
 sources:
 - edouardphilippe-2026-11-programme-defense

@@ -36,7 +36,7 @@ regle:
     - carte étiquetée et datée, non comptée
     - rien trouvé, daté du jour réel de la recherche, avec la piste suivie
   perimetre: Quarante cases, dans cet ordre. Tout ajout passe par un amendement daté en fin de fichier.
-etat: Points ouverts réglés le 25 décembre 2026 (voir amendements) ; recherche commencée par Conscription.
+etat: Points ouverts réglés et colonne Conscription traitée le 25 décembre 2026 (voir amendements) ; point d'étape avant les quatre autres.
 points_ouverts:
   - "Mélenchon, « résiduel » (declaration-antisemitisme-residuel-2024) : la réponse notée « à intégrer » le 24 décembre
     2026 n'est pas dans l'entrée publiée."
@@ -448,3 +448,16 @@ colonnes:
 amendements:
   - date: 2026-12-25
     texte: Les trois points ouverts sont réglés avant toute recherche sur les colonnes. Aucun changement des quarante cases.
+  - date: 2026-12-25
+    objet: Conscription, huit cases traitées. Question publiée sous le nom « Service national, militaire ou civique ».
+    compteur: { avant: aucune colonne, officielles_2027: 3, etiquetees: 5, absences: 0 }
+    regle: Une déclaration n'est « de campagne » que si elle suit la candidature ; avant, elle est « ancienne ».
+    cases:
+      attal: programme_2027 (2026-10-10)
+      glucksmann: declaration_ancienne (2026-05-28, livre paru avant la candidature)
+      le-pen: declaration_ancienne (2018-06-27)
+      lisnard: declaration_ancienne (2025-12-12, avant la candidature)
+      melenchon: programme_2027 (2026-11-06)
+      philippe: programme_2027 (2026-11-18, déplacé depuis la colonne armées)
+      retailleau: declaration (rapportée le 2026-09-12, date de l'entretien non trouvée)
+      zemmour: position_ancienne (2022-03)
