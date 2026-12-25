@@ -10,6 +10,8 @@
   --text: #191917;
   --muted: #5f5c55;
   --line: #e0dcd2;
+  /* Border of form fields: 3:1 at least against the page, unlike decorative lines. */
+  --field-line: #85817a;
   --accent: #1f4b99;
   --accent-bg: #e8eefa;
   --accent-strong: #163a78;
@@ -34,6 +36,7 @@
     --text: #eeede8;
     --muted: #aaa79e;
     --line: #36352f;
+    --field-line: #85827a;
     --accent: #8fb3f2;
     --accent-bg: #1c2638;
     --accent-strong: #b5ccf7;
@@ -110,10 +113,19 @@ a {
 
 a:focus-visible,
 summary:focus-visible,
-button:focus-visible {
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 2px;
   border-radius: 2px;
+}
+
+/* Browser default is too faint on the dark theme. */
+::placeholder {
+  color: var(--muted);
+  opacity: 1;
 }
 
 .wrap {

@@ -161,9 +161,12 @@ const norm = (s: string) =>
   .filtres input,
   .filtres select {
     font: inherit;
+    /* Under 16px, Safari on iPhone zooms the page when the field gets the focus. */
+    font-size: 1rem;
+    max-width: 100%;
     color: var(--text);
     background: var(--surface);
-    border: 1px solid var(--line);
+    border: 1px solid var(--field-line);
     border-radius: var(--radius);
     padding: 0.45rem 0.6rem;
   }

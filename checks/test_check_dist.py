@@ -11,7 +11,8 @@ PARTAGE = """<link rel="canonical" href="https://x.fr/"><meta property="og:title
 <meta property="og:image" content="https://x.fr/partage.png">"""
 # Head common to every page: not indexed, with its sharing tags.
 LEGAL = (
-    "<p>a choisi de rester anonyme</p><p>Cloudflare, Inc., 101 Townsend St</p><p>l'insertion gratuite d'une réponse</p>"
+    "<p>a choisi de rester anonyme</p><p>Pas de contact, signalement par message pour l'instant.</p>"
+    "<p>Cloudflare, Inc., 101 Townsend St</p><p>l'insertion gratuite d'une réponse</p>"
 )
 MENTIONS = '<a href="/mentions-legales/">Mentions légales</a>'
 ROBOTS = f'<meta name="robots" content="noindex, nofollow" />{PARTAGE}{MENTIONS}'
@@ -327,6 +328,7 @@ def test_coverage_is_read_whatever_the_attribute_order(site, capsys):
             "sans « Cloudflare, Inc., 101 Townsend St »",
         ),
         ("mentions-legales/index.html", ROBOTS + LEGAL.replace("anonyme", ""), "sans « rester anonyme »"),
+        ("mentions-legales/index.html", ROBOTS + LEGAL.replace("Pas de contact", ""), "sans « Pas de contact"),
         ("mentions-legales/index.html", ROBOTS + LEGAL.replace("gratuite", ""), "sans « insertion gratuite"),
         ("index.html", f"{ROBOTS}<p>Appeler le 01 23 45 67 89</p>", "coordonnée non validée « 01 23 45 67 89 »"),
         ("index.html", f"{ROBOTS}<p>+33 1 23 45 67 89</p>", "coordonnée non validée « +33 1 23 45 67 89 »"),
@@ -443,3 +445,22 @@ def test_empty_section_without_a_search_date_is_an_error(tmp_path):
     assert "sans date" in check_dist.check_vides_dates(tmp_path, {page: vide})[0]
     datee = vide.replace("trouvé", "trouvé au 24 décembre 2026")
     assert check_dist.check_vides_dates(tmp_path, {page: datee}) == []
+
+
+TABLEAU = '<table><tr><th scope="col" id="c-a">A</th></tr><tr><th id="q-1">Q</th></tr><tr><td headers="q-1 c-a">x</td></tr></table>'
+
+
+@pytest.mark.parametrize(
+    ("avant", "apres", "attendu"),
+    [
+        ("", "", None),
+        ('id="q-1"', "", "en-tête absent « q-1 »"),
+        (' headers="q-1 c-a"', "", "1 cellule(s) de tableau sans en-tête désigné"),
+        ('id="q-1"', 'scope="colgroup" id="q-1"', "en-tête de groupe de colonnes sans groupe"),
+    ],
+)
+def test_table_cells_are_tied_to_their_headers(site, capsys, avant, apres, attendu):
+    write(site, "dist/index.html", ROBOTS + TABLEAU.replace(avant, apres, 1))
+    code, out = run(site, capsys)
+    assert code == (1 if attendu else 0), out
+    assert attendu is None or attendu in out

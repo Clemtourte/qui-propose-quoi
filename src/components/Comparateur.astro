@@ -16,6 +16,8 @@ interface Props {
 
 const { questions, parCandidat, themeId, nbVotes } = Astro.props;
 const MAX = 3;
+// The comparison has two header levels (candidate, criterion): each cell names both, as "scope" cannot express it.
+const entetes = (critere: string, candidat: string) => `cmp-q-${critere} cmp-c-${candidat}`;
 ---
 
 <section class="cmp" data-comparateur data-max={MAX} hidden aria-labelledby="cmp-titre" data-pagefind-ignore>
@@ -38,7 +40,7 @@ const MAX = 3;
         <tr>
           {
             parCandidat.map(({ candidat: c }) => (
-              <th scope="col" data-col={c.id}>
+              <th scope="col" id={`cmp-c-${c.id}`} data-col={c.id}>
                 <a href={`/candidats/${c.id}/`}>
                   {c.data.prenom} {c.data.nom}
                 </a>
@@ -50,12 +52,12 @@ const MAX = 3;
       </thead>
       <tbody>
         <tr class="row-label">
-          <th scope="colgroup" data-label>En une phrase</th>
+          <th id="cmp-q-phrase" data-label>En une phrase</th>
         </tr>
         <tr>
           {
             parCandidat.map(({ candidat: c, synthese }) => (
-              <td data-col={c.id} data-name={`${c.data.prenom} ${c.data.nom}`}>
+              <td headers={entetes('phrase', c.id)} data-col={c.id} data-name={`${c.data.prenom} ${c.data.nom}`}>
                 {synthese ? (
                   <>
                     {!estPosition2027(synthese) && <p class="sans-2027">{SANS_POSITION_2027}</p>}
@@ -74,26 +76,26 @@ const MAX = 3;
           questions.map((q) => (
             <>
               <tr class="row-label">
-                <th scope="colgroup" data-label>
+                <th id={`cmp-q-${q.id}`} data-label>
                   {q.libelle}
                 </th>
               </tr>
               <tr>
                 {parCandidat.map(({ candidat: c, synthese }) => {
                   const r = synthese?.data.reponses[q.id];
-                  return <td data-col={c.id} data-name={`${c.data.prenom} ${c.data.nom}`}>{r ? <p>{typo(r)}</p> : <p class="nd">{synthese ? SANS_REPONSE : absenceSur(c, themeId).label}</p>}</td>;
+                  return <td headers={entetes(q.id, c.id)} data-col={c.id} data-name={`${c.data.prenom} ${c.data.nom}`}>{r ? <p>{typo(r)}</p> : <p class="nd">{synthese ? SANS_REPONSE : absenceSur(c, themeId).label}</p>}</td>;
                 })}
               </tr>
             </>
           ))
         }
         <tr class="row-label">
-          <th scope="colgroup" data-label>Mesures</th>
+          <th id="cmp-q-mesures" data-label>Mesures</th>
         </tr>
         <tr>
           {
             parCandidat.map(({ candidat: c, mesures, synthese }) => (
-              <td data-col={c.id} data-name={`${c.data.prenom} ${c.data.nom}`}>
+              <td headers={entetes('mesures', c.id)} data-col={c.id} data-name={`${c.data.prenom} ${c.data.nom}`}>
                 {mesures.length ? (
                   <div class="stack">
                     {mesures.map((e) => (
@@ -108,12 +110,12 @@ const MAX = 3;
           }
         </tr>
         <tr class="row-label">
-          <th scope="colgroup" data-label>Bilan et promesses passées, hors votes sur les grands textes</th>
+          <th id="cmp-q-bilan" data-label>Bilan et promesses passées, hors votes sur les grands textes</th>
         </tr>
         <tr>
           {
             parCandidat.map(({ candidat: c, passe }) => (
-              <td data-col={c.id} data-name={`${c.data.prenom} ${c.data.nom}`}>
+              <td headers={entetes('bilan', c.id)} data-col={c.id} data-name={`${c.data.prenom} ${c.data.nom}`}>
                 {passe.length ? (
                   <div class="stack">
                     <BilanEntrees entrees={passe} vue="comparateur" />

@@ -210,7 +210,12 @@ CONTACT = re.compile(
     r"|[\w.+-]+@[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}",
     re.IGNORECASE,
 )
-MENTIONS = ("rester anonyme", "Cloudflare, Inc., 101 Townsend St", "insertion gratuite d'une réponse")
+MENTIONS = (
+    "rester anonyme",
+    "Pas de contact, signalement par message pour l'instant.",
+    "Cloudflare, Inc., 101 Townsend St",
+    "insertion gratuite d'une réponse",
+)
 
 
 def check_mentions(dist: Path, pages: dict[Path, str]) -> list[str]:
@@ -227,6 +232,28 @@ def check_mentions(dist: Path, pages: dict[Path, str]) -> list[str]:
         )
         contacts = set(CONTACT.findall(f"{texte_visible(t)} {liens}")) - CONTACTS_PUBLICS
         errors += [f"{page}: coordonnée non validée « {c} »" for c in sorted(contacts)]
+    return errors
+
+
+TABLE = re.compile(r"<table\b.*?</table>", re.DOTALL)
+
+
+def check_tableaux(dist: Path, pages: dict[Path, str]) -> list[str]:
+    """Screen readers need every cell tied to its headers: no dangling id, no column group that does not exist."""
+    errors = []
+    for p, t in pages.items():
+        page = p.relative_to(dist).as_posix()
+        for table in TABLE.findall(t):
+            ids = set(re.findall(r'<th\b[^>]*?\sid="([^"]+)"', table))
+            cites = {i for h in re.findall(r'<td\b[^>]*?\sheaders="([^"]*)"', table) for i in h.split()}
+            errors += [f"{page}: cellule rattachée à un en-tête absent « {i} »" for i in sorted(cites - ids)]
+            # A header without scope is only tied to its cells by their "headers" attribute.
+            sans_scope = any("scope=" not in th for th in re.findall(r"<th\b[^>]*>", table))
+            libres = sum(" headers=" not in td for td in re.findall(r"<td\b[^>]*>", table))
+            if sans_scope and libres:
+                errors.append(f"{page}: {libres} cellule(s) de tableau sans en-tête désigné")
+            if 'scope="colgroup"' in table and "<colgroup" not in table:
+                errors.append(f"{page}: en-tête de groupe de colonnes sans groupe (cellules non rattachées)")
     return errors
 
 
@@ -442,6 +469,7 @@ def main(argv: list[str]) -> int:
         + check_interne(dist, content, pages)
         + check_partage(dist, pages)
         + check_mentions(dist, pages)
+        + check_tableaux(dist, pages)
         + check_vides_dates(dist, pages)
         + check_source_critere(dist, pages)
     )
